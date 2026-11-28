@@ -11,13 +11,15 @@ import re
 from collections.abc import Callable, Iterable
 from datetime import date, datetime
 from typing import Protocol
-from urllib.parse import urljoin, urlsplit
+from urllib.parse import parse_qs, urljoin, urlsplit
 
 
 class _Page(Protocol):
     headings: list[str]
     tagged_blocks: list[tuple[str, str]]
     links: list[tuple[str, str]]
+    tables: list[list[list[str]]]
+    table_list_items: list[list[list[str]]]
 
     def text(self) -> str: ...
 
@@ -221,6 +223,141 @@ def _penn(parser: _Page, **kwargs):
     )
 
 
+
+def _unique_calendar_result(
+    dates: list[tuple[date, str]], *, incomplete: bool = False,
+) -> tuple[str, str | None, str | None]:
+    if len({day for day, _ in dates}) > 1 or (dates and incomplete):
+        return "ambiguous_deadline", None, None
+    if dates:
+        day, evidence = dates[0]
+        return "verified", day.isoformat(), evidence[:180]
+    return _EMPTY
+
+
+def _princeton(parser: _Page, *, now: datetime, **kwargs):
+    """Require the official calendar year and exact Economics list membership."""
+    if "Application Deadlines" not in parser.headings:
+        return _EMPTY
+    years = set(re.findall(
+        r"\bWhile the application is for Fall (20\d{2}) enrollment,\s*"
+        r"all associated deadlines fall within the (20\d{2}) calendar year\b",
+        parser.text(), re.I,
+    ))
+    if len(years) != 1:
+        return _EMPTY
+    intake, year = map(int, next(iter(years)))
+    if intake != year + 1 or year != now.year:
+        return _EMPTY
+    dates: list[tuple[date, str]] = []
+    incomplete = False
+    for table, items_by_row in zip(parser.tables, parser.table_list_items, strict=False):
+        if not table or [x.casefold() for x in table[0]] != ["deadline", "fields of study"]:
+            continue
+        for row, items in zip(table[1:], items_by_row[1:], strict=False):
+            if not (any(re.fullmatch(r"Economics\*?", item, re.I) for item in items)
+                    or (len(row) == 2 and re.fullmatch(r"Economics\*?", row[1], re.I))):
+                continue
+            if len(row) != 2:
+                incomplete = True
+                continue
+            marker = re.fullmatch(
+                r"(November|December)\s+(\d{1,2})\*?(?:,\s*(20\d{2}))?\*?",
+                row[0], re.I,
+            )
+            if not marker or (marker[3] and int(marker[3]) != year):
+                incomplete = True
+                continue
+            try:
+                day = date(year, 11 if marker[1].lower() == "november" else 12, int(marker[2]))
+            except ValueError:
+                incomplete = True
+                continue
+            dates.append((day, f"Fall {intake}; {year} calendar year: "
+                          f"Economics, {day.strftime('%B')} {day.day}, {year}"))
+    result = _unique_calendar_result(dates, incomplete=incomplete)
+    if result[0] == "verified" and dates[0][0] < now.date():
+        return _EMPTY
+    return result
+
+
+def _rutgers(parser: _Page, *, source_url: str, now: datetime,
+             date_pattern: re.Pattern[str], parse_date: Callable[[re.Match[str]], date | None]):
+    """One current Fall intake; both labelled applicant categories must agree."""
+    if (parse_qs(urlsplit(source_url).query, keep_blank_values=True)
+            != {"id": ["a501U0000004gNmQAI"]}):
+        return _EMPTY
+    if not any(re.fullmatch(r"Economics\s*\(PHD\)\s*New Brunswick", h, re.I)
+               for h in parser.headings):
+        return _EMPTY
+    if not re.search(r"\bThe School of Graduate Studies\s*[-–]\s*New Brunswick\b",
+                     parser.text(), re.I):
+        return _EMPTY
+    intake = now.year + (now.month >= 8)
+    dates: list[tuple[date, str]] = []
+    incomplete = False
+    for table in parser.tables:
+        if not table or [x.casefold() for x in table[0][-2:]] != ["u.s.", "non-u.s."]:
+            continue
+        for row in table[1:]:
+            if not row or not re.fullmatch(rf"Fall\s+{intake}", row[0], re.I):
+                continue
+            if len(row) != 3:
+                incomplete = True
+                continue
+            for label, field in zip(("U.S.", "Non-U.S."), row[1:], strict=True):
+                match = date_pattern.fullmatch(field.strip())
+                day = parse_date(match) if match else None
+                if day is None or day.year not in {intake - 1, intake}:
+                    incomplete = True
+                    continue
+                dates.append((day, f"Economics (PHD) New Brunswick, Fall {intake}, "
+                              f"{label} deadline: {field}"))
+    result = _unique_calendar_result(dates, incomplete=incomplete)
+    if result[0] == "verified" and dates[0][0] < now.date():
+        return _EMPTY
+    return result
+
+
+def _columbia(parser: _Page, *, now: datetime, **kwargs):
+    """US month/day/year applies only to this exact labelled Economics PhD route."""
+    if not any(re.fullmatch(r"Economics,\s*PhD", h, re.I) for h in parser.headings):
+        return _EMPTY
+    label = "deadline for fall admission:"
+    fields = []
+    for table in parser.tables:
+        fields.extend(row[1] for row in table if len(row) == 2 and row[0].casefold() == label)
+    blocks = parser.tagged_blocks
+    for i, (_, value) in enumerate(blocks):
+        if value.casefold() == label and i + 1 < len(blocks):
+            fields.append(blocks[i + 1][1])
+    # The official site also renders its label/value in generic DIV containers.
+    # Scope the fallback to the next known, unrelated application requirement.
+    for match in re.finditer(
+        r"\bDeadline for Fall Admission:\s*(.*?)\s*Resume Requirement:",
+        parser.text(), re.I,
+    ):
+        fields.append(match[1])
+    dates: list[tuple[date, str]] = []
+    incomplete = False
+    for field in fields:
+        marker = re.fullmatch(r"(\d{1,2})/(\d{1,2})/(20\d{2})", field.strip())
+        if not marker:
+            incomplete = True
+            continue
+        try:
+            day = date(int(marker[3]), int(marker[1]), int(marker[2]))
+        except ValueError:
+            incomplete = True
+            continue
+        dates.append((day, f"Economics, PhD — Deadline for Fall Admission: "
+                      f"{field} (US format; {day.isoformat()})"))
+    result = _unique_calendar_result(dates, incomplete=incomplete)
+    if result[0] == "verified" and not now.date() <= dates[0][0] <= date(now.year + 1, 12, 31):
+        return _EMPTY
+    return result
+
+
 def collect_deadline(
     parser: _Page, *, now: datetime, source_url: str | None,
     date_pattern: re.Pattern[str], parse_date: Callable[[re.Match[str]], date | None],
@@ -230,6 +367,9 @@ def collect_deadline(
     host = (parsed.hostname or "").lower().removeprefix("www.")
     path = parsed.path.rstrip("/")
     routes = {
+        ("gradschool.princeton.edu", "/admission-onboarding/prepare/application-deadlines"): _princeton,
+        ("grad.admissions.rutgers.edu", "/GraduateProgram/Detail.aspx"): _rutgers,
+        ("gsas.columbia.edu", "/content/economics-phd"): _columbia,
         ("cmu.edu", "/tepper/programs/phd/admissions"): _cmu,
         ("cmu.edu", "/tepper/programs/phd/admissions/index.html"): _cmu,
         ("economics.nd.edu", "/graduate/admissions-and-funding"): _notre_dame,
@@ -242,9 +382,9 @@ def collect_deadline(
     adapter = routes.get((host, path))
     if adapter is None:
         return None
-    if parsed.scheme != "https" or parsed.username or parsed.password:
+    if parsed.scheme != "https" or parsed.username or parsed.password or parsed.port not in (None, 443):
         return _EMPTY
     kwargs = {"now": now, "date_pattern": date_pattern, "parse_date": parse_date}
-    if adapter is _cmu:
+    if adapter in (_cmu, _rutgers):
         return adapter(parser, source_url=source_url, **kwargs)
     return adapter(parser, **kwargs)

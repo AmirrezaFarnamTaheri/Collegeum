@@ -47,7 +47,7 @@ USER_AGENT = "CollegeumAdmissionsMonitor/1.0 (+https://github.com/AmirrezaFarnam
 CHECK_INTERVAL = timedelta(days=11)
 # Bump only when official HTML interpretation changes. Readable negatives
 # checked with an older revision receive one safe early recheck.
-EXTRACTOR_REVISION = "2026-11-24-admissions-v18"
+EXTRACTOR_REVISION = "2026-11-28-admissions-v19"
 EXPIRY = timedelta(days=14)
 MAX_HTML_BYTES = 1024 * 1024
 MAX_ROBOTS_BYTES = 256 * 1024
@@ -109,6 +109,12 @@ class PageText(HTMLParser):
         self.tables: list[list[list[str]]] = []
         self._current_table: list[list[str]] | None = None
         self._row_cells: list[str] | None = None
+        # Preserve exact subject list items within table cells separately from
+        # flattened row text, which cannot distinguish Economics from Applied Economics.
+        self.table_list_items: list[list[list[str]]] = []
+        self._current_table_list_items: list[list[str]] | None = None
+        self._row_list_items: list[str] | None = None
+        self._list_item_parts: list[str] | None = None
         self.address_blocks: list[str] = []
         self._block_tag: str | None = None
         self._block_parts: list[str] = []
@@ -116,8 +122,12 @@ class PageText(HTMLParser):
     def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
         if tag == "table":
             self._current_table = []
+            self._current_table_list_items = []
         if tag == "tr":
             self._row_cells = []
+            self._row_list_items = []
+        if tag == "li" and self._row_list_items is not None and not self.ignored:
+            self._list_item_parts = []
         if tag == "h1":
             self._in_h1 = True
             self._heading_parts = []
@@ -158,14 +168,25 @@ class PageText(HTMLParser):
                     self.address_blocks.append(block)
             self._block_tag = None
             self._block_parts = []
+        if tag == "li" and self._list_item_parts is not None:
+            item = " ".join(" ".join(self._list_item_parts).split())
+            if item and self._row_list_items is not None:
+                self._row_list_items.append(item)
+            self._list_item_parts = None
         if tag == "tr":
             if self._row_cells and self._current_table is not None:
                 self._current_table.append(self._row_cells)
+                if self._current_table_list_items is not None:
+                    self._current_table_list_items.append(self._row_list_items or [])
             self._row_cells = None
+            self._row_list_items = None
+            self._list_item_parts = None
         if tag == "table":
             if self._current_table:
                 self.tables.append(self._current_table)
+                self.table_list_items.append(self._current_table_list_items or [])
             self._current_table = None
+            self._current_table_list_items = None
         if tag in {"script", "style", "svg", "noscript", "template"}:
             self.ignored = max(0, self.ignored - 1)
         elif tag in {"p", "div", "h1", "h2", "h3", "li", "tr"}:
@@ -180,6 +201,8 @@ class PageText(HTMLParser):
                 self._anchor_parts.append(data)
             if self._block_tag is not None:
                 self._block_parts.append(data)
+            if self._list_item_parts is not None:
+                self._list_item_parts.append(data)
 
     def text(self) -> str:
         return " ".join(" ".join(self.chunks).split())
