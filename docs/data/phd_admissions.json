@@ -1,7 +1,7 @@
 {
   "kind": "economics_phd_admissions_observations",
   "scope": "official_programme_sources_only",
-  "generated_at": "2026-11-28T12:19:45Z",
+  "generated_at": "2026-11-28T16:14:22Z",
   "source": {
     "name": "Economics PhD App Deadlines",
     "author": "Paul L. Tran",
@@ -495,22 +495,30 @@
       "country_code": "HK",
       "official_programme_url": "https://admission.econ.cuhk.edu.hk/pg/phd-economics/",
       "programme_structure_hint": null,
-      "status": "unverified",
-      "checked_at": null,
+      "status": "no_explicit_deadline",
+      "checked_at": "2026-11-28T16:14:22Z",
       "deadline_iso": null,
       "evidence_url": null,
-      "evidence_excerpt": null
+      "evidence_excerpt": null,
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "official_details": {},
+      "investigated_urls": [
+        "https://admission.econ.cuhk.edu.hk/pg/phd-economics/"
+      ]
     },
     {
       "institution": "CHRIST University",
       "country_code": "IN",
       "official_programme_url": "https://brc.christuniversity.in/courses/ODYz",
       "programme_structure_hint": null,
-      "status": "unverified",
-      "checked_at": null,
+      "status": "robots_unavailable",
+      "checked_at": "2026-11-28T16:14:22Z",
       "deadline_iso": null,
       "evidence_url": null,
-      "evidence_excerpt": null
+      "evidence_excerpt": null,
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "official_details": {},
+      "investigated_urls": []
     },
     {
       "institution": "Chulalongkorn University",
@@ -564,11 +572,19 @@
       "country_code": "US",
       "official_programme_url": "https://www.clemson.edu/business/academics/economics/phd/prospective-students.html",
       "programme_structure_hint": null,
-      "status": "unverified",
-      "checked_at": null,
+      "status": "no_explicit_deadline",
+      "checked_at": "2026-11-28T16:14:22Z",
       "deadline_iso": null,
       "evidence_url": null,
-      "evidence_excerpt": null
+      "evidence_excerpt": null,
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "official_details": {},
+      "investigated_urls": [
+        "https://www.clemson.edu/business/academics/economics/phd/prospective-students.html",
+        "https://www.clemson.edu/business/academics/economics/phd/application.html",
+        "https://www.clemson.edu/admissions/",
+        "https://www.clemson.edu/admissions/applying-to-clemson.html"
+      ]
     },
     {
       "institution": "Colorado State University",
@@ -619,11 +635,14 @@
       "country_code": "CA",
       "official_programme_url": "https://www.concordia.ca/academics/graduate/economics-phd.html?share=1",
       "programme_structure_hint": null,
-      "status": "unverified",
-      "checked_at": null,
+      "status": "robots_unavailable",
+      "checked_at": "2026-11-28T16:14:22Z",
       "deadline_iso": null,
       "evidence_url": null,
-      "evidence_excerpt": null
+      "evidence_excerpt": null,
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "official_details": {},
+      "investigated_urls": []
     },
     {
       "institution": "Copenhagen Business School",
@@ -830,11 +849,14 @@
       "country_code": "BR",
       "official_programme_url": "https://www.epge.fgv.br/en/graduate/doctorate-and-masters-in-economics/admission",
       "programme_structure_hint": null,
-      "status": "unverified",
-      "checked_at": null,
+      "status": "robots_unavailable",
+      "checked_at": "2026-11-28T16:14:22Z",
       "deadline_iso": null,
       "evidence_url": null,
-      "evidence_excerpt": null
+      "evidence_excerpt": null,
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "official_details": {},
+      "investigated_urls": []
     },
     {
       "institution": "Florida International University",
@@ -1092,11 +1114,18 @@
       "country_code": "HK",
       "official_programme_url": "https://gs.hkbu.edu.hk/programmes/doctor-of-philosophy-department-of-accountancy-economics-and-finance",
       "programme_structure_hint": null,
-      "status": "unverified",
-      "checked_at": null,
+      "status": "no_explicit_deadline",
+      "checked_at": "2026-11-28T16:14:22Z",
       "deadline_iso": null,
       "evidence_url": null,
-      "evidence_excerpt": null
+      "evidence_excerpt": null,
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "official_details": {},
+      "investigated_urls": [
+        "https://gs.hkbu.edu.hk/programmes/doctor-of-philosophy-department-of-accountancy-economics-and-finance",
+        "https://gs.hkbu.edu.hk/admission/hong-kong-phd-fellowship-scheme",
+        "https://gs.hkbu.edu.hk/admission/hong-kong-phd-fellowship-scheme/application"
+      ]
     },
     {
       "institution": "Imperial College London",
@@ -1274,11 +1303,18 @@
       "country_code": "HK",
       "official_programme_url": "https://www.ln.edu.hk/rpg/admission/list-of-programmes",
       "programme_structure_hint": null,
-      "status": "unverified",
-      "checked_at": null,
+      "status": "no_explicit_deadline",
+      "checked_at": "2026-11-28T16:14:22Z",
       "deadline_iso": null,
       "evidence_url": null,
-      "evidence_excerpt": null
+      "evidence_excerpt": null,
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "official_details": {},
+      "investigated_urls": [
+        "https://www.ln.edu.hk/rpg/admission/list-of-programmes",
+        "https://www.ln.edu.hk/rpg/admission/list-of-programmes/collaborative-programmes/Double-PhD-Degree-Programme-in-Economics-with-Shandong-University",
+        "https://www.ln.edu.hk/rpg/admission/list-of-programmes/collaborative-programmes/double-phd-degree-programme-in-business-with-south-china-university-of-technology-china"
+      ]
     },
     {
       "institution": "LMU Munich",
@@ -1380,11 +1416,18 @@
       "country_code": "NL",
       "official_programme_url": "https://www.maastrichtuniversity.nl/about-um/faculties/school-business-and-economics/research/phd",
       "programme_structure_hint": null,
-      "status": "unverified",
-      "checked_at": null,
+      "status": "no_explicit_deadline",
+      "checked_at": "2026-11-28T16:14:22Z",
       "deadline_iso": null,
       "evidence_url": null,
-      "evidence_excerpt": null
+      "evidence_excerpt": null,
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "official_details": {},
+      "investigated_urls": [
+        "https://www.maastrichtuniversity.nl/about-um/faculties/school-business-and-economics/research/phd",
+        "https://www.maastrichtuniversity.nl/study/admission-enrolment/collegegeld/tuition-fees-when-starting-your-studies-february",
+        "https://www.maastrichtuniversity.nl/study/admission-enrolment/tuition-fees/additional-tuition-fee-regulations-students-specific"
+      ]
     },
     {
       "institution": "Massachusetts Institute of Technology",
@@ -1635,11 +1678,14 @@
       "country_code": "PT",
       "official_programme_url": "https://www.novasbe.unl.pt/en/programs/apply/phds/admission",
       "programme_structure_hint": null,
-      "status": "unverified",
-      "checked_at": null,
+      "status": "robots_unavailable",
+      "checked_at": "2026-11-28T16:14:22Z",
       "deadline_iso": null,
       "evidence_url": null,
-      "evidence_excerpt": null
+      "evidence_excerpt": null,
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "official_details": {},
+      "investigated_urls": []
     },
     {
       "institution": "NYU Stern School of Business",
@@ -1996,11 +2042,14 @@
       "country_code": "US",
       "official_programme_url": "https://www.smu.edu/dedman/academics/departments/economics/graduate/phd/apply",
       "programme_structure_hint": null,
-      "status": "unverified",
-      "checked_at": null,
+      "status": "robots_unavailable",
+      "checked_at": "2026-11-28T16:14:22Z",
       "deadline_iso": null,
       "evidence_url": null,
-      "evidence_excerpt": null
+      "evidence_excerpt": null,
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "official_details": {},
+      "investigated_urls": []
     },
     {
       "institution": "Stanford University",
@@ -2025,11 +2074,17 @@
       "country_code": "ZA",
       "official_programme_url": "https://www.ekon.sun.ac.za/postgrad",
       "programme_structure_hint": null,
-      "status": "unverified",
-      "checked_at": null,
+      "status": "no_explicit_deadline",
+      "checked_at": "2026-11-28T16:14:22Z",
       "deadline_iso": null,
       "evidence_url": null,
-      "evidence_excerpt": null
+      "evidence_excerpt": null,
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "official_details": {},
+      "investigated_urls": [
+        "https://www.ekon.sun.ac.za/postgrad",
+        "https://www.ekon.sun.ac.za/postgradfundingb"
+      ]
     },
     {
       "institution": "Stockholm School of Economics",
@@ -2407,22 +2462,32 @@
       "country_code": "CO",
       "official_programme_url": "https://economia.uniandes.edu.co/es/programas/doctorado-en-economia/proceso-de-admisiones-doctorado",
       "programme_structure_hint": null,
-      "status": "unverified",
-      "checked_at": null,
+      "status": "no_explicit_deadline",
+      "checked_at": "2026-11-28T16:14:22Z",
       "deadline_iso": null,
       "evidence_url": null,
-      "evidence_excerpt": null
+      "evidence_excerpt": null,
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "official_details": {},
+      "investigated_urls": [
+        "https://economia.uniandes.edu.co/es/programas/doctorado-en-economia/proceso-de-admisiones-doctorado"
+      ]
     },
     {
       "institution": "Universidad Torcuato Di Tella",
       "country_code": "AR",
       "official_programme_url": "https://www.utdt.edu/ver_contenido.php?id_contenido=1033&id_item_menu=2258",
       "programme_structure_hint": null,
-      "status": "unverified",
-      "checked_at": null,
+      "status": "no_explicit_deadline",
+      "checked_at": "2026-11-28T16:14:22Z",
       "deadline_iso": null,
       "evidence_url": null,
-      "evidence_excerpt": null
+      "evidence_excerpt": null,
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "official_details": {},
+      "investigated_urls": [
+        "https://www.utdt.edu/posgrados"
+      ]
     },
     {
       "institution": "University College Dublin",
@@ -2469,11 +2534,16 @@
       "country_code": "US",
       "official_programme_url": "https://manderson.culverhouse.ua.edu/ph-d-programs/economics-phd/",
       "programme_structure_hint": null,
-      "status": "unverified",
-      "checked_at": null,
+      "status": "no_explicit_deadline",
+      "checked_at": "2026-11-28T16:14:22Z",
       "deadline_iso": null,
       "evidence_url": null,
-      "evidence_excerpt": null
+      "evidence_excerpt": null,
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "official_details": {},
+      "investigated_urls": [
+        "https://manderson.culverhouse.ua.edu/ph-d-programs/economics-phd/"
+      ]
     },
     {
       "institution": "University of Alberta",
@@ -2524,11 +2594,18 @@
       "country_code": "BE",
       "official_programme_url": "https://www.uantwerpen.be/en/about-uantwerp/faculties/faculty-of-business-and-economics/research-innovation/doctoral-programme/",
       "programme_structure_hint": null,
-      "status": "unverified",
-      "checked_at": null,
+      "status": "no_explicit_deadline",
+      "checked_at": "2026-11-28T16:14:22Z",
       "deadline_iso": null,
       "evidence_url": null,
-      "evidence_excerpt": null
+      "evidence_excerpt": null,
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "official_details": {},
+      "investigated_urls": [
+        "https://www.uantwerpen.be/en/about-uantwerp/faculties/faculty-of-business-and-economics/research-innovation/doctoral-programme/",
+        "https://www.uantwerpen.be/en/research/phd/admission-and-enrolment/",
+        "https://www.uantwerpen.be/en/study/admission-and-enrolment/enrolment/how-and-when/"
+      ]
     },
     {
       "institution": "University of Arizona",
@@ -2606,11 +2683,14 @@
       "country_code": "CH",
       "official_programme_url": "https://wwz.unibas.ch/en/gsbe/phd/",
       "programme_structure_hint": null,
-      "status": "unverified",
-      "checked_at": null,
+      "status": "robots_unavailable",
+      "checked_at": "2026-11-28T16:14:22Z",
       "deadline_iso": null,
       "evidence_url": null,
-      "evidence_excerpt": null
+      "evidence_excerpt": null,
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "official_details": {},
+      "investigated_urls": []
     },
     {
       "institution": "University of Bath",
@@ -2758,11 +2838,18 @@
       "country_code": "CA",
       "official_programme_url": "https://grad.ucalgary.ca/future-students/graduate/discover-opportunities/explore-programs/economics-phd",
       "programme_structure_hint": null,
-      "status": "unverified",
-      "checked_at": null,
+      "status": "no_explicit_deadline",
+      "checked_at": "2026-11-28T16:14:22Z",
       "deadline_iso": null,
       "evidence_url": null,
-      "evidence_excerpt": null
+      "evidence_excerpt": null,
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "official_details": {},
+      "investigated_urls": [
+        "https://grad.ucalgary.ca/future-students/graduate/discover-opportunities/explore-programs/economics-phd",
+        "https://grad.ucalgary.ca/awards-and-funding/applying-accepting-and-managing-awards",
+        "https://grad.ucalgary.ca/future-students/admissions/future-contacts"
+      ]
     },
     {
       "institution": "University of California, Berkeley",
@@ -2890,11 +2977,16 @@
       "country_code": "US",
       "official_programme_url": "https://econ.uconn.edu/apply/",
       "programme_structure_hint": null,
-      "status": "unverified",
-      "checked_at": null,
+      "status": "no_explicit_deadline",
+      "checked_at": "2026-11-28T16:14:22Z",
       "deadline_iso": null,
       "evidence_url": null,
-      "evidence_excerpt": null
+      "evidence_excerpt": null,
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "official_details": {},
+      "investigated_urls": [
+        "https://econ.uconn.edu/apply/"
+      ]
     },
     {
       "institution": "University of Copenhagen",
@@ -2926,11 +3018,14 @@
       "country_code": "US",
       "official_programme_url": "https://www.udel.edu/academics/colleges/grad/prospective-students/programs/economics/",
       "programme_structure_hint": null,
-      "status": "unverified",
-      "checked_at": null,
+      "status": "robots_unavailable",
+      "checked_at": "2026-11-28T16:14:22Z",
       "deadline_iso": null,
       "evidence_url": null,
-      "evidence_excerpt": null
+      "evidence_excerpt": null,
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "official_details": {},
+      "investigated_urls": []
     },
     {
       "institution": "University of Edinburgh",
@@ -3009,22 +3104,30 @@
       "country_code": "DE",
       "official_programme_url": "https://uni-freiburg.de/wvf-en/doctorate-and-habilitation/",
       "programme_structure_hint": null,
-      "status": "unverified",
-      "checked_at": null,
+      "status": "no_explicit_deadline",
+      "checked_at": "2026-11-28T16:14:22Z",
       "deadline_iso": null,
       "evidence_url": null,
-      "evidence_excerpt": null
+      "evidence_excerpt": null,
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "official_details": {},
+      "investigated_urls": [
+        "https://uni-freiburg.de/wvf-en/doctorate-and-habilitation/"
+      ]
     },
     {
       "institution": "University of Fribourg",
       "country_code": "CH",
       "official_programme_url": "https://studies.unifr.ch/en/doctorat/eco/economics",
       "programme_structure_hint": null,
-      "status": "unverified",
-      "checked_at": null,
+      "status": "robots_unavailable",
+      "checked_at": "2026-11-28T16:14:22Z",
       "deadline_iso": null,
       "evidence_url": null,
-      "evidence_excerpt": null
+      "evidence_excerpt": null,
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "official_details": {},
+      "investigated_urls": []
     },
     {
       "institution": "University of Geneva",
@@ -3082,11 +3185,24 @@
       "country_code": "DE",
       "official_programme_url": "https://www2.uni-goettingen.de/en/594836.html",
       "programme_structure_hint": null,
-      "status": "unverified",
-      "checked_at": null,
+      "status": "no_explicit_deadline",
+      "checked_at": "2026-11-28T16:14:22Z",
       "deadline_iso": null,
       "evidence_url": null,
-      "evidence_excerpt": null
+      "evidence_excerpt": null,
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "official_details": {
+        "language": {
+          "value": "German",
+          "evidence_url": "https://www2.uni-goettingen.de/en/594836.html",
+          "evidence_excerpt": "Teaching language: German",
+          "checked_at": "2026-11-28T16:14:22Z"
+        }
+      },
+      "investigated_urls": [
+        "https://www2.uni-goettingen.de/en/594836.html",
+        "https://www2.uni-goettingen.de/en/672079.html"
+      ]
     },
     {
       "institution": "University of Gothenburg",
@@ -3153,11 +3269,14 @@
       "country_code": "DE",
       "official_programme_url": "https://wiso.uni-hohenheim.de/en/doctoral-program",
       "programme_structure_hint": null,
-      "status": "unverified",
-      "checked_at": null,
+      "status": "fetch_failed",
+      "checked_at": "2026-11-28T16:14:22Z",
       "deadline_iso": null,
       "evidence_url": null,
-      "evidence_excerpt": null
+      "evidence_excerpt": null,
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "official_details": {},
+      "investigated_urls": []
     },
     {
       "institution": "University of Hong Kong",
@@ -3255,11 +3374,17 @@
       "country_code": "US",
       "official_programme_url": "https://academics.uky.edu/programs/doctoral/economics",
       "programme_structure_hint": null,
-      "status": "unverified",
-      "checked_at": null,
+      "status": "no_explicit_deadline",
+      "checked_at": "2026-11-28T16:14:22Z",
       "deadline_iso": null,
       "evidence_url": null,
-      "evidence_excerpt": null
+      "evidence_excerpt": null,
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "official_details": {},
+      "investigated_urls": [
+        "https://academics.uky.edu/programs/doctoral/economics",
+        "https://academics.uky.edu/apply"
+      ]
     },
     {
       "institution": "University of Konstanz",
@@ -3354,11 +3479,14 @@
       "country_code": "LU",
       "official_programme_url": "https://www.uni.lu/research-en/doctoral-education/dsefm/economics-and-management-sciences/admission/",
       "programme_structure_hint": null,
-      "status": "unverified",
-      "checked_at": null,
+      "status": "robots_unavailable",
+      "checked_at": "2026-11-28T16:14:22Z",
       "deadline_iso": null,
       "evidence_url": null,
-      "evidence_excerpt": null
+      "evidence_excerpt": null,
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "official_details": {},
+      "investigated_urls": []
     },
     {
       "institution": "University of Malaya",
