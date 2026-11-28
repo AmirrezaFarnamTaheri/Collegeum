@@ -119,6 +119,16 @@
       "sent_at": "2026-11-23T12:20:44Z",
       "state": "confirmed"
     },
+    "5c33826d18cc08c424f388213d733852": {
+      "attempted_at": "2026-11-28T16:54:04Z",
+      "country_code": "CZ",
+      "deadline_iso": "2027-04-30",
+      "evidence_url": "https://ies.fsv.cuni.cz/en/admissions/admissions/doctoral-degree-economics-and-finance",
+      "institution": "Charles University",
+      "message_id": 182,
+      "sent_at": "2026-11-28T16:54:04Z",
+      "state": "confirmed"
+    },
     "6d312c5c3ca3fce1cf68812bbb63334e": {
       "attempted_at": "2026-11-19T20:07:47Z",
       "country_code": "FI",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T16:08:13Z",
+ "generated_at": "2026-11-28T16:54:07Z",
  "count": 208,
  "listings": [
   {
@@ -3168,7 +3168,7 @@
   {
    "id": 370,
    "title": "Postdoctoral Researcher in Spatial Data Science",
-   "institution": "Mohammed VI Polytechnic University",
+   "institution": "MOHAMMED VI POLYTECHNIC UNIVERSITY",
    "principal_investigator": null,
    "country": "Morocco",
    "city": "Benguerir",
@@ -3177,16 +3177,16 @@
    "deadline": "2026-12-04T00:00:00Z",
    "days_left": 6,
    "disciplines": [
-    "Environmental and Energy Economics",
+    "Applied Microeconomics",
     "Public Policy",
     "Quantitative Social Sciences"
    ],
    "visa": "unknown",
-   "summary": "The role is a postdoctoral position at Mohammed VI Polytechnic University in Benguerir, Morocco, focused on urban modeling and cost analysis to estimate the direct and indirect costs of urbanization. It requires a PhD in Data Science, Urban Planning, Urban Economics or a related field, research experience on urban, environmental or socio-economic issues, and proficiency in MATLAB, Python and R.",
+   "summary": "The role is a full-time postdoctoral researcher position at Mohammed VI Polytechnic University in Benguerir, Morocco, focused on developing predictive models of the direct and indirect costs of urbanization using urban morphology, infrastructure, health, and environmental variables. It suits candidates holding a Ph.D. in Data Science, Urban Planning, Urban Economics, or a related field with experience in urban, environmental, or socio-economic research and proficiency in MATLAB, Python, and R.",
    "language": "en",
    "apply_url": "https://www.timeshighereducation.com/unijobs/listing/417370/cus-postdoctoral-researcher-in-spatial-data-science-?LinkSource=PremiumListing",
    "source_url": "https://www.timeshighereducation.com/unijobs/listing/417370/cus-postdoctoral-researcher-in-spatial-data-science-?LinkSource=PremiumListing",
-   "confidence": 0.953,
+   "confidence": 0.977,
    "first_seen_at": "2026-11-05T22:05:14Z",
    "deadline_note": null,
    "visa_note": null,
@@ -4462,14 +4462,15 @@
    "days_left": null,
    "disciplines": [
     "Public Policy",
-    "Health Economics"
+    "Health Economics",
+    "Quantitative Social Sciences"
    ],
    "visa": "unknown",
-   "summary": "The Urban Institute is seeking a full-time quantitative Research Assistant to support research on health, income, and benefits policies, including reproductive health, maternal health, Medicaid, and guaranteed income. The role involves quantitative data analysis, statistical modeling, and assisting senior researchers, and requires a bachelor's degree and experience with statistical software.",
+   "summary": "The Urban Institute is hiring a full-time quantitative Research Assistant in its Health, Income, and Benefits Policy Division in Washington, DC to support senior researchers on projects related to reproductive health, maternal health, Medicaid, guaranteed income, and health care access. The role requires a bachelor's degree and experience with Stata, R, or SAS for data cleaning, statistical analysis, and quantitative research methods.",
    "language": "en",
    "apply_url": "https://urban.wd115.myworkdayjobs.com/Urban-Careers/job/The-Urban-Institute-DC/Research-Assistant---Quantitative--Health--Income--and-Benefits-Policy-Division-_R-801655",
    "source_url": "https://urban.wd115.myworkdayjobs.com/Urban-Careers/job/The-Urban-Institute-DC/Research-Assistant---Quantitative--Health--Income--and-Benefits-Policy-Division-_R-801655",
-   "confidence": 0.962,
+   "confidence": 0.985,
    "first_seen_at": "2026-10-29T21:09:14Z",
    "deadline_note": null,
    "visa_note": null,
@@ -4488,7 +4489,7 @@
    "tools_preferred": [],
    "min_degree": "bachelors",
    "degree_note": null,
-   "start_term": "Early 2027",
+   "start_term": "early 2027",
    "start_date": null,
    "kind": "predoc",
    "sector": "academic"
