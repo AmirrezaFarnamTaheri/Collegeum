@@ -360,6 +360,7 @@ class EconomicsPhDAdmissionsTests(unittest.TestCase):
                 status="no_explicit_deadline", checked_at=recent,
                 deadline_iso=None, evidence_url=None, evidence_excerpt=None,
                 official_details={}, investigated_urls=[],
+                extractor_revision="old-fixture-extractor",
             )
         readable = sample["programmes"][0]
         blocked = sample["programmes"][1]
@@ -417,6 +418,7 @@ class EconomicsPhDAdmissionsTests(unittest.TestCase):
         self.assertTrue(verified)
         for row in verified:
             row["official_details"] = {}
+            row["extractor_revision"] = "old-fixture-extractor"
         urls = {row["official_programme_url"] for row in verified}
         checked = []
 
@@ -445,8 +447,8 @@ class EconomicsPhDAdmissionsTests(unittest.TestCase):
             return {"status": "no_explicit_deadline"}
 
         # Newly repaired official links take priority over detail refreshes.
-        # Only the remaining slots in the bounded batch may enrich verified
-        # entries; never assume an expanding catalogue fits in one batch.
+        # Preserve a verified-maintenance allowance while giving readable
+        # missing deadlines the rest of the bounded batch.
         batch_size = 40
         new_links = sum(
             row["status"] == "unverified" and row["checked_at"] is None
@@ -457,7 +459,14 @@ class EconomicsPhDAdmissionsTests(unittest.TestCase):
             fetcher=fetch, recheck_no_explicit=True,
         )
         enriched = urls.intersection(checked)
-        self.assertEqual(len(enriched), min(len(urls), max(0, batch_size - new_links)))
+        readable_count = sum(
+            row["status"] in {"no_explicit_deadline", "ambiguous_deadline"}
+            and row["checked_at"] is not None for row in sample["programmes"]
+        )
+        remaining = max(0, batch_size - new_links)
+        reserve = max(1, remaining // 4) if remaining >= 2 else 0
+        expected = min(len(urls), max(reserve, remaining - readable_count))
+        self.assertEqual(len(enriched), expected)
         for row in result["programmes"]:
             if row["official_programme_url"] in enriched:
                 self.assertEqual(row["official_details"]["tuition"]["value"],
@@ -477,7 +486,7 @@ class EconomicsPhDAdmissionsTests(unittest.TestCase):
                 extractor_revision="old-fixture-extractor",
             )
         # Put the two verified records at the end of the inventory. They must
-        # still receive priority over the 249 readable negative observations.
+        # still receive a maintenance slot alongside readable negative observations.
         earlier = original["programmes"][-2:]
         for row in earlier:
             evidence_url = row["official_programme_url"]
