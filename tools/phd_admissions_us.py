@@ -373,7 +373,9 @@ def collect_deadline(
     host = (parsed.hostname or "").lower().removeprefix("www.")
     path = parsed.path.rstrip("/")
     routes = {
-        ("gradschool.princeton.edu", "/admission-onboarding/prepare/application-deadlines"): _princeton,
+        (
+            "gradschool.princeton.edu", "/admission-onboarding/prepare/application-deadlines"
+        ): _princeton,
         ("grad.admissions.rutgers.edu", "/GraduateProgram/Detail.aspx"): _rutgers,
         ("gsas.columbia.edu", "/content/economics-phd"): _columbia,
         ("cmu.edu", "/tepper/programs/phd/admissions"): _cmu,
@@ -388,7 +390,10 @@ def collect_deadline(
     adapter = routes.get((host, path))
     if adapter is None:
         return None
-    if parsed.scheme != "https" or parsed.username or parsed.password or parsed.port not in (None, 443):
+    if (
+        parsed.scheme != "https" or parsed.username or parsed.password
+        or parsed.port not in (None, 443)
+    ):
         return _EMPTY
     kwargs = {"now": now, "date_pattern": date_pattern, "parse_date": parse_date}
     if adapter in (_cmu, _rutgers):

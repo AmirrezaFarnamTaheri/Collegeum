@@ -1,6 +1,6 @@
 """Current-cycle official calendars: group, degree, applicant and date roles."""
-from datetime import UTC, datetime
 import unittest
+from datetime import UTC, datetime
 
 from tools.update_phd_admissions import collect_official_deadline
 
