@@ -1,7 +1,7 @@
 {
   "kind": "economics_phd_admissions_observations",
   "scope": "official_programme_sources_only",
-  "generated_at": "2026-11-28T20:33:24Z",
+  "generated_at": "2026-11-28T22:10:12Z",
   "source": {
     "name": "Economics PhD App Deadlines",
     "author": "Paul L. Tran",
@@ -1201,11 +1201,11 @@
       "official_programme_url": "https://eesp.fgv.br/cursos/pos-graduacao-academica-doutorado/doutorado-academico-economia",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-11-28T17:27:26Z",
+      "checked_at": "2026-11-28T22:10:12Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-11-28-admissions-v19",
+      "extractor_revision": "2026-11-28-admissions-v20",
       "official_details": {},
       "investigated_urls": [
         "https://eesp.fgv.br/cursos/pos-graduacao-academica-doutorado/doutorado-academico-economia"
@@ -1261,7 +1261,7 @@
       "official_programme_url": "https://ecares.ulb.be/phd/apply/",
       "programme_structure_hint": "PhD only",
       "status": "no_explicit_deadline",
-      "checked_at": "2026-11-28T17:27:26Z",
+      "checked_at": "2026-11-28T22:10:12Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -1270,7 +1270,7 @@
         "https://ecares.ulb.be/phd/apply/",
         "https://ecares.ulb.be/phd/funding-fees/"
       ],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "Friedrich Schiller University Jena",
@@ -1306,7 +1306,7 @@
       "official_programme_url": "https://economics.gmu.edu/programs/la-phd-econ",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-11-28T17:27:26Z",
+      "checked_at": "2026-11-28T22:10:12Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -1317,7 +1317,7 @@
         "https://economics.gmu.edu/programs/LA-PHD-ECON/application",
         "https://economics.gmu.edu/programs/la-phd-econ/application"
       ],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "George Washington University",
@@ -1325,7 +1325,7 @@
       "official_programme_url": "https://economics.columbian.gwu.edu/faq-prospective-phd-students1",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-11-28T17:27:26Z",
+      "checked_at": "2026-11-28T22:10:12Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -1335,7 +1335,7 @@
         "https://economics.columbian.gwu.edu/contact-us",
         "https://economics.columbian.gwu.edu/ms-admissions-and-funding"
       ],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "Georgetown University",
@@ -1343,7 +1343,7 @@
       "official_programme_url": "https://econ.georgetown.edu/academics/phd/admissions/",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-11-28T17:27:26Z",
+      "checked_at": "2026-11-28T22:10:12Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -1354,7 +1354,7 @@
         "https://econ.georgetown.edu/academics/phd/admissions/phd-faq/",
         "https://econ.georgetown.edu/academics/phd/program-requirements/"
       ],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "Georgia Institute of Technology",
@@ -1362,7 +1362,7 @@
       "official_programme_url": "https://econ.gatech.edu/graduate/phd-econ",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-11-28T17:27:26Z",
+      "checked_at": "2026-11-28T22:10:12Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -1372,7 +1372,7 @@
         "https://econ.gatech.edu/graduate-admissions",
         "https://econ.gatech.edu/resources/scholarships-fellowships"
       ],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "Georgia State University",
@@ -1380,7 +1380,7 @@
       "official_programme_url": "https://www.gsu.edu/program/economics-phd/",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-11-28T17:27:26Z",
+      "checked_at": "2026-11-28T22:10:12Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -1388,7 +1388,7 @@
       "investigated_urls": [
         "https://www.gsu.edu/program/economics-phd/"
       ],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "Ghent University",
@@ -1396,11 +1396,11 @@
       "official_programme_url": "https://www.ugent.be/eb/economics/en/research/phd-economics",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-11-28T17:27:26Z",
+      "checked_at": "2026-11-28T22:10:12Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-11-28-admissions-v19",
+      "extractor_revision": "2026-11-28-admissions-v20",
       "official_details": {},
       "investigated_urls": [
         "https://www.ugent.be/eb/economics/en/research/phd-economics"
@@ -1412,7 +1412,7 @@
       "official_programme_url": "https://www.gsefm.eu/applicants/requirements-and-deadlines.html",
       "programme_structure_hint": "MSc + PhD",
       "status": "no_explicit_deadline",
-      "checked_at": "2026-11-28T17:27:26Z",
+      "checked_at": "2026-11-28T22:10:12Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -1422,7 +1422,7 @@
         "https://www.gsefm.eu/applicants/how-to-apply",
         "https://www.gsefm.eu/applicants/application-dossiers-and-deadlines"
       ],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "Griffith University",
@@ -1483,11 +1483,11 @@
       "official_programme_url": "https://en.economics.huji.ac.il/bogen-internation-graduate-program/",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-11-28T17:27:26Z",
+      "checked_at": "2026-11-28T22:10:12Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-11-28-admissions-v19",
+      "extractor_revision": "2026-11-28-admissions-v20",
       "official_details": {},
       "investigated_urls": [
         "https://en.economics.huji.ac.il/bogen-internation-graduate-program/"
@@ -1499,11 +1499,11 @@
       "official_programme_url": "https://www.hec.ca/en/programs/phd/phd-applied-economics",
       "programme_structure_hint": "PhD only",
       "status": "no_explicit_deadline",
-      "checked_at": "2026-11-28T17:27:26Z",
+      "checked_at": "2026-11-28T22:10:12Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-11-28-admissions-v19",
+      "extractor_revision": "2026-11-28-admissions-v20",
       "official_details": {},
       "investigated_urls": [
         "https://www.hec.ca/en/programs/phd/phd-applied-economics",
@@ -1517,7 +1517,7 @@
       "official_programme_url": "https://www.hec.edu/en/phd-program/admissions",
       "programme_structure_hint": "Master's + PhD",
       "status": "no_explicit_deadline",
-      "checked_at": "2026-11-28T17:27:26Z",
+      "checked_at": "2026-11-28T22:10:12Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -1528,7 +1528,7 @@
         "https://www.hec.edu/fr/grande-ecole-masters/doubles-diplomes/master-management-business-law-hec-paris-1/admission",
         "https://www.hec.edu/fr/grande-ecole-masters/doubles-diplomes-en-admission-directe"
       ],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "Heinrich Heine University Düsseldorf",
@@ -1536,11 +1536,11 @@
       "official_programme_url": "https://www.wiwi.hhu.de/en/research/promotion-an-der-wirtschaftswissenschaftlichen-fakultaet-neu",
       "programme_structure_hint": "PhD only",
       "status": "no_explicit_deadline",
-      "checked_at": "2026-11-28T17:27:26Z",
+      "checked_at": "2026-11-28T22:10:12Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-11-28-admissions-v19",
+      "extractor_revision": "2026-11-28-admissions-v20",
       "official_details": {},
       "investigated_urls": [
         "https://www.wiwi.hhu.de/en/research/promotion-an-der-wirtschaftswissenschaftlichen-fakultaet-neu",
@@ -1565,11 +1565,11 @@
       "official_programme_url": "https://www.hiroshima-u.ac.jp/en/gshs/d-keizaigakunyuushi",
       "programme_structure_hint": "PhD only",
       "status": "no_explicit_deadline",
-      "checked_at": "2026-11-28T17:27:26Z",
+      "checked_at": "2026-11-28T22:10:12Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-11-28-admissions-v19",
+      "extractor_revision": "2026-11-28-admissions-v20",
       "official_details": {},
       "investigated_urls": [
         "https://www.hiroshima-u.ac.jp/en/gshs/d-keizaigakunyuushi",
@@ -1610,17 +1610,17 @@
       "official_programme_url": "https://www.econ.hokudai.ac.jp/en/admission/admission_gs",
       "programme_structure_hint": "PhD only",
       "status": "no_explicit_deadline",
-      "checked_at": "2026-11-28T17:27:26Z",
+      "checked_at": "2026-11-28T22:10:12Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-11-28-admissions-v19",
+      "extractor_revision": "2026-11-28-admissions-v20",
       "official_details": {
         "institution_country": {
           "value": "Japan",
           "evidence_url": "https://www.econ.hokudai.ac.jp/en/admission/admission_gs",
           "evidence_excerpt": "Faculty／Graduate School／School of Economics and Business, Hokkaido University 〒060-0809 Kita9 Nishi7, Kita-ku, Sapporo 060-0809, JAPAN TEL +81-(0)11-706-4058",
-          "checked_at": "2026-11-28T17:27:26Z"
+          "checked_at": "2026-11-28T22:10:12Z"
         }
       },
       "investigated_urls": [
@@ -1634,12 +1634,12 @@
       "country_code": "HK",
       "official_programme_url": "https://gs.hkbu.edu.hk/programmes/doctor-of-philosophy-department-of-accountancy-economics-and-finance",
       "programme_structure_hint": null,
-      "status": "no_explicit_deadline",
-      "checked_at": "2026-11-28T17:27:26Z",
-      "deadline_iso": null,
-      "evidence_url": null,
-      "evidence_excerpt": null,
-      "extractor_revision": "2026-11-28-admissions-v19",
+      "status": "verified",
+      "checked_at": "2026-11-28T22:10:12Z",
+      "deadline_iso": "2026-12-01",
+      "evidence_url": "https://gs.hkbu.edu.hk/programmes/doctor-of-philosophy-department-of-accountancy-economics-and-finance",
+      "evidence_excerpt": "Academic Year 2027/28 — Regular Research Postgraduate Programmes: Application Deadline 2026-12-01",
+      "extractor_revision": "2026-11-28-admissions-v20",
       "official_details": {},
       "investigated_urls": [
         "https://gs.hkbu.edu.hk/programmes/doctor-of-philosophy-department-of-accountancy-economics-and-finance",
@@ -1653,11 +1653,11 @@
       "official_programme_url": "https://ef.hksyu.edu/Programmes/M.Phil.-Ph.D.-in-Economics",
       "programme_structure_hint": "PhD only",
       "status": "no_explicit_deadline",
-      "checked_at": "2026-11-28T17:27:26Z",
+      "checked_at": "2026-11-28T22:10:12Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-11-28-admissions-v19",
+      "extractor_revision": "2026-11-28-admissions-v20",
       "official_details": {},
       "investigated_urls": [
         "https://ef.hksyu.edu/Programmes/M.Phil.-Ph.D.-in-Economics"
@@ -1685,11 +1685,11 @@
       "official_programme_url": "https://apply.iiserkol.ac.in/phd/hss_application.html",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-11-28T17:27:26Z",
+      "checked_at": "2026-11-28T22:10:12Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-11-28-admissions-v19",
+      "extractor_revision": "2026-11-28-admissions-v20",
       "official_details": {},
       "investigated_urls": [
         "https://apply.iiserkol.ac.in/phd/hss_application.html"
@@ -1701,11 +1701,11 @@
       "official_programme_url": "https://econ.iitd.ac.in/phd",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-11-28T17:27:26Z",
+      "checked_at": "2026-11-28T22:10:12Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-11-28-admissions-v19",
+      "extractor_revision": "2026-11-28-admissions-v20",
       "official_details": {},
       "investigated_urls": [
         "https://econ.iitd.ac.in/phd",
@@ -1718,7 +1718,7 @@
       "official_programme_url": "https://economics.indiana.edu/graduate/how-to-apply/phd-index.html",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-11-28T17:27:26Z",
+      "checked_at": "2026-11-28T22:10:12Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -1729,7 +1729,7 @@
         "https://economics.indiana.edu/graduate/how-to-apply/emissaries-for-graduate-student-diversity.html",
         "https://economics.indiana.edu/graduate/how-to-apply/index.html"
       ],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "Instituto Tecnológico Autónomo de México",
@@ -1751,7 +1751,7 @@
       "official_programme_url": "https://www.econ.iastate.edu/frequently-asked-questions",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-11-28T17:27:26Z",
+      "checked_at": "2026-11-28T22:10:12Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -1762,7 +1762,7 @@
         "https://www.econ.iastate.edu/ms-program",
         "https://www.econ.iastate.edu/ms-program/ms-degree-requirements"
       ],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "Johns Hopkins University",
@@ -1797,11 +1797,11 @@
       "official_programme_url": "https://www.k-state.edu/economics/academics/phd/",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-11-28T17:27:26Z",
+      "checked_at": "2026-11-28T22:10:12Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-11-28-admissions-v19",
+      "extractor_revision": "2026-11-28-admissions-v20",
       "official_details": {},
       "investigated_urls": [
         "https://www.k-state.edu/economics/academics/phd/",
@@ -1847,11 +1847,11 @@
       "official_programme_url": "https://www.kobe-u.ac.jp/en/schools/graduate/econ/",
       "programme_structure_hint": "PhD only",
       "status": "no_explicit_deadline",
-      "checked_at": "2026-11-28T17:27:26Z",
+      "checked_at": "2026-11-28T22:10:12Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-11-28-admissions-v19",
+      "extractor_revision": "2026-11-28-admissions-v20",
       "official_details": {},
       "investigated_urls": [
         "https://www.kobe-u.ac.jp/en/schools/graduate/econ/",
@@ -1865,11 +1865,11 @@
       "official_programme_url": "https://graduate2.korea.ac.kr/admission/eligibility.html?wno=59",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-11-28T17:27:26Z",
+      "checked_at": "2026-11-28T22:10:12Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-11-28-admissions-v19",
+      "extractor_revision": "2026-11-28-admissions-v20",
       "official_details": {},
       "investigated_urls": [
         "https://graduate2.korea.ac.kr/admission/eligibility.html?wno=59",
@@ -1925,11 +1925,11 @@
       "official_programme_url": "https://gskh.khu.ac.kr/gskh_eng/user/contents/view.do?menuNo=13200124",
       "programme_structure_hint": "PhD only",
       "status": "no_explicit_deadline",
-      "checked_at": "2026-11-28T17:27:26Z",
+      "checked_at": "2026-11-28T22:10:12Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-11-28-admissions-v19",
+      "extractor_revision": "2026-11-28-admissions-v20",
       "official_details": {},
       "investigated_urls": [
         "https://gskh.khu.ac.kr/gskh_eng/user/contents/view.do?menuNo=13200124"
