@@ -53,3 +53,13 @@ def test_recovery_keeps_official_source_policy_and_isolated_refresh():
     assert "tools/update_official_calls.py --check" in body
     assert "TELEGRAM_BOT_TOKEN" not in body
     assert "secrets." not in body
+
+
+def test_recovery_regenerates_and_stages_coverage_with_fresh_observations():
+    body = WORKFLOW.read_text(encoding="utf-8")
+    recover = body.split("recover_from_latest_main() {", 1)[1].split("\n          }", 1)[0]
+    refresh = recover.index("--batch-size 40 --recheck-all-readable")
+    audit = recover.index("tools/audit_phd_admissions.py --json")
+    stage = recover.index("git add -- docs/data/phd_admissions.json")
+    assert refresh < audit < stage
+    assert "docs/data/phd_admissions_coverage.json" in recover[stage:].splitlines()[0]

@@ -90,3 +90,9 @@ Reviewed 2026-11-28. Each row links to an institutional programme, department, a
 - Wisconsin-Madison agricultural and applied economics is a separately awarded doctoral degree, not a duplicate of economics. Nottingham Malaysia is a separate campus. FGV EESP is distinct from EPGE. Greensboro, Hanyang, and Tsing Hua Taipei School are explicitly identified economics tracks or interdisciplinary routes; no generic business PhD is presumed equivalent.
 - Innsbruck/JKU, Coimbra/Minho, Lyon ED SEG, Salamanca/Valladolid/Burgos/León, and the Basque quantitative finance/economics consortium each occupy one row.
 - Virginia Tech, Thammasat and Bergamo have dated calls to check; dates on those pages are not promoted manually. Some programme pages refer to expired cycles and remain discovery sources, not active calls.
+
+## Source repairs and publication consistency
+
+- Princeton: replaced the yearless departmental FAQ with the official graduate school application calendar, which identifies economics in the December 1, 2026 group.
+- Rutgers–New Brunswick: replaced a general FAQ with the official programme-specific graduate admissions listing, which identifies January 15, 2027 for the Economics PhD. Both remain unverified until independently fetched by the monitor; historical checks against the superseded URL cannot support the new URL.
+- The refresh recovery path now rebuilds and commits the coverage audit alongside the refreshed catalogue after a rebase conflict. This avoids displaying stale coverage after concurrent source repairs.

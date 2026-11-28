@@ -2290,21 +2290,16 @@
     {
       "institution": "Princeton University",
       "country_code": "US",
-      "official_programme_url": "https://economics.princeton.edu/graduate-program/phd-admissions/",
+      "official_programme_url": "https://gradschool.princeton.edu/admission-onboarding/prepare/application-deadlines",
       "programme_structure_hint": null,
-      "status": "no_explicit_deadline",
-      "checked_at": "2026-11-24T23:56:28Z",
+      "status": "unverified",
+      "checked_at": null,
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "official_details": {},
-      "investigated_urls": [
-        "https://economics.princeton.edu/graduate-program/phd-admissions/",
-        "https://economics.princeton.edu/contact-us/",
-        "https://economics.princeton.edu/graduate-program/phd-admissions/common-admission-questions/",
-        "https://economics.princeton.edu/graduate-program/phd-admissions/visiting-exchange-student/"
-      ],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "investigated_urls": [],
+      "extractor_revision": null
     },
     {
       "institution": "Purdue University",
@@ -2441,21 +2436,16 @@
     {
       "institution": "Rutgers University-New Brunswick",
       "country_code": "US",
-      "official_programme_url": "https://economics.rutgers.edu/academics/graduate/program/prospective-students/graduate-faqs",
+      "official_programme_url": "https://grad.admissions.rutgers.edu/GraduateProgram/Detail.aspx?id=a501U0000004gNmQAI",
       "programme_structure_hint": null,
-      "status": "no_explicit_deadline",
-      "checked_at": "2026-11-24T23:56:28Z",
+      "status": "unverified",
+      "checked_at": null,
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "official_details": {},
-      "investigated_urls": [
-        "https://economics.rutgers.edu/academics/graduate/program/prospective-students/graduate-faqs",
-        "https://economics.rutgers.edu/contact",
-        "https://economics.rutgers.edu/academics/graduate/ma-program/admissions-information",
-        "https://economics.rutgers.edu/academics/graduate/ma-program/program-requirements"
-      ],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "investigated_urls": [],
+      "extractor_revision": null
     },
     {
       "institution": "Sabancı University",
