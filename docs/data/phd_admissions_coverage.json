@@ -1,7 +1,7 @@
 {
   "kind": "economics_phd_admissions_coverage_audit",
-  "audited_at": "2026-11-28T17:41:47Z",
-  "catalogue_generated_at": "2026-11-28T17:27:26Z",
+  "audited_at": "2026-11-28T17:43:11Z",
+  "catalogue_generated_at": "2026-11-28T17:42:22Z",
   "scope": "stored_evidence_only_no_network",
   "metadata_issues": [],
   "unexpected_observations": [],
@@ -41,8 +41,8 @@
       "reason": "current_deadline",
       "issues": [],
       "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-11-24T19:06:01Z",
-      "next_scheduled_check_due_at": "2026-12-05T19:06:01Z",
+      "checked_at": "2026-11-28T17:42:22Z",
+      "next_scheduled_check_due_at": "2026-12-09T17:42:22Z",
       "deadline_iso": "2027-01-05",
       "evidence_url": "https://www.aalto.fi/en/study-options/aalto-doctoral-programme-in-business-economics-and-finance",
       "evidence_excerpt": "in September. Admission schedule 2027: Application period opens on 8 December 2026 at 09:00 (UTC+2) and closes on 5 January 2027 at 23:59 (UTC +2).",
@@ -52,7 +52,7 @@
         "https://www.aalto.fi/en/doctoral-education/how-to-apply-for-doctoral-studies",
         "https://www.aalto.fi/en/study-options/aalto-doctoral-programme-in-business-economics-and-finance"
       ],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "Aarhus University",
@@ -333,8 +333,8 @@
       "reason": "current_deadline",
       "issues": [],
       "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-11-24T19:06:01Z",
-      "next_scheduled_check_due_at": "2026-12-05T19:06:01Z",
+      "checked_at": "2026-11-28T17:42:22Z",
+      "next_scheduled_check_due_at": "2026-12-09T17:42:22Z",
       "deadline_iso": "2027-01-15",
       "evidence_url": "https://bse.eu/masters-degrees/economics-finance/upf-phd-track",
       "evidence_excerpt": "e English 60 ECTS Campus: Ciutadella (UPF) Request Brochure 2027-2028 applications are open! Application deadline: January 15, 2027 Learn more Master's",
@@ -344,7 +344,7 @@
         "https://bse.eu/masters-degrees/admissions",
         "https://bse.eu/masters-degrees/economics-finance/upf-phd-track"
       ],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "Berlin School of Economics",
@@ -355,8 +355,8 @@
       "reason": "current_deadline",
       "issues": [],
       "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-11-24T19:06:01Z",
-      "next_scheduled_check_due_at": "2026-12-05T19:06:01Z",
+      "checked_at": "2026-11-28T17:42:22Z",
+      "next_scheduled_check_due_at": "2026-12-09T17:42:22Z",
       "deadline_iso": "2027-01-15",
       "evidence_url": "https://berlinschoolofeconomics.de/phd-program/application",
       "evidence_excerpt": "plication deadline to the Berlin School of Economics PhD Program for an intake into the program in October 2027 is January 15, 2027. Application Portal",
@@ -364,7 +364,7 @@
       "investigated_urls": [
         "https://berlinschoolofeconomics.de/phd-program/application"
       ],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "BI Norwegian Business School",
@@ -468,8 +468,8 @@
       "reason": "current_deadline",
       "issues": [],
       "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-11-27T09:56:53Z",
-      "next_scheduled_check_due_at": "2026-12-08T09:56:53Z",
+      "checked_at": "2026-11-28T17:42:22Z",
+      "next_scheduled_check_due_at": "2026-12-09T17:42:22Z",
       "deadline_iso": "2027-01-18",
       "evidence_url": "https://www.unibocconi.it/en/programs/phd/admission-phd-programs/preparing-apply",
       "evidence_excerpt": "The deadline for submitting the application is 18 January 2027 at 23:59 CET",
@@ -478,7 +478,7 @@
         "https://www.unibocconi.it/en/programs/phd/admission-phd-programs/admission-results-ay-2027-28",
         "https://www.unibocconi.it/en/programs/phd/admission-phd-programs/preparing-apply"
       ],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "Boston College",
@@ -585,8 +585,8 @@
       "reason": "current_deadline",
       "issues": [],
       "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-11-27T09:56:53Z",
-      "next_scheduled_check_due_at": "2026-12-08T09:56:53Z",
+      "checked_at": "2026-11-28T17:42:22Z",
+      "next_scheduled_check_due_at": "2026-12-09T17:42:22Z",
       "deadline_iso": "2027-01-01",
       "evidence_url": "https://graduateprograms.brown.edu/graduate-program/economics-phd",
       "evidence_excerpt": "Economics PhD Application Deadline (Brown): January 1, 2027",
@@ -594,7 +594,7 @@
       "investigated_urls": [
         "https://graduateprograms.brown.edu/graduate-program/economics-phd"
       ],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "Brunel University of London",
@@ -1266,8 +1266,8 @@
       "reason": "current_deadline",
       "issues": [],
       "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-11-24T19:06:01Z",
-      "next_scheduled_check_due_at": "2026-12-05T19:06:01Z",
+      "checked_at": "2026-11-28T17:42:22Z",
+      "next_scheduled_check_due_at": "2026-12-09T17:42:22Z",
       "deadline_iso": "2027-01-06",
       "evidence_url": "https://econ.duke.edu/phd-program/prospective-students/application-instructions",
       "evidence_excerpt": "Durham and North Carolina through the menu items on the right. Applications must be submitted online no later than January 6, 2027 , 11:59:59 p.m. EST",
@@ -1278,7 +1278,7 @@
         "https://econ.duke.edu/phd-program/prospective-students/application-instructions",
         "https://econ.duke.edu/phd-program/prospective-students/funding"
       ],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "Durham University",
@@ -1329,8 +1329,8 @@
       "reason": "current_deadline",
       "issues": [],
       "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-11-24T19:06:01Z",
-      "next_scheduled_check_due_at": "2026-12-05T19:06:01Z",
+      "checked_at": "2026-11-28T17:42:22Z",
+      "next_scheduled_check_due_at": "2026-12-09T17:42:22Z",
       "deadline_iso": "2027-01-01",
       "evidence_url": "https://economics.emory.edu/doctoral/apply-to-phd/index.html",
       "evidence_excerpt": "Deadline for submission of your application (table): Jan 1, 2027",
@@ -1341,7 +1341,7 @@
         "https://economics.emory.edu/doctoral/apply-to-phd/financial-support.html",
         "https://economics.emory.edu/doctoral/apply-to-phd/index.html"
       ],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "Erasmus University Rotterdam",
@@ -1417,8 +1417,8 @@
       "reason": "current_deadline",
       "issues": [],
       "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-11-24T19:06:01Z",
-      "next_scheduled_check_due_at": "2026-12-05T19:06:01Z",
+      "checked_at": "2026-11-28T17:42:22Z",
+      "next_scheduled_check_due_at": "2026-12-09T17:42:22Z",
       "deadline_iso": "2027-01-15",
       "evidence_url": "https://www.eui.eu/apply?id=doctoral-programme-in-economics",
       "evidence_excerpt": "in Economics Programme Start Date 01/09/2027 Methodology Residential Location Villa La Fonte Application Deadline: 15/01/2027 14:00 CET Apply App",
@@ -1429,7 +1429,7 @@
         "https://www.eui.eu/apply?id=doctoral-programme-in-economics",
         "https://www.eui.eu/apply?id=doctoral-programme-in-economics&subpage=conditionsOfAward"
       ],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "Federal University of Ceará",
@@ -2478,8 +2478,8 @@
       "reason": "current_deadline",
       "issues": [],
       "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-11-24T19:06:01Z",
-      "next_scheduled_check_due_at": "2026-12-05T19:06:01Z",
+      "checked_at": "2026-11-28T17:42:22Z",
+      "next_scheduled_check_due_at": "2026-12-09T17:42:22Z",
       "deadline_iso": "2027-01-31",
       "evidence_url": "https://feb.kuleuven.be/research/economics/PHD/phdcall",
       "evidence_excerpt": "PhD Call. Find out who can apply, what the selection process involves and how to submit your application. Apply by 31 January 2027. Apply here Who can",
@@ -2488,7 +2488,7 @@
         "https://feb.kuleuven.be/drc/Economics/research/econ-phd-application",
         "https://feb.kuleuven.be/research/economics/PHD/phdcall"
       ],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "Kyoto University",
@@ -2874,8 +2874,8 @@
       "reason": "current_deadline",
       "issues": [],
       "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-11-24T19:06:01Z",
-      "next_scheduled_check_due_at": "2026-12-05T19:06:01Z",
+      "checked_at": "2026-11-28T17:42:22Z",
+      "next_scheduled_check_due_at": "2026-12-09T17:42:22Z",
       "deadline_iso": "2026-12-15",
       "evidence_url": "https://economics.mit.edu/academic-programs/phd-program/admissions",
       "evidence_excerpt": "mber. The application for a September 2027 start is now available at the MIT Application Management portal through December 15, 2026. Your application i",
@@ -2885,7 +2885,7 @@
         "https://economics.mit.edu/academic-programs/phd-program/admissions-faq",
         "https://economics.mit.edu/contact"
       ],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "Massey University",
@@ -4265,8 +4265,8 @@
       "reason": "current_deadline",
       "issues": [],
       "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-11-24T19:06:01Z",
-      "next_scheduled_check_due_at": "2026-12-05T19:06:01Z",
+      "checked_at": "2026-11-28T17:42:22Z",
+      "next_scheduled_check_due_at": "2026-12-09T17:42:22Z",
       "deadline_iso": "2026-12-31",
       "evidence_url": "https://economics.smu.edu.sg/phd-economics/admissions/online-application",
       "evidence_excerpt": "of each academic year. Intake Opening Date for Application Closing Date for Application August 2027 1 August 2026 31 December 2026 Note: Please indica",
@@ -4276,7 +4276,7 @@
         "https://economics.smu.edu.sg/phd-economics/admissions/faqs",
         "https://economics.smu.edu.sg/phd-economics/admissions/online-application"
       ],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "Singapore University of Technology and Design",
@@ -4351,8 +4351,8 @@
       "reason": "current_deadline",
       "issues": [],
       "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-11-24T19:06:01Z",
-      "next_scheduled_check_due_at": "2026-12-05T19:06:01Z",
+      "checked_at": "2026-11-28T17:42:22Z",
+      "next_scheduled_check_due_at": "2026-12-09T17:42:22Z",
       "deadline_iso": "2026-12-02",
       "evidence_url": "https://economics.stanford.edu/graduate/applying-stanford",
       "evidence_excerpt": "ission to the Economics Ph.D. program the following September. The application deadline for the Economics Ph.D. is December 2, 2026 (11:59pm Pacific Ti",
@@ -4362,7 +4362,7 @@
         "https://economics.stanford.edu/graduate/applying-stanford/frequently-asked-questions",
         "https://economics.stanford.edu/graduate/graduate-degree-programs/doctoral-program/graduate-degree-field-requirements"
       ],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "Stellenbosch University",
@@ -4875,8 +4875,8 @@
       "reason": "current_deadline",
       "issues": [],
       "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-11-24T19:06:01Z",
-      "next_scheduled_check_due_at": "2026-12-05T19:06:01Z",
+      "checked_at": "2026-11-28T17:42:22Z",
+      "next_scheduled_check_due_at": "2026-12-09T17:42:22Z",
       "deadline_iso": "2026-12-02",
       "evidence_url": "https://economics.ucsd.edu/graduate-program/prospective-students/index.html",
       "evidence_excerpt": ". For information on program requirements, please consult our program requirements webpage . Application Deadlines December 2, 2026 (Fall 2027) The Fal",
@@ -4887,7 +4887,7 @@
         "https://economics.ucsd.edu/graduate-program/prospective-students/faqs.html",
         "https://economics.ucsd.edu/graduate-program/prospective-students/index.html"
       ],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "UC, Santa Barbara",
@@ -4898,8 +4898,8 @@
       "reason": "current_deadline",
       "issues": [],
       "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-11-24T19:06:01Z",
-      "next_scheduled_check_due_at": "2026-12-05T19:06:01Z",
+      "checked_at": "2026-11-28T17:42:22Z",
+      "next_scheduled_check_due_at": "2026-12-09T17:42:22Z",
       "deadline_iso": "2026-12-16",
       "evidence_url": "https://econ.ucsb.edu/programs/graduate",
       "evidence_excerpt": "e admission to our program. PhD Application Deadlines Priority Financial Support: December 2, 2026 Final Deadline: December 16, 2026 Apply Online Import",
@@ -4908,7 +4908,7 @@
         "https://econ.ucsb.edu/programs/graduate",
         "https://econ.ucsb.edu/programs/graduate/apply"
       ],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "UMass Amherst",
@@ -5816,8 +5816,8 @@
       "reason": "current_deadline",
       "issues": [],
       "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-11-24T19:06:01Z",
-      "next_scheduled_check_due_at": "2026-12-05T19:06:01Z",
+      "checked_at": "2026-11-28T17:42:22Z",
+      "next_scheduled_check_due_at": "2026-12-09T17:42:22Z",
       "deadline_iso": "2026-12-01",
       "evidence_url": "https://grad.berkeley.edu/program/economics-phd/",
       "evidence_excerpt": "D Find more information on the program’s website. Visit website Details Departments Economics Application Deadline December 1, 2026 Degrees Awarded Doc",
@@ -5828,7 +5828,7 @@
         "https://grad.berkeley.edu/financial/options-for-financial-support/doctoral-funding-packages/",
         "https://grad.berkeley.edu/program/economics-phd/"
       ],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "University of Cambridge",
@@ -5945,8 +5945,8 @@
       "reason": "current_deadline",
       "issues": [],
       "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-11-24T19:06:01Z",
-      "next_scheduled_check_due_at": "2026-12-05T19:06:01Z",
+      "checked_at": "2026-11-28T17:42:22Z",
+      "next_scheduled_check_due_at": "2026-12-09T17:42:22Z",
       "deadline_iso": "2026-12-01",
       "evidence_url": "https://economics.uchicago.edu/phd-program/apply",
       "evidence_excerpt": "ice Connect Connect with the Admissions Office Timeline For enrollment in Autumn 2027, the application deadline is December 1, 2026 at 11:59 p.m. US Ce",
@@ -5955,7 +5955,7 @@
         "https://economics.uchicago.edu/masters-programs/master-arts-economics/apply",
         "https://economics.uchicago.edu/phd-program/apply"
       ],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "University of Chile",
@@ -7339,8 +7339,8 @@
       "reason": "current_deadline",
       "issues": [],
       "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-11-24T19:06:01Z",
-      "next_scheduled_check_due_at": "2026-12-05T19:06:01Z",
+      "checked_at": "2026-11-28T17:42:22Z",
+      "next_scheduled_check_due_at": "2026-12-09T17:42:22Z",
       "deadline_iso": "2027-06-30",
       "evidence_url": "https://www.manchester.ac.uk/study/postgraduate-research/programmes/list/02976/phd-economics/",
       "evidence_excerpt": "ne below to be considered. You will not be able to apply after this deadline has passed. For September 2027 entry: 30 June 2027 It should be noted",
@@ -7350,7 +7350,7 @@
         "https://www.manchester.ac.uk/study/postgraduate-research/programmes/list/02976/phd-economics/",
         "https://www.manchester.ac.uk/study/postgraduate-research/programmes/list/02976/phd-economics/application-and-selection/"
       ],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "University of Manitoba",
@@ -7406,8 +7406,8 @@
       "reason": "current_deadline",
       "issues": [],
       "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-11-24T19:06:01Z",
-      "next_scheduled_check_due_at": "2026-12-05T19:06:01Z",
+      "checked_at": "2026-11-28T17:42:22Z",
+      "next_scheduled_check_due_at": "2026-12-09T17:42:22Z",
       "deadline_iso": "2026-12-01",
       "evidence_url": "https://www.econ.umd.edu/graduate/applications-and-admissions-faq",
       "evidence_excerpt": "Our application deadline for Fall 2027 is December 1, 2026. All completed applications received by the December 1, 2026 deadline will be reviewed, and admissions decisions will be ",
@@ -7415,7 +7415,7 @@
       "investigated_urls": [
         "https://www.econ.umd.edu/graduate/applications-and-admissions-faq"
       ],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "University of Melbourne",
@@ -7533,8 +7533,8 @@
       "reason": "current_deadline",
       "issues": [],
       "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-11-24T19:06:01Z",
-      "next_scheduled_check_due_at": "2026-12-05T19:06:01Z",
+      "checked_at": "2026-11-28T17:42:22Z",
+      "next_scheduled_check_due_at": "2026-12-09T17:42:22Z",
       "deadline_iso": "2026-12-12",
       "evidence_url": "https://cla.umn.edu/economics/graduate/how-apply-phd-program",
       "evidence_excerpt": "ram The next cycle for admissions to the Economics PhD is for Fall 2027, with an application deadline of Saturday, December 12, 2026 . The application p",
@@ -7544,7 +7544,7 @@
         "https://cla.umn.edu/economics/graduate/how-apply-phd-program",
         "https://cla.umn.edu/economics/graduate/how-apply/application-checklist"
       ],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "University of Mississippi",
@@ -7970,8 +7970,8 @@
       "reason": "current_deadline",
       "issues": [],
       "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-11-24T19:06:01Z",
-      "next_scheduled_check_due_at": "2026-12-05T19:06:01Z",
+      "checked_at": "2026-11-28T17:42:22Z",
+      "next_scheduled_check_due_at": "2026-12-09T17:42:22Z",
       "deadline_iso": "2027-05-01",
       "evidence_url": "https://socialsciences.uoregon.edu/economics/apply/graduate-admissions",
       "evidence_excerpt": "ly Asked Questions Doctoral Program Frequently Asked Questions Master of Economics Fall 2027 application deadline: May 1, 2027. Priority applicati",
@@ -7981,7 +7981,7 @@
         "https://socialsciences.uoregon.edu/economics/apply/declare-major-minor",
         "https://socialsciences.uoregon.edu/economics/apply/graduate-admissions"
       ],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "University of Oslo",
@@ -8126,8 +8126,8 @@
       "reason": "current_deadline",
       "issues": [],
       "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-11-24T09:50:33Z",
-      "next_scheduled_check_due_at": "2026-12-05T09:50:33Z",
+      "checked_at": "2026-11-28T17:42:22Z",
+      "next_scheduled_check_due_at": "2026-12-09T17:42:22Z",
       "deadline_iso": "2026-12-08",
       "evidence_url": "https://economics.sas.upenn.edu/graduate/prospective-students/application-guidelines",
       "evidence_excerpt": "Economics Ph.D.: The deadline to submit your application is December 8, 2026.",
@@ -8138,7 +8138,7 @@
         "https://economics.sas.upenn.edu/graduate/prospective-students/admissions-information-phd-program-economics",
         "https://economics.sas.upenn.edu/graduate/prospective-students/application-guidelines"
       ],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "University of Pennsylvania Wharton",
@@ -8354,8 +8354,8 @@
       "reason": "current_deadline",
       "issues": [],
       "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-11-24T19:06:01Z",
-      "next_scheduled_check_due_at": "2026-12-05T19:06:01Z",
+      "checked_at": "2026-11-28T17:42:22Z",
+      "next_scheduled_check_due_at": "2026-12-09T17:42:22Z",
       "deadline_iso": "2026-12-15",
       "evidence_url": "https://www.sas.rochester.edu/eco/graduate/apply.html",
       "evidence_excerpt": "to Rochester How and When to Apply Applicants can apply using our online application . The application deadline is December 15, 2026 , and there is a $7",
@@ -8363,7 +8363,7 @@
       "investigated_urls": [
         "https://www.sas.rochester.edu/eco/graduate/apply.html"
       ],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "University of Salamanca / Valladolid / Burgos / León",
@@ -8938,8 +8938,8 @@
       "reason": "current_deadline",
       "issues": [],
       "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-11-24T19:06:01Z",
-      "next_scheduled_check_due_at": "2026-12-05T19:06:01Z",
+      "checked_at": "2026-11-28T17:42:22Z",
+      "next_scheduled_check_due_at": "2026-12-09T17:42:22Z",
       "deadline_iso": "2027-01-15",
       "evidence_url": "https://www.economics.utoronto.ca/index.php/index/graduate/phd",
       "evidence_excerpt": "ines Once the university's online application form has been completed and the application fee paid (final deadline January 15, 2027), applicants will r",
@@ -8949,7 +8949,7 @@
         "https://www.economics.utoronto.ca/index.php/index/graduate/ma",
         "https://www.economics.utoronto.ca/index.php/index/graduate/phd"
       ],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "University of Trento",
@@ -9214,8 +9214,8 @@
       "reason": "current_deadline",
       "issues": [],
       "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-11-24T19:06:01Z",
-      "next_scheduled_check_due_at": "2026-12-05T19:06:01Z",
+      "checked_at": "2026-11-28T17:42:22Z",
+      "next_scheduled_check_due_at": "2026-12-09T17:42:22Z",
       "deadline_iso": "2027-01-15",
       "evidence_url": "https://warwick.ac.uk/study/postgraduate/courses/mres-phd-economics/",
       "evidence_excerpt": "plication support Application deadlines Applications for 2027 entry will open on 1 November 2026 and will close on 15 January 2027. Please do not writ",
@@ -9225,7 +9225,7 @@
         "https://warwick.ac.uk/study/postgraduate/apply/",
         "https://warwick.ac.uk/study/postgraduate/courses/mres-phd-economics/"
       ],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "University of Washington",
@@ -9236,8 +9236,8 @@
       "reason": "current_deadline",
       "issues": [],
       "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-11-24T19:06:01Z",
-      "next_scheduled_check_due_at": "2026-12-05T19:06:01Z",
+      "checked_at": "2026-11-28T17:42:22Z",
+      "next_scheduled_check_due_at": "2026-12-09T17:42:22Z",
       "deadline_iso": "2026-12-15",
       "evidence_url": "https://econ.washington.edu/phd-admissions",
       "evidence_excerpt": "e is no separate application. The Application APPLY NOW The application opens on September 1st, 2026 and closes on December 15th, 2026 at 5pm (Pacific Tim",
@@ -9247,7 +9247,7 @@
         "https://econ.washington.edu/phd-admissions",
         "https://econ.washington.edu/scholarships-and-financial-support"
       ],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "University of Waterloo",
