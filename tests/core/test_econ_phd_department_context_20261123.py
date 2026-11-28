@@ -180,6 +180,10 @@ class DepartmentContextTests(unittest.TestCase):
         catalogue = json.loads(
             (root / "docs/data/phd_admissions.json").read_text(encoding="utf-8")
         )
+        # Isolate the single newly repaired lead from other new catalogue rows.
+        for row in catalogue["programmes"]:
+            if row["status"] == "unverified":
+                row.update(status="no_explicit_deadline", checked_at="2026-11-22T00:00:00Z")
         # The verified and readable rows from the real catalogue are
         # deliberately present: a trusted upgrade would otherwise use
         # its entire first batch revisiting them rather than a new lead.

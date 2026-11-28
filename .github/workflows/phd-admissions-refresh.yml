@@ -126,9 +126,10 @@ jobs:
             python3 -S tools/update_phd_admissions.py --check
             python3 -S tools/update_phd_admissions.py --batch-size 40 --recheck-all-readable
             python3 -S tools/update_phd_admissions.py --check
+            python3 -S tools/audit_phd_admissions.py --json > docs/data/phd_admissions_coverage.json
             python3 -S tools/update_official_calls.py --check
             python3 -S tools/update_official_calls.py
-            git add -- docs/data/phd_admissions.json docs/data/official_phd_calls.json
+            git add -- docs/data/phd_admissions.json docs/data/phd_admissions_coverage.json docs/data/official_phd_calls.json
             if git diff --cached --quiet; then
               echo "Fresh main requires no additional official observations"
               exit 0
