@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T20:41:21Z",
+ "generated_at": "2026-11-28T22:18:49Z",
  "count": 208,
  "listings": [
   {
@@ -1187,13 +1187,13 @@
    "city": "Benguerir",
    "is_remote": false,
    "duration_years": 1.0,
-   "deadline": "2026-12-10T00:00:00Z",
+   "deadline": "2026-12-10T23:59:59Z",
    "days_left": 12,
    "disciplines": [
-    "Development Economics"
+    "Applied Microeconomics"
    ],
    "visa": "unknown",
-   "summary": "The position is a postdoctoral researcher in applied economics at Mohammed VI Polytechnic University, based in Benguerir, Morocco, working with Professor Aziz AJBILOU on the Youth, Gender, and Socio-Demographic Transitions project. It involves empirical analyses, methodological development, and scientific publications, and is suited to a recent PhD graduate in economics with strong applied econometrics skills.",
+   "summary": "The position is a postdoctoral researcher in applied economics at Mohammed VI Polytechnic University, working with Professor Aziz AJBILOU on the Youth, Gender, and Socio-Demographic Transitions project. It is for candidates who have earned a PhD in economics within the last three years and are conducting empirical economic research.",
    "language": "fr",
    "apply_url": "https://recruitment.fgses-um6p.ma/logi",
    "source_url": "https://www.timeshighereducation.com/unijobs/listing/417679/fgses-airess-postdoctoral-researcher-in-applied-economics?LinkSource=PremiumListing",
@@ -3416,19 +3416,19 @@
    "city": "North Ryde",
    "is_remote": false,
    "duration_years": 4.0,
-   "deadline": "2026-12-06T12:59:00Z",
+   "deadline": "2026-12-06T23:59:00Z",
    "days_left": 8,
    "disciplines": [
     "Econometrics",
     "Finance",
-    "Applied Microeconomics"
+    "Public Policy"
    ],
    "visa": "explicit",
-   "summary": "A four-year fixed-term postdoctoral research fellowship in econometrics at Macquarie University's Department of Economics, working on counterfactual policy evaluation with nonstationary processes and high-frequency financial econometrics under Professor Shuping Shi. The role requires a PhD in econometrics, statistics, economics or a related field, strong programming skills in MATLAB, R or Python, and involves independent research, collaboration, and postgraduate supervision.",
+   "summary": "The role is a full-time, fixed-term postdoctoral research fellowship in econometrics at Macquarie University. It supports research on developing econometric methods for counterfactual policy evaluation and high-frequency financial market dynamics, and is intended for candidates holding a PhD (or near completion) in econometrics, statistics, economics, or related fields with a strong publication record and independent research ability.",
    "language": "en",
    "apply_url": "https://www.timeshighereducation.com/unijobs/listing/417315/postdoctoral-research-fellow-econometrics-?LinkSource=PremiumListing",
    "source_url": "https://www.timeshighereducation.com/unijobs/listing/417315/postdoctoral-research-fellow-econometrics-?LinkSource=PremiumListing",
-   "confidence": 0.962,
+   "confidence": 0.955,
    "first_seen_at": "2026-11-05T12:20:53Z",
    "deadline_note": null,
    "visa_note": "International applications welcome; sponsorship unstated (“International applicants are welcome”); Relocation assistance mentioned; sponsorship unstated (“relocation assistance”)",
@@ -3439,7 +3439,7 @@
    "salary_max": 127138.0,
    "salary_currency": "AUD",
    "salary_period": "year",
-   "salary_raw": "$104,481 to $127,138 plus 17% employer's superannuation and annual leave loading",
+   "salary_raw": "$104,481 to $127,138 plus 17% employer's superannuation and annual leave loading (commensurate with experience & qualifications)",
    "tools_required": [
     "MATLAB",
     "R",
@@ -3506,17 +3506,18 @@
    "city": "Abu Dhabi",
    "is_remote": false,
    "duration_years": 3.0,
-   "deadline": "2026-12-05T00:00:00Z",
+   "deadline": "2026-12-05T23:59:59Z",
    "days_left": 7,
    "disciplines": [
-    "Behavioral/Experimental Economics"
+    "Behavioral/Experimental Economics",
+    "Econometrics"
    ],
    "visa": "unknown",
-   "summary": "The position is a postdoctoral associate in Behavioral and Experimental Social Science at NYU Abu Dhabi, requiring a PhD and up to three years of fixed‑term research. It is suited for candidates with a recent doctorate in economics, management, organizational behavior, sociology, public policy, data science or related fields.",
+   "summary": "The Postdoctoral Associate in Behavioral and Experimental Social Science is a fixed-term postdoctoral research position at NYU Abu Dhabi. The role involves half independent and half collaborative research on behavioral and experimental social science, including laboratory, online, survey, or field studies.",
    "language": "en",
    "apply_url": "https://www.timeshighereducation.com/unijobs/listing/417331/postdoctoral-associate-in-behavioral-and-experimental-social-science?LinkSource=PremiumListing",
    "source_url": "https://www.timeshighereducation.com/unijobs/listing/417331/postdoctoral-associate-in-behavioral-and-experimental-social-science?LinkSource=PremiumListing",
-   "confidence": 0.993,
+   "confidence": 0.924,
    "first_seen_at": "2026-11-05T09:35:17Z",
    "deadline_note": null,
    "visa_note": null,
@@ -3532,7 +3533,7 @@
    "tools_preferred": [],
    "min_degree": "phd",
    "degree_note": null,
-   "start_term": "September 2027",
+   "start_term": "September 1, 2027",
    "start_date": "2027-09-01",
    "kind": "postdoc",
    "sector": "academic"
@@ -7556,17 +7557,17 @@
    "city": "Princeton",
    "is_remote": false,
    "duration_years": null,
-   "deadline": "2027-01-15T23:59:59Z",
+   "deadline": "2027-01-15T00:00:00Z",
    "days_left": 48,
    "disciplines": [
     "Public Policy"
    ],
    "visa": "unknown",
-   "summary": "Princeton University is advertising a full-time predoctoral research role focused on public economics, working with Ilyana Kuziemko, Henrik Kleven, and Evan Soltas. The role has a hard application deadline of January 15, 2027.",
+   "summary": "The position is a full-time predoctoral research role at Princeton University focused on public economics. It is supervised by Ilyana Kuziemko, Henrik Kleven, and Evan Soltas, with an application deadline of January 15, 2027.",
    "language": "en",
    "apply_url": "https://bit.ly/4xP280Q",
    "source_url": "https://bit.ly/4xP280Q",
-   "confidence": 0.91,
+   "confidence": 0.924,
    "first_seen_at": "2026-10-11T09:50:44Z",
    "deadline_note": null,
    "visa_note": null,

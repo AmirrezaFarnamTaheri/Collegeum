@@ -178,6 +178,16 @@
       "sent_at": "2026-11-22T21:41:52Z",
       "state": "confirmed"
     },
+    "80a61c0eee09142d2f42dd3e2bdd88fd": {
+      "attempted_at": "2026-11-28T22:18:46Z",
+      "country_code": "HK",
+      "deadline_iso": "2026-12-01",
+      "evidence_url": "https://gs.hkbu.edu.hk/programmes/doctor-of-philosophy-department-of-accountancy-economics-and-finance",
+      "institution": "Hong Kong Baptist University",
+      "message_id": 185,
+      "sent_at": "2026-11-28T22:18:46Z",
+      "state": "confirmed"
+    },
     "a058ef2c0d86c9532294dc4b78fa880d": {
       "attempted_at": "2026-11-19T21:14:57Z",
       "country_code": "IT",
