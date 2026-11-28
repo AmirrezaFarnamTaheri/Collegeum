@@ -6,9 +6,9 @@
   "metadata_issues": [],
   "unexpected_observations": [],
   "summary": {
-    "total_programmes": 283,
+    "total_programmes": 320,
     "current_confirmed_deadlines": 56,
-    "remaining_programmes": 227,
+    "remaining_programmes": 264,
     "all_programmes_have_current_deadlines": false,
     "programmes_with_reviewed_sources": 173,
     "reviewed_source_count": 473,
@@ -18,7 +18,7 @@
       "robots_disallowed": 1,
       "robots_unavailable": 71,
       "unsafe_redirect": 1,
-      "unverified": 5,
+      "unverified": 42,
       "verified": 56
     },
     "reason_counts": {
@@ -28,7 +28,7 @@
       "robots_disallowed": 1,
       "robots_unavailable": 71,
       "unsafe_redirect": 1,
-      "unverified": 5
+      "unverified": 42
     }
   },
   "programmes": [
@@ -323,6 +323,27 @@
       "extractor_revision": null
     },
     {
+      "institution": "Bilkent University",
+      "country_code": "TR",
+      "official_programme_url": "https://w3.bilkent.edu.tr/en/gradstudents/economics/",
+      "status": "unverified",
+      "current_deadline_confirmed": false,
+      "reason": "unverified",
+      "issues": [
+        "unverified",
+        "missing_check"
+      ],
+      "next_action": "Run the bounded official-source check for this programme.",
+      "checked_at": null,
+      "next_scheduled_check_due_at": null,
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
+      "extractor_revision": null
+    },
+    {
       "institution": "Bocconi University",
       "country_code": "IT",
       "official_programme_url": "https://www.unibocconi.it/en/programs/phd/admission-phd-programs/preparing-apply",
@@ -454,6 +475,27 @@
         "https://www.hss.caltech.edu/graduate-studies/social-sciences-phd-program/admissions"
       ],
       "extractor_revision": "2026-11-24-admissions-v18"
+    },
+    {
+      "institution": "Carleton University",
+      "country_code": "CA",
+      "official_programme_url": "https://carleton.ca/economics/phd-requirements-for-international-applicants/",
+      "status": "unverified",
+      "current_deadline_confirmed": false,
+      "reason": "unverified",
+      "issues": [
+        "unverified",
+        "missing_check"
+      ],
+      "next_action": "Run the bounded official-source check for this programme.",
+      "checked_at": null,
+      "next_scheduled_check_due_at": null,
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
+      "extractor_revision": null
     },
     {
       "institution": "Carnegie Mellon University",
@@ -837,6 +879,27 @@
         "https://economics.cornell.edu/prospective-incoming-grad-students"
       ],
       "extractor_revision": "2026-11-24-admissions-v18"
+    },
+    {
+      "institution": "Dalhousie University",
+      "country_code": "CA",
+      "official_programme_url": "https://www.dal.ca/faculty/science/economics/programs/graduate-programs/doctor-of-philosophyphd.html",
+      "status": "unverified",
+      "current_deadline_confirmed": false,
+      "reason": "unverified",
+      "issues": [
+        "unverified",
+        "missing_check"
+      ],
+      "next_action": "Run the bounded official-source check for this programme.",
+      "checked_at": null,
+      "next_scheduled_check_due_at": null,
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
+      "extractor_revision": null
     },
     {
       "institution": "Deakin University",
@@ -1475,6 +1538,27 @@
       "extractor_revision": "2026-11-24-admissions-v18"
     },
     {
+      "institution": "Indian Institute of Technology Delhi",
+      "country_code": "IN",
+      "official_programme_url": "https://econ.iitd.ac.in/phd",
+      "status": "unverified",
+      "current_deadline_confirmed": false,
+      "reason": "unverified",
+      "issues": [
+        "unverified",
+        "missing_check"
+      ],
+      "next_action": "Run the bounded official-source check for this programme.",
+      "checked_at": null,
+      "next_scheduled_check_due_at": null,
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
+      "extractor_revision": null
+    },
+    {
       "institution": "Indiana University Bloomington",
       "country_code": "US",
       "official_programme_url": "https://economics.indiana.edu/graduate/how-to-apply/phd-index.html",
@@ -1498,6 +1582,27 @@
         "https://economics.indiana.edu/graduate/how-to-apply/phd-index.html"
       ],
       "extractor_revision": "2026-11-24-admissions-v18"
+    },
+    {
+      "institution": "Instituto Tecnológico Autónomo de México",
+      "country_code": "MX",
+      "official_programme_url": "https://phdeconomia.itam.mx/es/node/19661",
+      "status": "unverified",
+      "current_deadline_confirmed": false,
+      "reason": "unverified",
+      "issues": [
+        "unverified",
+        "missing_check"
+      ],
+      "next_action": "Run the bounded official-source check for this programme.",
+      "checked_at": null,
+      "next_scheduled_check_due_at": null,
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
+      "extractor_revision": null
     },
     {
       "institution": "Iowa State University",
@@ -2148,6 +2253,27 @@
       "extractor_revision": "2026-11-24-admissions-v18"
     },
     {
+      "institution": "Northern Illinois University",
+      "country_code": "US",
+      "official_programme_url": "https://www.niu.edu/clas/econ/graduate/admissions.shtml",
+      "status": "unverified",
+      "current_deadline_confirmed": false,
+      "reason": "unverified",
+      "issues": [
+        "unverified",
+        "missing_check"
+      ],
+      "next_action": "Run the bounded official-source check for this programme.",
+      "checked_at": null,
+      "next_scheduled_check_due_at": null,
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
+      "extractor_revision": null
+    },
+    {
       "institution": "Northwestern University",
       "country_code": "US",
       "official_programme_url": "https://www.economics.northwestern.edu/graduate/prospective/admissions.html",
@@ -2495,6 +2621,27 @@
       "extractor_revision": "2026-11-24-admissions-v18"
     },
     {
+      "institution": "RMIT University",
+      "country_code": "AU",
+      "official_programme_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/research-programs/phd/dr203",
+      "status": "unverified",
+      "current_deadline_confirmed": false,
+      "reason": "unverified",
+      "issues": [
+        "unverified",
+        "missing_check"
+      ],
+      "next_action": "Run the bounded official-source check for this programme.",
+      "checked_at": null,
+      "next_scheduled_check_due_at": null,
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
+      "extractor_revision": null
+    },
+    {
       "institution": "Rutgers University-New Brunswick",
       "country_code": "US",
       "official_programme_url": "https://economics.rutgers.edu/academics/graduate/program/prospective-students/graduate-faqs",
@@ -2518,6 +2665,27 @@
         "https://economics.rutgers.edu/contact"
       ],
       "extractor_revision": "2026-11-24-admissions-v18"
+    },
+    {
+      "institution": "Sabancı University",
+      "country_code": "TR",
+      "official_programme_url": "https://www.sabanciuniv.edu/en/graduate-school-of-social-sciences-application-announcements",
+      "status": "unverified",
+      "current_deadline_confirmed": false,
+      "reason": "unverified",
+      "issues": [
+        "unverified",
+        "missing_check"
+      ],
+      "next_action": "Run the bounded official-source check for this programme.",
+      "checked_at": null,
+      "next_scheduled_check_due_at": null,
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
+      "extractor_revision": null
     },
     {
       "institution": "Sapienza University of Rome",
@@ -2777,6 +2945,27 @@
         "https://www.su.se/english/divisions/department-of-economics/education/courses-and-programmes/applying-to-the-phd-programme-in-economics"
       ],
       "extractor_revision": "2026-11-24-admissions-v18"
+    },
+    {
+      "institution": "Sungkyunkwan University",
+      "country_code": "KR",
+      "official_programme_url": "https://ecostat.skku.edu/eng_ecostat/admnissions/graduate.do",
+      "status": "unverified",
+      "current_deadline_confirmed": false,
+      "reason": "unverified",
+      "issues": [
+        "unverified",
+        "missing_check"
+      ],
+      "next_action": "Run the bounded official-source check for this programme.",
+      "checked_at": null,
+      "next_scheduled_check_due_at": null,
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
+      "extractor_revision": null
     },
     {
       "institution": "Swansea University",
@@ -3236,6 +3425,27 @@
         "https://economia.uniandes.edu.co/es/programas/doctorado-en-economia/proceso-de-admisiones-doctorado"
       ],
       "extractor_revision": "2026-11-24-admissions-v18"
+    },
+    {
+      "institution": "Universidad Nacional Autónoma de México",
+      "country_code": "MX",
+      "official_programme_url": "https://www.economicas.unam.mx/posgrados/economia/doctorado/convocatoria",
+      "status": "unverified",
+      "current_deadline_confirmed": false,
+      "reason": "unverified",
+      "issues": [
+        "unverified",
+        "missing_check"
+      ],
+      "next_action": "Run the bounded official-source check for this programme.",
+      "checked_at": null,
+      "next_scheduled_check_due_at": null,
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
+      "extractor_revision": null
     },
     {
       "institution": "Universidad Torcuato Di Tella",
@@ -3861,6 +4071,27 @@
       "extractor_revision": "2026-11-24-admissions-v18"
     },
     {
+      "institution": "University of Chile",
+      "country_code": "CL",
+      "official_programme_url": "https://filosofia.uchile.cl/postgrados/42569/economia",
+      "status": "unverified",
+      "current_deadline_confirmed": false,
+      "reason": "unverified",
+      "issues": [
+        "unverified",
+        "missing_check"
+      ],
+      "next_action": "Run the bounded official-source check for this programme.",
+      "checked_at": null,
+      "next_scheduled_check_due_at": null,
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
+      "extractor_revision": null
+    },
+    {
       "institution": "University of Cologne",
       "country_code": "DE",
       "official_programme_url": "https://cgs.uni-koeln.de/en/economics/phd-programme/application",
@@ -3952,6 +4183,27 @@
       "extractor_revision": "2026-11-24-admissions-v18"
     },
     {
+      "institution": "University of Cyprus",
+      "country_code": "CY",
+      "official_programme_url": "https://www.ucy.ac.cy/econ/home/programmes-of-study/ph-d-programme/?lang=en",
+      "status": "unverified",
+      "current_deadline_confirmed": false,
+      "reason": "unverified",
+      "issues": [
+        "unverified",
+        "missing_check"
+      ],
+      "next_action": "Run the bounded official-source check for this programme.",
+      "checked_at": null,
+      "next_scheduled_check_due_at": null,
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
+      "extractor_revision": null
+    },
+    {
       "institution": "University of Delaware",
       "country_code": "US",
       "official_programme_url": "https://www.udel.edu/academics/colleges/grad/prospective-students/programs/economics/",
@@ -3970,6 +4222,27 @@
       "reviewed_source_count": 0,
       "investigated_urls": [],
       "extractor_revision": "2026-11-24-admissions-v18"
+    },
+    {
+      "institution": "University of Dundee",
+      "country_code": "UK",
+      "official_programme_url": "https://www.dundee.ac.uk/postgraduate/research/economic-studies",
+      "status": "unverified",
+      "current_deadline_confirmed": false,
+      "reason": "unverified",
+      "issues": [
+        "unverified",
+        "missing_check"
+      ],
+      "next_action": "Run the bounded official-source check for this programme.",
+      "checked_at": null,
+      "next_scheduled_check_due_at": null,
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
+      "extractor_revision": null
     },
     {
       "institution": "University of Edinburgh",
@@ -4036,6 +4309,27 @@
         "https://www.exeter.ac.uk/study/funding/"
       ],
       "extractor_revision": "2026-11-24-admissions-v18"
+    },
+    {
+      "institution": "University of Florence",
+      "country_code": "IT",
+      "official_programme_url": "https://www.phd-delos.unifi.it/vp-142-selection-procedure-and-applications.html",
+      "status": "unverified",
+      "current_deadline_confirmed": false,
+      "reason": "unverified",
+      "issues": [
+        "unverified",
+        "missing_check"
+      ],
+      "next_action": "Run the bounded official-source check for this programme.",
+      "checked_at": null,
+      "next_scheduled_check_due_at": null,
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
+      "extractor_revision": null
     },
     {
       "institution": "University of Florida",
@@ -4211,6 +4505,27 @@
       "extractor_revision": "2026-11-24-admissions-v18"
     },
     {
+      "institution": "University of Granada",
+      "country_code": "ES",
+      "official_programme_url": "https://www.ugr.es/en/study/masters-degree/doctoral-programme-economics-and-business-studies",
+      "status": "unverified",
+      "current_deadline_confirmed": false,
+      "reason": "unverified",
+      "issues": [
+        "unverified",
+        "missing_check"
+      ],
+      "next_action": "Run the bounded official-source check for this programme.",
+      "checked_at": null,
+      "next_scheduled_check_due_at": null,
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
+      "extractor_revision": null
+    },
+    {
       "institution": "University of Groningen",
       "country_code": "NL",
       "official_programme_url": "https://www.rug.nl/research/gradschool-economics-and-business/phd-programme/prospective-phd/admissions-vacancies/admissions",
@@ -4232,6 +4547,48 @@
         "https://www.rug.nl/research/gradschool-economics-and-business/phd-programme/prospective-phd/admissions-vacancies/admissions"
       ],
       "extractor_revision": "2026-11-24-admissions-v18"
+    },
+    {
+      "institution": "University of Guelph",
+      "country_code": "CA",
+      "official_programme_url": "https://www.uoguelph.ca/programs/lang/phd-economics",
+      "status": "unverified",
+      "current_deadline_confirmed": false,
+      "reason": "unverified",
+      "issues": [
+        "unverified",
+        "missing_check"
+      ],
+      "next_action": "Run the bounded official-source check for this programme.",
+      "checked_at": null,
+      "next_scheduled_check_due_at": null,
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
+      "extractor_revision": null
+    },
+    {
+      "institution": "University of Hamburg",
+      "country_code": "DE",
+      "official_programme_url": "https://www.wiso.uni-hamburg.de/en/einrichtungen-service/einrichtungen/graduate-school/doing-a-doctorate.html",
+      "status": "unverified",
+      "current_deadline_confirmed": false,
+      "reason": "unverified",
+      "issues": [
+        "unverified",
+        "missing_check"
+      ],
+      "next_action": "Run the bounded official-source check for this programme.",
+      "checked_at": null,
+      "next_scheduled_check_due_at": null,
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
+      "extractor_revision": null
     },
     {
       "institution": "University of Hawaii at Manoa",
@@ -4436,6 +4793,48 @@
       "extractor_revision": "2026-11-24-admissions-v18"
     },
     {
+      "institution": "University of Kent",
+      "country_code": "UK",
+      "official_programme_url": "https://www.kent.ac.uk/courses/postgraduate/208/economics",
+      "status": "unverified",
+      "current_deadline_confirmed": false,
+      "reason": "unverified",
+      "issues": [
+        "unverified",
+        "missing_check"
+      ],
+      "next_action": "Run the bounded official-source check for this programme.",
+      "checked_at": null,
+      "next_scheduled_check_due_at": null,
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
+      "extractor_revision": null
+    },
+    {
+      "institution": "University of Kiel",
+      "country_code": "DE",
+      "official_programme_url": "https://www.uni-kiel.de/en/wiso/faculty/doctorate-habilitation/doctoral-programme-quantitative-economics",
+      "status": "unverified",
+      "current_deadline_confirmed": false,
+      "reason": "unverified",
+      "issues": [
+        "unverified",
+        "missing_check"
+      ],
+      "next_action": "Run the bounded official-source check for this programme.",
+      "checked_at": null,
+      "next_scheduled_check_due_at": null,
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
+      "extractor_revision": null
+    },
+    {
       "institution": "University of Konstanz",
       "country_code": "DE",
       "official_programme_url": "https://www.gsbs.uni-konstanz.de/application/how-to-apply/",
@@ -4520,6 +4919,27 @@
       "extractor_revision": null
     },
     {
+      "institution": "University of Leicester",
+      "country_code": "UK",
+      "official_programme_url": "https://le.ac.uk/study/research-degrees/research-subjects/economics",
+      "status": "unverified",
+      "current_deadline_confirmed": false,
+      "reason": "unverified",
+      "issues": [
+        "unverified",
+        "missing_check"
+      ],
+      "next_action": "Run the bounded official-source check for this programme.",
+      "checked_at": null,
+      "next_scheduled_check_due_at": null,
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
+      "extractor_revision": null
+    },
+    {
       "institution": "University of Lisbon",
       "country_code": "PT",
       "official_programme_url": "https://www.iseg.ulisboa.pt/secretaria/en/applications/doctoral-applications/",
@@ -4564,6 +4984,27 @@
       "extractor_revision": null
     },
     {
+      "institution": "University of Ljubljana",
+      "country_code": "SI",
+      "official_programme_url": "https://www.ef.uni-lj.si/en/study/doctoral-programme-in-economics-and-business",
+      "status": "unverified",
+      "current_deadline_confirmed": false,
+      "reason": "unverified",
+      "issues": [
+        "unverified",
+        "missing_check"
+      ],
+      "next_action": "Run the bounded official-source check for this programme.",
+      "checked_at": null,
+      "next_scheduled_check_due_at": null,
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
+      "extractor_revision": null
+    },
+    {
       "institution": "University of Luxembourg",
       "country_code": "LU",
       "official_programme_url": "https://www.uni.lu/research-en/doctoral-education/dsefm/economics-and-management-sciences/admission/",
@@ -4582,6 +5023,27 @@
       "reviewed_source_count": 0,
       "investigated_urls": [],
       "extractor_revision": "2026-11-24-admissions-v18"
+    },
+    {
+      "institution": "University of Malaga",
+      "country_code": "ES",
+      "official_programme_url": "https://www.uma.es/doctorado-economia/cms/menu/acceso/baremo-y-seleccion-de-candidatos/?set_language=en",
+      "status": "unverified",
+      "current_deadline_confirmed": false,
+      "reason": "unverified",
+      "issues": [
+        "unverified",
+        "missing_check"
+      ],
+      "next_action": "Run the bounded official-source check for this programme.",
+      "checked_at": null,
+      "next_scheduled_check_due_at": null,
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
+      "extractor_revision": null
     },
     {
       "institution": "University of Malaya",
@@ -4712,6 +5174,27 @@
       "extractor_revision": null
     },
     {
+      "institution": "University of Memphis",
+      "country_code": "US",
+      "official_programme_url": "https://www.memphis.edu/fcbegrad/phd/phd-econ.php",
+      "status": "unverified",
+      "current_deadline_confirmed": false,
+      "reason": "unverified",
+      "issues": [
+        "unverified",
+        "missing_check"
+      ],
+      "next_action": "Run the bounded official-source check for this programme.",
+      "checked_at": null,
+      "next_scheduled_check_due_at": null,
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
+      "extractor_revision": null
+    },
+    {
       "institution": "University of Michigan",
       "country_code": "US",
       "official_programme_url": "https://lsa.umich.edu/econ/doctoral-program/phd-application-process.html",
@@ -4724,6 +5207,27 @@
       "next_action": "Check whether the official URL moved or needs an alternative readable university page.",
       "checked_at": "2026-11-20T11:42:58Z",
       "next_scheduled_check_due_at": "2026-12-01T11:42:58Z",
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
+      "extractor_revision": null
+    },
+    {
+      "institution": "University of Milano-Bicocca",
+      "country_code": "IT",
+      "official_programme_url": "https://dems.unimib.it/en/programmes/post-lauream/phd-economics-statistics-and-data-science",
+      "status": "unverified",
+      "current_deadline_confirmed": false,
+      "reason": "unverified",
+      "issues": [
+        "unverified",
+        "missing_check"
+      ],
+      "next_action": "Run the bounded official-source check for this programme.",
+      "checked_at": null,
+      "next_scheduled_check_due_at": null,
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -4856,6 +5360,27 @@
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
       "checked_at": "2026-11-20T11:42:58Z",
       "next_scheduled_check_due_at": "2026-12-01T11:42:58Z",
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
+      "extractor_revision": null
+    },
+    {
+      "institution": "University of Navarra",
+      "country_code": "ES",
+      "official_programme_url": "https://en.unav.edu/web/doctoral-program-in-economics-and-business",
+      "status": "unverified",
+      "current_deadline_confirmed": false,
+      "reason": "unverified",
+      "issues": [
+        "unverified",
+        "missing_check"
+      ],
+      "next_action": "Run the bounded official-source check for this programme.",
+      "checked_at": null,
+      "next_scheduled_check_due_at": null,
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -5327,6 +5852,27 @@
       "extractor_revision": "2026-11-24-admissions-v18"
     },
     {
+      "institution": "University of Reading",
+      "country_code": "UK",
+      "official_programme_url": "https://www.reading.ac.uk/economics/phd",
+      "status": "unverified",
+      "current_deadline_confirmed": false,
+      "reason": "unverified",
+      "issues": [
+        "unverified",
+        "missing_check"
+      ],
+      "next_action": "Run the bounded official-source check for this programme.",
+      "checked_at": null,
+      "next_scheduled_check_due_at": null,
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
+      "extractor_revision": null
+    },
+    {
       "institution": "University of Rochester",
       "country_code": "US",
       "official_programme_url": "https://www.sas.rochester.edu/eco/graduate/apply.html",
@@ -5345,6 +5891,69 @@
         "https://www.sas.rochester.edu/eco/graduate/apply.html"
       ],
       "extractor_revision": "2026-11-24-admissions-v18"
+    },
+    {
+      "institution": "University of Saskatchewan",
+      "country_code": "CA",
+      "official_programme_url": "https://grad.usask.ca/programs/applied-economics.php",
+      "status": "unverified",
+      "current_deadline_confirmed": false,
+      "reason": "unverified",
+      "issues": [
+        "unverified",
+        "missing_check"
+      ],
+      "next_action": "Run the bounded official-source check for this programme.",
+      "checked_at": null,
+      "next_scheduled_check_due_at": null,
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
+      "extractor_revision": null
+    },
+    {
+      "institution": "University of Sheffield",
+      "country_code": "UK",
+      "official_programme_url": "https://sheffield.ac.uk/economics/postgraduate/phd/apply",
+      "status": "unverified",
+      "current_deadline_confirmed": false,
+      "reason": "unverified",
+      "issues": [
+        "unverified",
+        "missing_check"
+      ],
+      "next_action": "Run the bounded official-source check for this programme.",
+      "checked_at": null,
+      "next_scheduled_check_due_at": null,
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
+      "extractor_revision": null
+    },
+    {
+      "institution": "University of Siena",
+      "country_code": "IT",
+      "official_programme_url": "https://phdeconomics.unisi.it/admission-procedures/",
+      "status": "unverified",
+      "current_deadline_confirmed": false,
+      "reason": "unverified",
+      "issues": [
+        "unverified",
+        "missing_check"
+      ],
+      "next_action": "Run the bounded official-source check for this programme.",
+      "checked_at": null,
+      "next_scheduled_check_due_at": null,
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
+      "extractor_revision": null
     },
     {
       "institution": "University of South Carolina",
@@ -5483,6 +6092,27 @@
       "extractor_revision": null
     },
     {
+      "institution": "University of Strathclyde",
+      "country_code": "UK",
+      "official_programme_url": "https://www.strath.ac.uk/courses/research/economics/",
+      "status": "unverified",
+      "current_deadline_confirmed": false,
+      "reason": "unverified",
+      "issues": [
+        "unverified",
+        "missing_check"
+      ],
+      "next_action": "Run the bounded official-source check for this programme.",
+      "checked_at": null,
+      "next_scheduled_check_due_at": null,
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
+      "extractor_revision": null
+    },
+    {
       "institution": "University of Surrey",
       "country_code": "UK",
       "official_programme_url": "https://www.surrey.ac.uk/postgraduate/economics-phd",
@@ -5505,6 +6135,27 @@
         "https://www.surrey.ac.uk/student-life/what-our-students-say/stefano-cellini"
       ],
       "extractor_revision": "2026-11-24-admissions-v18"
+    },
+    {
+      "institution": "University of Sussex",
+      "country_code": "UK",
+      "official_programme_url": "https://www.sussex.ac.uk/study/phd/degrees/economics-integrated-phd",
+      "status": "unverified",
+      "current_deadline_confirmed": false,
+      "reason": "unverified",
+      "issues": [
+        "unverified",
+        "missing_check"
+      ],
+      "next_action": "Run the bounded official-source check for this programme.",
+      "checked_at": null,
+      "next_scheduled_check_due_at": null,
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
+      "extractor_revision": null
     },
     {
       "institution": "University of Sydney",
@@ -5663,6 +6314,27 @@
       "extractor_revision": "2026-11-24-admissions-v18"
     },
     {
+      "institution": "University of Trento",
+      "country_code": "IT",
+      "official_programme_url": "https://www.economia.unitn.it/en/3151/doctoral-studies",
+      "status": "unverified",
+      "current_deadline_confirmed": false,
+      "reason": "unverified",
+      "issues": [
+        "unverified",
+        "missing_check"
+      ],
+      "next_action": "Run the bounded official-source check for this programme.",
+      "checked_at": null,
+      "next_scheduled_check_due_at": null,
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
+      "extractor_revision": null
+    },
+    {
       "institution": "University of Turin",
       "country_code": "IT",
       "official_programme_url": "https://www.phdpareto.carloalberto.org/how-to-apply/",
@@ -5687,6 +6359,27 @@
       "extractor_revision": "2026-11-24-admissions-v18"
     },
     {
+      "institution": "University of Tübingen",
+      "country_code": "DE",
+      "official_programme_url": "https://uni-tuebingen.de/en/faculties/faculty-of-economics-and-social-sciences/research/phd-studies/",
+      "status": "unverified",
+      "current_deadline_confirmed": false,
+      "reason": "unverified",
+      "issues": [
+        "unverified",
+        "missing_check"
+      ],
+      "next_action": "Run the bounded official-source check for this programme.",
+      "checked_at": null,
+      "next_scheduled_check_due_at": null,
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
+      "extractor_revision": null
+    },
+    {
       "institution": "University of Utah",
       "country_code": "US",
       "official_programme_url": "https://econ.utah.edu/phd-program/phd-admissions.php",
@@ -5706,6 +6399,48 @@
         "https://econ.utah.edu/phd-program/phd-admissions.php"
       ],
       "extractor_revision": "2026-11-24-admissions-v18"
+    },
+    {
+      "institution": "University of Valencia",
+      "country_code": "ES",
+      "official_programme_url": "https://www.uv.es/uvweb/economic-analysis-department/en/doctoral-studies-/phd-programmes-related-department/doctoral-studies-programme-industrial-economy/doctoral-programme-industrial-economics-1285854461141/Titulacio.html?id=1285887589327&p2=2-1",
+      "status": "unverified",
+      "current_deadline_confirmed": false,
+      "reason": "unverified",
+      "issues": [
+        "unverified",
+        "missing_check"
+      ],
+      "next_action": "Run the bounded official-source check for this programme.",
+      "checked_at": null,
+      "next_scheduled_check_due_at": null,
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
+      "extractor_revision": null
+    },
+    {
+      "institution": "University of Victoria",
+      "country_code": "CA",
+      "official_programme_url": "https://www.uvic.ca/graduate/programs/graduate-programs/credential-pages/economics-cred/economics-phd.php",
+      "status": "unverified",
+      "current_deadline_confirmed": false,
+      "reason": "unverified",
+      "issues": [
+        "unverified",
+        "missing_check"
+      ],
+      "next_action": "Run the bounded official-source check for this programme.",
+      "checked_at": null,
+      "next_scheduled_check_due_at": null,
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
+      "extractor_revision": null
     },
     {
       "institution": "University of Vienna",
@@ -5820,6 +6555,27 @@
       "extractor_revision": "2026-11-24-admissions-v18"
     },
     {
+      "institution": "University of Waterloo",
+      "country_code": "CA",
+      "official_programme_url": "https://uwaterloo.ca/economics/graduate/apply-our-programs",
+      "status": "unverified",
+      "current_deadline_confirmed": false,
+      "reason": "unverified",
+      "issues": [
+        "unverified",
+        "missing_check"
+      ],
+      "next_action": "Run the bounded official-source check for this programme.",
+      "checked_at": null,
+      "next_scheduled_check_due_at": null,
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
+      "extractor_revision": null
+    },
+    {
       "institution": "University of Western Australia",
       "country_code": "AU",
       "official_programme_url": "https://www.uwa.edu.au/study/courses/doctor-of-philosophy",
@@ -5863,6 +6619,27 @@
         "https://econ.wisc.edu/doctoral/admissions/funding/"
       ],
       "extractor_revision": "2026-11-24-admissions-v18"
+    },
+    {
+      "institution": "University of Wisconsin-Milwaukee",
+      "country_code": "US",
+      "official_programme_url": "https://uwm.edu/economics/students/graduate/phd-program/",
+      "status": "unverified",
+      "current_deadline_confirmed": false,
+      "reason": "unverified",
+      "issues": [
+        "unverified",
+        "missing_check"
+      ],
+      "next_action": "Run the bounded official-source check for this programme.",
+      "checked_at": null,
+      "next_scheduled_check_due_at": null,
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
+      "extractor_revision": null
     },
     {
       "institution": "University of Wyoming",
