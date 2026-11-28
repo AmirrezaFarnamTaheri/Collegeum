@@ -319,7 +319,8 @@ def _rutgers(parser: _Page, *, source_url: str, now: datetime,
     return result
 
 
-def _columbia(parser: _Page, *, now: datetime, **kwargs):
+def _columbia(parser: _Page, *, now: datetime,
+              date_pattern: re.Pattern[str], parse_date: Callable[[re.Match[str]], date | None]):
     """US month/day/year applies only to this exact labelled Economics PhD route."""
     if not any(re.fullmatch(r"Economics,\s*PhD", h, re.I) for h in parser.headings):
         return _EMPTY
@@ -331,6 +332,8 @@ def _columbia(parser: _Page, *, now: datetime, **kwargs):
     for i, (_, value) in enumerate(blocks):
         if value.casefold() == label and i + 1 < len(blocks):
             fields.append(blocks[i + 1][1])
+        elif value.casefold().startswith(label) and value[len(label):].strip():
+            fields.append(value[len(label):].strip())
     # The official site also renders its label/value in generic DIV containers.
     # Scope the fallback to the next known, unrelated application requirement.
     for match in re.finditer(
@@ -342,16 +345,19 @@ def _columbia(parser: _Page, *, now: datetime, **kwargs):
     incomplete = False
     for field in fields:
         marker = re.fullmatch(r"(\d{1,2})/(\d{1,2})/(20\d{2})", field.strip())
-        if not marker:
-            incomplete = True
-            continue
-        try:
-            day = date(int(marker[3]), int(marker[1]), int(marker[2]))
-        except ValueError:
+        if marker:
+            try:
+                day = date(int(marker[3]), int(marker[1]), int(marker[2]))
+            except ValueError:
+                day = None
+        else:
+            full_date = date_pattern.fullmatch(field.strip())
+            day = parse_date(full_date) if full_date else None
+        if day is None:
             incomplete = True
             continue
         dates.append((day, f"Economics, PhD — Deadline for Fall Admission: "
-                      f"{field} (US format; {day.isoformat()})"))
+                      f"{field} ({day.isoformat()})"))
     result = _unique_calendar_result(dates, incomplete=incomplete)
     if result[0] == "verified" and not now.date() <= dates[0][0] <= date(now.year + 1, 12, 31):
         return _EMPTY

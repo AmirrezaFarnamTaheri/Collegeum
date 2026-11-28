@@ -113,15 +113,20 @@ class DedicatedEconomicsDoctoralAdmissionsTests(unittest.TestCase):
             ("verified", "2026-12-03"),
         )
 
-    def test_columbia_ambiguous_numeric_still_unverified(self):
+    def test_columbia_numeric_format_requires_the_reviewed_us_directory(self):
         html = (
             "<h1>Economics, PhD</h1><p>Program Category: PhD Programs</p>"
             "<h2>Special Admissions Requirements</h2>"
             "<p>Deadline for Fall Admission:</p><p>12/3/2026</p>"
         )
+        self.assertEqual(
+            collect_official_deadline(html, now=NOW, source_url=COLUMBIA)[:2],
+            ("verified", "2026-12-03"),
+        )
         self.assertNotEqual(
-            collect_official_deadline(html, now=NOW, source_url=COLUMBIA)[0],
-            "verified",
+            collect_official_deadline(
+                html, now=NOW, source_url="https://other.example.edu/content/economics-phd",
+            )[0], "verified",
         )
 
     def test_columbia_economics_masters_directory_cannot_inherit_phd_deadline(self):

@@ -222,10 +222,13 @@ class ReviewedUsOfficialLayoutsTests(unittest.TestCase):
         for url in (
             "https://not-cmu.example/tepper/programs/phd/admissions",
             "https://www.cmu.edu/tepper/programs/mba/admissions",
-            "https://gradschool.princeton.edu/admission-onboarding/prepare/application-deadlines",
         ):
             with self.subTest(url=url):
                 self.assertIsNone(parse(cmu(), url))
+
+    def test_reviewed_princeton_route_rejects_unrelated_cmu_markup(self):
+        url = "https://gradschool.princeton.edu/admission-onboarding/prepare/application-deadlines"
+        self.assertEqual(parse(cmu(), url), ("no_explicit_deadline", None, None))
 
     def test_insecure_supported_route_cannot_return_a_verified_date(self):
         self.assertNotEqual(parse(cmu(), CMU.replace("https:", "http:"))[0], "verified")
