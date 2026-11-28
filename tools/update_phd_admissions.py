@@ -2584,6 +2584,14 @@ def refresh(seeds: dict, public: dict, *, now: datetime, batch_size: int,
         checked = _timestamp(programmes[index].get("checked_at"))
         return checked or datetime.min.replace(tzinfo=UTC), index
 
+    # Old-revision, readable misses should get the first recovery slots,
+    # rather than repeatedly checking results from the current extractor.
+    def revision_priority(index: int) -> tuple[bool, datetime, int]:
+        return (
+            programmes[index].get("extractor_revision") == EXTRACTOR_REVISION,
+            *priority(index),
+        )
+
     # A trusted parser-source change may correct earlier "no date found"
     # results even while they are younger than the 11-day interval. Retry
     # only successfully read but inconclusive sources, never robots-blocked
@@ -2593,18 +2601,21 @@ def refresh(seeds: dict, public: dict, *, now: datetime, batch_size: int,
          if recheck_no_explicit
          and item.get("status") in {"no_explicit_deadline", "ambiguous_deadline"}
          and _timestamp(item.get("checked_at")) is not None),
-        key=priority,
+        key=revision_priority,
     )
     # Trusted checker updates may change the interpretation of *previously*
-    # extracted facts (e.g. a conditional funding statement). Refresh all
-    # already-verified programme observations in the bounded push-triggered
-    # batch, including existing detail fields, without promoting upstream data.
-    # Scheduled refreshes preserve the normal 11-day cadence.
+    # extracted facts (e.g. a conditional funding statement). Reserve a
+    # share of the push-triggered budget for old-revision or due verified
+    # observations; never repeatedly refresh current, fresh evidence on
+    # an unrelated source change. Scheduled refreshes retain their cadence.
     needs_details = sorted(
         (i for i, item in enumerate(programmes)
          if recheck_no_explicit and item.get("status") == "verified"
-         and i not in readable_negatives),
-        key=priority,
+         and (
+             item.get("extractor_revision") != EXTRACTOR_REVISION
+             or eligible_for_check(item, now=now)
+         )),
+        key=revision_priority,
     )
     rechecking = set(readable_negatives + needs_details)
     revision_misses = sorted(
@@ -2634,9 +2645,22 @@ def refresh(seeds: dict, public: dict, *, now: datetime, batch_size: int,
     # revalidating older observations, including on parser-change pushes.
     # Otherwise the first 25 places are consumed by old readable/verified
     # checks and a repaired institution is stranded despite the push trigger.
+    # With both cohorts present, reserve up to one quarter of the available
+    # slots for verified evidence maintenance. A single remaining slot goes
+    # to discovery; unused capacity is work-conservingly shared. This avoids
+    # the growing verified cohort starving every 25-programme push refresh.
+    remaining = max(0, batch_size - len(unvisited))
+    if readable_negatives:
+        maintenance = min(len(needs_details), remaining // 4)
+        if remaining >= 2 and needs_details:
+            maintenance = max(1, maintenance)
+    else:
+        maintenance = len(needs_details)
     selected = set(
-        (unvisited + needs_details + readable_negatives + revision_misses + due)
-        [:batch_size]
+        (
+            unvisited + needs_details[:maintenance] + readable_negatives
+            + revision_misses + needs_details[maintenance:] + due
+        )[:batch_size]
     )
     if selected_indices is not None:
         if (
