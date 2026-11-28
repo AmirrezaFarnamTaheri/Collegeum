@@ -188,6 +188,16 @@
       "sent_at": "2026-11-19T21:14:57Z",
       "state": "confirmed"
     },
+    "bfcb3be2207512ced3ac872f3c4e0d7f": {
+      "attempted_at": "2026-11-28T20:41:18Z",
+      "country_code": "HK",
+      "deadline_iso": "2026-12-01",
+      "evidence_url": "https://admission.econ.cuhk.edu.hk/pg/phd-economics/",
+      "institution": "Chinese University of Hong Kong",
+      "message_id": 184,
+      "sent_at": "2026-11-28T20:41:18Z",
+      "state": "confirmed"
+    },
     "bfe05cc5048ef97f809561744146b923": {
       "attempted_at": "2026-11-25T14:20:42Z",
       "country_code": "IE",
