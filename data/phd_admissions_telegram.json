@@ -50,6 +50,16 @@
       "sent_at": "2026-11-28T16:07:59Z",
       "state": "confirmed"
     },
+    "30a4def5d739afd595c361cdbc2d5eab": {
+      "attempted_at": "2026-11-28T17:51:23Z",
+      "country_code": "FR",
+      "deadline_iso": "2027-06-01",
+      "evidence_url": "https://www.amse-aixmarseille.fr/en/study/phd/how-apply",
+      "institution": "Aix-Marseille School of Economics",
+      "message_id": 183,
+      "sent_at": "2026-11-28T17:51:23Z",
+      "state": "confirmed"
+    },
     "408122c5119887ace360862fa6549af1": {
       "attempted_at": "2026-11-20T07:23:50Z",
       "country_code": "UK",
