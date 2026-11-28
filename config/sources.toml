@@ -1098,6 +1098,7 @@ may_be_empty = true
 verified_empty_marker = "Current job openings"
 link_pattern = '^https://egc\.yale\.edu/opportunities/(?!(?:jobs-research-fellowships|(?:internships-for-yale-students|internships-yale-students)|faculty-research-support|egc-incubation-fund|support-for-graduate-students)(?:/|$))[a-z0-9-]+/?$'
 field_implied = false
+title_only_discovery = true
 note = "Official Yale EGC openings; vacancy details must establish the role, field and workplace. Excludes programme and navigation pages."
 
 [[board]]
