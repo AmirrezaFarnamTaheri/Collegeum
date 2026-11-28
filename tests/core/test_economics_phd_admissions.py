@@ -28,7 +28,7 @@ class EconomicsPhDAdmissionsTests(unittest.TestCase):
         )
 
     def test_expanded_official_programme_leads_preserved(self):
-        self.assertGreaterEqual(len(self.seeds["programmes"]), 253)
+        self.assertGreaterEqual(len(self.seeds["programmes"]), 283)
         self.assertEqual(len(self.public["programmes"]), len(self.seeds["programmes"]))
         validate_catalogues(self.seeds, self.public)
         keys = [(p["institution"].casefold(), p["country_code"])
