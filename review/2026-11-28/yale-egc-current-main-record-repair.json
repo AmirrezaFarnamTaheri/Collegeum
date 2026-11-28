@@ -1,0 +1,117 @@
+{
+  "baseline_commit": "f5b1d8e1543b95fe3b5051cc83efc4762353c9f1",
+  "baseline_blobs": {
+    "data/listings.ndjson": "574551bacb416850b29809634db39d33d9dcf5fe",
+    "docs/data/listings.json": "acf2a6b086a3f5020cbdf24780c8c4ef822d230c",
+    "docs/data/health.json": "0cab7ca2dd878853f885c2f2ce1d4f214b9e5acd",
+    "docs/feed.xml": "c0eaa50fb0f6618d85a140802819ed906b6336a6"
+  },
+  "source_review_date": "2026-11-28",
+  "source_review_note": "Rebased against latest production snapshot. Current official Yale descriptions independently corroborate both predoc roles, and the employer index corroborates all three postdoc appointment cycles. Detail-page retrieval for the postdoc date-only fields failed in this session; the previously source-reviewed dates and existing date-only convention are retained, with no new collector verification or receipt timestamp.",
+  "source_index": "https://egc.yale.edu/opportunities/jobs-research-fellowships",
+  "previous_evidence": "review/2026-11-25/yale-egc-evidence-repair.json (PR #244)",
+  "records": [
+    {
+      "id": 296,
+      "source_url": "https://egc.yale.edu/opportunities/development-and-experimental-economics-research-fellow-1",
+      "prior_last_verified_at": "2026-11-27T00:04:41Z",
+      "before": {
+        "department": "Communications Associate- Economic Growth Center (EGC)",
+        "min_degree": "phd",
+        "degree_note": null,
+        "deadline_note": null,
+        "tools_required": "[\"Python\", \"Stata\", \"R\"]",
+        "tools_preferred": "[]",
+        "principal_investigator": null,
+        "summary": "Current job openings Communications Associate- Economic Growth Center (EGC) The Economic Growth Center (EGC) and Inclusion Economics at Yale University (YIE) seek a Communications Associate to support the work of bringing policy-relevant research to public audiences. The ideal candidate is a communications generalist eager to engage with international development: managing our website; supporting design for social media, policy briefs, newsletters, and presentations; helping deliver events;..."
+      },
+      "after": {
+        "department": null,
+        "min_degree": "bachelors",
+        "degree_note": "Bachelor's or master's in economics, data science, international development or another field with substantial quantitative coursework.",
+        "deadline_note": "Yale EGC states applications are accepted and reviewed on a rolling basis; no fixed cutoff stated.",
+        "tools_required": "[]",
+        "tools_preferred": "[\"Python\"]",
+        "principal_investigator": "Maria Kogelnik, Rohini Pande",
+        "summary": "Predoctoral research fellowship with Maria Kogelnik and Rohini Pande on development and experimental economics. Work includes empirical data management and analysis, research writing, experimental studies and collaboration with field teams in South Asia and East Africa. Applicants need a bachelor's or master's with quantitative training, Stata and/or R experience (Python preferred), and willingness to travel."
+      }
+    },
+    {
+      "id": 298,
+      "source_url": "https://egc.yale.edu/opportunities/development-economics-research-fellow-2",
+      "prior_last_verified_at": "2026-11-27T00:04:41Z",
+      "before": {
+        "department": "Communications Associate- Economic Growth Center (EGC)",
+        "min_degree": "bachelors",
+        "degree_note": null,
+        "deadline_note": null,
+        "tools_required": "[\"Stata\", \"R\", \"Python\"]",
+        "tools_preferred": "[]",
+        "summary": "The Development Economics Research Fellow will work on policy‑relevant research concerning inclusion and climate in India, Nepal, Kenya, and global carbon markets, contributing to empirical analysis, data management, and paper drafting. The position is intended for strong recent graduates who plan to pursue a Ph.D. in economics and seek hands‑on research experience."
+      },
+      "after": {
+        "department": null,
+        "min_degree": "bachelors",
+        "degree_note": "Bachelor's or master's in economics, data science, international development or another field with substantial quantitative coursework.",
+        "deadline_note": "Yale EGC states applications are accepted and reviewed on a rolling basis; no fixed cutoff stated.",
+        "tools_required": "[]",
+        "tools_preferred": "[\"Python\"]",
+        "summary": "Predoctoral research fellowship with Rohini Pande on inclusion, climate and economic opportunity in India, Nepal, Kenya and global carbon markets. Work includes empirical data management, statistical analysis, research writing and field-team collaboration. Applicants need a bachelor's or master's with quantitative training, Stata and/or R experience (Python preferred), and willingness to travel."
+      }
+    },
+    {
+      "id": 456,
+      "source_url": "https://egc.yale.edu/opportunities/postdoctoral-associate-macro-development",
+      "prior_last_verified_at": "2026-11-27T10:11:43Z",
+      "before": {
+        "deadline": "2027-01-31T00:00:00Z",
+        "deadline_note": null,
+        "start_term": null
+      },
+      "after": {
+        "deadline": "2027-01-31T23:59:59Z",
+        "deadline_note": "Employer lists January 31, 2027 (date only; exact time and time zone not stated). Stored as end-of-date UTC under the existing date-only convention, not a confirmed clock time.",
+        "start_term": "2027-2028 academic year"
+      }
+    },
+    {
+      "id": 458,
+      "source_url": "https://egc.yale.edu/opportunities/postdoctoral-associate-kuznets-markets-and-development",
+      "prior_last_verified_at": "2026-11-27T10:11:43Z",
+      "before": {
+        "deadline": "2027-01-31T00:00:00Z",
+        "deadline_note": null,
+        "start_term": null
+      },
+      "after": {
+        "deadline": "2027-01-31T23:59:59Z",
+        "deadline_note": "Employer lists January 31, 2027 (date only; exact time and time zone not stated). Stored as end-of-date UTC under the existing date-only convention, not a confirmed clock time.",
+        "start_term": "2027-2028 academic year"
+      }
+    },
+    {
+      "id": 460,
+      "source_url": "https://egc.yale.edu/opportunities/postdoctoral-associate-economic-history-program-1",
+      "prior_last_verified_at": "2026-11-27T10:11:43Z",
+      "before": {
+        "deadline": "2027-01-31T00:00:00Z",
+        "deadline_note": null
+      },
+      "after": {
+        "deadline": "2027-01-31T23:59:59Z",
+        "deadline_note": "Employer lists January 31, 2027 (date only; exact time and time zone not stated). Stored as end-of-date UTC under the existing date-only convention, not a confirmed clock time."
+      }
+    }
+  ],
+  "invariants": {
+    "journal_count": 505,
+    "public_count": 208,
+    "rss_count": 100,
+    "rss_changed": 3,
+    "prior_public_sha256": "de34f59ae2401712b5b8143cd6e5305d34bdfd799ffc021d1860ed9f77b8e795",
+    "new_public_sha256": "3c6296216d5557a80b1daf81822397dbce16269692c5c2da415876f3e47fe2fe",
+    "all_other_journal_rows_unchanged": true,
+    "all_other_public_rows_unchanged": true,
+    "all_receipts_unchanged": true
+  }
+}
