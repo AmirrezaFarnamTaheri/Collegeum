@@ -1,7 +1,7 @@
 {
   "kind": "economics_phd_admissions_coverage_audit",
-  "audited_at": "2026-11-28T16:22:56Z",
-  "catalogue_generated_at": "2026-11-28T16:21:40Z",
+  "audited_at": "2026-11-28T16:30:14Z",
+  "catalogue_generated_at": "2026-11-28T16:28:58Z",
   "scope": "stored_evidence_only_no_network",
   "metadata_issues": [],
   "unexpected_observations": [],
@@ -10,25 +10,23 @@
     "current_confirmed_deadlines": 56,
     "remaining_programmes": 264,
     "all_programmes_have_current_deadlines": false,
-    "programmes_with_reviewed_sources": 190,
-    "reviewed_source_count": 512,
+    "programmes_with_reviewed_sources": 204,
+    "reviewed_source_count": 550,
     "status_counts": {
-      "fetch_failed": 33,
-      "no_explicit_deadline": 134,
+      "fetch_failed": 34,
+      "no_explicit_deadline": 148,
       "robots_disallowed": 1,
-      "robots_unavailable": 76,
+      "robots_unavailable": 78,
       "unsafe_redirect": 3,
-      "unverified": 17,
       "verified": 56
     },
     "reason_counts": {
       "current_deadline": 56,
-      "fetch_failed": 33,
-      "no_explicit_deadline": 134,
+      "fetch_failed": 34,
+      "no_explicit_deadline": 148,
       "robots_disallowed": 1,
-      "robots_unavailable": 76,
-      "unsafe_redirect": 3,
-      "unverified": 17
+      "robots_unavailable": 78,
+      "unsafe_redirect": 3
     }
   },
   "programmes": [
@@ -2036,8 +2034,8 @@
       "reason": "current_deadline",
       "issues": [],
       "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-11-24T09:46:04Z",
-      "next_scheduled_check_due_at": "2026-12-05T09:46:04Z",
+      "checked_at": "2026-11-28T16:28:58Z",
+      "next_scheduled_check_due_at": "2026-12-09T16:28:58Z",
       "deadline_iso": "2027-01-31",
       "evidence_url": "https://applygrad.mcmaster.ca/portal/start_your_app?cmd=get_results&selectedterm=sept",
       "evidence_excerpt": "Economics PhD — Domestic Close Date: 01/31/2027; International Close Date: 01/31/2027 [official application table]",
@@ -2045,7 +2043,7 @@
       "investigated_urls": [
         "https://applygrad.mcmaster.ca/portal/start_your_app?cmd=get_results&selectedterm=sept"
       ],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-28-admissions-v19"
     },
     {
       "institution": "Michigan State University",
@@ -2216,8 +2214,8 @@
       "reason": "current_deadline",
       "issues": [],
       "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-11-24T09:46:04Z",
-      "next_scheduled_check_due_at": "2026-12-05T09:46:04Z",
+      "checked_at": "2026-11-28T16:28:58Z",
+      "next_scheduled_check_due_at": "2026-12-09T16:28:58Z",
       "deadline_iso": "2027-01-15",
       "evidence_url": "https://www.nhh.no/en/study-programmes/phd-programme-at-nhh/vacant-phd-positions/",
       "evidence_excerpt": "NHH Economics PhD application: our next deadline is 15 January 2027",
@@ -2227,7 +2225,7 @@
         "https://www.nhh.no/en/study-programmes/phd-programme-at-nhh/admission/",
         "https://www.nhh.no/en/study-programmes/phd-programme-at-nhh/vacant-phd-positions/"
       ],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-28-admissions-v19"
     },
     {
       "institution": "North Carolina State University",
@@ -2943,16 +2941,16 @@
       "reason": "current_deadline",
       "issues": [],
       "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-11-24T09:46:04Z",
-      "next_scheduled_check_due_at": "2026-12-05T09:46:04Z",
+      "checked_at": "2026-11-28T16:28:58Z",
+      "next_scheduled_check_due_at": "2026-12-09T16:28:58Z",
       "deadline_iso": "2027-01-31",
       "evidence_url": "https://www.su.se/english/divisions/department-of-economics/education/courses-and-programmes/applying-to-the-phd-programme-in-economics",
-      "evidence_excerpt": "as a step towards the PhD degree. Apply here Application for entry in 2027 opens on 1 December 2026 and closes on 31 January 2027. You apply on this",
+      "evidence_excerpt": "cs Start / Education / Courses and programmes Application for entry in 2027 opens on 1 December 2026 and closes on 31 January 2027. Find out more here",
       "reviewed_source_count": 1,
       "investigated_urls": [
         "https://www.su.se/english/divisions/department-of-economics/education/courses-and-programmes/applying-to-the-phd-programme-in-economics"
       ],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-28-admissions-v19"
     },
     {
       "institution": "Sungkyunkwan University",
@@ -3182,8 +3180,8 @@
       "reason": "current_deadline",
       "issues": [],
       "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-11-24T09:46:04Z",
-      "next_scheduled_check_due_at": "2026-12-05T09:46:04Z",
+      "checked_at": "2026-11-28T16:28:58Z",
+      "next_scheduled_check_due_at": "2026-12-09T16:28:58Z",
       "deadline_iso": "2027-03-31",
       "evidence_url": "https://www.tcd.ie/economics/programmes/postgraduate/phd-in-economics-/admission-requirements/",
       "evidence_excerpt": "Economics: Deadline for PhD applications : 31 March 2027",
@@ -3193,7 +3191,7 @@
         "https://www.tcd.ie/economics/programmes/postgraduate/phd-in-economics-/admission-requirements/",
         "https://www.tcd.ie/economics/programmes/postgraduate/phd-in-economics-/funding-opportunities/"
       ],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-28-admissions-v19"
     },
     {
       "institution": "Tsinghua University",
@@ -4111,16 +4109,18 @@
       "reason": "current_deadline",
       "issues": [],
       "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-11-24T09:46:04Z",
-      "next_scheduled_check_due_at": "2026-12-05T09:46:04Z",
+      "checked_at": "2026-11-28T16:28:58Z",
+      "next_scheduled_check_due_at": "2026-12-09T16:28:58Z",
       "deadline_iso": "2027-03-15",
       "evidence_url": "https://cgs.uni-koeln.de/en/economics/phd-programme/application",
       "evidence_excerpt": "Economics PhD-stage application cutoff: until March 15th, 2027",
-      "reviewed_source_count": 1,
+      "reviewed_source_count": 3,
       "investigated_urls": [
-        "https://cgs.uni-koeln.de/en/economics/phd-programme/application"
+        "https://cgs.uni-koeln.de/en/economics/ewi-fellowship",
+        "https://cgs.uni-koeln.de/en/economics/phd-programme/application",
+        "https://cgs.uni-koeln.de/en/general-information/interested-candidates/application-information"
       ],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-28-admissions-v19"
     },
     {
       "institution": "University of Colorado Boulder",
@@ -4262,8 +4262,8 @@
       "reason": "current_deadline",
       "issues": [],
       "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-11-24T09:46:04Z",
-      "next_scheduled_check_due_at": "2026-12-05T09:46:04Z",
+      "checked_at": "2026-11-28T16:28:58Z",
+      "next_scheduled_check_due_at": "2026-12-09T16:28:58Z",
       "deadline_iso": "2027-08-01",
       "evidence_url": "https://study.ed.ac.uk/programmes/postgraduate-research/278-economics",
       "evidence_excerpt": "Economics PhD application deadline (table): 1 August 2027",
@@ -4273,7 +4273,7 @@
         "https://study.ed.ac.uk/programmes/postgraduate-research-fees?programme_code=PRPHDECNMC2F&year=2027",
         "https://study.ed.ac.uk/programmes/postgraduate-research/278-economics"
       ],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-28-admissions-v19"
     },
     {
       "institution": "University of Essex",
@@ -5365,8 +5365,8 @@
       "reason": "current_deadline",
       "issues": [],
       "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-11-24T09:46:04Z",
-      "next_scheduled_check_due_at": "2026-12-05T09:46:04Z",
+      "checked_at": "2026-11-28T16:28:58Z",
+      "next_scheduled_check_due_at": "2026-12-09T16:28:58Z",
       "deadline_iso": "2027-02-01",
       "evidence_url": "https://admission.umontreal.ca/programmes/doctorat-en-sciences-economiques/",
       "evidence_excerpt": "Dates limites Déposer la demande d'admission Du 1 er août 2026 au 1 er février 2027",
@@ -5376,7 +5376,7 @@
         "https://admission.umontreal.ca/admission/",
         "https://admission.umontreal.ca/programmes/doctorat-en-sciences-economiques/"
       ],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-28-admissions-v19"
     },
     {
       "institution": "University of Naples Federico II",
@@ -5402,22 +5402,24 @@
       "institution": "University of Navarra",
       "country_code": "ES",
       "official_programme_url": "https://en.unav.edu/web/doctoral-program-in-economics-and-business",
-      "status": "unverified",
+      "status": "no_explicit_deadline",
       "current_deadline_confirmed": false,
-      "reason": "unverified",
+      "reason": "no_explicit_deadline",
       "issues": [
-        "unverified",
-        "missing_check"
+        "no_explicit_deadline"
       ],
-      "next_action": "Run the bounded official-source check for this programme.",
-      "checked_at": null,
-      "next_scheduled_check_due_at": null,
+      "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
+      "checked_at": "2026-11-28T16:28:58Z",
+      "next_scheduled_check_due_at": "2026-12-09T16:28:58Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "reviewed_source_count": 0,
-      "investigated_urls": [],
-      "extractor_revision": null
+      "reviewed_source_count": 2,
+      "investigated_urls": [
+        "https://en.unav.edu/web/doctoral-program-in-economics-and-business",
+        "https://en.unav.edu/web/doctoral-program-in-economics-and-business/admission"
+      ],
+      "extractor_revision": "2026-11-28-admissions-v19"
     },
     {
       "institution": "University of Nebraska--Lincoln",
@@ -5446,22 +5448,21 @@
       "institution": "University of Neuchatel",
       "country_code": "CH",
       "official_programme_url": "https://www.unine.ch/seco/en/programmes/doctorates/",
-      "status": "unverified",
+      "status": "robots_unavailable",
       "current_deadline_confirmed": false,
-      "reason": "unverified",
+      "reason": "robots_unavailable",
       "issues": [
-        "unverified",
-        "missing_check"
+        "robots_unavailable"
       ],
-      "next_action": "Run the bounded official-source check for this programme.",
-      "checked_at": null,
-      "next_scheduled_check_due_at": null,
+      "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
+      "checked_at": "2026-11-28T16:28:58Z",
+      "next_scheduled_check_due_at": "2026-12-09T16:28:58Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": null
+      "extractor_revision": "2026-11-28-admissions-v19"
     },
     {
       "institution": "University of Nevada, Reno",
@@ -5517,8 +5518,8 @@
       "reason": "current_deadline",
       "issues": [],
       "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-11-24T09:46:04Z",
-      "next_scheduled_check_due_at": "2026-12-05T09:46:04Z",
+      "checked_at": "2026-11-28T16:28:58Z",
+      "next_scheduled_check_due_at": "2026-12-09T16:28:58Z",
       "deadline_iso": "2027-01-15",
       "evidence_url": "https://economics.nd.edu/graduate/admissions-and-funding/",
       "evidence_excerpt": "Economics Ph.D. application: Deadline: January 15th, 2027",
@@ -5526,7 +5527,7 @@
       "investigated_urls": [
         "https://economics.nd.edu/graduate/admissions-and-funding/"
       ],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-28-admissions-v19"
     },
     {
       "institution": "University of Nottingham",
@@ -5800,43 +5801,43 @@
       "institution": "University of Porto",
       "country_code": "PT",
       "official_programme_url": "https://programmes.fep.up.pt/phds/economics/",
-      "status": "unverified",
+      "status": "no_explicit_deadline",
       "current_deadline_confirmed": false,
-      "reason": "unverified",
+      "reason": "no_explicit_deadline",
       "issues": [
-        "unverified",
-        "missing_check"
+        "no_explicit_deadline"
       ],
-      "next_action": "Run the bounded official-source check for this programme.",
-      "checked_at": null,
-      "next_scheduled_check_due_at": null,
+      "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
+      "checked_at": "2026-11-28T16:28:58Z",
+      "next_scheduled_check_due_at": "2026-12-09T16:28:58Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "reviewed_source_count": 0,
-      "investigated_urls": [],
-      "extractor_revision": null
+      "reviewed_source_count": 1,
+      "investigated_urls": [
+        "https://programmes.fep.up.pt/phds/economics/"
+      ],
+      "extractor_revision": "2026-11-28-admissions-v19"
     },
     {
       "institution": "University of Pretoria",
       "country_code": "ZA",
       "official_programme_url": "https://www.up.ac.za/economics/postgraduate-studies-0",
-      "status": "unverified",
+      "status": "fetch_failed",
       "current_deadline_confirmed": false,
-      "reason": "unverified",
+      "reason": "fetch_failed",
       "issues": [
-        "unverified",
-        "missing_check"
+        "fetch_failed"
       ],
-      "next_action": "Run the bounded official-source check for this programme.",
-      "checked_at": null,
-      "next_scheduled_check_due_at": null,
+      "next_action": "Check whether the official URL moved or needs an alternative readable university page.",
+      "checked_at": "2026-11-28T16:28:58Z",
+      "next_scheduled_check_due_at": "2026-12-09T16:28:58Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": null
+      "extractor_revision": "2026-11-28-admissions-v19"
     },
     {
       "institution": "University of Putra Malaysia",
@@ -5886,22 +5887,25 @@
       "institution": "University of Reading",
       "country_code": "UK",
       "official_programme_url": "https://www.reading.ac.uk/economics/phd",
-      "status": "unverified",
+      "status": "no_explicit_deadline",
       "current_deadline_confirmed": false,
-      "reason": "unverified",
+      "reason": "no_explicit_deadline",
       "issues": [
-        "unverified",
-        "missing_check"
+        "no_explicit_deadline"
       ],
-      "next_action": "Run the bounded official-source check for this programme.",
-      "checked_at": null,
-      "next_scheduled_check_due_at": null,
+      "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
+      "checked_at": "2026-11-28T16:28:58Z",
+      "next_scheduled_check_due_at": "2026-12-09T16:28:58Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "reviewed_source_count": 0,
-      "investigated_urls": [],
-      "extractor_revision": null
+      "reviewed_source_count": 3,
+      "investigated_urls": [
+        "https://www.reading.ac.uk/economics/phd",
+        "https://www.reading.ac.uk/economics/phd/fees-and-funding",
+        "https://www.reading.ac.uk/economics/phd/how-to-apply-for-a-phd"
+      ],
+      "extractor_revision": "2026-11-28-admissions-v19"
     },
     {
       "institution": "University of Rochester",
@@ -5927,64 +5931,72 @@
       "institution": "University of Saskatchewan",
       "country_code": "CA",
       "official_programme_url": "https://grad.usask.ca/programs/applied-economics.php",
-      "status": "unverified",
+      "status": "no_explicit_deadline",
       "current_deadline_confirmed": false,
-      "reason": "unverified",
+      "reason": "no_explicit_deadline",
       "issues": [
-        "unverified",
-        "missing_check"
+        "no_explicit_deadline"
       ],
-      "next_action": "Run the bounded official-source check for this programme.",
-      "checked_at": null,
-      "next_scheduled_check_due_at": null,
+      "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
+      "checked_at": "2026-11-28T16:28:58Z",
+      "next_scheduled_check_due_at": "2026-12-09T16:28:58Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "reviewed_source_count": 0,
-      "investigated_urls": [],
-      "extractor_revision": null
+      "reviewed_source_count": 3,
+      "investigated_urls": [
+        "https://grad.usask.ca/admissions/admission-requirements.php",
+        "https://grad.usask.ca/admissions/after-youve-applied.php",
+        "https://grad.usask.ca/programs/applied-economics.php"
+      ],
+      "extractor_revision": "2026-11-28-admissions-v19"
     },
     {
       "institution": "University of Sheffield",
       "country_code": "UK",
       "official_programme_url": "https://sheffield.ac.uk/economics/postgraduate/phd/apply",
-      "status": "unverified",
+      "status": "no_explicit_deadline",
       "current_deadline_confirmed": false,
-      "reason": "unverified",
+      "reason": "no_explicit_deadline",
       "issues": [
-        "unverified",
-        "missing_check"
+        "no_explicit_deadline"
       ],
-      "next_action": "Run the bounded official-source check for this programme.",
-      "checked_at": null,
-      "next_scheduled_check_due_at": null,
+      "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
+      "checked_at": "2026-11-28T16:28:58Z",
+      "next_scheduled_check_due_at": "2026-12-09T16:28:58Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "reviewed_source_count": 0,
-      "investigated_urls": [],
-      "extractor_revision": null
+      "reviewed_source_count": 3,
+      "investigated_urls": [
+        "https://sheffield.ac.uk/economics/postgraduate/phd/apply",
+        "https://sheffield.ac.uk/economics/postgraduate/phd/apply/research-proposal",
+        "https://sheffield.ac.uk/postgraduate/phd/apply"
+      ],
+      "extractor_revision": "2026-11-28-admissions-v19"
     },
     {
       "institution": "University of Siena",
       "country_code": "IT",
       "official_programme_url": "https://phdeconomics.unisi.it/admission-procedures/",
-      "status": "unverified",
+      "status": "no_explicit_deadline",
       "current_deadline_confirmed": false,
-      "reason": "unverified",
+      "reason": "no_explicit_deadline",
       "issues": [
-        "unverified",
-        "missing_check"
+        "no_explicit_deadline"
       ],
-      "next_action": "Run the bounded official-source check for this programme.",
-      "checked_at": null,
-      "next_scheduled_check_due_at": null,
+      "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
+      "checked_at": "2026-11-28T16:28:58Z",
+      "next_scheduled_check_due_at": "2026-12-09T16:28:58Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "reviewed_source_count": 0,
-      "investigated_urls": [],
-      "extractor_revision": null
+      "reviewed_source_count": 2,
+      "investigated_urls": [
+        "https://phdeconomics.unisi.it/admission-procedure/",
+        "https://phdeconomics.unisi.it/admission-procedures/"
+      ],
+      "extractor_revision": "2026-11-28-admissions-v19"
     },
     {
       "institution": "University of South Carolina",
@@ -6126,22 +6138,25 @@
       "institution": "University of Strathclyde",
       "country_code": "UK",
       "official_programme_url": "https://www.strath.ac.uk/courses/research/economics/",
-      "status": "unverified",
+      "status": "no_explicit_deadline",
       "current_deadline_confirmed": false,
-      "reason": "unverified",
+      "reason": "no_explicit_deadline",
       "issues": [
-        "unverified",
-        "missing_check"
+        "no_explicit_deadline"
       ],
-      "next_action": "Run the bounded official-source check for this programme.",
-      "checked_at": null,
-      "next_scheduled_check_due_at": null,
+      "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
+      "checked_at": "2026-11-28T16:28:58Z",
+      "next_scheduled_check_due_at": "2026-12-09T16:28:58Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "reviewed_source_count": 0,
-      "investigated_urls": [],
-      "extractor_revision": null
+      "reviewed_source_count": 3,
+      "investigated_urls": [
+        "https://www.strath.ac.uk/courses/research/economics/",
+        "https://www.strath.ac.uk/professionalservices/studentexperience/admissions/feeassessments/",
+        "https://www.strath.ac.uk/studywithus/feesfunding/fees/"
+      ],
+      "extractor_revision": "2026-11-28-admissions-v19"
     },
     {
       "institution": "University of Surrey",
@@ -6171,22 +6186,25 @@
       "institution": "University of Sussex",
       "country_code": "UK",
       "official_programme_url": "https://www.sussex.ac.uk/study/phd/degrees/economics-integrated-phd",
-      "status": "unverified",
+      "status": "no_explicit_deadline",
       "current_deadline_confirmed": false,
-      "reason": "unverified",
+      "reason": "no_explicit_deadline",
       "issues": [
-        "unverified",
-        "missing_check"
+        "no_explicit_deadline"
       ],
-      "next_action": "Run the bounded official-source check for this programme.",
-      "checked_at": null,
-      "next_scheduled_check_due_at": null,
+      "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
+      "checked_at": "2026-11-28T16:28:58Z",
+      "next_scheduled_check_due_at": "2026-12-09T16:28:58Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "reviewed_source_count": 0,
-      "investigated_urls": [],
-      "extractor_revision": null
+      "reviewed_source_count": 3,
+      "investigated_urls": [
+        "https://www.sussex.ac.uk/study/phd/apply",
+        "https://www.sussex.ac.uk/study/phd/apply/international-qualifications/english-language-research",
+        "https://www.sussex.ac.uk/study/phd/degrees/economics-integrated-phd"
+      ],
+      "extractor_revision": "2026-11-28-admissions-v19"
     },
     {
       "institution": "University of Sydney",
@@ -6281,22 +6299,21 @@
       "institution": "University of the Witwatersrand",
       "country_code": "ZA",
       "official_programme_url": "https://www.wits.ac.za/course-finder/postgraduate/clm/doctor-of-philosophy-economics/",
-      "status": "unverified",
+      "status": "robots_unavailable",
       "current_deadline_confirmed": false,
-      "reason": "unverified",
+      "reason": "robots_unavailable",
       "issues": [
-        "unverified",
-        "missing_check"
+        "robots_unavailable"
       ],
-      "next_action": "Run the bounded official-source check for this programme.",
-      "checked_at": null,
-      "next_scheduled_check_due_at": null,
+      "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
+      "checked_at": "2026-11-28T16:28:58Z",
+      "next_scheduled_check_due_at": "2026-12-09T16:28:58Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": null
+      "extractor_revision": "2026-11-28-admissions-v19"
     },
     {
       "institution": "University of Tokyo",
@@ -6348,22 +6365,25 @@
       "institution": "University of Trento",
       "country_code": "IT",
       "official_programme_url": "https://www.economia.unitn.it/en/3151/doctoral-studies",
-      "status": "unverified",
+      "status": "no_explicit_deadline",
       "current_deadline_confirmed": false,
-      "reason": "unverified",
+      "reason": "no_explicit_deadline",
       "issues": [
-        "unverified",
-        "missing_check"
+        "no_explicit_deadline"
       ],
-      "next_action": "Run the bounded official-source check for this programme.",
-      "checked_at": null,
-      "next_scheduled_check_due_at": null,
+      "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
+      "checked_at": "2026-11-28T16:28:58Z",
+      "next_scheduled_check_due_at": "2026-12-09T16:28:58Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "reviewed_source_count": 0,
-      "investigated_urls": [],
-      "extractor_revision": null
+      "reviewed_source_count": 3,
+      "investigated_urls": [
+        "https://www.economia.unitn.it/en/1232/application-and-selection",
+        "https://www.economia.unitn.it/en/3151/doctoral-studies",
+        "https://www.economia.unitn.it/en/dottorato/susteems/admission-to-the-phd-thesis-review-procedure-and-final-examination"
+      ],
+      "extractor_revision": "2026-11-28-admissions-v19"
     },
     {
       "institution": "University of Turin",
@@ -6393,22 +6413,25 @@
       "institution": "University of Tübingen",
       "country_code": "DE",
       "official_programme_url": "https://uni-tuebingen.de/en/faculties/faculty-of-economics-and-social-sciences/research/phd-studies/",
-      "status": "unverified",
+      "status": "no_explicit_deadline",
       "current_deadline_confirmed": false,
-      "reason": "unverified",
+      "reason": "no_explicit_deadline",
       "issues": [
-        "unverified",
-        "missing_check"
+        "no_explicit_deadline"
       ],
-      "next_action": "Run the bounded official-source check for this programme.",
-      "checked_at": null,
-      "next_scheduled_check_due_at": null,
+      "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
+      "checked_at": "2026-11-28T16:28:58Z",
+      "next_scheduled_check_due_at": "2026-12-09T16:28:58Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "reviewed_source_count": 0,
-      "investigated_urls": [],
-      "extractor_revision": null
+      "reviewed_source_count": 3,
+      "investigated_urls": [
+        "https://uni-tuebingen.de/en/faculties/faculty-of-economics-and-social-sciences/research/phd-studies/",
+        "https://uni-tuebingen.de/en/faculties/faculty-of-economics-and-social-sciences/studies/application/",
+        "https://uni-tuebingen.de/en/study/application-and-enrollment/doctoral-studies-at-the-university-of-tuebingen/"
+      ],
+      "extractor_revision": "2026-11-28-admissions-v19"
     },
     {
       "institution": "University of Utah",
@@ -6435,43 +6458,47 @@
       "institution": "University of Valencia",
       "country_code": "ES",
       "official_programme_url": "https://www.uv.es/uvweb/economic-analysis-department/en/doctoral-studies-/phd-programmes-related-department/doctoral-studies-programme-industrial-economy/doctoral-programme-industrial-economics-1285854461141/Titulacio.html?id=1285887589327&p2=2-1",
-      "status": "unverified",
+      "status": "no_explicit_deadline",
       "current_deadline_confirmed": false,
-      "reason": "unverified",
+      "reason": "no_explicit_deadline",
       "issues": [
-        "unverified",
-        "missing_check"
+        "no_explicit_deadline"
       ],
-      "next_action": "Run the bounded official-source check for this programme.",
-      "checked_at": null,
-      "next_scheduled_check_due_at": null,
+      "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
+      "checked_at": "2026-11-28T16:28:58Z",
+      "next_scheduled_check_due_at": "2026-12-09T16:28:58Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "reviewed_source_count": 0,
-      "investigated_urls": [],
-      "extractor_revision": null
+      "reviewed_source_count": 2,
+      "investigated_urls": [
+        "https://www.uv.es/uvweb/economic-analysis-department/en/doctoral-studies-/phd-programmes-related-department/doctoral-studies-programme-industrial-economy/doctoral-programme-industrial-economics-1285854461141/Titulacio.html?id=1285887589327&p2=2-1",
+        "https://www.uv.es/uvweb/economic-analysis-department/en/doctoral-studies-/phd-programmes-related-department/doctoral-studies-programme-industrial-economy/doctoral-programme-industrial-economics-1285854461141/Titulacio.html?id=1285887589327&plantilla=010/Page/TPGDetaill&p2=5-1"
+      ],
+      "extractor_revision": "2026-11-28-admissions-v19"
     },
     {
       "institution": "University of Victoria",
       "country_code": "CA",
       "official_programme_url": "https://www.uvic.ca/graduate/programs/graduate-programs/credential-pages/economics-cred/economics-phd.php",
-      "status": "unverified",
+      "status": "no_explicit_deadline",
       "current_deadline_confirmed": false,
-      "reason": "unverified",
+      "reason": "no_explicit_deadline",
       "issues": [
-        "unverified",
-        "missing_check"
+        "no_explicit_deadline"
       ],
-      "next_action": "Run the bounded official-source check for this programme.",
-      "checked_at": null,
-      "next_scheduled_check_due_at": null,
+      "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
+      "checked_at": "2026-11-28T16:28:58Z",
+      "next_scheduled_check_due_at": "2026-12-09T16:28:58Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "reviewed_source_count": 0,
-      "investigated_urls": [],
-      "extractor_revision": null
+      "reviewed_source_count": 2,
+      "investigated_urls": [
+        "https://www.uvic.ca/admissions/uvic-admissions/index.php",
+        "https://www.uvic.ca/graduate/programs/graduate-programs/credential-pages/economics-cred/economics-phd.php"
+      ],
+      "extractor_revision": "2026-11-28-admissions-v19"
     },
     {
       "institution": "University of Vienna",
@@ -6589,22 +6616,25 @@
       "institution": "University of Waterloo",
       "country_code": "CA",
       "official_programme_url": "https://uwaterloo.ca/economics/graduate/apply-our-programs",
-      "status": "unverified",
+      "status": "no_explicit_deadline",
       "current_deadline_confirmed": false,
-      "reason": "unverified",
+      "reason": "no_explicit_deadline",
       "issues": [
-        "unverified",
-        "missing_check"
+        "no_explicit_deadline"
       ],
-      "next_action": "Run the bounded official-source check for this programme.",
-      "checked_at": null,
-      "next_scheduled_check_due_at": null,
+      "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
+      "checked_at": "2026-11-28T16:28:58Z",
+      "next_scheduled_check_due_at": "2026-12-09T16:28:58Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "reviewed_source_count": 0,
-      "investigated_urls": [],
-      "extractor_revision": null
+      "reviewed_source_count": 3,
+      "investigated_urls": [
+        "https://uwaterloo.ca/economics/graduate/apply-our-programs",
+        "https://uwaterloo.ca/future-graduate-students/programs/by-faculty/arts/economics-applied-economics-doctor-philosophy-phd",
+        "https://uwaterloo.ca/future-graduate-students/programs/by-faculty/arts/economics-applied-economics-water-doctor-philosophy-phd"
+      ],
+      "extractor_revision": "2026-11-28-admissions-v19"
     },
     {
       "institution": "University of Western Australia",
@@ -6655,22 +6685,25 @@
       "institution": "University of Wisconsin-Milwaukee",
       "country_code": "US",
       "official_programme_url": "https://uwm.edu/economics/students/graduate/phd-program/",
-      "status": "unverified",
+      "status": "no_explicit_deadline",
       "current_deadline_confirmed": false,
-      "reason": "unverified",
+      "reason": "no_explicit_deadline",
       "issues": [
-        "unverified",
-        "missing_check"
+        "no_explicit_deadline"
       ],
-      "next_action": "Run the bounded official-source check for this programme.",
-      "checked_at": null,
-      "next_scheduled_check_due_at": null,
+      "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
+      "checked_at": "2026-11-28T16:28:58Z",
+      "next_scheduled_check_due_at": "2026-12-09T16:28:58Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "reviewed_source_count": 0,
-      "investigated_urls": [],
-      "extractor_revision": null
+      "reviewed_source_count": 3,
+      "investigated_urls": [
+        "https://uwm.edu/contact/",
+        "https://uwm.edu/economics/students/graduate/how-to-apply-to-the-graduate-program/",
+        "https://uwm.edu/economics/students/graduate/phd-program/"
+      ],
+      "extractor_revision": "2026-11-28-admissions-v19"
     },
     {
       "institution": "University of Wyoming",
