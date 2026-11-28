@@ -40,6 +40,16 @@
       "sent_at": "2026-11-25T00:44:03Z",
       "state": "confirmed"
     },
+    "2e22a6921e34b6bc250b1c65540f0453": {
+      "attempted_at": "2026-11-28T16:07:59Z",
+      "country_code": "UK",
+      "deadline_iso": "2027-02-02",
+      "evidence_url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/ececpdpec",
+      "institution": "University of Cambridge",
+      "message_id": 181,
+      "sent_at": "2026-11-28T16:07:59Z",
+      "state": "confirmed"
+    },
     "408122c5119887ace360862fa6549af1": {
       "attempted_at": "2026-11-20T07:23:50Z",
       "country_code": "UK",
@@ -58,6 +68,16 @@
       "institution": "University of Edinburgh",
       "message_id": 178,
       "sent_at": "2026-11-26T00:07:04Z",
+      "state": "confirmed"
+    },
+    "53b28482f68460b0be7eb90e7d79943f": {
+      "attempted_at": "2026-11-28T16:07:59Z",
+      "country_code": "HK",
+      "deadline_iso": "2026-12-01",
+      "evidence_url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-econ",
+      "institution": "HKUST",
+      "message_id": 180,
+      "sent_at": "2026-11-28T16:07:59Z",
       "state": "confirmed"
     },
     "54edd99a41f1473f072b8d50f0b302ec": {
