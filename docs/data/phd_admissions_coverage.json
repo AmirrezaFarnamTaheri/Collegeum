@@ -1,31 +1,31 @@
 {
   "kind": "economics_phd_admissions_coverage_audit",
-  "audited_at": "2026-11-28T17:43:11Z",
-  "catalogue_generated_at": "2026-11-28T17:42:22Z",
+  "audited_at": "2026-11-28T20:34:35Z",
+  "catalogue_generated_at": "2026-11-28T20:33:24Z",
   "scope": "stored_evidence_only_no_network",
   "metadata_issues": [],
   "unexpected_observations": [],
   "summary": {
     "total_programmes": 450,
-    "current_confirmed_deadlines": 57,
-    "remaining_programmes": 393,
+    "current_confirmed_deadlines": 58,
+    "remaining_programmes": 392,
     "all_programmes_have_current_deadlines": false,
     "programmes_with_reviewed_sources": 296,
     "reviewed_source_count": 736,
     "status_counts": {
       "ambiguous_deadline": 1,
       "fetch_failed": 46,
-      "no_explicit_deadline": 238,
+      "no_explicit_deadline": 237,
       "robots_disallowed": 2,
       "robots_unavailable": 101,
       "unsafe_redirect": 5,
-      "verified": 57
+      "verified": 58
     },
     "reason_counts": {
       "ambiguous_deadline": 1,
-      "current_deadline": 57,
+      "current_deadline": 58,
       "fetch_failed": 46,
-      "no_explicit_deadline": 238,
+      "no_explicit_deadline": 237,
       "robots_disallowed": 2,
       "robots_unavailable": 101,
       "unsafe_redirect": 5
@@ -125,8 +125,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-11-28T17:27:26Z",
-      "next_scheduled_check_due_at": "2026-12-09T17:27:26Z",
+      "checked_at": "2026-11-28T20:33:24Z",
+      "next_scheduled_check_due_at": "2026-12-09T20:33:24Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -134,7 +134,7 @@
       "investigated_urls": [
         "https://wpcarey.asu.edu/economics-degrees/phd-admissions"
       ],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "Aston University",
@@ -247,8 +247,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-11-28T17:27:26Z",
-      "next_scheduled_check_due_at": "2026-12-09T17:27:26Z",
+      "checked_at": "2026-11-28T20:33:24Z",
+      "next_scheduled_check_due_at": "2026-12-09T20:33:24Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -258,7 +258,7 @@
         "https://cbe.anu.edu.au/study/how-to-apply",
         "https://cbe.anu.edu.au/study/phd-and-mphil-degrees/phd-economics"
       ],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "Autonomous University of Barcelona",
@@ -291,8 +291,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-11-28T17:27:26Z",
-      "next_scheduled_check_due_at": "2026-12-09T17:27:26Z",
+      "checked_at": "2026-11-28T20:33:24Z",
+      "next_scheduled_check_due_at": "2026-12-09T20:33:24Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -300,7 +300,7 @@
       "investigated_urls": [
         "https://www.uam.es/uam/doctorado-economia-empresa"
       ],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "Autonomous University of Nuevo León",
@@ -313,8 +313,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-11-28T17:27:26Z",
-      "next_scheduled_check_due_at": "2026-12-09T17:27:26Z",
+      "checked_at": "2026-11-28T20:33:24Z",
+      "next_scheduled_check_due_at": "2026-12-09T20:33:24Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -322,7 +322,7 @@
       "investigated_urls": [
         "https://posgrado.uanl.mx/ofertas_educativas/doctorado-en-ciencias-economicas/"
       ],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "Barcelona School of Economics",
@@ -397,8 +397,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-11-28T17:27:26Z",
-      "next_scheduled_check_due_at": "2026-12-09T17:27:26Z",
+      "checked_at": "2026-11-28T20:33:24Z",
+      "next_scheduled_check_due_at": "2026-12-09T20:33:24Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -408,7 +408,7 @@
         "https://www.uni-bielefeld.de/fakultaeten/wirtschaftswissenschaften/einrichtungen/bigsem/admission-financial-sup/admission-requirements/",
         "https://www.uni-bielefeld.de/fakultaeten/wirtschaftswissenschaften/einrichtungen/bigsem/admission-financial-sup/admission-requirements/?menu-collapse=2ed8789c-b95c-48de-adf6-583fc33d5a99"
       ],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "Bilkent University",
@@ -421,8 +421,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-11-28T17:27:26Z",
-      "next_scheduled_check_due_at": "2026-12-09T17:27:26Z",
+      "checked_at": "2026-11-28T20:33:24Z",
+      "next_scheduled_check_due_at": "2026-12-09T20:33:24Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -432,7 +432,7 @@
         "https://w3.bilkent.edu.tr/en/scholarships/",
         "https://w3.bilkent.edu.tr/en/tuition-fees/"
       ],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "Binghamton University",
@@ -445,8 +445,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-11-28T17:27:26Z",
-      "next_scheduled_check_due_at": "2026-12-09T17:27:26Z",
+      "checked_at": "2026-11-28T20:33:24Z",
+      "next_scheduled_check_due_at": "2026-12-09T20:33:24Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -457,7 +457,7 @@
         "https://www.binghamton.edu/admissions/graduate/cost-funding/",
         "https://www.binghamton.edu/apps/catalog/application-requirement/view/C22"
       ],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "Bocconi University",
@@ -491,8 +491,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-11-28T17:27:26Z",
-      "next_scheduled_check_due_at": "2026-12-09T17:27:26Z",
+      "checked_at": "2026-11-28T20:33:24Z",
+      "next_scheduled_check_due_at": "2026-12-09T20:33:24Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -503,7 +503,7 @@
         "https://www.bc.edu/content/bc-web/schools/morrissey/departments/economics/graduate/phd-program-requirements.html",
         "https://www.bc.edu/content/bc-web/schools/morrissey/graduate/admission.html"
       ],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "Boston University",
@@ -516,8 +516,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-11-28T17:27:26Z",
-      "next_scheduled_check_due_at": "2026-12-09T17:27:26Z",
+      "checked_at": "2026-11-28T20:33:24Z",
+      "next_scheduled_check_due_at": "2026-12-09T20:33:24Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -528,7 +528,7 @@
         "https://www.bu.edu/cas/admissions/phd-mfa/apply/application-checklist/",
         "https://www.bu.edu/econ/admissions/apply-for-a-phd/"
       ],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "Boğaziçi University",
@@ -541,8 +541,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-11-28T17:27:26Z",
-      "next_scheduled_check_due_at": "2026-12-09T17:27:26Z",
+      "checked_at": "2026-11-28T20:33:24Z",
+      "next_scheduled_check_due_at": "2026-12-09T20:33:24Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -550,7 +550,7 @@
       "investigated_urls": [
         "https://econ.bogazici.edu.tr/en/pages/ph-d/11695"
       ],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "Bratislava University of Economics and Business",
@@ -563,8 +563,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-11-28T17:27:26Z",
-      "next_scheduled_check_due_at": "2026-12-09T17:27:26Z",
+      "checked_at": "2026-11-28T20:33:24Z",
+      "next_scheduled_check_due_at": "2026-12-09T20:33:24Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -574,7 +574,7 @@
         "https://admission.euba.sk/admission-and-enrollment/academic-calendar",
         "https://admission.euba.sk/programmes/economics-phd"
       ],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "Brown University",
@@ -627,8 +627,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-11-28T17:27:26Z",
-      "next_scheduled_check_due_at": "2026-12-09T17:27:26Z",
+      "checked_at": "2026-11-28T20:33:24Z",
+      "next_scheduled_check_due_at": "2026-12-09T20:33:24Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -638,7 +638,7 @@
         "https://doctorat.ase.ro/en/admission/july-session/",
         "https://doctorat.ase.ro/en/phd-programs/economics-i/"
       ],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "Ca' Foscari University of Venice",
@@ -671,8 +671,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-11-28T17:27:26Z",
-      "next_scheduled_check_due_at": "2026-12-09T17:27:26Z",
+      "checked_at": "2026-11-28T20:33:24Z",
+      "next_scheduled_check_due_at": "2026-12-09T20:33:24Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -680,7 +680,7 @@
       "investigated_urls": [
         "https://www.hss.caltech.edu/graduate-studies/social-sciences-phd-program/admissions"
       ],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "Cardiff University",
@@ -834,23 +834,21 @@
       "institution": "Chinese University of Hong Kong",
       "country_code": "HK",
       "official_programme_url": "https://admission.econ.cuhk.edu.hk/pg/phd-economics/",
-      "status": "no_explicit_deadline",
-      "current_deadline_confirmed": false,
-      "reason": "no_explicit_deadline",
-      "issues": [
-        "no_explicit_deadline"
-      ],
-      "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-11-28T17:27:26Z",
-      "next_scheduled_check_due_at": "2026-12-09T17:27:26Z",
-      "deadline_iso": null,
-      "evidence_url": null,
-      "evidence_excerpt": null,
+      "status": "verified",
+      "current_deadline_confirmed": true,
+      "reason": "current_deadline",
+      "issues": [],
+      "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
+      "checked_at": "2026-11-28T20:33:24Z",
+      "next_scheduled_check_due_at": "2026-12-09T20:33:24Z",
+      "deadline_iso": "2026-12-01",
+      "evidence_url": "https://admission.econ.cuhk.edu.hk/pg/phd-economics/",
+      "evidence_excerpt": "Application Deadline: Non-HKPFS applications: 11:59pm 1st December 2026",
       "reviewed_source_count": 1,
       "investigated_urls": [
         "https://admission.econ.cuhk.edu.hk/pg/phd-economics/"
       ],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "Chinese University of Hong Kong, Shenzhen",
@@ -983,8 +981,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-11-28T17:27:26Z",
-      "next_scheduled_check_due_at": "2026-12-09T17:27:26Z",
+      "checked_at": "2026-11-28T20:33:24Z",
+      "next_scheduled_check_due_at": "2026-12-09T20:33:24Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -995,7 +993,7 @@
         "https://www.clemson.edu/business/academics/economics/phd/application.html",
         "https://www.clemson.edu/business/academics/economics/phd/prospective-students.html"
       ],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "Colorado State University",
@@ -1048,8 +1046,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-11-28T17:27:26Z",
-      "next_scheduled_check_due_at": "2026-12-09T17:27:26Z",
+      "checked_at": "2026-11-28T20:33:24Z",
+      "next_scheduled_check_due_at": "2026-12-09T20:33:24Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -1057,7 +1055,7 @@
       "investigated_urls": [
         "https://www.ucm.es/doctorado/programa-doctorado-economia-ucm/admision"
       ],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "Concordia University",
@@ -1090,8 +1088,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-11-28T17:27:26Z",
-      "next_scheduled_check_due_at": "2026-12-09T17:27:26Z",
+      "checked_at": "2026-11-28T20:33:24Z",
+      "next_scheduled_check_due_at": "2026-12-09T20:33:24Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -1101,7 +1099,7 @@
         "https://www.cbs.dk/en/study-programmes/courses/registration-and-deadlines",
         "https://www.cbs.dk/en/study-programmes/courses/supplementary-courses-master-admission"
       ],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "Cornell University",
@@ -1114,8 +1112,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-11-28T17:27:26Z",
-      "next_scheduled_check_due_at": "2026-12-09T17:27:26Z",
+      "checked_at": "2026-11-28T20:33:24Z",
+      "next_scheduled_check_due_at": "2026-12-09T20:33:24Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -1123,7 +1121,7 @@
       "investigated_urls": [
         "https://economics.cornell.edu/prospective-incoming-grad-students"
       ],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "Corvinus University of Budapest",
@@ -1136,8 +1134,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-11-28T17:27:26Z",
-      "next_scheduled_check_due_at": "2026-12-09T17:27:26Z",
+      "checked_at": "2026-11-28T20:33:24Z",
+      "next_scheduled_check_due_at": "2026-12-09T20:33:24Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -1147,7 +1145,7 @@
         "https://www.uni-corvinus.hu/post/landing-page/phd/?lang=en",
         "https://www.uni-corvinus.hu/post/landing-page/phd/economics/?lang=en"
       ],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "Curtin University",
@@ -1160,8 +1158,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-11-28T17:27:26Z",
-      "next_scheduled_check_due_at": "2026-12-09T17:27:26Z",
+      "checked_at": "2026-11-28T20:33:24Z",
+      "next_scheduled_check_due_at": "2026-12-09T20:33:24Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -1171,7 +1169,7 @@
         "https://www.curtin.edu.au/study/apply/?udc=DR-ECFNPR",
         "https://www.curtin.edu.au/study/offering/course-rs-doctor-of-philosophy---economics-finance-and-property--dr-ecfnpr/"
       ],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "Dalhousie University",
@@ -1374,8 +1372,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-11-28T17:27:26Z",
-      "next_scheduled_check_due_at": "2026-12-09T17:27:26Z",
+      "checked_at": "2026-11-28T20:33:24Z",
+      "next_scheduled_check_due_at": "2026-12-09T20:33:24Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -1383,7 +1381,7 @@
       "investigated_urls": [
         "https://essec.edu/en/program/program-phd/"
       ],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "ETC Zurich",
@@ -1396,8 +1394,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-11-28T17:27:26Z",
-      "next_scheduled_check_due_at": "2026-12-09T17:27:26Z",
+      "checked_at": "2026-11-28T20:33:24Z",
+      "next_scheduled_check_due_at": "2026-12-09T20:33:24Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -1406,7 +1404,7 @@
         "https://ethz.ch/en/doctorate/registration-admission.html",
         "https://ethz.ch/en/doctorate/registration-admission/zulassungsbedingungen.html"
       ],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "European University Institute",
@@ -1442,8 +1440,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-11-28T17:27:26Z",
-      "next_scheduled_check_due_at": "2026-12-09T17:27:26Z",
+      "checked_at": "2026-11-28T20:33:24Z",
+      "next_scheduled_check_due_at": "2026-12-09T20:33:24Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -1451,7 +1449,7 @@
       "investigated_urls": [
         "https://caen.ufc.br/pt/doutorado/selecao/"
       ],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "Federal University of Minas Gerais",
@@ -1464,8 +1462,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-11-28T17:27:26Z",
-      "next_scheduled_check_due_at": "2026-12-09T17:27:26Z",
+      "checked_at": "2026-11-28T20:33:24Z",
+      "next_scheduled_check_due_at": "2026-12-09T20:33:24Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -1473,7 +1471,7 @@
       "investigated_urls": [
         "https://cedeplar.ufmg.br/pos-graduacao/processos-seletivos"
       ],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "Federal University of Pernambuco",
@@ -1506,8 +1504,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-11-28T17:27:26Z",
-      "next_scheduled_check_due_at": "2026-12-09T17:27:26Z",
+      "checked_at": "2026-11-28T20:33:24Z",
+      "next_scheduled_check_due_at": "2026-12-09T20:33:24Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -1515,7 +1513,7 @@
       "investigated_urls": [
         "https://www.ie.ufrj.br/pos-graduacao-j/pos-graduacao-em-economia/ppge-selecao.html"
       ],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "FGV EPGE Brazilian School of Economics and Finance",
