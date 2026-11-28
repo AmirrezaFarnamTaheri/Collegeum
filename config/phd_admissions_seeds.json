@@ -99,6 +99,12 @@
       "programme_structure_hint": "PhD only"
     },
     {
+      "institution": "Bilkent University",
+      "country_code": "TR",
+      "official_programme_url": "https://w3.bilkent.edu.tr/en/gradstudents/economics/",
+      "programme_structure_hint": null
+    },
+    {
       "institution": "Bocconi University",
       "country_code": "IT",
       "official_programme_url": "https://www.unibocconi.it/en/programs/phd/admission-phd-programs/preparing-apply",
@@ -132,6 +138,12 @@
       "institution": "California Institute of Technology",
       "country_code": "US",
       "official_programme_url": "https://www.hss.caltech.edu/graduate-studies/social-sciences-phd-program/admissions",
+      "programme_structure_hint": null
+    },
+    {
+      "institution": "Carleton University",
+      "country_code": "CA",
+      "official_programme_url": "https://carleton.ca/economics/phd-requirements-for-international-applicants/",
       "programme_structure_hint": null
     },
     {
@@ -240,6 +252,12 @@
       "institution": "Cornell University",
       "country_code": "US",
       "official_programme_url": "https://economics.cornell.edu/prospective-incoming-grad-students",
+      "programme_structure_hint": null
+    },
+    {
+      "institution": "Dalhousie University",
+      "country_code": "CA",
+      "official_programme_url": "https://www.dal.ca/faculty/science/economics/programs/graduate-programs/doctor-of-philosophyphd.html",
       "programme_structure_hint": null
     },
     {
@@ -417,9 +435,21 @@
       "programme_structure_hint": "Master's + PhD"
     },
     {
+      "institution": "Indian Institute of Technology Delhi",
+      "country_code": "IN",
+      "official_programme_url": "https://econ.iitd.ac.in/phd",
+      "programme_structure_hint": null
+    },
+    {
       "institution": "Indiana University Bloomington",
       "country_code": "US",
       "official_programme_url": "https://economics.indiana.edu/graduate/how-to-apply/phd-index.html",
+      "programme_structure_hint": null
+    },
+    {
+      "institution": "Instituto Tecnológico Autónomo de México",
+      "country_code": "MX",
+      "official_programme_url": "https://phdeconomia.itam.mx/es/node/19661",
       "programme_structure_hint": null
     },
     {
@@ -597,6 +627,12 @@
       "programme_structure_hint": null
     },
     {
+      "institution": "Northern Illinois University",
+      "country_code": "US",
+      "official_programme_url": "https://www.niu.edu/clas/econ/graduate/admissions.shtml",
+      "programme_structure_hint": null
+    },
+    {
       "institution": "Northwestern University",
       "country_code": "US",
       "official_programme_url": "https://www.economics.northwestern.edu/graduate/prospective/admissions.html",
@@ -693,9 +729,21 @@
       "programme_structure_hint": null
     },
     {
+      "institution": "RMIT University",
+      "country_code": "AU",
+      "official_programme_url": "https://www.rmit.edu.au/study-with-us/levels-of-study/research-programs/phd/dr203",
+      "programme_structure_hint": null
+    },
+    {
       "institution": "Rutgers University-New Brunswick",
       "country_code": "US",
       "official_programme_url": "https://economics.rutgers.edu/academics/graduate/program/prospective-students/graduate-faqs",
+      "programme_structure_hint": null
+    },
+    {
+      "institution": "Sabancı University",
+      "country_code": "TR",
+      "official_programme_url": "https://www.sabanciuniv.edu/en/graduate-school-of-social-sciences-application-announcements",
       "programme_structure_hint": null
     },
     {
@@ -769,6 +817,12 @@
       "country_code": "SE",
       "official_programme_url": "https://www.su.se/english/divisions/department-of-economics/education/courses-and-programmes/applying-to-the-phd-programme-in-economics",
       "programme_structure_hint": "PhD only"
+    },
+    {
+      "institution": "Sungkyunkwan University",
+      "country_code": "KR",
+      "official_programme_url": "https://ecostat.skku.edu/eng_ecostat/admnissions/graduate.do",
+      "programme_structure_hint": null
     },
     {
       "institution": "Swansea University",
@@ -894,6 +948,12 @@
       "institution": "Universidad de los Andes",
       "country_code": "CO",
       "official_programme_url": "https://economia.uniandes.edu.co/es/programas/doctorado-en-economia/proceso-de-admisiones-doctorado",
+      "programme_structure_hint": null
+    },
+    {
+      "institution": "Universidad Nacional Autónoma de México",
+      "country_code": "MX",
+      "official_programme_url": "https://www.economicas.unam.mx/posgrados/economia/doctorado/convocatoria",
       "programme_structure_hint": null
     },
     {
@@ -1065,6 +1125,12 @@
       "programme_structure_hint": null
     },
     {
+      "institution": "University of Chile",
+      "country_code": "CL",
+      "official_programme_url": "https://filosofia.uchile.cl/postgrados/42569/economia",
+      "programme_structure_hint": null
+    },
+    {
       "institution": "University of Cologne",
       "country_code": "DE",
       "official_programme_url": "https://cgs.uni-koeln.de/en/economics/phd-programme/application",
@@ -1089,9 +1155,21 @@
       "programme_structure_hint": "Master's + PhD"
     },
     {
+      "institution": "University of Cyprus",
+      "country_code": "CY",
+      "official_programme_url": "https://www.ucy.ac.cy/econ/home/programmes-of-study/ph-d-programme/?lang=en",
+      "programme_structure_hint": null
+    },
+    {
       "institution": "University of Delaware",
       "country_code": "US",
       "official_programme_url": "https://www.udel.edu/academics/colleges/grad/prospective-students/programs/economics/",
+      "programme_structure_hint": null
+    },
+    {
+      "institution": "University of Dundee",
+      "country_code": "UK",
+      "official_programme_url": "https://www.dundee.ac.uk/postgraduate/research/economic-studies",
       "programme_structure_hint": null
     },
     {
@@ -1111,6 +1189,12 @@
       "country_code": "UK",
       "official_programme_url": "https://www.exeter.ac.uk/study/postgraduate/courses/economics/mres_economics-phd/",
       "programme_structure_hint": "MRes + PhD"
+    },
+    {
+      "institution": "University of Florence",
+      "country_code": "IT",
+      "official_programme_url": "https://www.phd-delos.unifi.it/vp-142-selection-procedure-and-applications.html",
+      "programme_structure_hint": null
     },
     {
       "institution": "University of Florida",
@@ -1161,10 +1245,28 @@
       "programme_structure_hint": "PhD only"
     },
     {
+      "institution": "University of Granada",
+      "country_code": "ES",
+      "official_programme_url": "https://www.ugr.es/en/study/masters-degree/doctoral-programme-economics-and-business-studies",
+      "programme_structure_hint": null
+    },
+    {
       "institution": "University of Groningen",
       "country_code": "NL",
       "official_programme_url": "https://www.rug.nl/research/gradschool-economics-and-business/phd-programme/prospective-phd/admissions-vacancies/admissions",
       "programme_structure_hint": "PhD only"
+    },
+    {
+      "institution": "University of Guelph",
+      "country_code": "CA",
+      "official_programme_url": "https://www.uoguelph.ca/programs/lang/phd-economics",
+      "programme_structure_hint": null
+    },
+    {
+      "institution": "University of Hamburg",
+      "country_code": "DE",
+      "official_programme_url": "https://www.wiso.uni-hamburg.de/en/einrichtungen-service/einrichtungen/graduate-school/doing-a-doctorate.html",
+      "programme_structure_hint": null
     },
     {
       "institution": "University of Hawaii at Manoa",
@@ -1221,6 +1323,18 @@
       "programme_structure_hint": null
     },
     {
+      "institution": "University of Kent",
+      "country_code": "UK",
+      "official_programme_url": "https://www.kent.ac.uk/courses/postgraduate/208/economics",
+      "programme_structure_hint": null
+    },
+    {
+      "institution": "University of Kiel",
+      "country_code": "DE",
+      "official_programme_url": "https://www.uni-kiel.de/en/wiso/faculty/doctorate-habilitation/doctoral-programme-quantitative-economics",
+      "programme_structure_hint": null
+    },
+    {
       "institution": "University of Konstanz",
       "country_code": "DE",
       "official_programme_url": "https://www.gsbs.uni-konstanz.de/application/how-to-apply/",
@@ -1245,6 +1359,12 @@
       "programme_structure_hint": "PhD only"
     },
     {
+      "institution": "University of Leicester",
+      "country_code": "UK",
+      "official_programme_url": "https://le.ac.uk/study/research-degrees/research-subjects/economics",
+      "programme_structure_hint": null
+    },
+    {
       "institution": "University of Lisbon",
       "country_code": "PT",
       "official_programme_url": "https://www.iseg.ulisboa.pt/secretaria/en/applications/doctoral-applications/",
@@ -1257,9 +1377,21 @@
       "programme_structure_hint": "PhD only"
     },
     {
+      "institution": "University of Ljubljana",
+      "country_code": "SI",
+      "official_programme_url": "https://www.ef.uni-lj.si/en/study/doctoral-programme-in-economics-and-business",
+      "programme_structure_hint": null
+    },
+    {
       "institution": "University of Luxembourg",
       "country_code": "LU",
       "official_programme_url": "https://www.uni.lu/research-en/doctoral-education/dsefm/economics-and-management-sciences/admission/",
+      "programme_structure_hint": null
+    },
+    {
+      "institution": "University of Malaga",
+      "country_code": "ES",
+      "official_programme_url": "https://www.uma.es/doctorado-economia/cms/menu/acceso/baremo-y-seleccion-de-candidatos/?set_language=en",
       "programme_structure_hint": null
     },
     {
@@ -1299,9 +1431,21 @@
       "programme_structure_hint": "Master's + PhD"
     },
     {
+      "institution": "University of Memphis",
+      "country_code": "US",
+      "official_programme_url": "https://www.memphis.edu/fcbegrad/phd/phd-econ.php",
+      "programme_structure_hint": null
+    },
+    {
       "institution": "University of Michigan",
       "country_code": "US",
       "official_programme_url": "https://lsa.umich.edu/econ/doctoral-program/phd-application-process.html",
+      "programme_structure_hint": null
+    },
+    {
+      "institution": "University of Milano-Bicocca",
+      "country_code": "IT",
+      "official_programme_url": "https://dems.unimib.it/en/programmes/post-lauream/phd-economics-statistics-and-data-science",
       "programme_structure_hint": null
     },
     {
@@ -1339,6 +1483,12 @@
       "country_code": "IT",
       "official_programme_url": "https://www.dises.unina.it/dottorati-di-ricerca/phd-in-economics",
       "programme_structure_hint": "PhD only"
+    },
+    {
+      "institution": "University of Navarra",
+      "country_code": "ES",
+      "official_programme_url": "https://en.unav.edu/web/doctoral-program-in-economics-and-business",
+      "programme_structure_hint": null
     },
     {
       "institution": "University of Nebraska--Lincoln",
@@ -1467,9 +1617,33 @@
       "programme_structure_hint": "Master's + PhD"
     },
     {
+      "institution": "University of Reading",
+      "country_code": "UK",
+      "official_programme_url": "https://www.reading.ac.uk/economics/phd",
+      "programme_structure_hint": null
+    },
+    {
       "institution": "University of Rochester",
       "country_code": "US",
       "official_programme_url": "https://www.sas.rochester.edu/eco/graduate/apply.html",
+      "programme_structure_hint": null
+    },
+    {
+      "institution": "University of Saskatchewan",
+      "country_code": "CA",
+      "official_programme_url": "https://grad.usask.ca/programs/applied-economics.php",
+      "programme_structure_hint": null
+    },
+    {
+      "institution": "University of Sheffield",
+      "country_code": "UK",
+      "official_programme_url": "https://sheffield.ac.uk/economics/postgraduate/phd/apply",
+      "programme_structure_hint": null
+    },
+    {
+      "institution": "University of Siena",
+      "country_code": "IT",
+      "official_programme_url": "https://phdeconomics.unisi.it/admission-procedures/",
       "programme_structure_hint": null
     },
     {
@@ -1509,10 +1683,22 @@
       "programme_structure_hint": "PhD only"
     },
     {
+      "institution": "University of Strathclyde",
+      "country_code": "UK",
+      "official_programme_url": "https://www.strath.ac.uk/courses/research/economics/",
+      "programme_structure_hint": null
+    },
+    {
       "institution": "University of Surrey",
       "country_code": "UK",
       "official_programme_url": "https://www.surrey.ac.uk/postgraduate/economics-phd",
       "programme_structure_hint": "PhD only"
+    },
+    {
+      "institution": "University of Sussex",
+      "country_code": "UK",
+      "official_programme_url": "https://www.sussex.ac.uk/study/phd/degrees/economics-integrated-phd",
+      "programme_structure_hint": null
     },
     {
       "institution": "University of Sydney",
@@ -1557,15 +1743,39 @@
       "programme_structure_hint": "Master's + PhD"
     },
     {
+      "institution": "University of Trento",
+      "country_code": "IT",
+      "official_programme_url": "https://www.economia.unitn.it/en/3151/doctoral-studies",
+      "programme_structure_hint": null
+    },
+    {
       "institution": "University of Turin",
       "country_code": "IT",
       "official_programme_url": "https://www.phdpareto.carloalberto.org/how-to-apply/",
       "programme_structure_hint": "PhD only"
     },
     {
+      "institution": "University of Tübingen",
+      "country_code": "DE",
+      "official_programme_url": "https://uni-tuebingen.de/en/faculties/faculty-of-economics-and-social-sciences/research/phd-studies/",
+      "programme_structure_hint": null
+    },
+    {
       "institution": "University of Utah",
       "country_code": "US",
       "official_programme_url": "https://econ.utah.edu/phd-program/phd-admissions.php",
+      "programme_structure_hint": null
+    },
+    {
+      "institution": "University of Valencia",
+      "country_code": "ES",
+      "official_programme_url": "https://www.uv.es/uvweb/economic-analysis-department/en/doctoral-studies-/phd-programmes-related-department/doctoral-studies-programme-industrial-economy/doctoral-programme-industrial-economics-1285854461141/Titulacio.html?id=1285887589327&p2=2-1",
+      "programme_structure_hint": null
+    },
+    {
+      "institution": "University of Victoria",
+      "country_code": "CA",
+      "official_programme_url": "https://www.uvic.ca/graduate/programs/graduate-programs/credential-pages/economics-cred/economics-phd.php",
       "programme_structure_hint": null
     },
     {
@@ -1599,6 +1809,12 @@
       "programme_structure_hint": null
     },
     {
+      "institution": "University of Waterloo",
+      "country_code": "CA",
+      "official_programme_url": "https://uwaterloo.ca/economics/graduate/apply-our-programs",
+      "programme_structure_hint": null
+    },
+    {
       "institution": "University of Western Australia",
       "country_code": "AU",
       "official_programme_url": "https://www.uwa.edu.au/study/courses/doctor-of-philosophy",
@@ -1608,6 +1824,12 @@
       "institution": "University of Wisconsin-Madison",
       "country_code": "US",
       "official_programme_url": "https://econ.wisc.edu/doctoral/admissions/#application-process",
+      "programme_structure_hint": null
+    },
+    {
+      "institution": "University of Wisconsin-Milwaukee",
+      "country_code": "US",
+      "official_programme_url": "https://uwm.edu/economics/students/graduate/phd-program/",
       "programme_structure_hint": null
     },
     {
