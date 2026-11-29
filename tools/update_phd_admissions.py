@@ -31,6 +31,7 @@ if __package__:
     from .phd_admissions_international import collect_deadline as international_deadline
     from .phd_admissions_tohoku import collect_deadline as tohoku_deadline
     from .phd_admissions_us import collect_deadline as us_deadline
+    from .phd_admissions_reviewed import collect_deadline as reviewed_deadline
 else:
     from official_html_validation import official_html_response_problem
     from official_robots import parse_official_robots
@@ -39,6 +40,7 @@ else:
     from phd_admissions_international import collect_deadline as international_deadline
     from phd_admissions_tohoku import collect_deadline as tohoku_deadline
     from phd_admissions_us import collect_deadline as us_deadline
+    from phd_admissions_reviewed import collect_deadline as reviewed_deadline
 
 ROOT = Path(__file__).resolve().parents[1]
 SEEDS = ROOT / "config/phd_admissions_seeds.json"
@@ -47,7 +49,7 @@ USER_AGENT = "CollegeumAdmissionsMonitor/1.0 (+https://github.com/AmirrezaFarnam
 CHECK_INTERVAL = timedelta(days=11)
 # Bump only when official HTML interpretation changes. Readable negatives
 # checked with an older revision receive one safe early recheck.
-EXTRACTOR_REVISION = "2026-11-29-admissions-v21"
+EXTRACTOR_REVISION = "2026-11-29-admissions-v22"
 EXPIRY = timedelta(days=14)
 MAX_HTML_BYTES = 1024 * 1024
 MAX_ROBOTS_BYTES = 256 * 1024
@@ -1386,7 +1388,8 @@ def collect_official_deadline(
     university_host = (source_path.hostname or "").lower().removeprefix("www.")
     university_path = source_path.path.lower().rstrip("/")
     for adapter in (
-        asia_deadline, europe_deadline, international_deadline, tohoku_deadline, us_deadline,
+        reviewed_deadline, asia_deadline, europe_deadline, international_deadline,
+        tohoku_deadline, us_deadline,
     ):
         regional = adapter(
             parser, now=now, source_url=source_url,
