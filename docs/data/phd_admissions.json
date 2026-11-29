@@ -1,7 +1,7 @@
 {
   "kind": "economics_phd_admissions_observations",
   "scope": "official_programme_sources_only",
-  "generated_at": "2026-11-29T02:04:01Z",
+  "generated_at": "2026-11-29T08:28:27Z",
   "source": {
     "name": "Economics PhD App Deadlines",
     "author": "Paul L. Tran",
@@ -608,7 +608,7 @@
       "official_programme_url": "https://www.cmu.edu/tepper/programs/phd/admissions/index.html",
       "programme_structure_hint": null,
       "status": "verified",
-      "checked_at": "2026-11-27T09:56:53Z",
+      "checked_at": "2026-11-29T08:28:27Z",
       "deadline_iso": "2026-12-15",
       "evidence_url": "https://www.cmu.edu/tepper/programs/phd/admissions",
       "evidence_excerpt": "Tepper Economics Ph.D. application: The application site will remain open until December 15, 2026.",
@@ -619,7 +619,7 @@
         "https://www.cmu.edu/graduate/prospective/",
         "https://www.cmu.edu/sfs/"
       ],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "Catholic University of Louvain",
@@ -648,26 +648,14 @@
       "country_code": "AT",
       "official_programme_url": "https://www.ceu.edu/admissions/doctoral#doctoral-degree-deadlines",
       "programme_structure_hint": "PhD only",
-      "status": "verified",
-      "checked_at": "2026-11-27T09:56:53Z",
-      "deadline_iso": "2027-01-15",
-      "evidence_url": "https://www.ceu.edu/admissions/doctoral#doctoral-degree-deadlines",
-      "evidence_excerpt": "CEU doctoral applications (Economics included): Deadline: January 15, 2027",
-      "official_details": {
-        "institution_country": {
-          "value": "Austria",
-          "evidence_url": "https://www.ceu.edu/contact",
-          "evidence_excerpt": "Central European University Quellenstraße 51 1100 Wien Austria",
-          "checked_at": "2026-11-27T09:56:53Z"
-        }
-      },
-      "investigated_urls": [
-        "https://www.ceu.edu/admissions/doctoral#doctoral-degree-deadlines",
-        "https://www.ceu.edu/contact",
-        "https://www.ceu.edu/admissions/doctoral",
-        "https://www.ceu.edu/admissions/financial-aid"
-      ],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "status": "robots_unavailable",
+      "checked_at": "2026-11-29T08:28:27Z",
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "official_details": {},
+      "investigated_urls": [],
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "Charles University",
@@ -675,11 +663,11 @@
       "official_programme_url": "https://ies.fsv.cuni.cz/en/admissions/admissions/doctoral-degree-economics-and-finance",
       "programme_structure_hint": "PhD only",
       "status": "verified",
-      "checked_at": "2026-11-27T09:56:53Z",
+      "checked_at": "2026-11-29T08:28:27Z",
       "deadline_iso": "2027-04-30",
       "evidence_url": "https://ies.fsv.cuni.cz/en/admissions/admissions/doctoral-degree-economics-and-finance",
       "evidence_excerpt": "admission proces will open as of this day and will last to 30 April 2027",
-      "extractor_revision": "2026-11-24-admissions-v18",
+      "extractor_revision": "2026-11-28-admissions-v20",
       "official_details": {},
       "investigated_urls": [
         "https://ies.fsv.cuni.cz/en/admissions/admissions/doctoral-degree-economics-and-finance",
@@ -956,7 +944,7 @@
       "official_programme_url": "https://www.diw.de/de/diw_01.c.799242.de/application.html",
       "programme_structure_hint": "PhD only",
       "status": "verified",
-      "checked_at": "2026-11-27T09:56:53Z",
+      "checked_at": "2026-11-29T08:28:27Z",
       "deadline_iso": "2027-01-15",
       "evidence_url": "https://www.diw.de/de/diw_01.c.799242.de/application.html",
       "evidence_excerpt": "DIW economics doctoral programme: Deadline for applications: 15 January 2027",
@@ -965,7 +953,7 @@
         "https://www.diw.de/de/diw_01.c.799242.de/application.html",
         "https://www.diw.de/en/diw_01.c.799242.en/application.html"
       ],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "Drexel University",
@@ -973,7 +961,7 @@
       "official_programme_url": "https://www.lebow.drexel.edu/admissions/doctorate/admission-standards",
       "programme_structure_hint": null,
       "status": "verified",
-      "checked_at": "2026-11-27T09:56:53Z",
+      "checked_at": "2026-11-29T08:28:27Z",
       "deadline_iso": "2026-12-15",
       "evidence_url": "https://www.lebow.drexel.edu/admissions/doctorate/admission-standards",
       "evidence_excerpt": "Dec. 15, 2026 — Application deadline for Fall 2027",
@@ -984,7 +972,7 @@
         "https://www.lebow.drexel.edu/admissions/doctorate/phd-admissions/assistantships-and-financial-aid",
         "https://www.lebow.drexel.edu/admissions/doctorate/information-request"
       ],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "Duke University",
@@ -1242,7 +1230,7 @@
       "official_programme_url": "https://www.fordham.edu/graduate-school-of-arts-and-sciences/admissions/how-to-apply/application-deadlines/",
       "programme_structure_hint": null,
       "status": "verified",
-      "checked_at": "2026-11-27T09:56:53Z",
+      "checked_at": "2026-11-29T08:28:27Z",
       "deadline_iso": "2027-01-08",
       "evidence_url": "https://www.fordham.edu/graduate-school-of-arts-and-sciences/admissions/how-to-apply/application-deadlines/",
       "evidence_excerpt": "Economics * English History Philosophy Theology January 8, 2027",
@@ -1253,7 +1241,7 @@
         "https://www.fordham.edu/graduate-school-of-arts-and-sciences/admissions/",
         "https://www.fordham.edu/graduate-school-of-arts-and-sciences/admissions/admissions-events/"
       ],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "Free University of Brussels",
@@ -3498,7 +3486,7 @@
       "official_programme_url": "https://www.tokai-seikei.jp/admissioninformation",
       "programme_structure_hint": "PhD only",
       "status": "no_explicit_deadline",
-      "checked_at": "2026-11-28T17:27:26Z",
+      "checked_at": "2026-11-29T08:28:27Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -3507,7 +3495,7 @@
         "https://www.tokai-seikei.jp/admissioninformation",
         "https://www.tokai-seikei.jp/admission"
       ],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "Tor Vergata University of Rome",
@@ -3515,11 +3503,11 @@
       "official_programme_url": "https://economia.uniroma2.it/phd/ef/",
       "programme_structure_hint": null,
       "status": "ambiguous_deadline",
-      "checked_at": "2026-11-28T17:27:26Z",
+      "checked_at": "2026-11-29T08:28:27Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-11-28-admissions-v19",
+      "extractor_revision": "2026-11-28-admissions-v20",
       "official_details": {},
       "investigated_urls": [
         "https://economia.uniroma2.it/phd/ef/",
@@ -3532,7 +3520,7 @@
       "official_programme_url": "https://www.tse-fr.eu/doctoral-program",
       "programme_structure_hint": "Master's + PhD",
       "status": "no_explicit_deadline",
-      "checked_at": "2026-11-28T17:27:26Z",
+      "checked_at": "2026-11-29T08:28:27Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -3543,7 +3531,7 @@
         "https://www.tse-fr.eu/master-economic-theory-and-econometrics",
         "https://www.tse-fr.eu/admission"
       ],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "Trinity College Dublin",
@@ -3589,7 +3577,7 @@
       "official_programme_url": "https://asegrad.tufts.edu/applying/application-deadlines",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-11-28T17:27:26Z",
+      "checked_at": "2026-11-29T08:28:27Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -3600,7 +3588,7 @@
         "https://asegrad.tufts.edu/about/admissions-team",
         "https://asegrad.tufts.edu/applying/admissions-process"
       ],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "UC, Davis",
@@ -3723,11 +3711,11 @@
       "official_programme_url": "https://www.umu.se/en/usbe/education/doctoral-studies/economics/",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-11-28T17:27:26Z",
+      "checked_at": "2026-11-29T08:28:27Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-11-28-admissions-v19",
+      "extractor_revision": "2026-11-28-admissions-v20",
       "official_details": {},
       "investigated_urls": [
         "https://www.umu.se/en/usbe/education/doctoral-studies/economics/"
@@ -3739,16 +3727,15 @@
       "official_programme_url": "https://gradschool.unc.edu/degree-programs/#594",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-11-28T17:27:26Z",
+      "checked_at": "2026-11-29T08:28:27Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "official_details": {},
       "investigated_urls": [
-        "https://gradschool.unc.edu/degree-programs/#594",
-        "https://gradschool.unc.edu/academics/resources/graddeadlines/"
+        "https://gradschool.unc.edu/degree-programs/#594"
       ],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "Universidad de los Andes",
@@ -3756,11 +3743,11 @@
       "official_programme_url": "https://economia.uniandes.edu.co/es/programas/doctorado-en-economia/proceso-de-admisiones-doctorado",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-11-28T17:27:26Z",
+      "checked_at": "2026-11-29T08:28:27Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-11-28-admissions-v19",
+      "extractor_revision": "2026-11-28-admissions-v20",
       "official_details": {},
       "investigated_urls": [
         "https://economia.uniandes.edu.co/es/programas/doctorado-en-economia/proceso-de-admisiones-doctorado"
@@ -3786,11 +3773,11 @@
       "official_programme_url": "https://ftp.ucema.edu.ar/posgrado/doctorado-en-economia",
       "programme_structure_hint": "PhD only",
       "status": "no_explicit_deadline",
-      "checked_at": "2026-11-28T17:27:26Z",
+      "checked_at": "2026-11-29T08:28:27Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-11-28-admissions-v19",
+      "extractor_revision": "2026-11-28-admissions-v20",
       "official_details": {},
       "investigated_urls": [
         "https://ftp.ucema.edu.ar/posgrado/doctorado-en-economia"
@@ -3802,11 +3789,11 @@
       "official_programme_url": "https://urosario.edu.co/doctorado-en-economia",
       "programme_structure_hint": "PhD only",
       "status": "no_explicit_deadline",
-      "checked_at": "2026-11-28T17:27:26Z",
+      "checked_at": "2026-11-29T08:28:27Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-11-28-admissions-v19",
+      "extractor_revision": "2026-11-28-admissions-v20",
       "official_details": {},
       "investigated_urls": [
         "https://urosario.edu.co/doctorado-en-economia"
@@ -3818,11 +3805,11 @@
       "official_programme_url": "https://www.economicas.unam.mx/posgrados/economia/doctorado/convocatoria",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-11-28T17:27:26Z",
+      "checked_at": "2026-11-29T08:28:27Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-11-28-admissions-v19",
+      "extractor_revision": "2026-11-28-admissions-v20",
       "official_details": {},
       "investigated_urls": [
         "https://www.economicas.unam.mx/posgrados/economia/doctorado/convocatoria"
@@ -3834,11 +3821,11 @@
       "official_programme_url": "https://www.utdt.edu/ver_contenido.php?id_contenido=1033&id_item_menu=2258",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-11-28T17:27:26Z",
+      "checked_at": "2026-11-29T08:28:27Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-11-28-admissions-v19",
+      "extractor_revision": "2026-11-28-admissions-v20",
       "official_details": {},
       "investigated_urls": [
         "https://www.utdt.edu/posgrados"
@@ -3850,11 +3837,11 @@
       "official_programme_url": "https://www.albany.edu/economics/programs/phd-economics",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-11-28T17:27:26Z",
+      "checked_at": "2026-11-29T08:28:27Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-11-28-admissions-v19",
+      "extractor_revision": "2026-11-28-admissions-v20",
       "official_details": {},
       "investigated_urls": [
         "https://www.albany.edu/economics/programs/phd-economics",
@@ -3869,11 +3856,11 @@
       "official_programme_url": "https://www.buffalo.edu/grad/programs/economics-phd.html",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-11-28T17:27:26Z",
+      "checked_at": "2026-11-29T08:28:27Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-11-28-admissions-v19",
+      "extractor_revision": "2026-11-28-admissions-v20",
       "official_details": {},
       "investigated_urls": [
         "https://www.buffalo.edu/grad/programs/economics-phd.html",
@@ -3888,11 +3875,11 @@
       "official_programme_url": "https://www.ucc.ie/en/business-school/programmes/phdcommerceeconomics/",
       "programme_structure_hint": "PhD only",
       "status": "no_explicit_deadline",
-      "checked_at": "2026-11-28T17:27:26Z",
+      "checked_at": "2026-11-29T08:28:27Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-11-28-admissions-v19",
+      "extractor_revision": "2026-11-28-admissions-v20",
       "official_details": {},
       "investigated_urls": [
         "https://www.ucc.ie/en/business-school/programmes/phdcommerceeconomics/",
@@ -3946,11 +3933,11 @@
       "official_programme_url": "https://manderson.culverhouse.ua.edu/ph-d-programs/economics-phd/",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-11-28T17:27:26Z",
+      "checked_at": "2026-11-29T08:28:27Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-11-28-admissions-v19",
+      "extractor_revision": "2026-11-28-admissions-v20",
       "official_details": {},
       "investigated_urls": [
         "https://manderson.culverhouse.ua.edu/ph-d-programs/economics-phd/"
@@ -3975,7 +3962,7 @@
       "official_programme_url": "https://sa.ua.es/en/preinscripcion-doctorado/applications-phd.html",
       "programme_structure_hint": "PhD only",
       "status": "no_explicit_deadline",
-      "checked_at": "2026-11-28T17:27:26Z",
+      "checked_at": "2026-11-29T08:28:27Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -3985,7 +3972,7 @@
         "https://sa.ua.es/en/preinscripcion-doctorado/how-to-apply-phd.html",
         "https://sa.ua.es/en/preinscripcion-doctorado/results-of-the-admission-process-phd.html"
       ],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "University of Amsterdam",
@@ -4006,11 +3993,11 @@
       "official_programme_url": "https://www.uantwerpen.be/en/about-uantwerp/faculties/faculty-of-business-and-economics/research-innovation/doctoral-programme/",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-11-28T17:27:26Z",
+      "checked_at": "2026-11-29T08:28:27Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-11-28-admissions-v19",
+      "extractor_revision": "2026-11-28-admissions-v20",
       "official_details": {},
       "investigated_urls": [
         "https://www.uantwerpen.be/en/about-uantwerp/faculties/faculty-of-business-and-economics/research-innovation/doctoral-programme/",
@@ -4024,7 +4011,7 @@
       "official_programme_url": "https://eller.arizona.edu/programs/doctoral/economics/admissions",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-11-28T17:27:26Z",
+      "checked_at": "2026-11-29T08:28:27Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -4035,7 +4022,7 @@
         "https://eller.arizona.edu/admissions",
         "https://eller.arizona.edu/admissions/apply"
       ],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "University of Arkansas",
@@ -4043,7 +4030,7 @@
       "official_programme_url": "https://walton.uark.edu/graduate-programs/phd-programs/economics.php",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-11-28T17:27:26Z",
+      "checked_at": "2026-11-29T08:28:27Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -4053,7 +4040,7 @@
         "https://walton.uark.edu/graduate-programs/admissions/tuition-cost.php",
         "https://walton.uark.edu/graduate-programs/admissions/admitted-student-information.php"
       ],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
       "institution": "University of Auckland",
