@@ -18,8 +18,9 @@
       "no_explicit_deadline": 230,
       "robots_disallowed": 2,
       "robots_unavailable": 107,
-      "unsafe_redirect": 5,
-      "verified": 59
+      "unsafe_redirect": 4,
+      "verified": 59,
+      "unverified": 1
     },
     "reason_counts": {
       "ambiguous_deadline": 1,
@@ -28,7 +29,8 @@
       "no_explicit_deadline": 230,
       "robots_disallowed": 2,
       "robots_unavailable": 107,
-      "unsafe_redirect": 5
+      "unsafe_redirect": 4,
+      "unverified": 1
     }
   },
   "programmes": [
@@ -1174,22 +1176,23 @@
     {
       "institution": "Dalhousie University",
       "country_code": "CA",
-      "official_programme_url": "https://www.dal.ca/faculty/science/economics/programs/graduate-programs/doctor-of-philosophyphd.html",
-      "status": "unsafe_redirect",
+      "official_programme_url": "https://apply.dal.ca/portal/program-explorer?cmd=details_page&program=PHD-ECON",
+      "status": "unverified",
       "current_deadline_confirmed": false,
-      "reason": "unsafe_redirect",
+      "reason": "unverified",
       "issues": [
-        "unsafe_redirect"
+        "unverified",
+        "missing_check"
       ],
-      "next_action": "Verify the university's canonical destination before changing its URL.",
-      "checked_at": "2026-11-28T16:21:40Z",
-      "next_scheduled_check_due_at": "2026-12-09T16:21:40Z",
+      "next_action": "Run the bounded official-source check for this programme.",
+      "checked_at": null,
+      "next_scheduled_check_due_at": null,
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": null
     },
     {
       "institution": "Deakin University",
