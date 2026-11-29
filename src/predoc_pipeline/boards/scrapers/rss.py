@@ -56,6 +56,24 @@ def _rss_job_workplace(text: str) -> tuple[str | None, str | None]:
     return None, None
 
 
+def recent_vacancy_url(link: str, allowed_hosts: set[str]) -> str | None:
+    """Normalize a trusted, numeric vacancy URL for bounded recent-feed sources."""
+    try:
+        parsed = urlsplit(link)
+        host = parsed.hostname
+        if (
+            parsed.scheme != "https" or not host
+            or host.casefold() not in allowed_hosts
+            or parsed.port not in (None, 443)
+            or parsed.username is not None or parsed.password is not None
+            or not re.fullmatch(r"/jobs/[0-9]+/?", parsed.path)
+        ):
+            return None
+    except ValueError:
+        return None
+    return f"https://{host}{parsed.path.rstrip('/')}"
+
+
 @register
 class RSSScraper(BaseScraper):
     """Options:
@@ -117,7 +135,13 @@ class RSSScraper(BaseScraper):
             start = len(posts)
             for e in feed.entries:
                 link = e.get("link") or ""
-                if permitted_hosts:
+                if recent_limit:
+                    canonical = recent_vacancy_url(link, permitted_hosts)
+                    if canonical is None:
+                        self.discovery_parse_errors.append("recent feed entry lacks trusted vacancy identity")
+                        continue
+                    link = canonical
+                elif permitted_hosts:
                     try:
                         parsed = urlsplit(link)
                         trusted = (
@@ -135,11 +159,6 @@ class RSSScraper(BaseScraper):
                             "feed entry link host is not a trusted source hostname"
                         )
                         continue
-                if recent_limit and not re.fullmatch(r"/jobs/[0-9]+/?", urlsplit(link).path):
-                    self.discovery_parse_errors.append("recent feed entry lacks vacancy identity")
-                    continue
-                if recent_limit:
-                    link = f"https://{urlsplit(link).hostname}{urlsplit(link).path.rstrip('/')}"
                 low = link.lower()
                 if inc and not any(s in low for s in inc):
                     continue
@@ -182,10 +201,15 @@ class RSSScraper(BaseScraper):
             self.search_diagnostics = {
                 "coverage": "bounded_recent_feed",
                 "advertised_daily_limit": recent_limit,
+                "feeds_expected": len(self.urls()),
                 "feeds_received": len(raw_data),
                 "saturated_feeds": saturated,
             }
-        if self.opt("query_result_diversity_required") is True:
+        if (
+            self.opt("query_result_diversity_required") is True
+            and len(observed) == len(self.urls())
+            and len(raw_data) == len(self.urls())
+        ):
             from ...core.query_result_diversity import identical_nonempty_query_results
 
             if identical_nonempty_query_results(observed):
