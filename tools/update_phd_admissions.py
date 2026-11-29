@@ -2122,6 +2122,27 @@ _LINK_RELEVANCE = re.compile(
     r"\b(?:admissions?|applications?|apply|deadlines?|"
     r"fees|funding|scholarships?|eligibility|requirements?)\b", re.I,
 )
+# Recognize admissions navigation in the languages of the registered
+# programmes, without treating these labels as verified deadline evidence.
+_LOCAL_ADMISSIONS = re.compile(
+    r"\b(?:convocatorias?|inscripci[oó]n(?:es)?|preinscripci[oó]n|"
+    r"admisi[oó]n(?:es)?|solicitud(?:es)?|plazos?|postulaci[oó]n|"
+    r"sele[cç][aã]o|inscri[cç][aã]o|inscri[cç][oõ]es|candidaturas?|"
+    r"processo\s+seletivo|edital|editais|bewerbung(?:sfrist|en)?|"
+    r"zulassung|zulassungsfristen?|einschreibung|ausschreibung|"
+    r"candidature?s?|admissioni?|ammission[ei]|band[oi]|scadenze?)\b|"
+    r"(?:出願|募集要項|入学試験|招生简章|报名|招生|모집요강|지원서|입학)",
+    re.I,
+)
+_LOCAL_DOCTORAL = re.compile(
+    r"\b(?:doctorados?|doutorados?|doktorat|doktoranden?|promotion|"
+    r"doctorat|dottorato|doktorgrad)\b|(?:博士|박사)", re.I,
+)
+_LOCAL_EXCLUDED = re.compile(
+    r"\b(?:pregrado|licenciatura|bachelor|grundstudium|laurea\s+triennale|"
+    r"admisión\s+de\s+grado|masterado|maestr[ií]a|mestrado)\b", re.I,
+)
+
 _LINK_SKIP = re.compile(
     r"\.(?:pdf|docx?|xlsx?|zip|png|jpe?g)(?:$|\?)|"
     r"/(?:login|log-in|signin|sign-in|signup|register|logout|"
@@ -2183,9 +2204,16 @@ def select_official_links(
         ):
             continue
         blob = f"{label} {candidate_path.replace('-', ' ')}"
-        if not _LINK_RELEVANCE.search(blob):
+        local_admission = bool(_LOCAL_ADMISSIONS.search(blob))
+        if not _LINK_RELEVANCE.search(blob) and not local_admission:
             continue
         score = 1
+        if local_admission:
+            score += 3
+        if _LOCAL_DOCTORAL.search(blob):
+            score += 6
+        if _LOCAL_EXCLUDED.search(blob) and not masters_stage:
+            score -= 9
         if re.search(r"/(?:phd|doctoral|doctorate)(?:/|$)", candidate_path):
             score += 8
         if re.search(r"admissions?|applications?|deadlines?|apply", blob, re.I):
