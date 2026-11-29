@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T22:19:37Z",
+ "generated_at": "2026-11-29T22:45:49Z",
  "count": 208,
  "listings": [
   {
@@ -3499,7 +3499,7 @@
   {
    "id": 360,
    "title": "Postdoctoral Associate in Behavioral and Experimental Social Science",
-   "institution": "NEW YORK UNIVERSITY ABU DHABI",
+   "institution": "New York University Abu Dhabi",
    "principal_investigator": "Berkay Özcan and Ernesto Reuben",
    "country": "United Arab Emirates",
    "city": "Abu Dhabi",
@@ -3508,14 +3508,16 @@
    "deadline": "2026-12-05T23:59:59Z",
    "days_left": 6,
    "disciplines": [
-    "Behavioral/Experimental Economics"
+    "Behavioral/Experimental Economics",
+    "Labor Economics",
+    "Public Policy"
    ],
    "visa": "unknown",
-   "summary": "The position is a fixed-term Postdoctoral Associate in Behavioral and Experimental Social Science at NYU Abu Dhabi, with half independent and half collaborative research. It is for applicants who have or expect to receive a PhD and have experience in experimental or behavioral research methods and quantitative analysis.",
+   "summary": "The role is a three-year postdoctoral associate position starting September 1, 2027, splitting time between independent research and collaborative projects with Professors Özcan and Reuben in behavioral and experimental social science. It suits candidates with a PhD in economics, management, sociology, public policy, data science, or a related field who have expertise in experimental or behavioral research methods and quantitative analysis.",
    "language": "en",
    "apply_url": "https://www.timeshighereducation.com/unijobs/listing/417331/postdoctoral-associate-in-behavioral-and-experimental-social-science?LinkSource=PremiumListing",
    "source_url": "https://www.timeshighereducation.com/unijobs/listing/417331/postdoctoral-associate-in-behavioral-and-experimental-social-science?LinkSource=PremiumListing",
-   "confidence": 0.962,
+   "confidence": 0.924,
    "first_seen_at": "2026-11-05T09:35:17Z",
    "deadline_note": null,
    "visa_note": null,
