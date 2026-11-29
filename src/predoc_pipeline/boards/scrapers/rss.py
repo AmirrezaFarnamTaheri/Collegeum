@@ -56,6 +56,24 @@ def _rss_job_workplace(text: str) -> tuple[str | None, str | None]:
     return None, None
 
 
+def recent_vacancy_url(link: str, allowed_hosts: set[str]) -> str | None:
+    """Normalize a trusted, numeric vacancy URL for bounded recent-feed sources."""
+    try:
+        parsed = urlsplit(link)
+        host = parsed.hostname
+        if (
+            parsed.scheme != "https" or not host
+            or host.casefold() not in allowed_hosts
+            or parsed.port not in (None, 443)
+            or parsed.username is not None or parsed.password is not None
+            or not re.fullmatch(r"/jobs/[0-9]+/?", parsed.path)
+        ):
+            return None
+    except ValueError:
+        return None
+    return f"https://{host}{parsed.path.rstrip('/')}"
+
+
 @register
 class RSSScraper(BaseScraper):
     """Options:
@@ -101,16 +119,29 @@ class RSSScraper(BaseScraper):
         }
         split_title = self.opt("title_format", "plain") == "role_at_institution"
         posts: list[JobPostSchema] = []
-        for xml in raw_data:
+        recent_limit = self.opt("rss_recent_limit")
+        saturated = 0
+        observed: list[tuple[str, set[str]]] = []
+        for index, xml in enumerate(raw_data):
             feed = feedparser.parse(xml)
             if not feed.version or (feed.bozo and not feed.entries):
                 self.discovery_parse_errors.append("response is not a parseable RSS/Atom feed")
                 continue
             if feed.bozo:
                 self.discovery_parse_errors.append("malformed feed with recoverable entries")
+            if recent_limit and len(feed.entries) >= recent_limit:
+                saturated += 1
+                self.discovery_limits.append("recent RSS feed reached its advertised cap")
+            start = len(posts)
             for e in feed.entries:
                 link = e.get("link") or ""
-                if permitted_hosts:
+                if recent_limit:
+                    canonical = recent_vacancy_url(link, permitted_hosts)
+                    if canonical is None:
+                        self.discovery_parse_errors.append("recent feed entry lacks trusted vacancy identity")
+                        continue
+                    link = canonical
+                elif permitted_hosts:
                     try:
                         parsed = urlsplit(link)
                         trusted = (
@@ -165,4 +196,22 @@ class RSSScraper(BaseScraper):
                     self.discovery_parse_errors.append("feed entry has invalid posting fields")
                     continue
                 posts.append(post)
+            observed.append((str(index), {post.url for post in posts[start:]}))
+        if recent_limit:
+            self.search_diagnostics = {
+                "coverage": "bounded_recent_feed",
+                "advertised_daily_limit": recent_limit,
+                "feeds_expected": len(self.urls()),
+                "feeds_received": len(raw_data),
+                "saturated_feeds": saturated,
+            }
+        if (
+            self.opt("query_result_diversity_required") is True
+            and len(observed) == len(self.urls())
+            and len(raw_data) == len(self.urls())
+        ):
+            from ...core.query_result_diversity import identical_nonempty_query_results
+
+            if identical_nonempty_query_results(observed):
+                self.discovery_limits.append("identical nonempty RSS query results")
         return posts
