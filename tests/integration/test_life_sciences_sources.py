@@ -375,7 +375,10 @@ def test_aggregator_searches_cover_primary_and_related_biological_fields() -> No
     assert len(dutch) == 15
     assert len(euraxess) == len(set(euraxess))
     assert len(dutch) == len(set(dutch))
-    assert all("euraxess.ec.europa.eu/jobs/search?" in url for url in euraxess)
+    assert all("euraxess.ec.europa.eu/job-feed/extra?" in url for url in euraxess)
+    assert all("positions=php_positions" in url for url in euraxess)
+    assert all(s.type == "rss" for s in registry.values()
+               if s.enabled and s.name.startswith("life_euraxess"))
     assert all("academictransfer.com/en/jobs/" in url for url in dutch)
     # Source-level request budgets are bounded instead of 19 pages in one task.
     assert max(
