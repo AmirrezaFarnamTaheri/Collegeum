@@ -919,14 +919,13 @@
     {
       "institution": "Dalhousie University",
       "country_code": "CA",
-      "official_programme_url": "https://www.dal.ca/faculty/science/economics/programs/graduate-programs/doctor-of-philosophyphd.html",
+      "official_programme_url": "https://apply.dal.ca/portal/program-explorer?cmd=details_page&program=PHD-ECON",
       "programme_structure_hint": null,
-      "status": "unsafe_redirect",
-      "checked_at": "2026-11-28T16:21:40Z",
+      "status": "unverified",
+      "checked_at": null,
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-11-24-admissions-v18",
       "official_details": {},
       "investigated_urls": []
     },
