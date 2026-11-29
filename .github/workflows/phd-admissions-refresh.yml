@@ -31,7 +31,7 @@ on:
   workflow_dispatch:
     inputs:
       full_recheck:
-        description: "Recheck readable misses, ambiguous evidence and new official links"
+        description: "Recheck readable misses, new official links and due unresolved access failures"
         type: boolean
         required: false
         default: false
@@ -90,8 +90,8 @@ jobs:
           if [[ "$FULL_RECHECK" == "true" ]]; then
             # Full, opt-in review of all *readable* misses. Each institution
             # receives exactly one robots-aware bounded verification pass.
-            # Restricted/unavailable URLs are never retried early.
-            args=(--batch-size 40 --recheck-all-readable)
+            # Restricted/unavailable URLs are included only when due.
+            args=(--batch-size 40 --recheck-all-readable --include-due-unresolved)
           elif [[ "$EVENT_NAME" == "push" ]]; then
             # Ordinary checker upgrades keep the original 25-page recheck.
             args+=(--recheck-no-explicit)
