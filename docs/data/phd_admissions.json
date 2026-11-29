@@ -1,7 +1,7 @@
 {
   "kind": "economics_phd_admissions_observations",
   "scope": "official_programme_sources_only",
-  "generated_at": "2026-11-29T18:16:52Z",
+  "generated_at": "2026-11-29T22:11:16Z",
   "source": {
     "name": "Economics PhD App Deadlines",
     "author": "Paul L. Tran",
@@ -96,10 +96,13 @@
       "official_programme_url": "https://www.american.edu/cas/economics/phd/phd-requirements.cfm",
       "programme_structure_hint": null,
       "status": "fetch_failed",
-      "checked_at": "2026-11-18T21:06:19Z",
+      "checked_at": "2026-11-29T22:11:16Z",
       "deadline_iso": null,
       "evidence_url": null,
-      "evidence_excerpt": null
+      "evidence_excerpt": null,
+      "extractor_revision": "2026-11-29-admissions-v23",
+      "official_details": {},
+      "investigated_urls": []
     },
     {
       "institution": "Arizona State University",
@@ -137,10 +140,13 @@
       "official_programme_url": "https://www.ateneo.edu/ls/graduate/admissions/latest-deadlines",
       "programme_structure_hint": "PhD only",
       "status": "robots_unavailable",
-      "checked_at": "2026-11-18T21:06:19Z",
+      "checked_at": "2026-11-29T22:11:16Z",
       "deadline_iso": null,
       "evidence_url": null,
-      "evidence_excerpt": null
+      "evidence_excerpt": null,
+      "extractor_revision": "2026-11-29-admissions-v23",
+      "official_details": {},
+      "investigated_urls": []
     },
     {
       "institution": "Athens University of Economics and Business",
@@ -175,10 +181,13 @@
       "official_programme_url": "https://www.aut.ac.nz/courses/doctor-of-philosophy",
       "programme_structure_hint": "PhD only",
       "status": "robots_unavailable",
-      "checked_at": "2026-11-18T21:06:19Z",
+      "checked_at": "2026-11-29T22:11:16Z",
       "deadline_iso": null,
       "evidence_url": null,
-      "evidence_excerpt": null
+      "evidence_excerpt": null,
+      "extractor_revision": "2026-11-29-admissions-v23",
+      "official_details": {},
+      "investigated_urls": []
     },
     {
       "institution": "Australian National University",
@@ -358,10 +367,13 @@
       "official_programme_url": "https://www.bi.edu/programmes-and-individual-courses/phd/economics/",
       "programme_structure_hint": "PhD only",
       "status": "robots_unavailable",
-      "checked_at": "2026-11-18T21:06:19Z",
+      "checked_at": "2026-11-29T22:11:16Z",
       "deadline_iso": null,
       "evidence_url": null,
-      "evidence_excerpt": null
+      "evidence_excerpt": null,
+      "extractor_revision": "2026-11-29-admissions-v23",
+      "official_details": {},
+      "investigated_urls": []
     },
     {
       "institution": "Bielefeld University",
@@ -562,10 +574,13 @@
       "official_programme_url": "https://www.unive.it/web/en/2161/annual-call",
       "programme_structure_hint": "PhD only",
       "status": "fetch_failed",
-      "checked_at": "2026-11-18T21:06:19Z",
+      "checked_at": "2026-11-29T22:11:16Z",
       "deadline_iso": null,
       "evidence_url": null,
-      "evidence_excerpt": null
+      "evidence_excerpt": null,
+      "extractor_revision": "2026-11-29-admissions-v23",
+      "official_details": {},
+      "investigated_urls": []
     },
     {
       "institution": "California Institute of Technology",
@@ -654,10 +669,13 @@
       "official_programme_url": "https://www.cemfi.es/programs/phd/admissions.asp",
       "programme_structure_hint": "Master's + PhD",
       "status": "robots_unavailable",
-      "checked_at": "2026-11-18T21:06:19Z",
+      "checked_at": "2026-11-29T22:11:16Z",
       "deadline_iso": null,
       "evidence_url": null,
-      "evidence_excerpt": null
+      "evidence_excerpt": null,
+      "extractor_revision": "2026-11-29-admissions-v23",
+      "official_details": {},
+      "investigated_urls": []
     },
     {
       "institution": "Central European University",
@@ -755,10 +773,13 @@
       "official_programme_url": "https://www.city.ac.uk/prospective-students/courses/research/economics#accordion496136-header2",
       "programme_structure_hint": "PhD only",
       "status": "robots_unavailable",
-      "checked_at": "2026-11-18T21:51:39Z",
+      "checked_at": "2026-11-29T22:11:16Z",
       "deadline_iso": null,
       "evidence_url": null,
-      "evidence_excerpt": null
+      "evidence_excerpt": null,
+      "extractor_revision": "2026-11-29-admissions-v23",
+      "official_details": {},
+      "investigated_urls": []
     },
     {
       "institution": "City University of Hong Kong",
@@ -766,10 +787,13 @@
       "official_programme_url": "https://www.cb.cityu.edu.hk/ef/programmes/economics/phd/",
       "programme_structure_hint": "PhD only",
       "status": "robots_unavailable",
-      "checked_at": "2026-11-18T21:51:39Z",
+      "checked_at": "2026-11-29T22:11:16Z",
       "deadline_iso": null,
       "evidence_url": null,
-      "evidence_excerpt": null
+      "evidence_excerpt": null,
+      "extractor_revision": "2026-11-29-admissions-v23",
+      "official_details": {},
+      "investigated_urls": []
     },
     {
       "institution": "City University of New York",
@@ -777,10 +801,13 @@
       "official_programme_url": "https://www.gc.cuny.edu/economics",
       "programme_structure_hint": null,
       "status": "fetch_failed",
-      "checked_at": "2026-11-18T21:51:39Z",
+      "checked_at": "2026-11-29T22:11:16Z",
       "deadline_iso": null,
       "evidence_url": null,
-      "evidence_excerpt": null
+      "evidence_excerpt": null,
+      "extractor_revision": "2026-11-29-admissions-v23",
+      "official_details": {},
+      "investigated_urls": []
     },
     {
       "institution": "Clemson University",
@@ -959,10 +986,13 @@
       "official_programme_url": "https://www.deakin.edu.au/faculty-of-business-and-law/deakin-business-school/study-with-us/phd-program",
       "programme_structure_hint": "PhD only",
       "status": "robots_unavailable",
-      "checked_at": "2026-11-18T21:51:39Z",
+      "checked_at": "2026-11-29T22:11:16Z",
       "deadline_iso": null,
       "evidence_url": null,
-      "evidence_excerpt": null
+      "evidence_excerpt": null,
+      "extractor_revision": "2026-11-29-admissions-v23",
+      "official_details": {},
+      "investigated_urls": []
     },
     {
       "institution": "DIW Berlin",
