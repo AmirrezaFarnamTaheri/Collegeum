@@ -29,6 +29,11 @@ if __package__:
     from .phd_admissions_asia import collect_deadline as asia_deadline
     from .phd_admissions_europe import collect_deadline as europe_deadline
     from .phd_admissions_international import collect_deadline as international_deadline
+    from .phd_admissions_linked import (
+        collect_linked_deadline,
+        companion_url,
+        requires_linked_scope,
+    )
     from .phd_admissions_reviewed import collect_deadline as reviewed_deadline
     from .phd_admissions_tohoku import collect_deadline as tohoku_deadline
     from .phd_admissions_us import collect_deadline as us_deadline
@@ -38,6 +43,11 @@ else:
     from phd_admissions_asia import collect_deadline as asia_deadline
     from phd_admissions_europe import collect_deadline as europe_deadline
     from phd_admissions_international import collect_deadline as international_deadline
+    from phd_admissions_linked import (
+        collect_linked_deadline,
+        companion_url,
+        requires_linked_scope,
+    )
     from phd_admissions_reviewed import collect_deadline as reviewed_deadline
     from phd_admissions_tohoku import collect_deadline as tohoku_deadline
     from phd_admissions_us import collect_deadline as us_deadline
@@ -49,7 +59,7 @@ USER_AGENT = "CollegeumAdmissionsMonitor/1.0 (+https://github.com/AmirrezaFarnam
 CHECK_INTERVAL = timedelta(days=11)
 # Bump only when official HTML interpretation changes. Readable negatives
 # checked with an older revision receive one safe early recheck.
-EXTRACTOR_REVISION = "2026-11-29-admissions-v23"
+EXTRACTOR_REVISION = "2026-11-29-admissions-v24"
 EXPIRY = timedelta(days=14)
 MAX_HTML_BYTES = 1024 * 1024
 MAX_ROBOTS_BYTES = 256 * 1024
@@ -1381,6 +1391,8 @@ def collect_official_deadline(
     No inference from month/day without a year, academic intake, an expired date,
     another subject, or an admissions aggregator is allowed.
     """
+    if requires_linked_scope(source_url):
+        return "no_explicit_deadline", None, None
     parser = PageText()
     parser.feed(html[:MAX_HTML_BYTES])
     text = parser.text()[:MAX_HTML_BYTES]
@@ -2289,6 +2301,10 @@ def investigate_official_pages(
     if root.scheme != "https" or not root.hostname:
         return {"status": "insecure_source", **empty}
     queue = [official_url]
+    companion = companion_url(official_url)
+    if max_pages > 1 and companion and _institutional_url(companion, official_url):
+        queue.append(companion)
+    linked_pages: dict[str, PageText] = {}
     seen: set[str] = set()
     investigated: list[str] = []
     dates: list[tuple[str, str, str]] = []
@@ -2328,6 +2344,8 @@ def investigate_official_pages(
         )
         page_parser = PageText()
         page_parser.feed(html[:MAX_HTML_BYTES])
+        if companion and requires_linked_scope(final_url):
+            linked_pages[final_url] = page_parser
         masters_admissions = any(
             re.search(r"\badmissions?\b", heading, re.I)
             and re.search(r"\bmaster(?:'?s|’s)?\s+degrees?\b", heading, re.I)
@@ -2405,6 +2423,16 @@ def investigate_official_pages(
             for candidate in more:
                 if candidate not in seen and candidate not in queue:
                     queue.append(candidate)
+    linked = collect_linked_deadline(
+        official_url, linked_pages, now=now,
+        date_pattern=DATE_PATTERN, parse_date=_parse_date,
+    )
+    if linked is not None:
+        (linked_status, linked_day, linked_excerpt), linked_url = linked
+        if linked_status == "ambiguous_deadline":
+            ambiguous = True
+        elif linked_status == "verified" and linked_day and linked_excerpt and linked_url:
+            dates.append((linked_day, linked_url, linked_excerpt))
     # Only promote a Master's-stage application date when a separate official
     # PhD Track programme page established the first-year doctoral linkage.
     if "admission_route" in details:
