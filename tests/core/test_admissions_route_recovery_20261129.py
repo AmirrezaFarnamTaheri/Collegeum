@@ -58,3 +58,36 @@ def test_sciences_po_calendar_label_in_bold_paragraph():
     assert collect_official_deadline(
         page.replace("18 May 2027", "18 May"), now=NOW, source_url=url,
     )[0] != "verified"
+
+
+DAL = "https://apply.dal.ca/portal/program-explorer?cmd=details_page&program=PHD-ECON"
+DAL_HTML = """
+<h1>Economics (PhD)</h1><h2>Faculty of Science, Doctoral Degree</h2>
+<h2>When &amp; How to Apply</h2>
+<p>Check the table below for upcoming application terms, deadlines, and direct links to apply.</p>
+<table>
+<tr><th>Term</th><th>Application Opens</th><th>International Applicant Deadline</th>
+<th>Canadian Applicant Deadline</th></tr>
+<tr><td>2026 September</td><td>Sunday, June 1, 2025</td>
+<td>Wednesday, December 31, 2025</td><td>Wednesday, December 31, 2025</td></tr>
+<tr><td>2027 September</td><td>Apply Now</td>
+<td>Sunday, January 31, 2027</td><td>Sunday, January 31, 2027</td></tr>
+</table>
+"""
+
+
+def test_dalhousie_current_economics_phd_directory_deadline():
+    assert collect_official_deadline(DAL_HTML, now=NOW, source_url=DAL)[:2] == (
+        "verified", "2027-01-31",
+    )
+
+
+def test_dalhousie_does_not_borrow_other_programme_or_applicant_cutoff():
+    for page, url in (
+        (DAL_HTML.replace("Economics (PhD)", "Economics (MA)"), DAL),
+        (DAL_HTML, DAL.replace("PHD-ECON", "MA-ECON")),
+        (DAL_HTML.replace("Sunday, January 31, 2027</td></tr>",
+                          "Monday, February 1, 2027</td></tr>"), DAL),
+        (DAL_HTML.replace("Sunday, January 31, 2027", "January 31"), DAL),
+    ):
+        assert collect_official_deadline(page, now=NOW, source_url=url)[0] != "verified"
