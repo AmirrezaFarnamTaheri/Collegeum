@@ -73,3 +73,62 @@ def test_opt_in_full_recovery_also_checks_due_unresolved_access_failures():
     refresh_inconclusive(seeds, public, now=NOW, batch_size=2, fetcher=fetch,
                          include_due_unresolved=True)
     assert seen == [row["official_programme_url"] for row in rows[:5]]
+
+
+def test_local_language_admissions_links_are_discovered_without_leaving_host():
+    from tools.update_phd_admissions import select_official_links
+
+    source = "https://example.edu/doctorado/economia"
+    page = """
+    <h1>Doctorado en Economía</h1>
+    <a href="/doctorado/economia/convocatoria">Convocatoria e inscripción</a>
+    <a href="/doctorado/economia/fechas">Plazo de presentación de solicitudes</a>
+    <a href="/grado/admision">Admisión de grado</a>
+    <a href="https://external.example/convocatoria">Convocatoria doctorado</a>
+    <a href="/doctorado/economia/convocatoria.pdf">Convocatoria PDF</a>
+    """
+    assert set(select_official_links(page, source, max_links=2)) == {
+        "https://example.edu/doctorado/economia/convocatoria",
+        "https://example.edu/doctorado/economia/fechas",
+    }
+
+
+SCIENCES_PO = "https://www.sciencespo.fr/ecole-recherche/en/admissions/phd/"
+SCIENCES_HTML = """
+<h1>PhD Admissions</h1><h2>Deadlines</h2>
+<p>The admission campaign for the 2027 intake will open mid-October.</p>
+<h3>Admissions timeline</h3>
+<p>To be assessed, your application must be complete and submitted
+no later than the deadline for the programme concerned (11:59 p.m., Paris time):</p>
+<ul>
+<li>26 January 2027 at 11:59 p.m. (Paris time), for an admission decision
+at the end of March 2027. Candidates applying for the ENS doctoral contract
+must make sure to apply during this session.</li>
+<li>18 May 2027 at 11:59 p.m. (Paris time), for an admission decision
+at the end of June 2027.</li>
+</ul><h3>Interview schedule for doctoral contracts</h3>
+<p>Possible interviews: 5 March 2027.</p>
+<h2>Application assessment criteria</h2>
+<li>Economics, Law and Political Science: prior agreement from a research
+supervisor is not required in order to apply.</li>
+"""
+
+
+def test_sciences_po_next_dated_round_is_not_interview_or_decision():
+    assert collect_official_deadline(
+        SCIENCES_HTML, now=NOW, source_url=SCIENCES_PO
+    )[:2] == ("verified", "2027-01-26")
+    assert collect_official_deadline(
+        SCIENCES_HTML, now=datetime(2027, 1, 27, tzinfo=UTC), source_url=SCIENCES_PO
+    )[:2] == ("verified", "2027-05-18")
+
+
+def test_sciences_po_requires_economics_and_both_rounds():
+    for invalid in (
+        SCIENCES_HTML.replace("Economics, Law", "History, Law"),
+        SCIENCES_HTML.replace("18 May 2027", "18 May"),
+        SCIENCES_HTML.replace("Admissions timeline", "Interview timeline"),
+    ):
+        assert collect_official_deadline(
+            invalid, now=NOW, source_url=SCIENCES_PO
+        )[0] != "verified"
