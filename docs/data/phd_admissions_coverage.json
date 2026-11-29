@@ -14,23 +14,23 @@
     "reviewed_source_count": 745,
     "status_counts": {
       "ambiguous_deadline": 1,
-      "fetch_failed": 46,
+      "fetch_failed": 44,
       "no_explicit_deadline": 230,
       "robots_disallowed": 2,
-      "robots_unavailable": 106,
+      "robots_unavailable": 105,
       "unsafe_redirect": 4,
-      "unverified": 2,
+      "unverified": 5,
       "verified": 59
     },
     "reason_counts": {
       "ambiguous_deadline": 1,
       "current_deadline": 59,
-      "fetch_failed": 46,
+      "fetch_failed": 44,
       "no_explicit_deadline": 230,
       "robots_disallowed": 2,
-      "robots_unavailable": 106,
+      "robots_unavailable": 105,
       "unsafe_redirect": 4,
-      "unverified": 2
+      "unverified": 5
     }
   },
   "programmes": [
@@ -59,16 +59,17 @@
     {
       "institution": "Aarhus University",
       "country_code": "DK",
-      "official_programme_url": "https://bss.au.dk/en/research/phd/application/assessment-procedure",
-      "status": "robots_unavailable",
+      "official_programme_url": "https://econ.au.dk/about-us/news-and-events/single-event-item/artikel/phd-information-meeting",
+      "status": "unverified",
       "current_deadline_confirmed": false,
-      "reason": "robots_unavailable",
+      "reason": "unverified",
       "issues": [
-        "robots_unavailable"
+        "unverified",
+        "missing_check"
       ],
-      "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-18T21:06:19Z",
-      "next_scheduled_check_due_at": "2026-11-29T21:06:19Z",
+      "next_action": "Run the bounded official-source check for this programme.",
+      "checked_at": null,
+      "next_scheduled_check_due_at": null,
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -265,22 +266,23 @@
     {
       "institution": "Autonomous University of Barcelona",
       "country_code": "ES",
-      "official_programme_url": "https://www.uab.cat/web/study/phds/phds/all-phd-programmes-1345698226438.html",
-      "status": "fetch_failed",
+      "official_programme_url": "https://www.uab.cat/en/phds/economic-analysis",
+      "status": "unverified",
       "current_deadline_confirmed": false,
-      "reason": "fetch_failed",
+      "reason": "unverified",
       "issues": [
-        "fetch_failed"
+        "unverified",
+        "missing_check"
       ],
-      "next_action": "Check whether the official URL moved or needs an alternative readable university page.",
-      "checked_at": "2026-11-22T21:00:40Z",
-      "next_scheduled_check_due_at": "2026-12-03T21:00:40Z",
+      "next_action": "Run the bounded official-source check for this programme.",
+      "checked_at": null,
+      "next_scheduled_check_due_at": null,
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-23-admissions-v3"
+      "extractor_revision": null
     },
     {
       "institution": "Autonomous University of Madrid",
@@ -752,16 +754,17 @@
     {
       "institution": "Catholic University of Louvain",
       "country_code": "BE",
-      "official_programme_url": "https://www.uclouvain.be/en/enrolment/when-should-i-apply",
-      "status": "fetch_failed",
+      "official_programme_url": "https://uclouvain.be/en/faculties/espo/esl/steps",
+      "status": "unverified",
       "current_deadline_confirmed": false,
-      "reason": "fetch_failed",
+      "reason": "unverified",
       "issues": [
-        "fetch_failed"
+        "unverified",
+        "missing_check"
       ],
-      "next_action": "Check whether the official URL moved or needs an alternative readable university page.",
-      "checked_at": "2026-11-18T21:06:19Z",
-      "next_scheduled_check_due_at": "2026-11-29T21:06:19Z",
+      "next_action": "Run the bounded official-source check for this programme.",
+      "checked_at": null,
+      "next_scheduled_check_due_at": null,
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
