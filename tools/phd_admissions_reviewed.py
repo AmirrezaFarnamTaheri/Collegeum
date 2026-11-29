@@ -55,7 +55,7 @@ def collect_deadline(parser, *, now, source_url, date_pattern, parse_date):
             return _EMPTY
         sections = re.findall(
             r"\bAPPLICATION DEADLINE\s+Degrees Offered\s+"
-            r"Doctor of Philosophy\s*\(PhD\)\s+Deadline\s+(.+?)\s+CONTACT\b",
+            r"Doctor of Philosophy\s*\(PhD\)\s+Deadline\s+(.+?)(?:\s+CONTACT\b|$)",
             parser.text(), re.I,
         )
         candidates = []
