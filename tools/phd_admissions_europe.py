@@ -145,6 +145,49 @@ def collect_deadline(parser, *, now, source_url, date_pattern, parse_date):
         day, excerpt = upcoming[0]
         return "verified", day.isoformat(), excerpt[:180]
 
+    # Sciences Po's central doctoral calendar explicitly covers Economics.
+    # The two admission sessions have different decision dates, not
+    # conflicting application dates. Do not treat the interview schedule
+    # or the Master's application route as a doctoral deadline.
+    if host == "sciencespo.fr" and path == "/ecole-recherche/en/admissions/phd":
+        if not (
+            any(re.fullmatch(r"PhD Admissions", h, re.I) for h in parser.headings)
+            and re.search(
+                r"\bEconomics, Law and Political Science:\s*prior agreement "
+                r"from a research supervisor is not required", text, re.I,
+            )
+        ):
+            return empty
+        sections = _sections(parser, r"Admissions timeline")
+        if len(sections) != 1 or not any(
+            re.search(r"application must be complete and submitted "
+                      r"no later than the deadline for the programme concerned", b, re.I)
+            for b in sections[0]
+        ):
+            return empty
+        rounds = []
+        for block in sections[0]:
+            if "for an admission decision" not in block:
+                continue
+            match = date_pattern.match(block)
+            if match is None or not re.match(
+                r"\s+at\s+11:59\s+p\.m\.\s+\(Paris time\),\s+"
+                r"for an admission decision\b", block[match.end():], re.I,
+            ):
+                return empty
+            day = parse_date(match)
+            if day is None:
+                return empty
+            rounds.append((day, f"PhD application deadline: {match.group()} (Paris time)"))
+        if len(rounds) != 2 or rounds[0][0] >= rounds[1][0]:
+            return "ambiguous_deadline", None, None
+        upcoming = [(day, excerpt) for day, excerpt in rounds
+                    if now.date() <= day <= date(now.year + 2, 12, 31)]
+        if not upcoming:
+            return empty
+        day, excerpt = upcoming[0]
+        return "verified", day.isoformat(), excerpt
+
     # CEU explicitly applies one deadline to all doctoral applicants and
     # links the Economics PhD's requirements from this doctoral-only page.
     # Source: https://www.ceu.edu/admissions/doctoral
