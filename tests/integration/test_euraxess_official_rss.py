@@ -50,3 +50,59 @@ def test_recent_feed_limit_is_observable_without_dropping_candidates():
     assert scraper.discovery_limits
     assert scraper.search_diagnostics["coverage"] == "bounded_recent_feed"
     assert scraper.search_diagnostics["saturated_feeds"] == 1
+
+
+def test_probe_counts_unique_vacancies_and_reports_cap(tmp_path):
+    from types import SimpleNamespace
+
+    from tools.probe_life_sciences_sources import check_sources
+
+    config = tmp_path / "life_sciences.toml"
+    config.write_text(
+        '[[board]]\nname = "life_euraxess"\ntype = "rss"\n'
+        'urls = ["https://euraxess.ec.europa.eu/job-feed/extra?keywords=genomics", '
+        '"https://euraxess.ec.europa.eu/job-feed/extra?keywords=epigenetics"]\n'
+        'allowed_link_hosts = ["euraxess.ec.europa.eu"]\n'
+        'rss_recent_limit = 10\nquery_result_diversity_required = true\n',
+        encoding="utf-8",
+    )
+    links = [
+        "https://euraxess.ec.europa.eu/jobs/123?tracking=1",
+        "https://euraxess.ec.europa.eu/jobs/123/",
+        "https://evil.example/jobs/456",
+    ] * 3 + ["https://euraxess.ec.europa.eu/jobs/search"]
+    items = "".join(
+        f"<item><title>PhD</title><link>{link}</link></item>" for link in links
+    )
+    xml = f"<rss version='2.0'><channel><title>Jobs</title>{items}</channel></rss>"
+
+    class Client:
+        def get(self, url, *, use_cache=False):
+            return SimpleNamespace(status=200, ok=True, text=xml)
+
+    observed = check_sources(Client(), config, limit=1)["sources"]["life_euraxess"]
+    assert observed["vacancy_links"] == 1
+    assert observed["query_result_signal"] == "identical_nonempty"
+    assert observed["status"] == "partial"
+    assert observed["coverage"] == "bounded_recent_feed"
+    assert observed["saturated_feeds"] == 2
+    assert "/jobs/123" not in str(observed)
+
+
+def test_incomplete_rss_fetch_does_not_diagnose_identical_queries():
+    from predoc_pipeline.boards.config import SourceConfig
+    from predoc_pipeline.boards.scrapers.rss import RSSScraper
+
+    scraper = RSSScraper(
+        SourceConfig(name="euraxess", type="rss", rss_recent_limit=10,
+                     allowed_link_hosts=["euraxess.ec.europa.eu"],
+                     query_result_diversity_required=True,
+                     urls=["https://example.org/a", "https://example.org/b",
+                           "https://example.org/c"]),
+        None,
+    )
+    xml = ("<rss version='2.0'><channel><title>Jobs</title>"
+           "<item><title>PhD</title>"
+           "<link>https://euraxess.ec.europa.eu/jobs/123</link></item></channel></rss>")
+    scraper.parse_postings([xml, xml])
+    assert not scraper.discovery_limits
