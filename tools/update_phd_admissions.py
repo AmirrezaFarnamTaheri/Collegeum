@@ -47,7 +47,7 @@ USER_AGENT = "CollegeumAdmissionsMonitor/1.0 (+https://github.com/AmirrezaFarnam
 CHECK_INTERVAL = timedelta(days=11)
 # Bump only when official HTML interpretation changes. Readable negatives
 # checked with an older revision receive one safe early recheck.
-EXTRACTOR_REVISION = "2026-11-28-admissions-v20"
+EXTRACTOR_REVISION = "2026-11-29-admissions-v21"
 EXPIRY = timedelta(days=14)
 MAX_HTML_BYTES = 1024 * 1024
 MAX_ROBOTS_BYTES = 256 * 1024
@@ -2122,6 +2122,27 @@ _LINK_RELEVANCE = re.compile(
     r"\b(?:admissions?|applications?|apply|deadlines?|"
     r"fees|funding|scholarships?|eligibility|requirements?)\b", re.I,
 )
+# Recognize admissions navigation in the languages of the registered
+# programmes, without treating these labels as verified deadline evidence.
+_LOCAL_ADMISSIONS = re.compile(
+    r"\b(?:convocatorias?|inscripci[oó]n(?:es)?|preinscripci[oó]n|"
+    r"admisi[oó]n(?:es)?|solicitud(?:es)?|plazos?|postulaci[oó]n|"
+    r"sele[cç][aã]o|inscri[cç][aã]o|inscri[cç][oõ]es|candidaturas?|"
+    r"processo\s+seletivo|edital|editais|bewerbung(?:sfrist|en)?|"
+    r"zulassung|zulassungsfristen?|einschreibung|ausschreibung|"
+    r"candidature?s?|admissioni?|ammission[ei]|band[oi]|scadenze?)\b|"
+    r"(?:出願|募集要項|入学試験|招生简章|报名|招生|모집요강|지원서|입학)",
+    re.I,
+)
+_LOCAL_DOCTORAL = re.compile(
+    r"\b(?:doctorados?|doutorados?|doktorat|doktoranden?|promotion|"
+    r"doctorat|dottorato|doktorgrad)\b|(?:博士|박사)", re.I,
+)
+_LOCAL_EXCLUDED = re.compile(
+    r"\b(?:pregrado|licenciatura|bachelor|grundstudium|laurea\s+triennale|"
+    r"admisión\s+de\s+grado|masterado|maestr[ií]a|mestrado)\b", re.I,
+)
+
 _LINK_SKIP = re.compile(
     r"\.(?:pdf|docx?|xlsx?|zip|png|jpe?g)(?:$|\?)|"
     r"/(?:login|log-in|signin|sign-in|signup|register|logout|"
@@ -2183,9 +2204,16 @@ def select_official_links(
         ):
             continue
         blob = f"{label} {candidate_path.replace('-', ' ')}"
-        if not _LINK_RELEVANCE.search(blob):
+        local_admission = bool(_LOCAL_ADMISSIONS.search(blob))
+        if not _LINK_RELEVANCE.search(blob) and not local_admission:
             continue
         score = 1
+        if local_admission:
+            score += 3
+        if _LOCAL_DOCTORAL.search(blob):
+            score += 6
+        if _LOCAL_EXCLUDED.search(blob) and not masters_stage:
+            score -= 9
         if re.search(r"/(?:phd|doctoral|doctorate)(?:/|$)", candidate_path):
             score += 8
         if re.search(r"admissions?|applications?|deadlines?|apply", blob, re.I):
@@ -2710,10 +2738,11 @@ def refresh(seeds: dict, public: dict, *, now: datetime, batch_size: int,
 
 def refresh_inconclusive(
     seeds: dict, public: dict, *, now: datetime, batch_size: int = 40,
-    fetcher=check_official_url,
+    fetcher=check_official_url, include_due_unresolved: bool = False,
 ) -> dict:
     """Review readable misses, ambiguous evidence and new links exactly once.
 
+    Optionally include failed and restricted sources due under normal cadence.
     Never retry provider-blocked or failed sources early. Snapshot the cohort
     before refreshing: a confirmed date must not cause a row to be skipped.
     Scheduled runs retain their independent 25-source budget.
@@ -2725,6 +2754,14 @@ def refresh_inconclusive(
         i for i, row in enumerate(public["programmes"])
         if row.get("status")
         in {"no_explicit_deadline", "ambiguous_deadline", "unverified"}
+        or (
+            include_due_unresolved
+            and row.get("status") in {
+                "fetch_failed", "robots_unavailable", "robots_disallowed",
+                "unsafe_redirect", "stale",
+            }
+            and eligible_for_check(row, now=now)
+        )
     ]
     updated = public
     for start in range(0, len(indices), batch_size):
@@ -2744,6 +2781,10 @@ def main(argv: list[str] | None = None) -> int:
         help="One-off review of readable misses, ambiguous dates and new links",
     )
     parser.add_argument(
+        "--include-due-unresolved", action="store_true",
+        help="Include unresolved access failures due for their normal recheck",
+    )
+    parser.add_argument(
         "--recheck-no-explicit", action="store_true",
         help="On trusted parser updates, retry accessible uncorroborated pages",
     )
@@ -2758,6 +2799,7 @@ def main(argv: list[str] | None = None) -> int:
     if args.recheck_all_readable:
         updated = refresh_inconclusive(
             seeds, public, now=now, batch_size=min(args.batch_size, 40),
+            include_due_unresolved=args.include_due_unresolved,
         )
     else:
         updated = refresh(

@@ -8,7 +8,7 @@ from __future__ import annotations
 
 import re
 from datetime import date, datetime
-from urllib.parse import urlsplit
+from urllib.parse import urljoin, urlsplit
 
 _TIME = r"(?:[01]?\d|2[0-3]):[0-5]\d"
 _ZONE = r"(?:CET|CEST|Central European (?:Summer )?Time)"
@@ -97,6 +97,96 @@ def collect_deadline(parser, *, now, source_url, date_pattern, parse_date):
     empty = ("no_explicit_deadline", None, None)
     if source.scheme != "https":
         return None
+
+    # HEC offers two explicitly dated and equally considered admission rounds.
+    # Its common doctoral route links the Economics and Decision Sciences
+    # specialization. Preserve the next *hard* round cutoff, not the preferred
+    # deadline, interviews, or opening date. A missing round is not evidence.
+    if host == "hec.edu" and path == "/en/phd-program/admissions":
+        economics = any(
+            re.fullmatch(r"Economics (?:and|&) Decision Sciences", label, re.I)
+            and (target := urlsplit(urljoin(source_url or "", href))).scheme == "https"
+            and (target.hostname or "").removeprefix("www.") == host
+            and target.path.rstrip("/") == (
+                "/en/phd-program/research-areas/economics-and-decision-sciences"
+            )
+            for href, label in parser.links
+        )
+        if not (economics and any(
+            re.fullmatch(r"Apply for the HEC PhD Program", value, re.I)
+            for _, value in parser.tagged_blocks
+        ) and re.search(r"\bwe offer two admissions rounds\b", text, re.I)):
+            return empty
+        rounds = []
+        for heading, role in (
+            ("Round I", r"Final deadline:\s*"),
+            ("Round II", r"Deadline:\s*"),
+        ):
+            sections = _sections(parser, heading)
+            if len(sections) != 1:
+                return empty
+            blocks = [block for block in sections[0] if re.match(role, block, re.I)]
+            if len(blocks) != 1:
+                return "ambiguous_deadline", None, None
+            label = re.match(role, blocks[0], re.I)
+            match = date_pattern.match(blocks[0], label.end()) if label else None
+            day = parse_date(match) if match else None
+            if day is None or not re.fullmatch(
+                r"\s*(?:midnight)?\s*[.]?\s*", blocks[0][match.end():], re.I,
+            ):
+                return empty
+            rounds.append((day, f"{heading}: {blocks[0]}"))
+        if rounds[0][0] >= rounds[1][0]:
+            return "ambiguous_deadline", None, None
+        upcoming = [(day, excerpt) for day, excerpt in rounds
+                    if now.date() <= day <= date(now.year + 2, 12, 31)]
+        if not upcoming:
+            return empty
+        day, excerpt = upcoming[0]
+        return "verified", day.isoformat(), excerpt[:180]
+
+    # Sciences Po's central doctoral calendar explicitly covers Economics.
+    # The two admission sessions have different decision dates, not
+    # conflicting application dates. Do not treat the interview schedule
+    # or the Master's application route as a doctoral deadline.
+    if host == "sciencespo.fr" and path == "/ecole-recherche/en/admissions/phd":
+        if not (
+            any(re.fullmatch(r"PhD Admissions", h, re.I) for h in parser.headings)
+            and re.search(
+                r"\bEconomics, Law and Political Science:\s*prior agreement "
+                r"from a research supervisor is not required", text, re.I,
+            )
+        ):
+            return empty
+        sections = _sections(parser, r"Admissions timeline")
+        if len(sections) != 1 or not any(
+            re.search(r"application must be complete and submitted "
+                      r"no later than the deadline for the programme concerned", b, re.I)
+            for b in sections[0]
+        ):
+            return empty
+        rounds = []
+        for block in sections[0]:
+            if "for an admission decision" not in block:
+                continue
+            match = date_pattern.match(block)
+            if match is None or not re.match(
+                r"\s+at\s+11:59\s+p\.m\.\s+\(Paris time\),\s+"
+                r"for an admission decision\b", block[match.end():], re.I,
+            ):
+                return empty
+            day = parse_date(match)
+            if day is None:
+                return empty
+            rounds.append((day, f"PhD application deadline: {match.group()} (Paris time)"))
+        if len(rounds) != 2 or rounds[0][0] >= rounds[1][0]:
+            return "ambiguous_deadline", None, None
+        upcoming = [(day, excerpt) for day, excerpt in rounds
+                    if now.date() <= day <= date(now.year + 2, 12, 31)]
+        if not upcoming:
+            return empty
+        day, excerpt = upcoming[0]
+        return "verified", day.isoformat(), excerpt
 
     # CEU explicitly applies one deadline to all doctoral applicants and
     # links the Economics PhD's requirements from this doctoral-only page.
