@@ -919,14 +919,13 @@
     {
       "institution": "Dalhousie University",
       "country_code": "CA",
-      "official_programme_url": "https://www.dal.ca/faculty/science/economics/programs/graduate-programs/doctor-of-philosophyphd.html",
+      "official_programme_url": "https://apply.dal.ca/portal/program-explorer?cmd=details_page&program=PHD-ECON",
       "programme_structure_hint": null,
-      "status": "unsafe_redirect",
-      "checked_at": "2026-11-28T16:21:40Z",
+      "status": "unverified",
+      "checked_at": null,
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-11-24-admissions-v18",
       "official_details": {},
       "investigated_urls": []
     },
@@ -2562,16 +2561,15 @@
     {
       "institution": "Northwestern University",
       "country_code": "US",
-      "official_programme_url": "https://www.economics.northwestern.edu/graduate/prospective/admissions.html",
+      "official_programme_url": "https://economics.northwestern.edu/graduate/prospective/admissions.html",
       "programme_structure_hint": null,
-      "status": "robots_unavailable",
-      "checked_at": "2026-11-22T20:20:32Z",
+      "status": "unverified",
+      "checked_at": null,
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "official_details": {},
-      "investigated_urls": [],
-      "extractor_revision": "2026-11-22-admissions-v2"
+      "investigated_urls": []
     },
     {
       "institution": "Norwegian University of Life Sciences",
