@@ -40,13 +40,14 @@ def collect_deadline(parser, *, now, source_url, date_pattern, parse_date):
             or source.port not in (None, 443)):
         return _EMPTY
 
-    def full_day(raw):
+    def strip_weekday(raw):
         # Dalhousie's table prints a weekday before the full calendar date.
-        value = re.sub(
+        return re.sub(
             r"^(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday),\s*",
             "", raw.strip(), flags=re.I,
         )
-        match = date_pattern.fullmatch(value)
+    def full_day(raw):
+        match = date_pattern.fullmatch(strip_weekday(raw))
         return parse_date(match) if match else None
 
     if host == "gsas.harvard.edu":
@@ -141,7 +142,7 @@ def collect_deadline(parser, *, now, source_url, date_pattern, parse_date):
                     incomplete = True
                     continue
                 candidates.append((international, "Economics PhD application deadline: "
-                                   + row[2].split(", ", 1)[-1]))
+                                   + strip_weekday(row[2])))
         return _choose(candidates, now, incomplete)
 
     # CEMFI's integrated doctoral coursework route has a separate funding
