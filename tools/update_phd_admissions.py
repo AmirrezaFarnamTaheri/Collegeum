@@ -47,7 +47,7 @@ USER_AGENT = "CollegeumAdmissionsMonitor/1.0 (+https://github.com/AmirrezaFarnam
 CHECK_INTERVAL = timedelta(days=11)
 # Bump only when official HTML interpretation changes. Readable negatives
 # checked with an older revision receive one safe early recheck.
-EXTRACTOR_REVISION = "2026-11-28-admissions-v20"
+EXTRACTOR_REVISION = "2026-11-29-admissions-v21"
 EXPIRY = timedelta(days=14)
 MAX_HTML_BYTES = 1024 * 1024
 MAX_ROBOTS_BYTES = 256 * 1024
@@ -2710,10 +2710,11 @@ def refresh(seeds: dict, public: dict, *, now: datetime, batch_size: int,
 
 def refresh_inconclusive(
     seeds: dict, public: dict, *, now: datetime, batch_size: int = 40,
-    fetcher=check_official_url,
+    fetcher=check_official_url, include_due_unresolved: bool = False,
 ) -> dict:
     """Review readable misses, ambiguous evidence and new links exactly once.
 
+    Optionally include failed and restricted sources due under normal cadence.
     Never retry provider-blocked or failed sources early. Snapshot the cohort
     before refreshing: a confirmed date must not cause a row to be skipped.
     Scheduled runs retain their independent 25-source budget.
@@ -2725,6 +2726,14 @@ def refresh_inconclusive(
         i for i, row in enumerate(public["programmes"])
         if row.get("status")
         in {"no_explicit_deadline", "ambiguous_deadline", "unverified"}
+        or (
+            include_due_unresolved
+            and row.get("status") in {
+                "fetch_failed", "robots_unavailable", "robots_disallowed",
+                "unsafe_redirect", "stale",
+            }
+            and eligible_for_check(row, now=now)
+        )
     ]
     updated = public
     for start in range(0, len(indices), batch_size):
@@ -2744,6 +2753,10 @@ def main(argv: list[str] | None = None) -> int:
         help="One-off review of readable misses, ambiguous dates and new links",
     )
     parser.add_argument(
+        "--include-due-unresolved", action="store_true",
+        help="Include unresolved access failures due for their normal recheck",
+    )
+    parser.add_argument(
         "--recheck-no-explicit", action="store_true",
         help="On trusted parser updates, retry accessible uncorroborated pages",
     )
@@ -2758,6 +2771,7 @@ def main(argv: list[str] | None = None) -> int:
     if args.recheck_all_readable:
         updated = refresh_inconclusive(
             seeds, public, now=now, batch_size=min(args.batch_size, 40),
+            include_due_unresolved=args.include_due_unresolved,
         )
     else:
         updated = refresh(
