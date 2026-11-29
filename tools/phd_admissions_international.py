@@ -10,7 +10,7 @@ import re
 from collections.abc import Callable
 from datetime import date, datetime
 from typing import Any
-from urllib.parse import urlsplit
+from urllib.parse import parse_qs, urlsplit
 
 Result = tuple[str, str | None, str | None]
 NO_DATE: Result = ("no_explicit_deadline", None, None)
@@ -61,6 +61,60 @@ def collect_deadline(
     path = source.path.rstrip("/")
     text = parser.text()
     candidates: list[tuple[date, str]] = []
+
+    # Dalhousie's public program explorer contains the explicit current
+    # intake, applicant-group columns and doctoral Economics programme ID.
+    # The department's older admissions page states only a recurring date.
+    if host == "apply.dal.ca" and path == "/portal/program-explorer":
+        if (
+            parse_qs(source.query) != {"cmd": ["details_page"], "program": ["PHD-ECON"]}
+            or source.scheme != "https" or source.username or source.password
+            or "Economics (PhD)" not in parser.headings
+            or "Faculty of Science, Doctoral Degree" not in text
+        ):
+            return NO_DATE
+        header = [
+            "Term", "Application Opens", "International Applicant Deadline",
+            "Canadian Applicant Deadline",
+        ]
+        incomplete = False
+        for table in parser.tables:
+            if not table or table[0] != header:
+                continue
+            for row in table[1:]:
+                if not row:
+                    continue
+                try:
+                    intake = datetime.strptime(row[0], "%Y %B").date()
+                except ValueError:
+                    incomplete = True
+                    continue
+                if intake < now.date().replace(day=1):
+                    continue
+                if len(row) != len(header):
+                    incomplete = True
+                    continue
+                dates = []
+                for cell in row[2:]:
+                    raw = re.sub(
+                        r"^(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday),\s*",
+                        "", cell, flags=re.I,
+                    )
+                    match = date_pattern.fullmatch(raw)
+                    day = parse_date(match) if match else None
+                    if day is None or day >= intake:
+                        incomplete = True
+                        break
+                    dates.append(day)
+                if len(dates) != 2:
+                    continue
+                if dates[0] != dates[1]:
+                    return AMBIGUOUS
+                candidates.append((dates[0], (
+                    "Economics (PhD) — " + row[0] + " — International Applicant Deadline: "
+                    + row[2] + "; Canadian Applicant Deadline: " + row[3]
+                )))
+        return _result(candidates, now, incomplete=incomplete)
 
     # https://applygrad.mcmaster.ca/portal/start_your_app?cmd=get_results&selectedterm=sept
     # The public application inventory has a blank Apply Now column. Remove
