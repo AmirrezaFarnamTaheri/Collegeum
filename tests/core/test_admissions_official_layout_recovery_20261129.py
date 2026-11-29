@@ -49,13 +49,15 @@ def test_cemfi_coursework_admission_cutoff_is_not_funding_date():
     for bad in (
         CEMFI_HTML.replace("15 April 2027", "15 April"),
         CEMFI_HTML.replace("Doctoral Program", "Master Program"),
-        CEMFI_HTML.replace("starting with the coursework stage", "starting with the research stage"),
+        CEMFI_HTML.replace("starting with the coursework stage",
+                           "starting with the research stage"),
     ):
         assert collect_official_deadline(bad, now=NOW, source_url=CEMFI)[0] != "verified"
 
 
 def test_aarhus_event_requires_economics_scope_and_explicit_application_cutoff():
-    url = "https://econ.au.dk/about-us/news-and-events/single-event-item/artikel/phd-information-meeting"
+    url = ("https://econ.au.dk/about-us/news-and-events/"
+           "single-event-item/artikel/phd-information-meeting")
     html = """
     <h1>Are you ready to take the next step in your academic journey?</h1>
     <p>The PhD programme in Economics and Business Economics at Aarhus BSS
