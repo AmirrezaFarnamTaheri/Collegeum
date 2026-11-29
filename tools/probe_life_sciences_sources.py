@@ -19,6 +19,7 @@ from urllib.parse import parse_qs, unquote, urljoin, urlsplit
 from bs4 import BeautifulSoup
 
 from predoc_pipeline.boards.config import load_board_sources
+from predoc_pipeline.boards.scrapers.rss import recent_vacancy_url
 from predoc_pipeline.core.query_result_diversity import identical_nonempty_query_results
 from predoc_pipeline.ingest.http import PoliteClient
 from predoc_pipeline.ingest.life_sciences import load_life_sources
@@ -215,6 +216,12 @@ def check_sources(
         endpoints: list[dict[str, Any]] = []
         vacancy_urls: set[str] = set()
         rss_entry_count = 0
+        recent_limit = source.opt("rss_recent_limit") if source.type == "rss" else None
+        saturated_feeds = 0
+        allowed_hosts = {
+            host.casefold() for host in source.opt("allowed_link_hosts", [])
+            if isinstance(host, str) and host
+        }
         query_observations: list[tuple[str, set[str]]] = []
         for url in urls:
             try:
@@ -231,7 +238,29 @@ def check_sources(
             )
             matched = 0
             if response.ok:
-                if source.type == "rss":
+                if source.type == "rss" and recent_limit:
+                    import feedparser
+
+                    feed = feedparser.parse(response.text[:MAX_PARSE_CHARS])
+                    if not feed.version:
+                        status = "invalid_feed"
+                    else:
+                        if feed.bozo:
+                            status = "invalid_feed"
+                        if len(feed.entries) >= recent_limit:
+                            saturated_feeds += 1
+                        links = {
+                            canonical for entry in feed.entries
+                            if entry.get("title")
+                            and (canonical := recent_vacancy_url(
+                                entry.get("link") or "", allowed_hosts
+                            )) is not None
+                        }
+                        matched = len(links)
+                        vacancy_urls.update(links)
+                        if source.opt("query_result_diversity_required") is True:
+                            query_observations.append((url, links))
+                elif source.type == "rss":
                     matched = feed_entries(response.text)
                     rss_entry_count += matched
                 elif source.type == "link_scan":
@@ -259,7 +288,10 @@ def check_sources(
             endpoints.append(entry)
 
         states = [item["status"] for item in endpoints]
-        problems = {"blocked_robots", "http_error", "invalid_pattern", "unsupported_scraper"}
+        problems = {
+            "blocked_robots", "http_error", "invalid_pattern", "unsupported_scraper",
+            "invalid_feed",
+        }
         if "ok" in states:
             status = "partial" if any(s in problems for s in states) else "ok"
         elif all(s == "no_recognized_vacancy_links" for s in states):
@@ -279,19 +311,27 @@ def check_sources(
                 status = "partial"
             else:
                 query_result_signal = "distinct_nonempty"
+        if recent_limit and saturated_feeds and status == "ok":
+            status = "partial"
         report["sources"][source.name] = {
             "status": status,
             "http_status": endpoints[0]["http_status"],  # compatibility
             "vacancy_links": (
-                len(vacancy_urls) if source.type == "link_scan"
+                len(vacancy_urls) if source.type == "link_scan" or recent_limit
                 else rss_entry_count
             ),
             "urls_total": len(urls), "urls_checked": len(endpoints),
             "endpoints": endpoints,
         }
+        if recent_limit:
+            report["sources"][source.name].update({
+                "coverage": "bounded_recent_feed",
+                "advertised_daily_limit": recent_limit,
+                "saturated_feeds": saturated_feeds,
+            })
         if query_result_signal is not None:
             report["sources"][source.name]["query_result_signal"] = query_result_signal
-        if source.type == "link_scan":
+        if source.type == "link_scan" or recent_limit:
             # Count repeated index anchors by exact observed URL. These are
             # duplicate *search appearances*, not duplicated vacancies.
             source_candidate_urls[source.name] = set(vacancy_urls)
@@ -304,7 +344,7 @@ def check_sources(
             # an unvalidated link just because a broad regex matched a path.
             expected_host = urlsplit(urls[0]).hostname
             same_origin: list[str] = []
-            if source.type == "link_scan":
+            if source.type == "link_scan" or recent_limit:
                 for candidate in sorted(vacancy_urls):
                     try:
                         parsed = urlsplit(candidate)
