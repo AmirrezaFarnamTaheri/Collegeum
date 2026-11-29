@@ -37,7 +37,8 @@ def test_recent_feed_limit_is_observable_without_dropping_candidates():
     from predoc_pipeline.boards.scrapers.rss import RSSScraper
 
     scraper = RSSScraper(SourceConfig(name="euraxess", type="rss",
-                                    rss_recent_limit=10), None)
+                                    rss_recent_limit=10,
+                                    allowed_link_hosts=["euraxess.ec.europa.eu"]), None)
     items = "".join(
         f"<item><title>PhD {i}</title>"
         f"<link>https://euraxess.ec.europa.eu/jobs/{i}</link></item>"
