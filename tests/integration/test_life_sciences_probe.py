@@ -51,8 +51,10 @@ def test_probe_distinguishes_robots_denials_and_vacancy_links() -> None:
                 )
             return SimpleNamespace(
                 ok=True, status=200,
-                text="<a href='https://euraxess.ec.europa.eu/jobs/123456'>"
-                     "PhD in epigenetics</a>",
+                text="<rss version='2.0'><channel><title>Jobs</title>"
+                     "<item><title>PhD in epigenetics</title>"
+                     "<link>https://euraxess.ec.europa.eu/jobs/123456</link>"
+                     "</item></channel></rss>",
                 error="",
             )
 
@@ -82,7 +84,7 @@ def test_empty_javascript_shell_is_not_marked_working() -> None:
     result = check_sources(Client(), CATALOG, region="core", limit=2)
     assert result["sources"]["life_linkedin"]["status"] == "requires_adapter_probe"
     assert all(
-        item["status"] == "no_recognized_vacancy_links"
+        item["status"] == "invalid_feed"
         for name, item in result["sources"].items() if name != "life_linkedin"
     )
 
