@@ -47,7 +47,7 @@ USER_AGENT = "CollegeumAdmissionsMonitor/1.0 (+https://github.com/AmirrezaFarnam
 CHECK_INTERVAL = timedelta(days=11)
 # Bump only when official HTML interpretation changes. Readable negatives
 # checked with an older revision receive one safe early recheck.
-EXTRACTOR_REVISION = "2026-11-29-admissions-v21"
+EXTRACTOR_REVISION = "2026-11-29-admissions-v22"
 EXPIRY = timedelta(days=14)
 MAX_HTML_BYTES = 1024 * 1024
 MAX_ROBOTS_BYTES = 256 * 1024
@@ -2191,13 +2191,28 @@ def select_official_links(
     masters_stage = bool(re.search(r"phd[-_ ]?track", source_path))
     for href, label in parser.links:
         candidate = _institutional_url(href, source_url)
-        if not candidate or candidate == source_url:
+        if not candidate:
+            continue
+        # UI-state parameters do not identify a separate admissions page.
+        # Retain all other query parameters (programme IDs, language, etc.).
+        parts = urllib.parse.urlsplit(candidate)
+        if parts.query:
+            parameters = urllib.parse.parse_qsl(parts.query, keep_blank_values=True)
+            relevant = [(key, value) for key, value in parameters
+                        if key.casefold() not in {"menu-collapse", "utm_source",
+                                                 "utm_medium", "utm_campaign"}]
+            if len(relevant) != len(parameters):
+                candidate = urllib.parse.urlunsplit(
+                    parts._replace(query=urllib.parse.urlencode(relevant)),
+                )
+        if candidate == source_url:
             continue
         candidate_path = urllib.parse.urlsplit(candidate).path.lower()
         if (
             not masters_stage
             and re.search(
-                r"/(?:masters?-degrees?|masters?-programmes?|master-s-programs?|master-s-programmes?|"
+                r"/(?:masters?-degrees?|masters?-programs?|masters?-programmes?|"
+                r"master-s-programs?|master-s-programmes?|grande-ecole-masters|"
                 r"summer-school|undergraduate|bachelors?)(?:/|$)",
                 candidate_path,
             )

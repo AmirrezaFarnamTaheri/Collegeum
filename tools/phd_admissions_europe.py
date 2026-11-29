@@ -159,6 +159,22 @@ def collect_deadline(parser, *, now, source_url, date_pattern, parse_date):
         ):
             return empty
         sections = _sections(parser, r"Admissions timeline")
+        # Some templates render the timeline title as a bold paragraph.
+        # Keep the same explicit boundaries and reject duplicate sections.
+        labels = [
+            index for index, (tag, value) in enumerate(parser.tagged_blocks)
+            if tag == "p" and re.fullmatch(r"Admissions timeline", value, re.I)
+        ]
+        for index in labels:
+            blocks = []
+            for tag, value in parser.tagged_blocks[index + 1:]:
+                if re.fullmatch(r"h[1-6]", tag) or re.fullmatch(
+                    r"Admissions timeline|Interview schedule for doctoral contracts",
+                    value, re.I,
+                ):
+                    break
+                blocks.append(value)
+            sections.append(blocks)
         if len(sections) != 1 or not any(
             re.search(r"application must be complete and submitted "
                       r"no later than the deadline for the programme concerned", b, re.I)
