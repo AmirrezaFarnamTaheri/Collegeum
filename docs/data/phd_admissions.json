@@ -1,7 +1,7 @@
 {
   "kind": "economics_phd_admissions_observations",
   "scope": "official_programme_sources_only",
-  "generated_at": "2026-11-30T13:44:51Z",
+  "generated_at": "2026-11-30T22:36:25Z",
   "source": {
     "name": "Economics PhD App Deadlines",
     "author": "Paul L. Tran",
@@ -167,13 +167,14 @@
       "country_code": "US",
       "official_programme_url": "https://cla.auburn.edu/economics/graduate-program/admission-information/",
       "programme_structure_hint": null,
-      "status": "robots_unavailable",
-      "checked_at": "2026-11-19T21:23:46Z",
+      "status": "fetch_failed",
+      "checked_at": "2026-11-30T22:36:25Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "official_details": {},
-      "investigated_urls": []
+      "investigated_urls": [],
+      "extractor_revision": "2026-11-29-admissions-v23"
     },
     {
       "institution": "Auckland University of Technology",
@@ -1840,12 +1841,13 @@
       "official_programme_url": "https://econ.jhu.edu/graduate/phd-program/admissions/",
       "programme_structure_hint": null,
       "status": "robots_unavailable",
-      "checked_at": "2026-11-19T18:17:11Z",
+      "checked_at": "2026-11-30T22:36:25Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "official_details": {},
-      "investigated_urls": []
+      "investigated_urls": [],
+      "extractor_revision": "2026-11-29-admissions-v23"
     },
     {
       "institution": "Jönköping University",
@@ -1904,12 +1906,13 @@
       "official_programme_url": "https://www.kcl.ac.uk/business/research/phd-pages/phd-home",
       "programme_structure_hint": "PhD only",
       "status": "robots_unavailable",
-      "checked_at": "2026-11-19T18:17:11Z",
+      "checked_at": "2026-11-30T22:36:25Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "official_details": {},
-      "investigated_urls": []
+      "investigated_urls": [],
+      "extractor_revision": "2026-11-29-admissions-v23"
     },
     {
       "institution": "Kobe University",
@@ -2039,12 +2042,13 @@
       "official_programme_url": "https://www.lincoln.ac.nz/study/apply-and-enrol/apply/",
       "programme_structure_hint": "PhD only",
       "status": "fetch_failed",
-      "checked_at": "2026-11-19T18:17:11Z",
+      "checked_at": "2026-11-30T22:36:25Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "official_details": {},
-      "investigated_urls": []
+      "investigated_urls": [],
+      "extractor_revision": "2026-11-29-admissions-v23"
     },
     {
       "institution": "Lingnan University",
@@ -2084,12 +2088,13 @@
       "official_programme_url": "https://www.econ.lmu.de/en/faculty/mgse/program-application/index.html",
       "programme_structure_hint": "PhD only",
       "status": "unsafe_redirect",
-      "checked_at": "2026-11-19T18:17:11Z",
+      "checked_at": "2026-11-30T22:36:25Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "official_details": {},
-      "investigated_urls": []
+      "investigated_urls": [],
+      "extractor_revision": "2026-11-29-admissions-v23"
     },
     {
       "institution": "London Business School",
@@ -2116,12 +2121,13 @@
       "official_programme_url": "https://www.lse.ac.uk/economics/study/research/phd-admissions-faqs",
       "programme_structure_hint": "Master's + PhD",
       "status": "robots_unavailable",
-      "checked_at": "2026-11-19T18:17:11Z",
+      "checked_at": "2026-11-30T22:36:25Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "official_details": {},
-      "investigated_urls": []
+      "investigated_urls": [],
+      "extractor_revision": "2026-11-29-admissions-v23"
     },
     {
       "institution": "Loughborough University",
@@ -2368,12 +2374,13 @@
       "official_programme_url": "https://www.monash.edu/business/research/phd-programs/how-to-apply/integrated",
       "programme_structure_hint": "PhD only",
       "status": "robots_unavailable",
-      "checked_at": "2026-11-19T18:17:11Z",
+      "checked_at": "2026-11-30T22:36:25Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "official_details": {},
-      "investigated_urls": []
+      "investigated_urls": [],
+      "extractor_revision": "2026-11-29-admissions-v23"
     },
     {
       "institution": "Nagoya City University",
@@ -2533,12 +2540,13 @@
       "official_programme_url": "https://gsas.nyu.edu/admissions/gsas-application-resource-center/2017-programs--requirements--and-deadlines/economics.html",
       "programme_structure_hint": null,
       "status": "robots_unavailable",
-      "checked_at": "2026-11-19T18:17:11Z",
+      "checked_at": "2026-11-30T22:36:25Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "official_details": {},
-      "investigated_urls": []
+      "investigated_urls": [],
+      "extractor_revision": "2026-11-29-admissions-v23"
     },
     {
       "institution": "Newcastle University",

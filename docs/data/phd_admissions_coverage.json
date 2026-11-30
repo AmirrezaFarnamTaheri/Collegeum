@@ -1,7 +1,7 @@
 {
   "kind": "economics_phd_admissions_coverage_audit",
-  "audited_at": "2026-11-30T13:45:05Z",
-  "catalogue_generated_at": "2026-11-30T13:44:51Z",
+  "audited_at": "2026-11-30T22:36:31Z",
+  "catalogue_generated_at": "2026-11-30T22:36:25Z",
   "scope": "stored_evidence_only_no_network",
   "metadata_issues": [],
   "unexpected_observations": [],
@@ -14,20 +14,20 @@
     "reviewed_source_count": 750,
     "status_counts": {
       "ambiguous_deadline": 1,
-      "fetch_failed": 44,
+      "fetch_failed": 45,
       "no_explicit_deadline": 229,
       "robots_disallowed": 2,
-      "robots_unavailable": 109,
+      "robots_unavailable": 108,
       "unsafe_redirect": 5,
       "verified": 60
     },
     "reason_counts": {
       "ambiguous_deadline": 1,
       "current_deadline": 60,
-      "fetch_failed": 44,
+      "fetch_failed": 45,
       "no_explicit_deadline": 229,
       "robots_disallowed": 2,
-      "robots_unavailable": 109,
+      "robots_unavailable": 108,
       "unsafe_redirect": 5
     }
   },
@@ -200,21 +200,21 @@
       "institution": "Auburn University",
       "country_code": "US",
       "official_programme_url": "https://cla.auburn.edu/economics/graduate-program/admission-information/",
-      "status": "robots_unavailable",
+      "status": "fetch_failed",
       "current_deadline_confirmed": false,
-      "reason": "robots_unavailable",
+      "reason": "fetch_failed",
       "issues": [
-        "robots_unavailable"
+        "fetch_failed"
       ],
-      "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-19T21:23:46Z",
-      "next_scheduled_check_due_at": "2026-11-30T21:23:46Z",
+      "next_action": "Check whether the official URL moved or needs an alternative readable university page.",
+      "checked_at": "2026-11-30T22:36:25Z",
+      "next_scheduled_check_due_at": "2026-12-11T22:36:25Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": null
+      "extractor_revision": "2026-11-29-admissions-v23"
     },
     {
       "institution": "Auckland University of Technology",
@@ -2337,14 +2337,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-19T18:17:11Z",
-      "next_scheduled_check_due_at": "2026-11-30T18:17:11Z",
+      "checked_at": "2026-11-30T22:36:25Z",
+      "next_scheduled_check_due_at": "2026-12-11T22:36:25Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": null
+      "extractor_revision": "2026-11-29-admissions-v23"
     },
     {
       "institution": "Jönköping University",
@@ -2424,14 +2424,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-19T18:17:11Z",
-      "next_scheduled_check_due_at": "2026-11-30T18:17:11Z",
+      "checked_at": "2026-11-30T22:36:25Z",
+      "next_scheduled_check_due_at": "2026-12-11T22:36:25Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": null
+      "extractor_revision": "2026-11-29-admissions-v23"
     },
     {
       "institution": "Kobe University",
@@ -2597,14 +2597,14 @@
         "fetch_failed"
       ],
       "next_action": "Check whether the official URL moved or needs an alternative readable university page.",
-      "checked_at": "2026-11-19T18:17:11Z",
-      "next_scheduled_check_due_at": "2026-11-30T18:17:11Z",
+      "checked_at": "2026-11-30T22:36:25Z",
+      "next_scheduled_check_due_at": "2026-12-11T22:36:25Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": null
+      "extractor_revision": "2026-11-29-admissions-v23"
     },
     {
       "institution": "Lingnan University",
@@ -2661,14 +2661,14 @@
         "unsafe_redirect"
       ],
       "next_action": "Verify the university's canonical destination before changing its URL.",
-      "checked_at": "2026-11-19T18:17:11Z",
-      "next_scheduled_check_due_at": "2026-11-30T18:17:11Z",
+      "checked_at": "2026-11-30T22:36:25Z",
+      "next_scheduled_check_due_at": "2026-12-11T22:36:25Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": null
+      "extractor_revision": "2026-11-29-admissions-v23"
     },
     {
       "institution": "London Business School",
@@ -2704,14 +2704,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-19T18:17:11Z",
-      "next_scheduled_check_due_at": "2026-11-30T18:17:11Z",
+      "checked_at": "2026-11-30T22:36:25Z",
+      "next_scheduled_check_due_at": "2026-12-11T22:36:25Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": null
+      "extractor_revision": "2026-11-29-admissions-v23"
     },
     {
       "institution": "Loughborough University",
@@ -3041,14 +3041,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-19T18:17:11Z",
-      "next_scheduled_check_due_at": "2026-11-30T18:17:11Z",
+      "checked_at": "2026-11-30T22:36:25Z",
+      "next_scheduled_check_due_at": "2026-12-11T22:36:25Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": null
+      "extractor_revision": "2026-11-29-admissions-v23"
     },
     {
       "institution": "Nagoya City University",
@@ -3260,14 +3260,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-19T18:17:11Z",
-      "next_scheduled_check_due_at": "2026-11-30T18:17:11Z",
+      "checked_at": "2026-11-30T22:36:25Z",
+      "next_scheduled_check_due_at": "2026-12-11T22:36:25Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": null
+      "extractor_revision": "2026-11-29-admissions-v23"
     },
     {
       "institution": "Newcastle University",
