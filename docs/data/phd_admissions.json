@@ -1,7 +1,7 @@
 {
   "kind": "economics_phd_admissions_observations",
   "scope": "official_programme_sources_only",
-  "generated_at": "2026-11-30T09:49:03Z",
+  "generated_at": "2026-11-30T13:44:51Z",
   "source": {
     "name": "Economics PhD App Deadlines",
     "author": "Paul L. Tran",
@@ -1055,10 +1055,13 @@
       "official_programme_url": "https://www.durham.ac.uk/business/about/departments/economics/phd-in-economics/",
       "programme_structure_hint": "MRes + PhD",
       "status": "robots_unavailable",
-      "checked_at": "2026-11-19T11:43:34Z",
+      "checked_at": "2026-11-30T13:44:51Z",
       "deadline_iso": null,
       "evidence_url": null,
-      "evidence_excerpt": null
+      "evidence_excerpt": null,
+      "extractor_revision": "2026-11-29-admissions-v23",
+      "official_details": {},
+      "investigated_urls": []
     },
     {
       "institution": "El Colegio de México",
@@ -1099,10 +1102,13 @@
       "official_programme_url": "https://www.eur.nl/en/ese/research/phd/admission-requirements",
       "programme_structure_hint": "MRes + PhD",
       "status": "fetch_failed",
-      "checked_at": "2026-11-19T11:43:34Z",
+      "checked_at": "2026-11-30T13:44:51Z",
       "deadline_iso": null,
       "evidence_url": null,
-      "evidence_excerpt": null
+      "evidence_excerpt": null,
+      "extractor_revision": "2026-11-29-admissions-v23",
+      "official_details": {},
+      "investigated_urls": []
     },
     {
       "institution": "ESSEC Business School",
@@ -1279,10 +1285,13 @@
       "official_programme_url": "https://cosspp.fsu.edu/economics/phd-program/ph-d-program-overview/phd-faq/",
       "programme_structure_hint": null,
       "status": "robots_unavailable",
-      "checked_at": "2026-11-19T11:43:34Z",
+      "checked_at": "2026-11-30T13:44:51Z",
       "deadline_iso": null,
       "evidence_url": null,
-      "evidence_excerpt": null
+      "evidence_excerpt": null,
+      "extractor_revision": "2026-11-29-admissions-v23",
+      "official_details": {},
+      "investigated_urls": []
     },
     {
       "institution": "Fordham University",
@@ -1491,11 +1500,18 @@
       "country_code": "FI",
       "official_programme_url": "https://www.hanken.fi/en/apply/application/phd-programme",
       "programme_structure_hint": "PhD only",
-      "status": "fetch_failed",
-      "checked_at": "2026-11-19T11:43:34Z",
+      "status": "no_explicit_deadline",
+      "checked_at": "2026-11-30T13:44:51Z",
       "deadline_iso": null,
       "evidence_url": null,
-      "evidence_excerpt": null
+      "evidence_excerpt": null,
+      "extractor_revision": "2026-11-29-admissions-v23",
+      "official_details": {},
+      "investigated_urls": [
+        "https://www.hanken.fi/en/apply/application/phd-programme",
+        "https://www.hanken.fi/en/apply/application/phd-programme/application-step-step",
+        "https://www.hanken.fi/en/apply/application/phd-programme/required-previous-studies"
+      ]
     },
     {
       "institution": "Hanyang University (Sustainable Development and Economics)",
@@ -1602,10 +1618,13 @@
       "official_programme_url": "https://www.hw.ac.uk/study/how-to-apply/postgraduate-programmes",
       "programme_structure_hint": "PhD only",
       "status": "robots_unavailable",
-      "checked_at": "2026-11-19T11:43:34Z",
+      "checked_at": "2026-11-30T13:44:51Z",
       "deadline_iso": null,
       "evidence_url": null,
-      "evidence_excerpt": null
+      "evidence_excerpt": null,
+      "extractor_revision": "2026-11-29-admissions-v23",
+      "official_details": {},
+      "investigated_urls": []
     },
     {
       "institution": "Hiroshima University",
@@ -1631,10 +1650,13 @@
       "official_programme_url": "https://www.econ.hit-u.ac.jp/eng/page/graduate/admission.html",
       "programme_structure_hint": "Master's + PhD",
       "status": "robots_unavailable",
-      "checked_at": "2026-11-19T11:43:34Z",
+      "checked_at": "2026-11-30T13:44:51Z",
       "deadline_iso": null,
       "evidence_url": null,
-      "evidence_excerpt": null
+      "evidence_excerpt": null,
+      "extractor_revision": "2026-11-29-admissions-v23",
+      "official_details": {},
+      "investigated_urls": []
     },
     {
       "institution": "HKUST",

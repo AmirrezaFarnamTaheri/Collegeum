@@ -1,7 +1,7 @@
 {
   "kind": "economics_phd_admissions_coverage_audit",
-  "audited_at": "2026-11-30T09:49:03Z",
-  "catalogue_generated_at": "2026-11-30T09:49:03Z",
+  "audited_at": "2026-11-30T13:45:05Z",
+  "catalogue_generated_at": "2026-11-30T13:44:51Z",
   "scope": "stored_evidence_only_no_network",
   "metadata_issues": [],
   "unexpected_observations": [],
@@ -10,12 +10,12 @@
     "current_confirmed_deadlines": 60,
     "remaining_programmes": 390,
     "all_programmes_have_current_deadlines": false,
-    "programmes_with_reviewed_sources": 289,
-    "reviewed_source_count": 747,
+    "programmes_with_reviewed_sources": 290,
+    "reviewed_source_count": 750,
     "status_counts": {
       "ambiguous_deadline": 1,
-      "fetch_failed": 45,
-      "no_explicit_deadline": 228,
+      "fetch_failed": 44,
+      "no_explicit_deadline": 229,
       "robots_disallowed": 2,
       "robots_unavailable": 109,
       "unsafe_redirect": 5,
@@ -24,8 +24,8 @@
     "reason_counts": {
       "ambiguous_deadline": 1,
       "current_deadline": 60,
-      "fetch_failed": 45,
-      "no_explicit_deadline": 228,
+      "fetch_failed": 44,
+      "no_explicit_deadline": 229,
       "robots_disallowed": 2,
       "robots_unavailable": 109,
       "unsafe_redirect": 5
@@ -1299,14 +1299,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-19T11:43:34Z",
-      "next_scheduled_check_due_at": "2026-11-30T11:43:34Z",
+      "checked_at": "2026-11-30T13:44:51Z",
+      "next_scheduled_check_due_at": "2026-12-11T13:44:51Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": null
+      "extractor_revision": "2026-11-29-admissions-v23"
     },
     {
       "institution": "El Colegio de México",
@@ -1362,14 +1362,14 @@
         "fetch_failed"
       ],
       "next_action": "Check whether the official URL moved or needs an alternative readable university page.",
-      "checked_at": "2026-11-19T11:43:34Z",
-      "next_scheduled_check_due_at": "2026-11-30T11:43:34Z",
+      "checked_at": "2026-11-30T13:44:51Z",
+      "next_scheduled_check_due_at": "2026-12-11T13:44:51Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": null
+      "extractor_revision": "2026-11-29-admissions-v23"
     },
     {
       "institution": "ESSEC Business School",
@@ -1602,14 +1602,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-19T11:43:34Z",
-      "next_scheduled_check_due_at": "2026-11-30T11:43:34Z",
+      "checked_at": "2026-11-30T13:44:51Z",
+      "next_scheduled_check_due_at": "2026-12-11T13:44:51Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": null
+      "extractor_revision": "2026-11-29-admissions-v23"
     },
     {
       "institution": "Fordham University",
@@ -1886,21 +1886,25 @@
       "institution": "Hanken School of Economics",
       "country_code": "FI",
       "official_programme_url": "https://www.hanken.fi/en/apply/application/phd-programme",
-      "status": "fetch_failed",
+      "status": "no_explicit_deadline",
       "current_deadline_confirmed": false,
-      "reason": "fetch_failed",
+      "reason": "no_explicit_deadline",
       "issues": [
-        "fetch_failed"
+        "no_explicit_deadline"
       ],
-      "next_action": "Check whether the official URL moved or needs an alternative readable university page.",
-      "checked_at": "2026-11-19T11:43:34Z",
-      "next_scheduled_check_due_at": "2026-11-30T11:43:34Z",
+      "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
+      "checked_at": "2026-11-30T13:44:51Z",
+      "next_scheduled_check_due_at": "2026-12-11T13:44:51Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "reviewed_source_count": 0,
-      "investigated_urls": [],
-      "extractor_revision": null
+      "reviewed_source_count": 3,
+      "investigated_urls": [
+        "https://www.hanken.fi/en/apply/application/phd-programme",
+        "https://www.hanken.fi/en/apply/application/phd-programme/application-step-step",
+        "https://www.hanken.fi/en/apply/application/phd-programme/required-previous-studies"
+      ],
+      "extractor_revision": "2026-11-29-admissions-v23"
     },
     {
       "institution": "Hanyang University (Sustainable Development and Economics)",
@@ -2046,14 +2050,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-19T11:43:34Z",
-      "next_scheduled_check_due_at": "2026-11-30T11:43:34Z",
+      "checked_at": "2026-11-30T13:44:51Z",
+      "next_scheduled_check_due_at": "2026-12-11T13:44:51Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": null
+      "extractor_revision": "2026-11-29-admissions-v23"
     },
     {
       "institution": "Hiroshima University",
@@ -2090,14 +2094,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-19T11:43:34Z",
-      "next_scheduled_check_due_at": "2026-11-30T11:43:34Z",
+      "checked_at": "2026-11-30T13:44:51Z",
+      "next_scheduled_check_due_at": "2026-12-11T13:44:51Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": null
+      "extractor_revision": "2026-11-29-admissions-v23"
     },
     {
       "institution": "HKUST",
