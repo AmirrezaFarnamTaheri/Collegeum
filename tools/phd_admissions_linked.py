@@ -51,7 +51,8 @@ _DURABLE_COMPANIONS = {
     _LISBON: ("https://www.iseg.ulisboa.pt/en/study/phd/economics/",),
     _KCL: (
         "https://www.kcl.ac.uk/study/postgraduate-research/areas/economics-research-phd",
-        "https://www.kcl.ac.uk/study/postgraduate-research/areas/economics-research-phd/how-to-apply",
+        "https://www.kcl.ac.uk/study/postgraduate-research/areas/"
+        "economics-research-phd/how-to-apply",
     ),
 }
 _DURABLE_ROUTES = {
