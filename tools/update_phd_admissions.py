@@ -2786,18 +2786,20 @@ def refresh(seeds: dict, public: dict, *, now: datetime, batch_size: int,
             if programmes[i].get("status") not in {
                 "no_explicit_deadline", "ambiguous_deadline", "unverified",
             }
+            and (checked := _timestamp(programmes[i].get("checked_at"))) is not None
+            and now - checked >= CHECK_INTERVAL
         ]
-        candidates = sorted(
-            set(needs_details + due_maintenance),
-            key=lambda i: (not eligible_for_check(programmes[i], now=now), *priority(i)),
-        )
-        maintenance = min(len(candidates), remaining // 4)
-        if remaining >= 2 and candidates:
-            maintenance = max(1, maintenance)
-        reserved = set(candidates)
+        quota = max(1, remaining // 4) if remaining >= 2 else 0
+        # Preserve the verified-enrichment allocation from parser-change
+        # pushes. Due retries use a separate share of the recovery budget,
+        # without consuming the last discovery slot or displacing enrichment.
+        verified_slots = min(len(needs_details), max(quota, remaining - len(recovery)))
+        retry_slots = min(len(due_maintenance), quota, max(0, remaining - verified_slots - 1))
+        reserved = set(due_maintenance)
         order = (
-            unvisited + candidates[:maintenance] + recovery
-            + candidates[maintenance:] + [i for i in due if i not in reserved]
+            unvisited + needs_details[:verified_slots] + due_maintenance[:retry_slots]
+            + recovery + needs_details[verified_slots:] + due_maintenance[retry_slots:]
+            + [i for i in due if i not in reserved]
         )
     else:
         order = unvisited + needs_details + due
