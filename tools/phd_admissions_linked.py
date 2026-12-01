@@ -7,8 +7,8 @@ investigation. A shared calendar alone cannot verify an Economics doctorate.
 from __future__ import annotations
 
 import re
-from datetime import date
-from urllib.parse import urlsplit
+from datetime import date, datetime
+from urllib.parse import urljoin, urlsplit
 
 _EMPTY = ("no_explicit_deadline", None, None)
 _AMBIGUOUS = ("ambiguous_deadline", None, None)
@@ -29,6 +29,38 @@ _LINKED_ROUTES = {
 }
 
 
+_BONN = ("econ.uni-bonn.de", "/bgse/en/doctoral-program/program-overview")
+_BONN_HOME = ("econ.uni-bonn.de", "/bgse/en")
+_BONN_ARTICLE = re.compile(
+    r"/(?:de/nachrichten|en/news)/apply-now-bgse-application-portal-open-for-(20\d{2})-intake"
+)
+_HANKEN = ("hanken.fi", "/en/apply/application/phd-programme")
+_HANKEN_SCOPE = ("hanken.fi", "/en/apply/programmes/phd-programme")
+_HANKEN_CAL = ("hanken.fi", "/en/apply/application/phd-programme/application-step-step")
+_LISBON = ("iseg.ulisboa.pt", "/secretaria/en/applications/doctoral-applications")
+_LISBON_SCOPE = ("iseg.ulisboa.pt", "/en/study/phd/economics")
+_KCL = ("kcl.ac.uk", "/business/research/phd-pages/phd-home")
+_KCL_SCOPE = ("kcl.ac.uk", "/study/postgraduate-research/areas/economics-research-phd")
+_KCL_CAL = (_KCL_SCOPE[0], _KCL_SCOPE[1] + "/how-to-apply")
+_DURABLE_COMPANIONS = {
+    _BONN: ("https://www.econ.uni-bonn.de/bgse/en",),
+    _HANKEN: (
+        "https://www.hanken.fi/en/apply/programmes/phd-programme",
+        "https://www.hanken.fi/en/apply/application/phd-programme/application-step-step",
+    ),
+    _LISBON: ("https://www.iseg.ulisboa.pt/en/study/phd/economics/",),
+    _KCL: (
+        "https://www.kcl.ac.uk/study/postgraduate-research/areas/economics-research-phd",
+        "https://www.kcl.ac.uk/study/postgraduate-research/areas/"
+        "economics-research-phd/how-to-apply",
+    ),
+}
+_DURABLE_ROUTES = {
+    _BONN, _BONN_HOME, _HANKEN, _HANKEN_SCOPE, _HANKEN_CAL,
+    _LISBON, _LISBON_SCOPE, _KCL, _KCL_SCOPE, _KCL_CAL,
+}
+
+
 def _route(url):
     try:
         parsed = urlsplit(url or "")
@@ -45,8 +77,47 @@ def companion_url(url):
     return _COMPANIONS.get(_route(url))
 
 
+def companion_urls(url):
+    """Reviewed companion pages, with no change to the caller's request budget."""
+    route = _route(url)
+    if route in _DURABLE_COMPANIONS:
+        return _DURABLE_COMPANIONS[route]
+    single = companion_url(url)
+    return (single,) if single else ()
+
+
+def _bonn_intake(route):
+    if route and route[0] == _BONN[0]:
+        match = _BONN_ARTICLE.fullmatch(route[1])
+        return int(match.group(1)) if match else None
+    return None
+
+
 def requires_linked_scope(url):
-    return _route(url) in _LINKED_ROUTES
+    route = _route(url)
+    return route in _LINKED_ROUTES or route in _DURABLE_ROUTES or _bonn_intake(route) is not None
+
+
+def discover_calendar_announcement(root, url, parser, *, now):
+    """Use only the reviewed BGSE news index, exact same-host path and title."""
+    if _route(root) != _BONN or _route(url) != _BONN_HOME:
+        return None
+    candidates = {}
+    for href, label in parser.links:
+        target = urljoin(url, href)
+        route = _route(target)
+        intake = _bonn_intake(route)
+        if intake is None or not now.year <= intake <= now.year + 2:
+            continue
+        if not re.fullmatch(
+            rf"Apply Now:\s*BGSE Application Portal Open for {intake} Intake", label, re.I,
+        ):
+            continue
+        candidates.setdefault(intake, set()).add(target)
+    if not candidates:
+        return None
+    latest = candidates[max(candidates)]
+    return next(iter(latest)) if len(latest) == 1 else None
 
 
 def _choose(candidates, now, *, next_round=False):
@@ -157,8 +228,200 @@ def _barcelona(scope, calendar, now, date_pattern, parse_date):
     return _choose(candidates, now, next_round=True)
 
 
+
+def _bonn(scope, home_url, home, pages, now, date_pattern, parse_date):
+    if not (re.search(r"Structured Graduate Program in Economics\s*\(MSc/PhD\)",
+                      scope.text(), re.I)
+            and re.search(r"Doctoral Program in Economics", scope.text(), re.I)):
+        return _EMPTY, None
+    news_url = discover_calendar_announcement(
+        "https://www.econ.uni-bonn.de" + _BONN[1], home_url, home, now=now,
+    )
+    route = _route(news_url)
+    intake = _bonn_intake(route)
+    if route not in pages or intake is None:
+        return _EMPTY, None
+    dated_url, article = pages[route]
+    if not (any(re.fullmatch(
+                rf"Apply Now:\s*BGSE Application Portal Open for {intake} Intake", h, re.I,
+            ) for h in article.headings)
+            and re.search(r"PhD in Economics at the University of Bonn", article.text(), re.I)
+            and re.search(
+                rf"Applications for the {intake} intake of the Bonn Graduate School of Economics",
+                article.text(), re.I,
+            )):
+        return _EMPTY, None
+    candidates = []
+    for block in article.blocks:
+        label = re.match(r"Application deadline:\s*", block, re.I)
+        if not label:
+            continue
+        match = date_pattern.fullmatch(block[label.end():].rstrip("."))
+        day = parse_date(match) if match else None
+        if day is None or day.year not in {intake - 1, intake} or day >= date(intake, 10, 1):
+            return _EMPTY, None
+        candidates.append((day, block))
+    return _choose(candidates, now), dated_url
+
+
+def _hanken(main, scope, calendar, now, date_pattern, parse_date):
+    if not ("The PhD programme" in scope.headings
+            and re.search(r"doctoral degree at Hanken in the following majors", scope.text(), re.I)
+            and any(re.fullmatch(r"Economics\s*\(Helsinki\)", b, re.I) for b in scope.blocks)
+            and "Apply to the PhD programme" in main.headings
+            and re.search(r"PhD main admission round", main.text(), re.I)
+            and "Application step-by-step" in calendar.headings
+            and re.search(r"apply in the Hanken PhD Programme", calendar.text(), re.I)):
+        return _EMPTY
+    # The Finnish numeric range is checked against independently printed,
+    # full-year English opening and closing dates. Never infer a missing year.
+    ranges = re.findall(
+        r"Application period:\s*(\d{1,2}\.\d{1,2}\.20\d{2})\s*[-–]\s*"
+        r"(\d{1,2}\.\d{1,2}\.20\d{2})\s+at\s+\d{1,2}:\d{2}", main.text(), re.I,
+    )
+    if len(set(ranges)) != 1:
+        return _EMPTY
+    try:
+        start, end = [datetime.strptime(raw, "%d.%m.%Y").date() for raw in ranges[0]]
+    except ValueError:
+        return _EMPTY
+    dates = {}
+    for block in calendar.blocks:
+        label = re.match(r"Application (opens|closes)\s*[-–—]\s*", block, re.I)
+        if not label:
+            continue
+        match = date_pattern.match(block, label.end())
+        day = parse_date(match) if match else None
+        if day is None or not re.fullmatch(
+            r"\s*(?:at\s+\d{1,2}:\d{2}\s*(?:\([A-Z]+[+-]\d+\))?)?\s*[.]?",
+            block[match.end():], re.I,
+        ):
+            return _EMPTY
+        key = label.group(1).casefold()
+        if key in dates:
+            return _AMBIGUOUS
+        dates[key] = (day, block)
+    if (dates.keys() != {"opens", "closes"} or dates["opens"][0] != start
+            or dates["closes"][0] != end or start > end):
+        return _EMPTY
+    return _choose([dates["closes"]], now)
+
+
+def _lisbon(scope_url, scope, calendar, now, date_pattern, parse_date):
+    if not ("Economics" in scope.headings
+            and re.search(r"PhD in Economics", scope.text(), re.I)
+            and any(_route(urljoin(scope_url, href)) in {
+                _LISBON, (_LISBON[0], "/en/secretaria/candidaturas/candidaturas-a-doutoramento"),
+            } and re.fullmatch(r"Application Information", label, re.I)
+                for href, label in scope.links)
+            and any(re.fullmatch(r"PhD applications", h, re.I) for h in calendar.headings)
+            and re.search(r"Scheduling of Applications 20\d{2}/20\d{2}", calendar.text(), re.I)
+            and re.search(r"last day of the application phase", calendar.text(), re.I)):
+        return _EMPTY
+    candidates = []
+    labels = []
+    for table in calendar.tables:
+        if not table or table[0] != ["Phases", "Home", "End", "Ranking*", "Registration"]:
+            continue
+        for row in table[1:]:
+            if not row or not re.fullmatch(r"(?:1st|2nd|3rd) phase", row[0], re.I):
+                # The fourth phase is explicitly conditional; never promote it.
+                continue
+            if len(row) != 5:
+                return _EMPTY
+            opened = date_pattern.match(row[1])
+            closed = date_pattern.match(row[2])
+            start = parse_date(opened) if opened else None
+            end = parse_date(closed) if closed else None
+            if start is None or end is None or start > end or not re.fullmatch(
+                r"\s+until\s+\d{1,2}:\d{2},\s*Lisbon time", row[2][closed.end():], re.I,
+            ):
+                return _EMPTY
+            labels.append(row[0].lower())
+            candidates.append((end, f"PhD applications — {row[0]} ends: {row[2]}"))
+    if labels != ["1st phase", "2nd phase", "3rd phase"]:
+        return _EMPTY
+    if not candidates[0][0] < candidates[1][0] < candidates[2][0]:
+        return _AMBIGUOUS
+    return _choose(candidates, now, next_round=True)
+
+
+def _kcl(scope, calendar, now, date_pattern, parse_date):
+    if not (any(re.fullmatch(r"Economics Research Mphil/PhD", h, re.I)
+                for h in scope.headings)
+            and re.search(r"Economics Studies", scope.text(), re.I)
+            and re.search(r"Economics Research MPhil/PhD", calendar.text(), re.I)):
+        return _EMPTY
+    intake = re.search(
+        r"two application rounds for the single starting point of October (20\d{2})",
+        calendar.text(), re.I,
+    )
+    if not intake:
+        return _EMPTY
+    candidates = []
+    rounds = []
+    active = None
+    for tag, block in calendar.tagged_blocks:
+        if tag in {"h2", "h3", "h4"}:
+            match = re.fullmatch(r"Round ([12])", block, re.I)
+            active = int(match.group(1)) if match else None
+        label = re.match(
+            rf"October {intake.group(1)} entry\s*[-–—]\s*"
+            r"Application deadline for all applicants:\s*", block, re.I,
+        )
+        if not label:
+            continue
+        match = date_pattern.fullmatch(block[label.end():].rstrip("."))
+        day = parse_date(match) if match else None
+        if active is None or day is None or day >= date(int(intake.group(1)), 10, 1):
+            return _EMPTY
+        rounds.append(active)
+        candidates.append((day, block))
+    if rounds != [1, 2] or len(candidates) != 2:
+        return _EMPTY
+    if candidates[0][0] >= candidates[1][0]:
+        return _AMBIGUOUS
+    return _choose(candidates, now, next_round=True)
+
+
+def _collect_durable(root, pages, *, now, date_pattern, parse_date):
+    key = _route(root)
+    if key not in _DURABLE_COMPANIONS:
+        return None
+    indexed = {}
+    for url, parser in pages.items():
+        route = _route(url)
+        if route in indexed:
+            return _AMBIGUOUS, None
+        indexed[route] = (url, parser)
+
+    def has(*routes):
+        return all(route in indexed for route in routes)
+
+    if key == _BONN and has(_BONN, _BONN_HOME):
+        home_url, home = indexed[_BONN_HOME]
+        return _bonn(indexed[_BONN][1], home_url, home, indexed, now, date_pattern, parse_date)
+    if key == _HANKEN and has(_HANKEN, _HANKEN_SCOPE, _HANKEN_CAL):
+        url, cal = indexed[_HANKEN_CAL]
+        return _hanken(
+            indexed[_HANKEN][1], indexed[_HANKEN_SCOPE][1], cal, now, date_pattern, parse_date,
+        ), url
+    if key == _LISBON and has(_LISBON, _LISBON_SCOPE):
+        url, cal = indexed[_LISBON]
+        scope_url, scope = indexed[_LISBON_SCOPE]
+        return _lisbon(scope_url, scope, cal, now, date_pattern, parse_date), url
+    if key == _KCL and has(_KCL_SCOPE, _KCL_CAL):
+        url, cal = indexed[_KCL_CAL]
+        return _kcl(indexed[_KCL_SCOPE][1], cal, now, date_pattern, parse_date), url
+    return _EMPTY, None
+
+
 def collect_linked_deadline(root, pages, *, now, date_pattern, parse_date):
     """Return a result and its dated source URL, using only successful fetches."""
+    durable = _collect_durable(root, pages, now=now, date_pattern=date_pattern,
+                               parse_date=parse_date)
+    if durable is not None:
+        return durable
     key = _route(root)
     if key not in _COMPANIONS:
         return None

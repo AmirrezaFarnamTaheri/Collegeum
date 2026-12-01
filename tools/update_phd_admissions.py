@@ -31,7 +31,8 @@ if __package__:
     from .phd_admissions_international import collect_deadline as international_deadline
     from .phd_admissions_linked import (
         collect_linked_deadline,
-        companion_url,
+        companion_urls,
+        discover_calendar_announcement,
         requires_linked_scope,
     )
     from .phd_admissions_reviewed import collect_deadline as reviewed_deadline
@@ -45,7 +46,8 @@ else:
     from phd_admissions_international import collect_deadline as international_deadline
     from phd_admissions_linked import (
         collect_linked_deadline,
-        companion_url,
+        companion_urls,
+        discover_calendar_announcement,
         requires_linked_scope,
     )
     from phd_admissions_reviewed import collect_deadline as reviewed_deadline
@@ -59,7 +61,7 @@ USER_AGENT = "CollegeumAdmissionsMonitor/1.0 (+https://github.com/AmirrezaFarnam
 CHECK_INTERVAL = timedelta(days=11)
 # Bump only when official HTML interpretation changes. Readable negatives
 # checked with an older revision receive one safe early recheck.
-EXTRACTOR_REVISION = "2026-11-29-admissions-v24"
+EXTRACTOR_REVISION = "2026-12-01-admissions-v25"
 EXPIRY = timedelta(days=14)
 MAX_HTML_BYTES = 1024 * 1024
 MAX_ROBOTS_BYTES = 256 * 1024
@@ -2301,9 +2303,11 @@ def investigate_official_pages(
     if root.scheme != "https" or not root.hostname:
         return {"status": "insecure_source", **empty}
     queue = [official_url]
-    companion = companion_url(official_url)
-    if max_pages > 1 and companion and _institutional_url(companion, official_url):
-        queue.append(companion)
+    companions = companion_urls(official_url)
+    queue.extend(
+        url for url in companions[:max_pages - 1]
+        if _institutional_url(url, official_url)
+    )
     linked_pages: dict[str, PageText] = {}
     seen: set[str] = set()
     investigated: list[str] = []
@@ -2344,7 +2348,7 @@ def investigate_official_pages(
         )
         page_parser = PageText()
         page_parser.feed(html[:MAX_HTML_BYTES])
-        if companion and requires_linked_scope(final_url):
+        if companions and requires_linked_scope(final_url):
             linked_pages[final_url] = page_parser
         masters_admissions = any(
             re.search(r"\badmissions?\b", heading, re.I)
@@ -2404,6 +2408,14 @@ def investigate_official_pages(
                 conflicts.add(field)
             elif previous is None:
                 details[field] = fact
+        if companions and len(seen) < max_pages:
+            announcement = discover_calendar_announcement(
+                official_url, final_url, page_parser, now=now,
+            )
+            if (announcement and announcement not in seen
+                    and _institutional_url(announcement, official_url)):
+                queue = [announcement] + [url for url in queue if url != announcement]
+                queue = queue[:max_pages - len(seen)]
         if len(seen) + len(queue) < max_pages:
             # A generic university domain (.eu, .org, ...) does not itself
             # certify the country. Dedicate one *bounded, robots-aware*
@@ -2429,13 +2441,18 @@ def investigate_official_pages(
     )
     if linked is not None:
         (linked_status, linked_day, linked_excerpt), linked_url = linked
-        if linked_status == "ambiguous_deadline":
-            ambiguous = True
-        elif linked_status == "verified" and linked_day and linked_excerpt and linked_url:
+        # A registered companion contract is authoritative for programme
+        # scope. A negative/blocked/conflicting companion investigation must
+        # not fall through to an otherwise plausible generic or Master's date.
+        if linked_status == "verified" and linked_day and linked_excerpt and linked_url:
             dates.append((linked_day, linked_url, linked_excerpt))
+        else:
+            dates.clear()
+            if linked_status == "ambiguous_deadline":
+                ambiguous = True
     # Only promote a Master's-stage application date when a separate official
     # PhD Track programme page established the first-year doctoral linkage.
-    if "admission_route" in details:
+    elif "admission_route" in details:
         dates.extend(masters_stage_dates)
     distinct = {day for day, _, _ in dates}
     if ambiguous or len(distinct) > 1:
