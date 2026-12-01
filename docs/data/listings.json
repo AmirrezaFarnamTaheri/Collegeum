@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-01T05:35:23Z",
- "count": 208,
+ "generated_at": "2026-12-01T05:56:44Z",
+ "count": 207,
  "listings": [
   {
    "id": 522,
@@ -333,14 +333,14 @@
    "days_left": 59,
    "disciplines": [
     "Behavioral/Experimental Economics",
-    "Public Policy"
+    "Political Economy"
    ],
    "visa": "unknown",
-   "summary": "The Center for Behavioral Institutional Design at New York University Abu Dhabi is recruiting several postdoctoral researchers to study human behavioral diversity, develop models of behavior, and design institutions and policies for social welfare. It suits candidates holding a PhD in economics or a related field within five years of the PhD with expertise in experimental, empirical, or theoretical methods.",
+   "summary": "The Center for Behavioral Institutional Design at NYU Abu Dhabi is recruiting several postdoctoral researchers. The role involves research in behavioral institutional design within a multidisciplinary academic environment.",
    "language": "en",
    "apply_url": "https://www.timeshighereducation.com/unijobs/listing/418152/post-doctoral-associate-in-the-center-for-behavioral-institutional-design-c-bid-?LinkSource=PremiumListing",
    "source_url": "https://www.timeshighereducation.com/unijobs/listing/418152/post-doctoral-associate-in-the-center-for-behavioral-institutional-design-c-bid-?LinkSource=PremiumListing",
-   "confidence": 0.972,
+   "confidence": 0.874,
    "first_seen_at": "2026-11-30T21:19:32Z",
    "deadline_note": null,
    "visa_note": null,
@@ -4359,47 +4359,6 @@
    "start_term": null,
    "start_date": null,
    "kind": "phd",
-   "sector": "academic"
-  },
-  {
-   "id": 317,
-   "title": "Project Manager and Research Analyst",
-   "institution": "Brookings Institution",
-   "principal_investigator": "Marcela Escobari, Workforce of the Future Initiative",
-   "country": "United States",
-   "city": "Washington, D.C.",
-   "is_remote": false,
-   "duration_years": null,
-   "deadline": null,
-   "days_left": null,
-   "disciplines": [
-    "Public Policy",
-    "Quantitative Social Sciences"
-   ],
-   "visa": "unknown",
-   "summary": "The position is a Project Manager and Research Analyst role at Brookings Institution. It is suited for candidates with research experience seeking a full-time research position.",
-   "language": "en",
-   "apply_url": "https://careers-brookings.icims.com/jobs/3920/project-manager-and-research-analyst-(job-id:-2026-3920)/job?mobile=false&width=890&height=500&bga=true&needsRedirect=false&jan1offset=-300&jun1offset=-240",
-   "source_url": "https://bit.ly/4BrObIO",
-   "confidence": 0.835,
-   "first_seen_at": "2026-10-30T15:08:24Z",
-   "deadline_note": null,
-   "visa_note": null,
-   "alternate_sources": [
-    "https://bit.ly/4BrObIO"
-   ],
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_period": null,
-   "salary_raw": null,
-   "tools_required": [],
-   "tools_preferred": [],
-   "min_degree": "unstated",
-   "degree_note": "unstated",
-   "start_term": null,
-   "start_date": null,
-   "kind": "predoc",
    "sector": "academic"
   },
   {
