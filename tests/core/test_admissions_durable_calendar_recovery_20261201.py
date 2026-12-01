@@ -153,7 +153,7 @@ class DurableCalendarRecoveryTests(unittest.TestCase):
             ("yearless close", {**pages, HANKEN_CAL: HANKEN_DATES.replace(
                 "8 January 2027", "8 January",
             )}),
-            ("inconsistent close", {**pages, HANKEN_MAIN: HANKEN_MAIN.replace(
+            ("inconsistent close", {**pages, HANKEN: HANKEN_MAIN.replace(
                 "8.1.2027", "9.1.2027",
             )}),
         ):
