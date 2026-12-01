@@ -2441,13 +2441,18 @@ def investigate_official_pages(
     )
     if linked is not None:
         (linked_status, linked_day, linked_excerpt), linked_url = linked
-        if linked_status == "ambiguous_deadline":
-            ambiguous = True
-        elif linked_status == "verified" and linked_day and linked_excerpt and linked_url:
+        # A registered companion contract is authoritative for programme
+        # scope. A negative/blocked/conflicting companion investigation must
+        # not fall through to an otherwise plausible generic or Master's date.
+        if linked_status == "verified" and linked_day and linked_excerpt and linked_url:
             dates.append((linked_day, linked_url, linked_excerpt))
+        else:
+            dates.clear()
+            if linked_status == "ambiguous_deadline":
+                ambiguous = True
     # Only promote a Master's-stage application date when a separate official
     # PhD Track programme page established the first-year doctoral linkage.
-    if "admission_route" in details:
+    elif "admission_route" in details:
         dates.extend(masters_stage_dates)
     distinct = {day for day, _, _ in dates}
     if ambiguous or len(distinct) > 1:
