@@ -1,7 +1,7 @@
 {
   "kind": "economics_phd_admissions_coverage_audit",
-  "audited_at": "2026-12-01T05:52:38Z",
-  "catalogue_generated_at": "2026-12-01T05:52:38Z",
+  "audited_at": "2026-12-01T09:56:37Z",
+  "catalogue_generated_at": "2026-12-01T09:56:30Z",
   "scope": "stored_evidence_only_no_network",
   "metadata_issues": [],
   "unexpected_observations": [],
@@ -6234,14 +6234,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-20T07:14:23Z",
-      "next_scheduled_check_due_at": "2026-12-01T07:14:23Z",
+      "checked_at": "2026-12-01T09:56:30Z",
+      "next_scheduled_check_due_at": "2026-12-12T09:56:30Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": null
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "University of Exeter",
@@ -6454,14 +6454,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-20T07:14:23Z",
-      "next_scheduled_check_due_at": "2026-12-01T07:14:23Z",
+      "checked_at": "2026-12-01T09:56:30Z",
+      "next_scheduled_check_due_at": "2026-12-12T09:56:30Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": null
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "University of Ghana",
@@ -6720,14 +6720,14 @@
         "fetch_failed"
       ],
       "next_action": "Check whether the official URL moved or needs an alternative readable university page.",
-      "checked_at": "2026-11-20T07:14:23Z",
-      "next_scheduled_check_due_at": "2026-12-01T07:14:23Z",
+      "checked_at": "2026-12-01T09:56:30Z",
+      "next_scheduled_check_due_at": "2026-12-12T09:56:30Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": null
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "University of Hohenheim",
@@ -7008,14 +7008,14 @@
         "robots_disallowed"
       ],
       "next_action": "Respect the restriction and locate a permitted official source.",
-      "checked_at": "2026-11-20T07:14:23Z",
-      "next_scheduled_check_due_at": "2026-12-01T07:14:23Z",
+      "checked_at": "2026-12-01T09:56:30Z",
+      "next_scheduled_check_due_at": "2026-12-12T09:56:30Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": null
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "University of Lancaster",
@@ -7052,14 +7052,14 @@
         "fetch_failed"
       ],
       "next_action": "Check whether the official URL moved or needs an alternative readable university page.",
-      "checked_at": "2026-11-20T07:14:23Z",
-      "next_scheduled_check_due_at": "2026-12-01T07:14:23Z",
+      "checked_at": "2026-12-01T09:56:30Z",
+      "next_scheduled_check_due_at": "2026-12-12T09:56:30Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": null
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "University of Leeds",
@@ -7160,14 +7160,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-20T07:14:23Z",
-      "next_scheduled_check_due_at": "2026-12-01T07:14:23Z",
+      "checked_at": "2026-12-01T09:56:30Z",
+      "next_scheduled_check_due_at": "2026-12-12T09:56:30Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": null
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "University of Liège",

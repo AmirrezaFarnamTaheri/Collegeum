@@ -1,7 +1,7 @@
 {
   "kind": "economics_phd_admissions_observations",
   "scope": "official_programme_sources_only",
-  "generated_at": "2026-12-01T05:52:38Z",
+  "generated_at": "2026-12-01T09:56:30Z",
   "source": {
     "name": "Economics PhD App Deadlines",
     "author": "Paul L. Tran",
@@ -4796,12 +4796,13 @@
       "official_programme_url": "https://www.essex.ac.uk/courses/pr00897/5/phd-economics",
       "programme_structure_hint": "MRes + PhD",
       "status": "robots_unavailable",
-      "checked_at": "2026-11-20T07:14:23Z",
+      "checked_at": "2026-12-01T09:56:30Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "official_details": {},
-      "investigated_urls": []
+      "investigated_urls": [],
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "University of Exeter",
@@ -4961,12 +4962,13 @@
       "official_programme_url": "https://www.terry.uga.edu/phd/economics/",
       "programme_structure_hint": null,
       "status": "robots_unavailable",
-      "checked_at": "2026-11-20T07:14:23Z",
+      "checked_at": "2026-12-01T09:56:30Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "official_details": {},
-      "investigated_urls": []
+      "investigated_urls": [],
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "University of Ghana",
@@ -5168,12 +5170,13 @@
       "official_programme_url": "https://www.helsinki.fi/en/admissions-and-education/apply-doctoral-programmes/doctoral-programmes/doctoral-programmes-humanities-and-social-sciences/doctoral-programme-economics/admissions-doctoral-studies",
       "programme_structure_hint": "PhD only",
       "status": "fetch_failed",
-      "checked_at": "2026-11-20T07:14:23Z",
+      "checked_at": "2026-12-01T09:56:30Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "official_details": {},
-      "investigated_urls": []
+      "investigated_urls": [],
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "University of Hohenheim",
@@ -5381,12 +5384,13 @@
       "official_programme_url": "https://www.gsbs.uni-konstanz.de/application/how-to-apply/",
       "programme_structure_hint": "PhD only",
       "status": "robots_disallowed",
-      "checked_at": "2026-11-20T07:14:23Z",
+      "checked_at": "2026-12-01T09:56:30Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "official_details": {},
-      "investigated_urls": []
+      "investigated_urls": [],
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "University of Lancaster",
@@ -5412,12 +5416,13 @@
       "official_programme_url": "https://www.unil.ch/hec-phd/home/menuinst/programs/phd-in-economics/applications.html",
       "programme_structure_hint": "PhD only",
       "status": "fetch_failed",
-      "checked_at": "2026-11-20T07:14:23Z",
+      "checked_at": "2026-12-01T09:56:30Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "official_details": {},
-      "investigated_urls": []
+      "investigated_urls": [],
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "University of Leeds",
@@ -5488,12 +5493,13 @@
       "official_programme_url": "https://www.liverpool.ac.uk/study/postgraduate-research/degrees/economics/",
       "programme_structure_hint": "PhD only",
       "status": "robots_unavailable",
-      "checked_at": "2026-11-20T07:14:23Z",
+      "checked_at": "2026-12-01T09:56:30Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "official_details": {},
-      "investigated_urls": []
+      "investigated_urls": [],
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "University of Liège",
