@@ -146,12 +146,23 @@ class DurableCalendarRecoveryTests(unittest.TestCase):
         self.assertEqual(result["deadline_iso"], "2027-01-08")
         self.assertEqual(result["evidence_url"], HANKEN_CAL)
         self.assertEqual(len(requested), 3)
-        for bad in (
-            {**pages, HANKEN_SCOPE: HANKEN_PROGRAMME.replace("Economics (Helsinki)", "Finance")},
-            {**pages, HANKEN_CAL: HANKEN_DATES.replace("8 January 2027", "8 January")},
-            {**pages, HANKEN_MAIN: HANKEN_MAIN.replace("8.1.2027", "9.1.2027")},
+        for name, bad in (
+            ("wrong major", {**pages, HANKEN_SCOPE: HANKEN_PROGRAMME.replace(
+                "Economics (Helsinki)", "Finance",
+            )}),
+            ("yearless close", {**pages, HANKEN_CAL: HANKEN_DATES.replace(
+                "8 January 2027", "8 January",
+            )}),
+            ("inconsistent close", {**pages, HANKEN_MAIN: HANKEN_MAIN.replace(
+                "8.1.2027", "9.1.2027",
+            )}),
         ):
-            self.assertNotEqual(check(HANKEN, bad)[0]["status"], "verified")
+            with self.subTest(case=name):
+                observed, requested = check(HANKEN, bad)
+                self.assertNotEqual(
+                    observed["status"], "verified",
+                    f"{name}: {observed!r}; requests={requested!r}",
+                )
         self.assertNotEqual(check(HANKEN, pages, budget=2)[0]["status"], "verified")
 
     def test_lisbon_uses_application_end_and_excludes_conditional_fourth_phase(self):
