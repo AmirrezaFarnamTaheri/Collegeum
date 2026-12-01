@@ -18,6 +18,7 @@ import urllib.parse
 import urllib.request
 import urllib.robotparser
 from collections.abc import Callable
+from concurrent.futures import ThreadPoolExecutor
 from datetime import UTC, date, datetime, timedelta
 from html.parser import HTMLParser
 from pathlib import Path
@@ -2662,9 +2663,42 @@ def check_official_url(url: str, *, now: datetime) -> dict:
         max_pages=page_budget,
     )
 
+def _fetch_selected_programmes(
+    programmes: list[dict], selected: set[int], *, now: datetime, fetcher, workers: int,
+) -> dict[int, dict]:
+    """Bounded parallel I/O across distinct canonical institutional hosts.
+
+    Checks for the same host (including www aliases) are kept sequential.
+    Each check still runs the original robots-aware, bounded verifier.
+    Applying results in catalogue order makes concurrency observationally
+    equivalent to a serial check against the same source responses.
+    """
+    def fetch_group(indices: list[int]) -> list[tuple[int, dict]]:
+        return [
+            (index, fetcher(programmes[index]["official_programme_url"], now=now))
+            for index in indices
+        ]
+
+    if workers == 1:
+        return dict(fetch_group(sorted(selected)))
+    groups: dict[str, list[int]] = {}
+    for index in sorted(selected):
+        url = programmes[index]["official_programme_url"]
+        host = (urllib.parse.urlsplit(url).hostname or "").casefold().removeprefix("www.")
+        groups.setdefault(host, []).append(index)
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        return {
+            index: observation
+            for group in pool.map(fetch_group, groups.values())
+            for index, observation in group
+        }
+
+
 def refresh(seeds: dict, public: dict, *, now: datetime, batch_size: int,
             recheck_no_explicit: bool = False, fetcher=check_official_url,
-            selected_indices: list[int] | None = None) -> dict:
+            selected_indices: list[int] | None = None, workers: int = 1) -> dict:
+    if isinstance(workers, bool) or not isinstance(workers, int) or not 1 <= workers <= 4:
+        raise ValueError("workers must be an integer in 1..4")
     if batch_size < 1 or batch_size > 40:
         raise ValueError("batch_size must be 1..40")
     validate_catalogues(seeds, public)
@@ -2741,18 +2775,33 @@ def refresh(seeds: dict, public: dict, *, now: datetime, batch_size: int,
     # to discovery; unused capacity is work-conservingly shared. This avoids
     # the growing verified cohort starving every 25-programme push refresh.
     remaining = max(0, batch_size - len(unvisited))
-    if readable_negatives:
-        maintenance = min(len(needs_details), remaining // 4)
-        if remaining >= 2 and needs_details:
+    recovery = readable_negatives + revision_misses
+    if recovery:
+        # A parser upgrade may create hundreds of early-readable rechecks.
+        # Reserve normal-cadence capacity for expired/verified evidence and
+        # due access failures even during ordinary scheduled refreshes.
+        # Recently blocked sources never enter the due-maintenance cohort.
+        due_maintenance = [
+            i for i in due
+            if programmes[i].get("status") not in {
+                "no_explicit_deadline", "ambiguous_deadline", "unverified",
+            }
+        ]
+        candidates = sorted(
+            set(needs_details + due_maintenance),
+            key=lambda i: (not eligible_for_check(programmes[i], now=now), *priority(i)),
+        )
+        maintenance = min(len(candidates), remaining // 4)
+        if remaining >= 2 and candidates:
             maintenance = max(1, maintenance)
+        reserved = set(candidates)
+        order = (
+            unvisited + candidates[:maintenance] + recovery
+            + candidates[maintenance:] + [i for i in due if i not in reserved]
+        )
     else:
-        maintenance = len(needs_details)
-    selected = set(
-        (
-            unvisited + needs_details[:maintenance] + readable_negatives
-            + revision_misses + needs_details[maintenance:] + due
-        )[:batch_size]
-    )
+        order = unvisited + needs_details + due
+    selected = set(order[:batch_size])
     if selected_indices is not None:
         if (
             len(selected_indices) > batch_size
@@ -2762,6 +2811,9 @@ def refresh(seeds: dict, public: dict, *, now: datetime, batch_size: int,
         ):
             raise ValueError("Invalid bounded source selection")
         selected = set(selected_indices)
+    fetched = _fetch_selected_programmes(
+        programmes, selected, now=now, fetcher=fetcher, workers=workers,
+    )
     stamp = now.isoformat(timespec="seconds").replace("+00:00", "Z")
     for index, entry in enumerate(programmes):
         old = _timestamp(entry.get("checked_at"))
@@ -2777,7 +2829,7 @@ def refresh(seeds: dict, public: dict, *, now: datetime, batch_size: int,
             entry.update(official_details={}, investigated_urls=[])
         if index not in selected:
             continue
-        result = fetcher(entry["official_programme_url"], now=now)
+        result = fetched[index]
         status = result.get("status")
         if status not in STATUSES - {"unverified", "stale"}:
             raise ValueError("Untrusted verifier status")
@@ -2801,7 +2853,7 @@ def refresh(seeds: dict, public: dict, *, now: datetime, batch_size: int,
 
 def refresh_inconclusive(
     seeds: dict, public: dict, *, now: datetime, batch_size: int = 40,
-    fetcher=check_official_url, include_due_unresolved: bool = False,
+    fetcher=check_official_url, include_due_unresolved: bool = False, workers: int = 1,
 ) -> dict:
     """Review readable misses, ambiguous evidence and new links exactly once.
 
@@ -2810,6 +2862,8 @@ def refresh_inconclusive(
     before refreshing: a confirmed date must not cause a row to be skipped.
     Scheduled runs retain their independent 25-source budget.
     """
+    if isinstance(workers, bool) or not isinstance(workers, int) or not 1 <= workers <= 4:
+        raise ValueError("workers must be an integer in 1..4")
     if not 1 <= batch_size <= 40:
         raise ValueError("batch_size must be 1..40")
     validate_catalogues(seeds, public)
@@ -2830,7 +2884,7 @@ def refresh_inconclusive(
     for start in range(0, len(indices), batch_size):
         updated = refresh(
             seeds, updated, now=now, batch_size=batch_size, fetcher=fetcher,
-            selected_indices=indices[start:start + batch_size],
+            selected_indices=indices[start:start + batch_size], workers=workers,
         )
     return updated
 
@@ -2839,6 +2893,10 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true", help="Validate offline; never fetch")
     parser.add_argument("--batch-size", type=int, default=25)
+    parser.add_argument(
+        "--workers", type=int, choices=range(1, 5), default=1,
+        help="Parallel institutional hosts (same host always sequential)",
+    )
     parser.add_argument(
         "--recheck-all-readable", action="store_true",
         help="One-off review of readable misses, ambiguous dates and new links",
@@ -2862,12 +2920,12 @@ def main(argv: list[str] | None = None) -> int:
     if args.recheck_all_readable:
         updated = refresh_inconclusive(
             seeds, public, now=now, batch_size=min(args.batch_size, 40),
-            include_due_unresolved=args.include_due_unresolved,
+            include_due_unresolved=args.include_due_unresolved, workers=args.workers,
         )
     else:
         updated = refresh(
             seeds, public, now=now, batch_size=args.batch_size,
-            recheck_no_explicit=args.recheck_no_explicit,
+            recheck_no_explicit=args.recheck_no_explicit, workers=args.workers,
         )
     PUBLIC.write_text(json.dumps(updated, ensure_ascii=False, indent=2) + "\n",
                       encoding="utf-8")
