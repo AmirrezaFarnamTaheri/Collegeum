@@ -1,7 +1,7 @@
 {
   "kind": "economics_phd_admissions_observations",
   "scope": "official_programme_sources_only",
-  "generated_at": "2026-12-01T12:11:18Z",
+  "generated_at": "2026-12-01T21:09:50Z",
   "source": {
     "name": "Economics PhD App Deadlines",
     "author": "Paul L. Tran",
@@ -6608,12 +6608,13 @@
       "official_programme_url": "https://www.uis.no/en/research/phd-at-uis",
       "programme_structure_hint": "PhD only",
       "status": "fetch_failed",
-      "checked_at": "2026-11-20T16:05:34Z",
+      "checked_at": "2026-12-01T21:09:50Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "official_details": {},
-      "investigated_urls": []
+      "investigated_urls": [],
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "University of Stirling",
@@ -7119,13 +7120,25 @@
       "country_code": "AU",
       "official_programme_url": "https://www.uwa.edu.au/study/courses/doctor-of-philosophy",
       "programme_structure_hint": "PhD only",
-      "status": "robots_unavailable",
-      "checked_at": "2026-11-20T16:05:34Z",
+      "status": "no_explicit_deadline",
+      "checked_at": "2026-12-01T21:09:50Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "official_details": {},
-      "investigated_urls": []
+      "official_details": {
+        "institution_country": {
+          "value": "Australia",
+          "evidence_url": "https://www.uwa.edu.au/study/courses/doctor-of-philosophy",
+          "evidence_excerpt": "35 Stirling Highway Perth WA 6009 Australia (+61 8) 6488 6000 Emergency (+61 8) 6488 2222 CRICOS 00126G | PRV12169, Australian University",
+          "checked_at": "2026-12-01T21:09:50Z"
+        }
+      },
+      "investigated_urls": [
+        "https://www.uwa.edu.au/study/courses/doctor-of-philosophy",
+        "https://www.uwa.edu.au/study/how-to-apply",
+        "https://www.uwa.edu.au/study/how-to-apply/accept-your-offer"
+      ],
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "University of Wisconsin-Madison",
@@ -7190,12 +7203,13 @@
       "official_programme_url": "https://www.uwyo.edu/economics/graduate/admissions/index.html",
       "programme_structure_hint": null,
       "status": "robots_unavailable",
-      "checked_at": "2026-11-20T16:05:34Z",
+      "checked_at": "2026-12-01T21:09:50Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "official_details": {},
-      "investigated_urls": []
+      "investigated_urls": [],
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "University of York",
@@ -7404,12 +7418,13 @@
       "official_programme_url": "https://www.wgtn.ac.nz/fgr/apply/how/entry-requirements",
       "programme_structure_hint": "Master's + PhD",
       "status": "robots_unavailable",
-      "checked_at": "2026-11-20T17:49:23Z",
+      "checked_at": "2026-12-01T21:09:50Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "official_details": {},
-      "investigated_urls": []
+      "investigated_urls": [],
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "Vienna University of Economics and Business",
@@ -7417,12 +7432,13 @@
       "official_programme_url": "https://www.wu.ac.at/en/economics/study/phd-economics/admission",
       "programme_structure_hint": "PhD only",
       "status": "fetch_failed",
-      "checked_at": "2026-11-20T17:49:23Z",
+      "checked_at": "2026-12-01T21:09:50Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "official_details": {},
-      "investigated_urls": []
+      "investigated_urls": [],
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "Virginia Tech",
@@ -7462,12 +7478,13 @@
       "official_programme_url": "https://www.waseda.jp/fpse/gse/en/applicants/process/",
       "programme_structure_hint": "PhD only",
       "status": "robots_unavailable",
-      "checked_at": "2026-11-20T17:49:23Z",
+      "checked_at": "2026-12-01T21:09:50Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "official_details": {},
-      "investigated_urls": []
+      "investigated_urls": [],
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "Washington State University",
@@ -7503,12 +7520,13 @@
       "official_programme_url": "https://graduateadmissions.wvu.edu/academics/graduate-programs/economics-d",
       "programme_structure_hint": null,
       "status": "robots_unavailable",
-      "checked_at": "2026-11-20T17:49:23Z",
+      "checked_at": "2026-12-01T21:09:50Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "official_details": {},
-      "investigated_urls": []
+      "investigated_urls": [],
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "Western University",
@@ -7516,12 +7534,13 @@
       "official_programme_url": "https://economics.uwo.ca/graduate/future-student/admission-requirements.html",
       "programme_structure_hint": "MA + PhD",
       "status": "robots_unavailable",
-      "checked_at": "2026-11-20T17:49:23Z",
+      "checked_at": "2026-12-01T21:09:50Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "official_details": {},
-      "investigated_urls": []
+      "investigated_urls": [],
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "Xiamen University",

@@ -1,7 +1,7 @@
 {
   "kind": "economics_phd_admissions_coverage_audit",
-  "audited_at": "2026-12-01T12:11:27Z",
-  "catalogue_generated_at": "2026-12-01T12:11:18Z",
+  "audited_at": "2026-12-01T21:10:00Z",
+  "catalogue_generated_at": "2026-12-01T21:09:50Z",
   "scope": "stored_evidence_only_no_network",
   "metadata_issues": [],
   "unexpected_observations": [],
@@ -10,14 +10,14 @@
     "current_confirmed_deadlines": 63,
     "remaining_programmes": 387,
     "all_programmes_have_current_deadlines": false,
-    "programmes_with_reviewed_sources": 289,
-    "reviewed_source_count": 748,
+    "programmes_with_reviewed_sources": 290,
+    "reviewed_source_count": 751,
     "status_counts": {
       "ambiguous_deadline": 1,
       "fetch_failed": 46,
-      "no_explicit_deadline": 225,
+      "no_explicit_deadline": 226,
       "robots_disallowed": 2,
-      "robots_unavailable": 108,
+      "robots_unavailable": 107,
       "unsafe_redirect": 5,
       "verified": 63
     },
@@ -25,9 +25,9 @@
       "ambiguous_deadline": 1,
       "current_deadline": 63,
       "fetch_failed": 46,
-      "no_explicit_deadline": 225,
+      "no_explicit_deadline": 226,
       "robots_disallowed": 2,
-      "robots_unavailable": 108,
+      "robots_unavailable": 107,
       "unsafe_redirect": 5
     }
   },
@@ -8597,14 +8597,14 @@
         "fetch_failed"
       ],
       "next_action": "Check whether the official URL moved or needs an alternative readable university page.",
-      "checked_at": "2026-11-20T16:05:34Z",
-      "next_scheduled_check_due_at": "2026-12-01T16:05:34Z",
+      "checked_at": "2026-12-01T21:09:50Z",
+      "next_scheduled_check_due_at": "2026-12-12T21:09:50Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": null
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "University of Stirling",
@@ -9268,21 +9268,25 @@
       "institution": "University of Western Australia",
       "country_code": "AU",
       "official_programme_url": "https://www.uwa.edu.au/study/courses/doctor-of-philosophy",
-      "status": "robots_unavailable",
+      "status": "no_explicit_deadline",
       "current_deadline_confirmed": false,
-      "reason": "robots_unavailable",
+      "reason": "no_explicit_deadline",
       "issues": [
-        "robots_unavailable"
+        "no_explicit_deadline"
       ],
-      "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-20T16:05:34Z",
-      "next_scheduled_check_due_at": "2026-12-01T16:05:34Z",
+      "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
+      "checked_at": "2026-12-01T21:09:50Z",
+      "next_scheduled_check_due_at": "2026-12-12T21:09:50Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "reviewed_source_count": 0,
-      "investigated_urls": [],
-      "extractor_revision": null
+      "reviewed_source_count": 3,
+      "investigated_urls": [
+        "https://www.uwa.edu.au/study/courses/doctor-of-philosophy",
+        "https://www.uwa.edu.au/study/how-to-apply",
+        "https://www.uwa.edu.au/study/how-to-apply/accept-your-offer"
+      ],
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "University of Wisconsin-Madison",
@@ -9370,14 +9374,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-20T16:05:34Z",
-      "next_scheduled_check_due_at": "2026-12-01T16:05:34Z",
+      "checked_at": "2026-12-01T21:09:50Z",
+      "next_scheduled_check_due_at": "2026-12-12T21:09:50Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": null
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "University of York",
@@ -9663,14 +9667,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-20T17:49:23Z",
-      "next_scheduled_check_due_at": "2026-12-01T17:49:23Z",
+      "checked_at": "2026-12-01T21:09:50Z",
+      "next_scheduled_check_due_at": "2026-12-12T21:09:50Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": null
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "Vienna University of Economics and Business",
@@ -9683,14 +9687,14 @@
         "fetch_failed"
       ],
       "next_action": "Check whether the official URL moved or needs an alternative readable university page.",
-      "checked_at": "2026-11-20T17:49:23Z",
-      "next_scheduled_check_due_at": "2026-12-01T17:49:23Z",
+      "checked_at": "2026-12-01T21:09:50Z",
+      "next_scheduled_check_due_at": "2026-12-12T21:09:50Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": null
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "Virginia Tech",
@@ -9747,14 +9751,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-20T17:49:23Z",
-      "next_scheduled_check_due_at": "2026-12-01T17:49:23Z",
+      "checked_at": "2026-12-01T21:09:50Z",
+      "next_scheduled_check_due_at": "2026-12-12T21:09:50Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": null
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "Washington State University",
@@ -9807,14 +9811,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-20T17:49:23Z",
-      "next_scheduled_check_due_at": "2026-12-01T17:49:23Z",
+      "checked_at": "2026-12-01T21:09:50Z",
+      "next_scheduled_check_due_at": "2026-12-12T21:09:50Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": null
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "Western University",
@@ -9827,14 +9831,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-20T17:49:23Z",
-      "next_scheduled_check_due_at": "2026-12-01T17:49:23Z",
+      "checked_at": "2026-12-01T21:09:50Z",
+      "next_scheduled_check_due_at": "2026-12-12T21:09:50Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": null
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "Xiamen University",
