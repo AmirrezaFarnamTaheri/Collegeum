@@ -1,7 +1,7 @@
 {
   "kind": "economics_phd_admissions_coverage_audit",
-  "audited_at": "2026-12-01T09:56:37Z",
-  "catalogue_generated_at": "2026-12-01T09:56:30Z",
+  "audited_at": "2026-12-01T12:11:27Z",
+  "catalogue_generated_at": "2026-12-01T12:11:18Z",
   "scope": "stored_evidence_only_no_network",
   "metadata_issues": [],
   "unexpected_observations": [],
@@ -10,14 +10,14 @@
     "current_confirmed_deadlines": 63,
     "remaining_programmes": 387,
     "all_programmes_have_current_deadlines": false,
-    "programmes_with_reviewed_sources": 288,
-    "reviewed_source_count": 747,
+    "programmes_with_reviewed_sources": 289,
+    "reviewed_source_count": 748,
     "status_counts": {
       "ambiguous_deadline": 1,
       "fetch_failed": 46,
-      "no_explicit_deadline": 224,
+      "no_explicit_deadline": 225,
       "robots_disallowed": 2,
-      "robots_unavailable": 109,
+      "robots_unavailable": 108,
       "unsafe_redirect": 5,
       "verified": 63
     },
@@ -25,9 +25,9 @@
       "ambiguous_deadline": 1,
       "current_deadline": 63,
       "fetch_failed": 46,
-      "no_explicit_deadline": 224,
+      "no_explicit_deadline": 225,
       "robots_disallowed": 2,
-      "robots_unavailable": 109,
+      "robots_unavailable": 108,
       "unsafe_redirect": 5
     }
   },
@@ -7415,14 +7415,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-20T11:42:58Z",
-      "next_scheduled_check_due_at": "2026-12-01T11:42:58Z",
+      "checked_at": "2026-12-01T12:11:18Z",
+      "next_scheduled_check_due_at": "2026-12-12T12:11:18Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": null
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "University of Memphis",
@@ -7460,14 +7460,14 @@
         "fetch_failed"
       ],
       "next_action": "Check whether the official URL moved or needs an alternative readable university page.",
-      "checked_at": "2026-11-20T11:42:58Z",
-      "next_scheduled_check_due_at": "2026-12-01T11:42:58Z",
+      "checked_at": "2026-12-01T12:11:18Z",
+      "next_scheduled_check_due_at": "2026-12-12T12:11:18Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": null
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "University of Milan",
@@ -7695,21 +7695,23 @@
       "institution": "University of Naples Federico II",
       "country_code": "IT",
       "official_programme_url": "https://www.dises.unina.it/dottorati-di-ricerca/phd-in-economics",
-      "status": "robots_unavailable",
+      "status": "no_explicit_deadline",
       "current_deadline_confirmed": false,
-      "reason": "robots_unavailable",
+      "reason": "no_explicit_deadline",
       "issues": [
-        "robots_unavailable"
+        "no_explicit_deadline"
       ],
-      "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-20T11:42:58Z",
-      "next_scheduled_check_due_at": "2026-12-01T11:42:58Z",
+      "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
+      "checked_at": "2026-12-01T12:11:18Z",
+      "next_scheduled_check_due_at": "2026-12-12T12:11:18Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "reviewed_source_count": 0,
-      "investigated_urls": [],
-      "extractor_revision": null
+      "reviewed_source_count": 1,
+      "investigated_urls": [
+        "https://www.dises.unina.it/dottorati-di-ricerca/phd-in-economics"
+      ],
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "University of Navarra",
@@ -7788,14 +7790,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-20T11:42:58Z",
-      "next_scheduled_check_due_at": "2026-12-01T11:42:58Z",
+      "checked_at": "2026-12-01T12:11:18Z",
+      "next_scheduled_check_due_at": "2026-12-12T12:11:18Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": null
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "University of New Hampshire",
@@ -7896,14 +7898,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-20T11:42:58Z",
-      "next_scheduled_check_due_at": "2026-12-01T11:42:58Z",
+      "checked_at": "2026-12-01T12:11:18Z",
+      "next_scheduled_check_due_at": "2026-12-12T12:11:18Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": null
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "University of Nottingham Malaysia",
@@ -8004,14 +8006,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-20T11:42:58Z",
-      "next_scheduled_check_due_at": "2026-12-01T11:42:58Z",
+      "checked_at": "2026-12-01T12:11:18Z",
+      "next_scheduled_check_due_at": "2026-12-12T12:11:18Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": null
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "University of Ottawa",
@@ -8048,14 +8050,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-20T11:42:58Z",
-      "next_scheduled_check_due_at": "2026-12-01T11:42:58Z",
+      "checked_at": "2026-12-01T12:11:18Z",
+      "next_scheduled_check_due_at": "2026-12-12T12:11:18Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": null
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "University of Padua",
@@ -8276,14 +8278,14 @@
         "fetch_failed"
       ],
       "next_action": "Check whether the official URL moved or needs an alternative readable university page.",
-      "checked_at": "2026-11-20T11:42:58Z",
-      "next_scheduled_check_due_at": "2026-12-01T11:42:58Z",
+      "checked_at": "2026-12-01T12:11:18Z",
+      "next_scheduled_check_due_at": "2026-12-12T12:11:18Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": null
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "University of Queensland",

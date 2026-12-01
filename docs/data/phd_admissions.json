@@ -1,7 +1,7 @@
 {
   "kind": "economics_phd_admissions_observations",
   "scope": "official_programme_sources_only",
-  "generated_at": "2026-12-01T09:56:30Z",
+  "generated_at": "2026-12-01T12:11:18Z",
   "source": {
     "name": "Economics PhD App Deadlines",
     "author": "Paul L. Tran",
@@ -5690,12 +5690,13 @@
       "official_programme_url": "https://study.unimelb.edu.au/find/courses/graduate/doctoral-program-in-economics/entry-requirements/",
       "programme_structure_hint": "Master's + PhD",
       "status": "robots_unavailable",
-      "checked_at": "2026-11-20T11:42:58Z",
+      "checked_at": "2026-12-01T12:11:18Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "official_details": {},
-      "investigated_urls": []
+      "investigated_urls": [],
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "University of Memphis",
@@ -5722,12 +5723,13 @@
       "official_programme_url": "https://lsa.umich.edu/econ/doctoral-program/phd-application-process.html",
       "programme_structure_hint": null,
       "status": "fetch_failed",
-      "checked_at": "2026-11-20T11:42:58Z",
+      "checked_at": "2026-12-01T12:11:18Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "official_details": {},
-      "investigated_urls": []
+      "investigated_urls": [],
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "University of Milan",
@@ -5914,13 +5916,23 @@
       "country_code": "IT",
       "official_programme_url": "https://www.dises.unina.it/dottorati-di-ricerca/phd-in-economics",
       "programme_structure_hint": "PhD only",
-      "status": "robots_unavailable",
-      "checked_at": "2026-11-20T11:42:58Z",
+      "status": "no_explicit_deadline",
+      "checked_at": "2026-12-01T12:11:18Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "official_details": {},
-      "investigated_urls": []
+      "official_details": {
+        "duration": {
+          "value": "4 years",
+          "evidence_url": "https://www.dises.unina.it/dottorati-di-ricerca/phd-in-economics",
+          "evidence_excerpt": "Duration: 4 years",
+          "checked_at": "2026-12-01T12:11:18Z"
+        }
+      },
+      "investigated_urls": [
+        "https://www.dises.unina.it/dottorati-di-ricerca/phd-in-economics"
+      ],
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "University of Navarra",
@@ -5976,12 +5988,13 @@
       "official_programme_url": "https://www.unr.edu/business/degree-programs/economics/phd/admissions",
       "programme_structure_hint": null,
       "status": "robots_unavailable",
-      "checked_at": "2026-11-20T11:42:58Z",
+      "checked_at": "2026-12-01T12:11:18Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "official_details": {},
-      "investigated_urls": []
+      "investigated_urls": [],
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "University of New Hampshire",
@@ -6055,12 +6068,13 @@
       "official_programme_url": "https://www.nottingham.ac.uk/pgstudy/how-to-apply/research.aspx",
       "programme_structure_hint": "MRes + PhD",
       "status": "robots_unavailable",
-      "checked_at": "2026-11-20T11:42:58Z",
+      "checked_at": "2026-12-01T12:11:18Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "official_details": {},
-      "investigated_urls": []
+      "investigated_urls": [],
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "University of Nottingham Malaysia",
@@ -6140,12 +6154,13 @@
       "official_programme_url": "https://www.otago.ac.nz/economics/study/postgraduate/phd-in-economics",
       "programme_structure_hint": "PhD only",
       "status": "robots_unavailable",
-      "checked_at": "2026-11-20T11:42:58Z",
+      "checked_at": "2026-12-01T12:11:18Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "official_details": {},
-      "investigated_urls": []
+      "investigated_urls": [],
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "University of Ottawa",
@@ -6171,12 +6186,13 @@
       "official_programme_url": "https://www.ox.ac.uk/admissions/graduate/courses/mphil-dphil-economics",
       "programme_structure_hint": "MPhil + PhD",
       "status": "robots_unavailable",
-      "checked_at": "2026-11-20T11:42:58Z",
+      "checked_at": "2026-12-01T12:11:18Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "official_details": {},
-      "investigated_urls": []
+      "investigated_urls": [],
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "University of Padua",
@@ -6356,12 +6372,13 @@
       "official_programme_url": "https://econ.upm.edu.my/programme/phd/doctor_of_philosophy_phd-64405",
       "programme_structure_hint": "PhD only",
       "status": "fetch_failed",
-      "checked_at": "2026-11-20T11:42:58Z",
+      "checked_at": "2026-12-01T12:11:18Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "official_details": {},
-      "investigated_urls": []
+      "investigated_urls": [],
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "University of Queensland",
