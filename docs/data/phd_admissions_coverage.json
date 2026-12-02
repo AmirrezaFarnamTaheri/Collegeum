@@ -1,7 +1,7 @@
 {
   "kind": "economics_phd_admissions_coverage_audit",
-  "audited_at": "2026-12-02T13:08:59Z",
-  "catalogue_generated_at": "2026-12-02T13:08:59Z",
+  "audited_at": "2026-12-02T16:48:33Z",
+  "catalogue_generated_at": "2026-12-02T16:48:26Z",
   "scope": "stored_evidence_only_no_network",
   "metadata_issues": [],
   "unexpected_observations": [],
@@ -10,14 +10,14 @@
     "current_confirmed_deadlines": 54,
     "remaining_programmes": 396,
     "all_programmes_have_current_deadlines": false,
-    "programmes_with_reviewed_sources": 281,
-    "reviewed_source_count": 728,
+    "programmes_with_reviewed_sources": 282,
+    "reviewed_source_count": 732,
     "status_counts": {
       "ambiguous_deadline": 1,
       "fetch_failed": 46,
-      "no_explicit_deadline": 226,
+      "no_explicit_deadline": 227,
       "robots_disallowed": 2,
-      "robots_unavailable": 107,
+      "robots_unavailable": 106,
       "stale": 9,
       "unsafe_redirect": 5,
       "verified": 54
@@ -26,9 +26,9 @@
       "ambiguous_deadline": 1,
       "current_deadline": 54,
       "fetch_failed": 46,
-      "no_explicit_deadline": 226,
+      "no_explicit_deadline": 227,
       "robots_disallowed": 2,
-      "robots_unavailable": 107,
+      "robots_unavailable": 106,
       "stale": 9,
       "unsafe_redirect": 5
     }
@@ -4472,21 +4472,26 @@
       "institution": "Syracuse University",
       "country_code": "US",
       "official_programme_url": "https://www.maxwell.syr.edu/academics/economics-department/admission",
-      "status": "robots_unavailable",
+      "status": "no_explicit_deadline",
       "current_deadline_confirmed": false,
-      "reason": "robots_unavailable",
+      "reason": "no_explicit_deadline",
       "issues": [
-        "robots_unavailable"
+        "no_explicit_deadline"
       ],
-      "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-21T14:45:15Z",
-      "next_scheduled_check_due_at": "2026-12-02T14:45:15Z",
+      "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
+      "checked_at": "2026-12-02T16:48:26Z",
+      "next_scheduled_check_due_at": "2026-12-13T16:48:26Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "reviewed_source_count": 0,
-      "investigated_urls": [],
-      "extractor_revision": null
+      "reviewed_source_count": 4,
+      "investigated_urls": [
+        "https://www.maxwell.syr.edu/academics/economics-department/admission",
+        "https://www.maxwell.syr.edu/admissions-financial-aid",
+        "https://www.maxwell.syr.edu/admissions-financial-aid/graduate-admission-financial-aid",
+        "https://www.maxwell.syr.edu/admissions-financial-aid/graduate-admission-financial-aid/how-to-apply/application-fee-waiver-request"
+      ],
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "Tel Aviv University",
@@ -6403,14 +6408,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-21T15:35:19Z",
-      "next_scheduled_check_due_at": "2026-12-02T15:35:19Z",
+      "checked_at": "2026-12-02T16:48:26Z",
+      "next_scheduled_check_due_at": "2026-12-13T16:48:26Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": null
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "University of Genoa",
@@ -7063,14 +7068,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-21T15:35:19Z",
-      "next_scheduled_check_due_at": "2026-12-02T15:35:19Z",
+      "checked_at": "2026-12-02T16:48:26Z",
+      "next_scheduled_check_due_at": "2026-12-13T16:48:26Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": null
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "University of Leicester",
