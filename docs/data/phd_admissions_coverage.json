@@ -1,33 +1,35 @@
 {
   "kind": "economics_phd_admissions_coverage_audit",
-  "audited_at": "2026-12-01T21:10:00Z",
-  "catalogue_generated_at": "2026-12-01T21:09:50Z",
+  "audited_at": "2026-12-02T06:55:56Z",
+  "catalogue_generated_at": "2026-12-02T06:55:56Z",
   "scope": "stored_evidence_only_no_network",
   "metadata_issues": [],
   "unexpected_observations": [],
   "summary": {
     "total_programmes": 450,
-    "current_confirmed_deadlines": 63,
-    "remaining_programmes": 387,
+    "current_confirmed_deadlines": 54,
+    "remaining_programmes": 396,
     "all_programmes_have_current_deadlines": false,
-    "programmes_with_reviewed_sources": 290,
-    "reviewed_source_count": 751,
+    "programmes_with_reviewed_sources": 281,
+    "reviewed_source_count": 728,
     "status_counts": {
       "ambiguous_deadline": 1,
       "fetch_failed": 46,
       "no_explicit_deadline": 226,
       "robots_disallowed": 2,
       "robots_unavailable": 107,
+      "stale": 9,
       "unsafe_redirect": 5,
-      "verified": 63
+      "verified": 54
     },
     "reason_counts": {
       "ambiguous_deadline": 1,
-      "current_deadline": 63,
+      "current_deadline": 54,
       "fetch_failed": 46,
       "no_explicit_deadline": 226,
       "robots_disallowed": 2,
       "robots_unavailable": 107,
+      "stale": 9,
       "unsafe_redirect": 5
     }
   },
@@ -841,20 +843,20 @@
       "institution": "Chinese University of Hong Kong",
       "country_code": "HK",
       "official_programme_url": "https://admission.econ.cuhk.edu.hk/pg/phd-economics/",
-      "status": "verified",
-      "current_deadline_confirmed": true,
-      "reason": "current_deadline",
-      "issues": [],
-      "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
+      "status": "stale",
+      "current_deadline_confirmed": false,
+      "reason": "stale",
+      "issues": [
+        "stale"
+      ],
+      "next_action": "Refresh the official source before displaying a confirmed date.",
       "checked_at": "2026-11-28T20:33:24Z",
       "next_scheduled_check_due_at": "2026-12-09T20:33:24Z",
-      "deadline_iso": "2026-12-01",
-      "evidence_url": "https://admission.econ.cuhk.edu.hk/pg/phd-economics/",
-      "evidence_excerpt": "Application Deadline: Non-HKPFS applications: 11:59pm 1st December 2026",
-      "reviewed_source_count": 1,
-      "investigated_urls": [
-        "https://admission.econ.cuhk.edu.hk/pg/phd-economics/"
-      ],
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
       "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
@@ -2105,20 +2107,20 @@
       "institution": "HKUST",
       "country_code": "HK",
       "official_programme_url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-econ",
-      "status": "verified",
-      "current_deadline_confirmed": true,
-      "reason": "current_deadline",
-      "issues": [],
-      "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
+      "status": "stale",
+      "current_deadline_confirmed": false,
+      "reason": "stale",
+      "issues": [
+        "stale"
+      ],
+      "next_action": "Refresh the official source before displaying a confirmed date.",
       "checked_at": "2026-11-27T09:56:53Z",
       "next_scheduled_check_due_at": "2026-12-08T09:56:53Z",
-      "deadline_iso": "2026-12-01",
-      "evidence_url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-econ",
-      "evidence_excerpt": "Economics PhD — Fall Term Intake Application Deadlines: Non-local / Local Applicants, Full-time / Part-time: 1 Dec 2026",
-      "reviewed_source_count": 1,
-      "investigated_urls": [
-        "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-econ"
-      ],
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
       "extractor_revision": "2026-11-24-admissions-v18"
     },
     {
@@ -2149,22 +2151,20 @@
       "institution": "Hong Kong Baptist University",
       "country_code": "HK",
       "official_programme_url": "https://gs.hkbu.edu.hk/programmes/doctor-of-philosophy-department-of-accountancy-economics-and-finance",
-      "status": "verified",
-      "current_deadline_confirmed": true,
-      "reason": "current_deadline",
-      "issues": [],
-      "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
+      "status": "stale",
+      "current_deadline_confirmed": false,
+      "reason": "stale",
+      "issues": [
+        "stale"
+      ],
+      "next_action": "Refresh the official source before displaying a confirmed date.",
       "checked_at": "2026-11-28T22:10:12Z",
       "next_scheduled_check_due_at": "2026-12-09T22:10:12Z",
-      "deadline_iso": "2026-12-01",
-      "evidence_url": "https://gs.hkbu.edu.hk/programmes/doctor-of-philosophy-department-of-accountancy-economics-and-finance",
-      "evidence_excerpt": "Academic Year 2027/28 — Regular Research Postgraduate Programmes: Application Deadline 2026-12-01",
-      "reviewed_source_count": 3,
-      "investigated_urls": [
-        "https://gs.hkbu.edu.hk/admission/hong-kong-phd-fellowship-scheme",
-        "https://gs.hkbu.edu.hk/admission/hong-kong-phd-fellowship-scheme/application",
-        "https://gs.hkbu.edu.hk/programmes/doctor-of-philosophy-department-of-accountancy-economics-and-finance"
-      ],
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
       "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
@@ -4802,23 +4802,20 @@
       "institution": "UC, Irvine",
       "country_code": "US",
       "official_programme_url": "https://www.gradstudies.socsci.uci.edu/admissions/overview.php",
-      "status": "verified",
-      "current_deadline_confirmed": true,
-      "reason": "current_deadline",
-      "issues": [],
-      "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
+      "status": "stale",
+      "current_deadline_confirmed": false,
+      "reason": "stale",
+      "issues": [
+        "stale"
+      ],
+      "next_action": "Refresh the official source before displaying a confirmed date.",
       "checked_at": "2026-11-27T09:56:53Z",
       "next_scheduled_check_due_at": "2026-12-08T09:56:53Z",
-      "deadline_iso": "2026-12-01",
-      "evidence_url": "https://www.gradstudies.socsci.uci.edu/admissions/overview.php",
-      "evidence_excerpt": "Economics PhD deadline (Fall 2027): December 1, 2026",
-      "reviewed_source_count": 4,
-      "investigated_urls": [
-        "https://www.gradstudies.socsci.uci.edu/admissions/",
-        "https://www.gradstudies.socsci.uci.edu/admissions/admitted.php",
-        "https://www.gradstudies.socsci.uci.edu/admissions/overview.php",
-        "https://www.gradstudies.socsci.uci.edu/admissions/phd.php"
-      ],
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
       "extractor_revision": "2026-11-24-admissions-v18"
     },
     {
@@ -5808,23 +5805,20 @@
       "institution": "University of California, Berkeley",
       "country_code": "US",
       "official_programme_url": "https://grad.berkeley.edu/program/economics-phd/",
-      "status": "verified",
-      "current_deadline_confirmed": true,
-      "reason": "current_deadline",
-      "issues": [],
-      "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
+      "status": "stale",
+      "current_deadline_confirmed": false,
+      "reason": "stale",
+      "issues": [
+        "stale"
+      ],
+      "next_action": "Refresh the official source before displaying a confirmed date.",
       "checked_at": "2026-11-28T17:42:22Z",
       "next_scheduled_check_due_at": "2026-12-09T17:42:22Z",
-      "deadline_iso": "2026-12-01",
-      "evidence_url": "https://grad.berkeley.edu/program/economics-phd/",
-      "evidence_excerpt": "D Find more information on the program’s website. Visit website Details Departments Economics Application Deadline December 1, 2026 Degrees Awarded Doc",
-      "reviewed_source_count": 4,
-      "investigated_urls": [
-        "https://grad.berkeley.edu/academics/degree-progress/deadlines/",
-        "https://grad.berkeley.edu/admissions/application-process/cost/",
-        "https://grad.berkeley.edu/financial/options-for-financial-support/doctoral-funding-packages/",
-        "https://grad.berkeley.edu/program/economics-phd/"
-      ],
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
       "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
@@ -5937,21 +5931,20 @@
       "institution": "University of Chicago",
       "country_code": "US",
       "official_programme_url": "https://economics.uchicago.edu/phd-program/apply",
-      "status": "verified",
-      "current_deadline_confirmed": true,
-      "reason": "current_deadline",
-      "issues": [],
-      "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
+      "status": "stale",
+      "current_deadline_confirmed": false,
+      "reason": "stale",
+      "issues": [
+        "stale"
+      ],
+      "next_action": "Refresh the official source before displaying a confirmed date.",
       "checked_at": "2026-11-28T17:42:22Z",
       "next_scheduled_check_due_at": "2026-12-09T17:42:22Z",
-      "deadline_iso": "2026-12-01",
-      "evidence_url": "https://economics.uchicago.edu/phd-program/apply",
-      "evidence_excerpt": "ice Connect Connect with the Admissions Office Timeline For enrollment in Autumn 2027, the application deadline is December 1, 2026 at 11:59 p.m. US Ce",
-      "reviewed_source_count": 2,
-      "investigated_urls": [
-        "https://economics.uchicago.edu/masters-programs/master-arts-economics/apply",
-        "https://economics.uchicago.edu/phd-program/apply"
-      ],
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
       "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
@@ -6753,22 +6746,20 @@
       "institution": "University of Hong Kong",
       "country_code": "HK",
       "official_programme_url": "https://fbeo.fbe.hku.hk/phd/admissions/admission-application-and-tuition-fee",
-      "status": "verified",
-      "current_deadline_confirmed": true,
-      "reason": "current_deadline",
-      "issues": [],
-      "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
+      "status": "stale",
+      "current_deadline_confirmed": false,
+      "reason": "stale",
+      "issues": [
+        "stale"
+      ],
+      "next_action": "Refresh the official source before displaying a confirmed date.",
       "checked_at": "2026-12-01T05:22:26Z",
       "next_scheduled_check_due_at": "2026-12-12T05:22:26Z",
-      "deadline_iso": "2026-12-01",
-      "evidence_url": "https://fbeo.fbe.hku.hk/phd/admissions/admission-application-and-tuition-fee",
-      "evidence_excerpt": "Main Round application is available through December 1, 2026",
-      "reviewed_source_count": 3,
-      "investigated_urls": [
-        "https://fbeo.fbe.hku.hk/phd/",
-        "https://fbeo.fbe.hku.hk/phd/admissions/admission-application-and-tuition-fee",
-        "https://fbeo.fbe.hku.hk/phd/programmes/fields-of-study"
-      ],
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
       "extractor_revision": "2026-11-29-admissions-v24"
     },
     {
@@ -7388,20 +7379,20 @@
       "institution": "University of Maryland",
       "country_code": "US",
       "official_programme_url": "https://www.econ.umd.edu/graduate/applications-and-admissions-faq",
-      "status": "verified",
-      "current_deadline_confirmed": true,
-      "reason": "current_deadline",
-      "issues": [],
-      "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
+      "status": "stale",
+      "current_deadline_confirmed": false,
+      "reason": "stale",
+      "issues": [
+        "stale"
+      ],
+      "next_action": "Refresh the official source before displaying a confirmed date.",
       "checked_at": "2026-11-28T17:42:22Z",
       "next_scheduled_check_due_at": "2026-12-09T17:42:22Z",
-      "deadline_iso": "2026-12-01",
-      "evidence_url": "https://www.econ.umd.edu/graduate/applications-and-admissions-faq",
-      "evidence_excerpt": "Our application deadline for Fall 2027 is December 1, 2026. All completed applications received by the December 1, 2026 deadline will be reviewed, and admissions decisions will be ",
-      "reviewed_source_count": 1,
-      "investigated_urls": [
-        "https://www.econ.umd.edu/graduate/applications-and-admissions-faq"
-      ],
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
       "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
@@ -9864,23 +9855,20 @@
       "institution": "Yale University",
       "country_code": "US",
       "official_programme_url": "https://gsas.yale.edu/admissions/phdmasters-application-process/dates-deadlines",
-      "status": "verified",
-      "current_deadline_confirmed": true,
-      "reason": "current_deadline",
-      "issues": [],
-      "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
+      "status": "stale",
+      "current_deadline_confirmed": false,
+      "reason": "stale",
+      "issues": [
+        "stale"
+      ],
+      "next_action": "Refresh the official source before displaying a confirmed date.",
       "checked_at": "2026-11-27T09:56:53Z",
       "next_scheduled_check_due_at": "2026-12-08T09:56:53Z",
-      "deadline_iso": "2026-12-01",
-      "evidence_url": "https://gsas.yale.edu/admissions/phdmasters-application-process/dates-deadlines",
-      "evidence_excerpt": "Application deadline for Economics (list): December 1, 2026",
-      "reviewed_source_count": 4,
-      "investigated_urls": [
-        "https://gsas.yale.edu/admissions/phdmasters-application-process",
-        "https://gsas.yale.edu/admissions/phdmasters-application-process/dates-deadlines",
-        "https://gsas.yale.edu/index%2ephp/admissions/phdmasters-application-process",
-        "https://gsas.yale.edu/index%2ephp/resources?type_support=10&category=51&sort_bef_combine=featured_DESC&sort_by=featured&sort_order=DESC"
-      ],
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
       "extractor_revision": "2026-11-24-admissions-v18"
     },
     {
