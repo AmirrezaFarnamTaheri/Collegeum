@@ -39,6 +39,29 @@ def run_profile(assertions: str) -> None:
 
 @unittest.skipUnless(shutil.which("node"), "Node is needed to execute dashboard functions")
 class AdmissionsProfileUiTests(unittest.TestCase):
+    def test_policy_precedence_uses_narrower_conditions_and_preserves_cross_scope_conflicts(self):
+        run_profile("""
+profiled.admissions_profile.claims = [claim('tests.gre', 'required'),
+  claim('tests.gre', 'recommended', {applicant_country_codes: ['IR', 'TR']}),
+  claim('tests.gre.exemption', 'not_required', {applicant_country_codes: ['IR']})];
+assert.equal(admissionsResolveTest(profiled, 'tests.gre',
+  {applicant_country: 'IR'}), 'not_required');
+assert.equal(admissionsResolveTest(profiled, 'tests.gre',
+  {applicant_country: 'TR'}), 'recommended');
+profiled.admissions_profile.claims = [
+  claim('tests.gre.exemption', 'not_required', {intake: '2027', round: '1'}),
+  claim('tests.gre', 'required', {applicant_country_codes: ['IR']})];
+assert.equal(admissionsResolveTest(profiled, 'tests.gre',
+  {intake: '2027', round: '1', applicant_country: 'IR'}), null);
+phdAdmissions = [profiled];
+$('#phd-admissions-intake').value = '2027';
+$('#phd-admissions-round').value = '1';
+$('#phd-admissions-applicant-country').value = 'IR';
+$('#phd-admissions-exemption').value = 'applicable';
+renderAdmissions();
+assert.match($('#phd-admissions-summary').textContent, /^0 programmes/);
+""")
+
     def test_exemption_needs_every_named_scope_and_conflicts_are_not_guessed(self):
         run_profile("""
 assert.equal(admissionsResolveTest(profiled, 'tests.gre', {}), 'required');

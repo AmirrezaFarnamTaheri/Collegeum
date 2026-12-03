@@ -2966,15 +2966,27 @@
       return admissionsClaims(row, now).filter(claim => claim.field === field &&
         admissionsScopeMatches(claim.scope, context));
     }
+    function admissionsScopeIsNarrower(narrower, broader) {
+      // More conditions do not establish precedence over unrelated conditions.
+      let strict = Object.keys(narrower).length > Object.keys(broader).length;
+      for (const [key, expected] of Object.entries(broader)) {
+        if (!Object.prototype.hasOwnProperty.call(narrower, key)) return false;
+        if (key === 'applicant_country_codes') {
+          const actual = new Set(narrower[key]), countries = new Set(expected);
+          if (![...actual].every(country => countries.has(country))) return false;
+          strict ||= actual.size < countries.size;
+        } else if (narrower[key] !== expected) return false;
+      }
+      return strict;
+    }
     function admissionsResolveTest(row, field, context = {}, now = Date.now()) {
       const candidates = admissionsClaims(row, now).filter(claim =>
         (claim.field === field || (claim.field === field + '.exemption' && claim.value === 'not_required')) &&
         ['required', 'recommended', 'optional', 'not_required'].includes(claim.value) &&
         admissionsScopeMatches(claim.scope, context, true));
       if (!candidates.length) return null;
-      const specificity = claim => Object.keys(claim.scope || {}).length;
-      const maximum = Math.max(...candidates.map(specificity));
-      const values = new Set(candidates.filter(claim => specificity(claim) === maximum)
+      const values = new Set(candidates.filter(claim => !candidates.some(other =>
+        admissionsScopeIsNarrower(other.scope, claim.scope)))
         .map(claim => claim.value));
       return values.size === 1 ? [...values][0] : null;
     }

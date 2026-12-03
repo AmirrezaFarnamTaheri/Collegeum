@@ -112,8 +112,10 @@ arbitrary source for itself.
 
 Scopes can name intake, round, applicant countries, applicant group and application
 route. All named conditions must match before a claim participates in policy
-resolution. More specific applicable policy supersedes a general claim; equally
-specific contradictions stay unresolved. Checks must be aware, not future dated,
+resolution. More specific applicable policy supersedes a general claim only when
+its conditions narrow the broader policy, including any citizenship set.
+Conflicting policies with equal or incomparable conditions stay unresolved.
+Checks must be aware, not future dated,
 and no more than fourteen days old. Successful source rechecks replace that
 source's previous facts, including withdrawn exceptions. Unvisited partner
 evidence retains its original timestamp and expires after fourteen days. Facts

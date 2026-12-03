@@ -163,6 +163,26 @@ class ProfileTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             validate_profile(item)
 
+    def test_country_subset_policy_supersedes_its_broader_country_group(self):
+        item = row([
+            claim("tests.gre", "required"),
+            claim("tests.gre", "recommended", {"applicant_country_codes": ["IR", "TR"]}),
+            claim("tests.gre", "optional", {"applicant_country_codes": ["IR"]}),
+        ])
+        resolved = resolve_claim(item, "tests.gre", context={"applicant_country_code": "IR"},
+                                 now=NOW)
+        self.assertIsNotNone(resolved)
+        self.assertEqual(resolved["value"], "optional")
+
+    def test_incomparable_conditions_do_not_hide_a_policy_conflict(self):
+        item = row([
+            claim("tests.gre", "not_required", {"intake": "2027", "round": "1"}),
+            claim("tests.gre", "required", {"applicant_country_codes": ["IR"]}),
+        ])
+        self.assertIsNone(resolve_claim(item, "tests.gre", context={
+            "intake": "2027", "round": "1", "applicant_country_code": "IR",
+        }, now=NOW))
+
     def test_partner_evidence_requires_a_reviewed_seed_host(self):
         item = row([claim("funding.type", "scholarship")])
         item["admissions_profile"]["claims"][0]["evidence"]["url"] = "https://partner.hk/call"

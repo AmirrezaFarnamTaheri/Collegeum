@@ -286,6 +286,27 @@ def scope_matches(scope: dict[str, Any], context: dict[str, Any]) -> bool:
     return True
 
 
+def scope_is_narrower(narrower: dict[str, Any], broader: dict[str, Any]) -> bool:
+    """True only when every applicant covered by the first scope fits the second.
+
+    An extra intake/round condition cannot override a citizenship rule unless
+    it also retains that citizenship condition. A smaller country set can be
+    more specific even when both scopes contain the same number of fields.
+    """
+    strict = len(narrower) > len(broader)
+    for key, value in broader.items():
+        if key not in narrower:
+            return False
+        if key == "applicant_country_codes":
+            actual, expected = set(narrower[key]), set(value)
+            if not actual <= expected:
+                return False
+            strict = strict or actual < expected
+        elif narrower[key] != value:
+            return False
+    return strict
+
+
 def resolve_claim(
     row: dict[str, Any], field: str, *, context: dict[str, Any], now: datetime,
 ) -> dict[str, Any] | None:
@@ -310,8 +331,9 @@ def resolve_claim(
         choices.append(claim)
     if not choices:
         return None
-    specificity = max(len(item["scope"]) for item in choices)
-    best = [item for item in choices if len(item["scope"]) == specificity]
+    best = [item for item in choices if not any(
+        scope_is_narrower(other["scope"], item["scope"]) for other in choices
+    )]
     if len({item["value"] for item in best}) != 1:
         return None
     return max(best, key=lambda item: item["evidence"]["checked_at"])
