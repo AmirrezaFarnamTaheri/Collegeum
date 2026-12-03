@@ -370,8 +370,12 @@ def validate_community_reports(payload: object, programme_ids: set[str]) -> None
                 or timestamp(report["reviewed_at"]) is None):
             raise ValueError("Report requires explicit consent and completed human review")
         validate_scope(report["scope"])
-        for key, limit in (("summary", 300), ("value", 250)):
-            value = _text(report[key], limit, "community " + key)
+        public_text = [_text(report[key], limit, "community " + key)
+                       for key, limit in (("summary", 300), ("value", 250))]
+        # Scope labels are rendered alongside the summary and need the same
+        # deidentification review; they are not private moderator metadata.
+        public_text.extend(value for value in report["scope"].values() if isinstance(value, str))
+        for value in public_text:
             if (re.search(r"[\w.+-]+@[\w.-]+\.[A-Za-z]{2,}", value)
                     or re.search(r"https?://|\b(?:student|applicant|passport)\s*(?:id|number)\b",
                                  value, re.I)

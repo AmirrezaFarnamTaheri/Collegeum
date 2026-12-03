@@ -139,7 +139,9 @@ Moderators must obtain publication consent and review a deidentified summary
 before normal repository review. Do not copy raw emails, screenshots, names,
 student IDs, application numbers, contact details or internal moderation notes
 into this feed. The schema rejects extra fields and obvious identifiers in its
-public text. Human review remains necessary to catch contextual identification
+public text, including applicant-group, round and application-route labels.
+The browser applies the same contact-detail and length restrictions. Human review
+remains necessary to catch contextual identification
 that a string validator cannot determine. These reports never become official
 test policies or publisher evidence.
 

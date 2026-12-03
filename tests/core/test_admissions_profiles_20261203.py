@@ -208,6 +208,21 @@ class ProfileTests(unittest.TestCase):
                 validate_community_reports({**feed, "reports": [{**report, **change}]},
                                            {"example-phd"})
 
+    def test_community_scope_cannot_publish_contacts_or_application_identifiers(self):
+        report = {"id": "report-1", "programme_id": "example-phd", "field": "tests.gre",
+                  "value": "optional", "summary": "An applicant reported an individual waiver.",
+                  "scope": {}, "report_kind": "individual_decision",
+                  "review_status": "approved", "publication_consent": True,
+                  "reviewed_at": "2026-12-03T17:00:00Z"}
+        for field in ("applicant_group", "round", "application_route"):
+            for value in ("private@example.org", "https://example.org/private-application",
+                          "Call +98 912 345 6789", "Applicant number 1234567"):
+                with self.subTest(field=field, value=value), self.assertRaises(ValueError):
+                    validate_community_reports({
+                        "version": 1, "kind": "reviewed_admissions_community_reports",
+                        "reports": [{**report, "scope": {field: value}}],
+                    }, {"example-phd"})
+
 
 if __name__ == "__main__":
     unittest.main()

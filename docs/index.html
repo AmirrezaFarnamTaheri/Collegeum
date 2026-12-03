@@ -2914,6 +2914,21 @@
       offer: 'Offer', after_application: 'After application', other: 'Other', degree_awarding: 'Degree awarding',
       host: 'Research host', partner: 'Partner',
     };
+    const admissionsFieldLabels = {
+      'tests.gre': 'GRE', 'tests.gmat': 'GMAT', 'tests.english': 'English test',
+      'tests.gre.exemption': 'GRE exemption', 'tests.gmat.exemption': 'GMAT exemption',
+      'tests.english.exemption': 'English test exemption',
+      'tests.english.minimum_score': 'English minimum', 'tests.english.accepted_tests': 'Accepted English tests',
+      'tests.submission_stage': 'Test submission stage', 'eligibility.degree': 'Entry qualification',
+      'eligibility.credits': 'Credits', 'eligibility.grades': 'Grades',
+      'eligibility.prerequisites': 'Prerequisites', 'funding.type': 'Funding arrangement',
+      'funding.amount': 'Amount', 'funding.currency': 'Currency', 'funding.duration': 'Funding duration',
+      'funding.gross_net': 'Payment basis', 'funding.guarantee': 'Funding conditions',
+      'references.count': 'References', 'references.submission_stage': 'Reference submission',
+      'fees.application': 'Application fee', 'fees.waiver': 'Fee waiver', tuition: 'Tuition',
+      'programme.duration': 'Programme duration', 'programme.structure': 'Programme structure',
+      'programme.locations': 'Study and research locations',
+    };
     const admissionsLabel = value => admissionsValueLabels[value] || String(value || '').replace(/_/g, ' ');
     const admissionsProfile = row => row.admissions_profile?.version === 1
       ? row.admissions_profile : null;
@@ -2942,9 +2957,10 @@
       return Object.entries(scope).every(([key, value]) => {
         if (key === 'intake') return typeof value === 'string' && /^20\d{2}(?:\/20\d{2})?$/.test(value);
         if (key === 'applicant_country_codes') return Array.isArray(value) && value.length > 0 &&
+          value.length <= 32 && new Set(value).size === value.length &&
           value.every(code => typeof code === 'string' && /^[A-Z]{2}$/.test(code));
         return ['round', 'applicant_group', 'application_route'].includes(key) &&
-          typeof value === 'string' && !!value.trim() && value.length <= 160;
+          typeof value === 'string' && !!value.trim() && value.length <= 120;
       });
     }
     function admissionsScopeMatches(scope = {}, context = {}, complete = false) {
@@ -3070,21 +3086,7 @@
         esc(admissionsDate(evidence.checked_at.slice(0, 10))) + '</span>';
     }
     function admissionsProfileMarkup(row, context, now = Date.now()) {
-      const fieldLabels = {
-        'tests.gre': 'GRE', 'tests.gmat': 'GMAT', 'tests.english': 'English test',
-        'tests.gre.exemption': 'GRE exemption', 'tests.gmat.exemption': 'GMAT exemption',
-        'tests.english.exemption': 'English test exemption',
-        'tests.english.minimum_score': 'English minimum', 'tests.english.accepted_tests': 'Accepted English tests',
-        'tests.submission_stage': 'Test submission stage', 'eligibility.degree': 'Entry qualification',
-        'eligibility.credits': 'Credits', 'eligibility.grades': 'Grades',
-        'eligibility.prerequisites': 'Prerequisites', 'funding.type': 'Funding arrangement',
-        'funding.amount': 'Amount', 'funding.currency': 'Currency', 'funding.duration': 'Funding duration',
-        'funding.gross_net': 'Payment basis', 'funding.guarantee': 'Funding conditions',
-        'references.count': 'References', 'references.submission_stage': 'Reference submission',
-        'fees.application': 'Application fee', 'fees.waiver': 'Fee waiver', tuition: 'Tuition',
-        'programme.duration': 'Programme duration', 'programme.structure': 'Programme structure',
-        'programme.locations': 'Study and research locations',
-      };
+      const fieldLabels = admissionsFieldLabels;
       const claims = admissionsClaims(row, now).filter(claim =>
         admissionsScopeMatches(claim.scope, context) && fieldLabels[claim.field]);
       let markup = '';
@@ -3313,9 +3315,16 @@
           report.review_status !== 'approved' || report.publication_consent !== true ||
           !['individual_decision', 'community_report'].includes(report.report_kind) ||
           !admissionsValidScope(report.scope)) return false;
-      if (['id', 'programme_id', 'field', 'value', 'summary'].some(key =>
-          typeof report[key] !== 'string' || !report[key].trim() || report[key].length > 1200 ||
-          /[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/i.test(report[key]))) return false;
+      if (['id', 'programme_id'].some(key => typeof report[key] !== 'string' ||
+          !/^[a-z0-9][a-z0-9._-]{0,119}$/.test(report[key])) ||
+          !Object.prototype.hasOwnProperty.call(admissionsFieldLabels, report.field)) return false;
+      if ([['value', 250], ['summary', 300]].some(([key, limit]) =>
+          typeof report[key] !== 'string' || !report[key].trim() || report[key].length > limit)) return false;
+      const publicText = [report.value, report.summary,
+        ...Object.values(report.scope).filter(value => typeof value === 'string')];
+      if (publicText.some(value => /[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/i.test(value) ||
+          /https?:\/\/|\b(?:student|applicant|passport)\s*(?:id|number)\b/i.test(value) ||
+          /\p{Decimal_Number}[\p{Decimal_Number} ()+-]{8,}\p{Decimal_Number}/u.test(value))) return false;
       const reviewed = Date.parse(report.reviewed_at);
       return Number.isFinite(reviewed) && reviewed <= now &&
         admissionsCheckedAt(report.reviewed_at, reviewed) &&

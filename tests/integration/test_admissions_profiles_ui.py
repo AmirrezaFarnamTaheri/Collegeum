@@ -239,6 +239,35 @@ renderAdmissionsCommunity();
 assert.match($('#admissions-community-results').innerHTML, /No reviewed applicant experiences/);
 """)
 
+    def test_community_report_privacy_checks_cover_every_displayed_scope_label(self):
+        run_profile("""
+const report = {id: 'report-1', programme_id: profiled.programme_id, field: 'tests.gre',
+  value: 'not_required', summary: 'An applicant received an individual test waiver.',
+  scope: {intake: '2027'}, report_kind: 'individual_decision',
+  review_status: 'approved', publication_consent: true, reviewed_at: row.checked_at};
+phdAdmissions = [profiled];
+const identifying = ['private@example.org', 'https://example.org/private-application',
+  'Call +98 912 345 6789', 'Applicant number 1234567'];
+for (const value of identifying) {
+  for (const field of ['summary', 'value', 'applicant_group', 'round', 'application_route']) {
+    const change = ['summary', 'value'].includes(field) ? {[field]: value} :
+      {scope: {[field]: value}};
+    admissionsCommunityReports = [{...report, ...change}];
+    renderAdmissionsCommunity();
+    assert.match($('#admissions-community-results').innerHTML,
+      /No reviewed applicant experiences/, field + ': ' + value);
+  }
+}
+for (const change of [{field: 'unknown.private.notes'}, {summary: 'x'.repeat(301)},
+  {value: 'x'.repeat(251)}, {id: 'Invalid report id'},
+  {scope: {applicant_group: 'x'.repeat(121)}}]) {
+  admissionsCommunityReports = [{...report, ...change}];
+  renderAdmissionsCommunity();
+  assert.match($('#admissions-community-results').innerHTML,
+    /No reviewed applicant experiences/, JSON.stringify(change));
+}
+""")
+
     def test_untrusted_markup_is_escaped_in_every_profile_section(self):
         run_profile(r"""
 profiled.programme_name = '<script>programme()</script>';
