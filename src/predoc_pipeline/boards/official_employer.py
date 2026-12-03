@@ -111,7 +111,7 @@ def _matching_title(discovered: str, heading: str) -> bool:
     left, right = normalize_title(discovered), normalize_title(heading)
     def role(title: str) -> str | None:
         for label, pattern in (
-            ("postdoc", r"\bpostdoc"),
+            ("postdoc", r"\bpost\s*doc"),
             ("predoc", r"\bpredoc"),
             ("doctoral", r"\b(?:phd|doctoral|doctorand|doktorand|promov)"),
             ("research_staff", r"\bresearch (?:assistant|associate)\b"),
