@@ -1,7 +1,7 @@
 {
   "kind": "economics_phd_admissions_coverage_audit",
-  "audited_at": "2026-12-03T17:21:40Z",
-  "catalogue_generated_at": "2026-12-03T17:21:40Z",
+  "audited_at": "2026-12-03T20:59:45Z",
+  "catalogue_generated_at": "2026-12-03T20:59:35Z",
   "scope": "stored_evidence_only_no_network",
   "metadata_issues": [],
   "unexpected_observations": [],
@@ -10,12 +10,12 @@
     "current_confirmed_deadlines": 51,
     "remaining_programmes": 399,
     "all_programmes_have_current_deadlines": false,
-    "programmes_with_reviewed_sources": 279,
-    "reviewed_source_count": 724,
+    "programmes_with_reviewed_sources": 280,
+    "reviewed_source_count": 725,
     "status_counts": {
       "ambiguous_deadline": 1,
-      "fetch_failed": 46,
-      "no_explicit_deadline": 227,
+      "fetch_failed": 45,
+      "no_explicit_deadline": 228,
       "robots_disallowed": 2,
       "robots_unavailable": 106,
       "stale": 12,
@@ -25,8 +25,8 @@
     "reason_counts": {
       "ambiguous_deadline": 1,
       "current_deadline": 51,
-      "fetch_failed": 46,
-      "no_explicit_deadline": 227,
+      "fetch_failed": 45,
+      "no_explicit_deadline": 228,
       "robots_disallowed": 2,
       "robots_unavailable": 106,
       "stale": 12,
@@ -182,21 +182,23 @@
       "institution": "Athens University of Economics and Business",
       "country_code": "GR",
       "official_programme_url": "https://dept.aueb.gr/en/econ/content/doctoral-program-department-economics",
-      "status": "fetch_failed",
+      "status": "no_explicit_deadline",
       "current_deadline_confirmed": false,
-      "reason": "fetch_failed",
+      "reason": "no_explicit_deadline",
       "issues": [
-        "fetch_failed"
+        "no_explicit_deadline"
       ],
-      "next_action": "Check whether the official URL moved or needs an alternative readable university page.",
-      "checked_at": "2026-11-22T20:20:32Z",
-      "next_scheduled_check_due_at": "2026-12-03T20:20:32Z",
+      "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
+      "checked_at": "2026-12-03T20:59:35Z",
+      "next_scheduled_check_due_at": "2026-12-14T20:59:35Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "reviewed_source_count": 0,
-      "investigated_urls": [],
-      "extractor_revision": "2026-11-22-admissions-v2"
+      "reviewed_source_count": 1,
+      "investigated_urls": [
+        "https://dept.aueb.gr/en/econ/content/doctoral-program-department-economics"
+      ],
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "Auburn University",
@@ -910,14 +912,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-22T20:20:32Z",
-      "next_scheduled_check_due_at": "2026-12-03T20:20:32Z",
+      "checked_at": "2026-12-03T20:59:35Z",
+      "next_scheduled_check_due_at": "2026-12-14T20:59:35Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-22-admissions-v2"
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "City St George's, University of London",
@@ -1584,14 +1586,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-22T20:20:32Z",
-      "next_scheduled_check_due_at": "2026-12-03T20:20:32Z",
+      "checked_at": "2026-12-03T20:59:35Z",
+      "next_scheduled_check_due_at": "2026-12-14T20:59:35Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-22-admissions-v2"
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "Florida State University",
@@ -3502,14 +3504,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-22T20:20:32Z",
-      "next_scheduled_check_due_at": "2026-12-03T20:20:32Z",
+      "checked_at": "2026-12-03T20:59:35Z",
+      "next_scheduled_check_due_at": "2026-12-14T20:59:35Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-22-admissions-v2"
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "Oklahoma State University",
@@ -4244,14 +4246,14 @@
         "fetch_failed"
       ],
       "next_action": "Check whether the official URL moved or needs an alternative readable university page.",
-      "checked_at": "2026-11-22T20:20:32Z",
-      "next_scheduled_check_due_at": "2026-12-03T20:20:32Z",
+      "checked_at": "2026-12-03T20:59:35Z",
+      "next_scheduled_check_due_at": "2026-12-14T20:59:35Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-22-admissions-v2"
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "Singapore Management University",
@@ -5227,14 +5229,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-22T20:20:32Z",
-      "next_scheduled_check_due_at": "2026-12-03T20:20:32Z",
+      "checked_at": "2026-12-03T20:59:35Z",
+      "next_scheduled_check_due_at": "2026-12-14T20:59:35Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-22-admissions-v2"
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "University of Alabama",
@@ -7932,14 +7934,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-22T20:06:47Z",
-      "next_scheduled_check_due_at": "2026-12-03T20:06:47Z",
+      "checked_at": "2026-12-03T20:59:35Z",
+      "next_scheduled_check_due_at": "2026-12-14T20:59:35Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": null
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "University of Oregon",
@@ -8497,14 +8499,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-22T20:06:47Z",
-      "next_scheduled_check_due_at": "2026-12-03T20:06:47Z",
+      "checked_at": "2026-12-03T20:59:35Z",
+      "next_scheduled_check_due_at": "2026-12-14T20:59:35Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": null
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "University of Southern California",
@@ -8746,14 +8748,14 @@
         "fetch_failed"
       ],
       "next_action": "Check whether the official URL moved or needs an alternative readable university page.",
-      "checked_at": "2026-11-22T20:13:36Z",
-      "next_scheduled_check_due_at": "2026-12-03T20:13:36Z",
+      "checked_at": "2026-12-03T20:59:35Z",
+      "next_scheduled_check_due_at": "2026-12-14T20:59:35Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": 2
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "University of Tennessee, Knoxville",
@@ -9106,14 +9108,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-22T20:13:36Z",
-      "next_scheduled_check_due_at": "2026-12-03T20:13:36Z",
+      "checked_at": "2026-12-03T20:59:35Z",
+      "next_scheduled_check_due_at": "2026-12-14T20:59:35Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": 2
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "University of Virginia",

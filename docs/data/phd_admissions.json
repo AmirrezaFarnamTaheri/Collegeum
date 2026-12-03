@@ -1,7 +1,7 @@
 {
   "kind": "economics_phd_admissions_observations",
   "scope": "official_programme_sources_only",
-  "generated_at": "2026-12-03T17:21:40Z",
+  "generated_at": "2026-12-03T20:59:35Z",
   "source": {
     "name": "Economics PhD App Deadlines",
     "author": "Paul L. Tran",
@@ -153,14 +153,16 @@
       "country_code": "GR",
       "official_programme_url": "https://dept.aueb.gr/en/econ/content/doctoral-program-department-economics",
       "programme_structure_hint": "PhD only",
-      "status": "fetch_failed",
-      "checked_at": "2026-11-22T20:20:32Z",
+      "status": "no_explicit_deadline",
+      "checked_at": "2026-12-03T20:59:35Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "official_details": {},
-      "investigated_urls": [],
-      "extractor_revision": "2026-11-22-admissions-v2"
+      "investigated_urls": [
+        "https://dept.aueb.gr/en/econ/content/doctoral-program-department-economics"
+      ],
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "Auburn University",
@@ -758,13 +760,13 @@
       "official_programme_url": "https://www.econ.chula.ac.th/en/ph-d-in-economics-international/#1678612623230-e185f2d7-44af",
       "programme_structure_hint": "PhD only",
       "status": "robots_unavailable",
-      "checked_at": "2026-11-22T20:20:32Z",
+      "checked_at": "2026-12-03T20:59:35Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "official_details": {},
       "investigated_urls": [],
-      "extractor_revision": "2026-11-22-admissions-v2"
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "City St George's, University of London",
@@ -1270,13 +1272,13 @@
       "official_programme_url": "https://admissions.fiu.edu/how-to-apply/graduate-applicant/steps-to-apply/index.html#deadlines",
       "programme_structure_hint": null,
       "status": "robots_unavailable",
-      "checked_at": "2026-11-22T20:20:32Z",
+      "checked_at": "2026-12-03T20:59:35Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "official_details": {},
       "investigated_urls": [],
-      "extractor_revision": "2026-11-22-admissions-v2"
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "Florida State University",
@@ -2730,13 +2732,13 @@
       "official_programme_url": "https://gpadmissions.osu.edu/programs/program.aspx?prog=0064#&&tab=apply",
       "programme_structure_hint": null,
       "status": "robots_unavailable",
-      "checked_at": "2026-11-22T20:20:32Z",
+      "checked_at": "2026-12-03T20:59:35Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "official_details": {},
       "investigated_urls": [],
-      "extractor_revision": "2026-11-22-admissions-v2"
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "Oklahoma State University",
@@ -3274,13 +3276,13 @@
       "official_programme_url": "https://www.sfu.ca/economics/graduate/admissions.html",
       "programme_structure_hint": "PhD only",
       "status": "fetch_failed",
-      "checked_at": "2026-11-22T20:20:32Z",
+      "checked_at": "2026-12-03T20:59:35Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "official_details": {},
       "investigated_urls": [],
-      "extractor_revision": "2026-11-22-admissions-v2"
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "Singapore Management University",
@@ -4011,13 +4013,13 @@
       "official_programme_url": "https://www.adelaide.edu.au/graduate-research/future-students/how-to-apply#step-1-check-your-eligibility",
       "programme_structure_hint": "PhD only",
       "status": "robots_unavailable",
-      "checked_at": "2026-11-22T20:20:32Z",
+      "checked_at": "2026-12-03T20:59:35Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "official_details": {},
       "investigated_urls": [],
-      "extractor_revision": "2026-11-22-admissions-v2"
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "University of Alabama",
@@ -6076,12 +6078,13 @@
       "official_programme_url": "https://www.ou.edu/cas/economics/academics/graduate#phd",
       "programme_structure_hint": null,
       "status": "robots_unavailable",
-      "checked_at": "2026-11-22T20:06:47Z",
+      "checked_at": "2026-12-03T20:59:35Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "official_details": {},
-      "investigated_urls": []
+      "investigated_urls": [],
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "University of Oregon",
@@ -6512,12 +6515,13 @@
       "official_programme_url": "https://www.southampton.ac.uk/economics/postgraduate/research_degrees/courses/integrated-phd-in-economics.page",
       "programme_structure_hint": "MSc + PhD",
       "status": "robots_unavailable",
-      "checked_at": "2026-11-22T20:06:47Z",
+      "checked_at": "2026-12-03T20:59:35Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "official_details": {},
-      "investigated_urls": []
+      "investigated_urls": [],
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "University of Southern California",
@@ -6694,13 +6698,13 @@
       "official_programme_url": "https://www.uts.edu.au/study/business/business-courses/graduate-research/economics-phd-program",
       "programme_structure_hint": "PhD only",
       "status": "fetch_failed",
-      "checked_at": "2026-11-22T20:13:36Z",
+      "checked_at": "2026-12-03T20:59:35Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "official_details": {},
       "investigated_urls": [],
-      "extractor_revision": 2
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "University of Tennessee, Knoxville",
@@ -6962,13 +6966,13 @@
       "official_programme_url": "https://www.vgse.at/application/dates-deadlines/",
       "programme_structure_hint": "PhD only",
       "status": "robots_unavailable",
-      "checked_at": "2026-11-22T20:13:36Z",
+      "checked_at": "2026-12-03T20:59:35Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "official_details": {},
       "investigated_urls": [],
-      "extractor_revision": 2
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "University of Virginia",
