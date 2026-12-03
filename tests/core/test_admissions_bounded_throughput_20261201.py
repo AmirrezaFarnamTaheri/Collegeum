@@ -113,9 +113,8 @@ class BoundedThroughputTests(unittest.TestCase):
     def test_reject_invalid_worker_limits(self):
         seeds, public = catalogues()
         for workers in (0, 5, True):
-            with self.subTest(workers=workers):
-                with self.assertRaises(ValueError):
-                    refresh(seeds, public, now=NOW, batch_size=4, workers=workers)
+            with self.subTest(workers=workers), self.assertRaises(ValueError):
+                refresh(seeds, public, now=NOW, batch_size=4, workers=workers)
 
     def test_full_workflow_opts_into_bounded_parallel_recovery(self):
         workflow = (ROOT / ".github/workflows/phd-admissions-refresh.yml").read_text()
