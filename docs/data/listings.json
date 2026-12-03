@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T11:46:31Z",
+ "generated_at": "2026-12-03T18:10:53Z",
  "count": 215,
  "listings": [
   {
@@ -49,22 +49,25 @@
    "city": "Vienna",
    "is_remote": false,
    "duration_years": 6.0,
-   "deadline": "2026-12-05T00:00:00Z",
+   "deadline": "2026-12-05T22:59:59Z",
    "days_left": 2,
    "disciplines": [
     "Business and Management",
+    "Finance",
     "Econometrics"
    ],
    "visa": "unknown",
-   "summary": "The University of Vienna is hiring a full-time University Assistant Postdoc in Prof. Thomas Pfeiffer's Controlling research group at the Institute of Accounting, Innovation and Strategy, with a fixed-term 6-year contract starting 1 February 2027. The role requires a completed PhD in business administration, management, economics, or a related quantitative discipline, and involves research, teaching, administration, and student supervision.",
+   "summary": "This is a six-year full-time postdoctoral position as a University Assistant in the Controlling research group at the University of Vienna's Faculty of Business, Economics and Statistics. The role involves independent research, teaching, and administration, requiring a completed PhD in business administration, economics, or a related quantitative field, with German language proficiency at C1 level.",
    "language": "en",
    "apply_url": "https://www.timeshighereducation.com/unijobs/listing/418274/university-assistant-postdoctoral-business-economics-and-statistics?LinkSource=PremiumListing",
    "source_url": "https://www.timeshighereducation.com/unijobs/listing/418274/university-assistant-postdoctoral-business-economics-and-statistics?LinkSource=PremiumListing",
-   "confidence": 0.972,
+   "confidence": 0.95,
    "first_seen_at": "2026-12-03T11:44:26Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [],
+   "alternate_sources": [
+    "https://www.timeshighereducation.com/unijobs/listing/418274/university-assistant-postdoctoral-business-economics-and-statistics?LinkSource=PremiumListing"
+   ],
    "salary_min": 5079.5,
    "salary_max": 5079.5,
    "salary_currency": "EUR",
@@ -74,7 +77,7 @@
    "tools_preferred": [],
    "min_degree": "phd",
    "degree_note": null,
-   "start_term": "1 February 2027",
+   "start_term": "2027-02-01",
    "start_date": "2027-02-01",
    "kind": "postdoc",
    "sector": "academic"
@@ -141,7 +144,9 @@
    "first_seen_at": "2026-12-03T11:44:03Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [],
+   "alternate_sources": [
+    "https://www.academics.de/jobs/wissenschaftliche-mitarbeiter-innen-doktorand-innen-am-institut-fuer-unternehmertum-technische-universitaet-hamburg-tuhh-1112951"
+   ],
    "salary_min": 4759.37,
    "salary_max": 6764.69,
    "salary_currency": "EUR",
@@ -6168,17 +6173,17 @@
    "city": "Berlin",
    "is_remote": false,
    "duration_years": 5.0,
-   "deadline": "2027-01-15T23:59:59Z",
+   "deadline": "2027-01-15T00:00:00Z",
    "days_left": 43,
    "disciplines": [
-    "Econometrics"
+    "Other"
    ],
    "visa": "unknown",
-   "summary": "The DIW Graduate Center is recruiting doctoral students for its structured PhD program in Economics, which provides five years of funding and training in Berlin. The position is for applicants who are pursuing or planning a PhD in economics and meet the program's requirements.",
+   "summary": "The DIW Graduate Center at DIW Berlin offers a five-year doctoral program in Economics leading to a PhD from a Berlin university, with a stipend in the first year and a work contract thereafter. The role suits applicants who hold or will complete a master's degree in Economics or a related quantitative field before the program starts.",
    "language": "de",
    "apply_url": "https://www.academics.com/jobs/doctoral-students-for-the-diw-graduate-center-phd-program-in-economics-diw-berlin-deutsches-institut-fuer-wirtschaftsforschung-e-v-berlin-1111897",
    "source_url": "https://www.academics.com/jobs/doctoral-students-for-the-diw-graduate-center-phd-program-in-economics-diw-berlin-deutsches-institut-fuer-wirtschaftsforschung-e-v-berlin-1111897",
-   "confidence": 0.95,
+   "confidence": 0.972,
    "first_seen_at": "2026-10-15T23:07:00Z",
    "deadline_note": null,
    "visa_note": null,
@@ -6189,7 +6194,7 @@
    "salary_max": null,
    "salary_currency": null,
    "salary_period": null,
-   "salary_raw": "1,650 euros per month in the first year and a work contract in subsequent years",
+   "salary_raw": "a standard stipend of 1,650 euros per month in the first year and a work contract in subsequent years",
    "tools_required": [],
    "tools_preferred": [],
    "min_degree": "masters",
@@ -7512,7 +7517,7 @@
     "Econometrics"
    ],
    "visa": "unknown",
-   "summary": "Full-time predoctoral research role (Research Aide IV) at the Cornell University ILR School and Law School, supervised by Lars Vilhuber and Eleanor Wilking. The work spans data science and tech innovation, public economics, public policy, labor, and econometrics and statistics, with applications accepted on a rolling basis until filled.",
+   "summary": "This is a full-time predoctoral research role at Cornell University ILR School and Law School, working with Lars Vilhuber and Eleanor Wilking. The role focuses on Data Science and Tech Innovation, Public Economics, Public Policy, Labor, and Econometrics and Statistics, with a rolling deadline until filled.",
    "language": "en",
    "apply_url": "https://cornell.wd1.myworkdayjobs.com/CornellCareerPage/job/Ithaca-Main-Campus/Replication-Lab-Coordinator---Research-Assistant----Hybrid_WDR-00056865-1",
    "source_url": "https://bit.ly/4a4S5Mc",
