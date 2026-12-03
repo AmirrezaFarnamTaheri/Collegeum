@@ -50,7 +50,7 @@ __all__ = [
     "Database",
 ]
 
-SCHEMA_VERSION = 11
+SCHEMA_VERSION = 12
 
 _SCHEMA = """
 CREATE TABLE IF NOT EXISTS meta (
@@ -267,6 +267,7 @@ _ADDED_COLUMNS: tuple[tuple[str, str, str], ...] = (
     ("listings", "degree_note", "TEXT"),
     ("listings", "start_term", "TEXT"),
     ("listings", "start_date", "TEXT"),
+    ("listings", "official_evidence", "TEXT"),
     ("listings", "missing_404_at", "TEXT"),
     ("listings", "missing_404_observations", "INTEGER NOT NULL DEFAULT 0"),
     ("http_cache", "body", "BLOB"),
@@ -488,8 +489,15 @@ class Database:
             "degree_note",
             "start_term",
             "start_date",
+            "official_evidence",
         )
         payload = {c: values.get(c) for c in columns}
+        from .official_vacancy import load_official_evidence, sql_facts
+
+        official = load_official_evidence(payload["official_evidence"])
+        if official:
+            payload.update(sql_facts(official))
+            payload["official_evidence"] = json.dumps(official, ensure_ascii=False)
         # Explicit NULLs override SQLite column defaults. Supply required
         # defaults to make minimal direct callers and recovery inserts valid.
         required_defaults = {
@@ -537,6 +545,14 @@ class Database:
         invalid = set(values) - allowed
         if invalid:
             raise ValueError(f"non-fact listing fields: {', '.join(sorted(invalid))}")
+        from .official_vacancy import load_official_evidence
+
+        stored = self.listing(listing_id)
+        if stored is None:
+            raise ValueError(f"listing {listing_id} does not exist")
+        official = load_official_evidence(stored["official_evidence"])
+        if official:
+            values = {key: value for key, value in values.items() if key not in official["facts"]}
         columns = sorted(values)
         assignments = [f"{column}=?" for column in columns] + ["last_seen_at=?"]
         with self.transaction():
@@ -546,6 +562,29 @@ class Database:
             )
             if result.rowcount != 1:
                 raise ValueError(f"listing {listing_id} does not exist")
+
+    def apply_official_evidence(self, listing_id: int, evidence: dict[str, Any]) -> None:
+        """Apply matched employer facts without changing bookmarks or deliveries."""
+        from .official_vacancy import load_official_evidence, preferred_official_evidence, sql_facts
+
+        with self.transaction():
+            stored = self.listing(listing_id)
+            if stored is None:
+                raise ValueError(f"listing {listing_id} does not exist")
+            selected = preferred_official_evidence(stored["official_evidence"], evidence)
+            if selected is None:
+                raise ValueError("official evidence is required")
+            if selected == load_official_evidence(stored["official_evidence"]):
+                return  # replaying weaker/identical proof is not a new observation
+            updates = sql_facts(selected)
+            updates["official_evidence"] = json.dumps(selected, ensure_ascii=False)
+            urls = json.loads(stored["alternate_sources"] or "[]")
+            urls.extend([stored["apply_url"], stored["source_url"], selected["source_url"]])
+            updates["alternate_sources"] = json.dumps(list(dict.fromkeys(u for u in urls if u)))
+            updates["last_seen_at"] = max(stored["last_seen_at"] or "", now())
+            assignments = ", ".join(f"{field}=?" for field in updates)
+            self.conn.execute(f"UPDATE listings SET {assignments} WHERE id=?",
+                              (*updates.values(), listing_id))
 
     def clear_listing_facts(self, listing_id: int, columns: Sequence[str]) -> None:
         """Reset named fact columns to NULL for a listing.
@@ -563,6 +602,14 @@ class Database:
         invalid = set(columns) - allowed
         if invalid:
             raise ValueError(f"not clearable fact columns: {', '.join(sorted(invalid))}")
+        if not columns:
+            return
+        from .official_vacancy import load_official_evidence
+
+        stored = self.listing(listing_id)
+        official = load_official_evidence(stored["official_evidence"]) if stored else None
+        if official:
+            columns = [column for column in columns if column not in official["facts"]]
         if not columns:
             return
         assignments = ", ".join(f"{column}=NULL" for column in sorted(columns))
@@ -1199,6 +1246,10 @@ class Database:
             record = {k: row[k] for k in row.keys() if k != "signature"}  # noqa: SIM118
             record["disciplines"] = json.loads(record.get("disciplines") or "[]")
             record["alternate_sources"] = json.loads(record.get("alternate_sources") or "[]")
+            if record.get("official_evidence"):
+                record["official_evidence"] = json.loads(record["official_evidence"])
+            else:
+                record.pop("official_evidence", None)
             record["is_remote"] = bool(record.get("is_remote"))
             out.append(record)
         return out
@@ -1321,6 +1372,26 @@ class Database:
             updates["missing_404_at"] = existing["missing_404_at"]
             updates["missing_404_observations"] = existing["missing_404_observations"]
 
+        from .official_vacancy import preferred_official_evidence, sql_facts
+
+        official = preferred_official_evidence(
+            existing["official_evidence"], incoming.get("official_evidence"),
+        )
+        if official:
+            # Observation freshness and evidence authority are independent.
+            # A newer aggregator crawl must not erase a reviewed correction,
+            # and an old cache must accept a stronger committed observation.
+            updates.update(sql_facts(official))
+            updates["official_evidence"] = json.dumps(official, ensure_ascii=False)
+            updates["source"] = existing["source"]
+            updates["source_url"] = existing["source_url"]
+            urls = json.loads(existing["alternate_sources"] or "[]")
+            urls.extend(json.loads(incoming.get("alternate_sources") or "[]"))
+            urls.extend([existing["apply_url"], existing["source_url"],
+                         incoming.get("apply_url"), incoming.get("source_url"),
+                         official["source_url"]])
+            updates["alternate_sources"] = json.dumps(list(dict.fromkeys(u for u in urls if u)))
+
         assignments = ", ".join(f"{field}=?" for field in updates)
         self.conn.execute(
             f"UPDATE listings SET {assignments} WHERE id=?",
@@ -1359,6 +1430,12 @@ class Database:
                 data["disciplines"] = json.dumps(data.get("disciplines") or [])
                 data["alternate_sources"] = json.dumps(data.get("alternate_sources") or [])
                 data["is_remote"] = int(bool(data.get("is_remote")))
+                from .official_vacancy import load_official_evidence, sql_facts
+
+                official = load_official_evidence(data.get("official_evidence"))
+                if official:
+                    data.update(sql_facts(official))
+                    data["official_evidence"] = json.dumps(official, ensure_ascii=False)
                 existing = self.listing_by_url_hash(data["url_hash"])
                 if existing is not None:
                     if "id" in data and existing["id"] != data["id"]:

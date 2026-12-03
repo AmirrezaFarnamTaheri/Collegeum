@@ -8,6 +8,12 @@ from tools.probe_source_expansion import read_candidates
 
 NON_US = Path("config/non_us_sources_20261029.csv")
 REGISTRY = Path("config/sources.toml")
+# December review replaces placeholder selectors only for these exact official
+# employer contracts. Blocked IAB keeps discovery implemented but stays disabled.
+REVIEWED_INSTITUTES = {
+    "wifo_austria_jobs": "wifo", "iab_germany_labour": "iab",
+    "liser_luxembourg_jobs": "liser", "vatt_finland_jobs": "vatt",
+}
 
 
 def test_non_us_manifest_has_21_distinct_disabled_sources():
@@ -27,11 +33,21 @@ def test_non_us_candidates_have_no_implicit_economic_fields():
         assert cfg.enabled is (row["name"] in {
             "nus_policy_research", "wifo_austria_jobs",
             "ceps_brussels_research", "ifau_sweden_labour",
+            "liser_luxembourg_jobs", "vatt_finland_jobs",
         })
         assert cfg.field_implied is False
-        assert cfg.type == "link_scan"
-        assert cfg.opt("url") == row["url"]
-        assert cfg.opt("link_pattern").startswith("^")
+        if row["name"] in REVIEWED_INSTITUTES:
+            assert cfg.type == "institute_jobs"
+            assert cfg.opt("site_profile") == REVIEWED_INSTITUTES[row["name"]]
+            assert "2026-12-03" in cfg.opt("note")
+            if row["name"] == "liser_luxembourg_jobs":
+                assert cfg.opt("url") == "https://jobs.liser.lu/search/"
+            else:
+                assert cfg.opt("url") == row["url"]
+        else:
+            assert cfg.type == "link_scan"
+            assert cfg.opt("url") == row["url"]
+            assert cfg.opt("link_pattern").startswith("^")
         assert row["evidence_url"].startswith("https://")
 
 

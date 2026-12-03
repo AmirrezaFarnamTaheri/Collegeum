@@ -15,6 +15,26 @@ MAX_GROUP_ROWS = 6
 _GROUP = re.compile(r"[a-z][a-z0-9-]{2,47}\Z")
 
 
+def valid_deadline_exception(row: Mapping[str, Any]) -> bool:
+    """Allow only the reviewed, evidenced exception; never alter a general cutoff."""
+    exception = row.get("deadline_exception")
+    if exception is None:
+        return True
+    if (not isinstance(exception, dict)
+            or row.get("source_id") != "iab-gradab-doctoral-scholarships"
+            or row.get("official_url") != "https://iab.de/en/gradab/application/"
+            or exception.get("evidence_url") != row.get("official_url")
+            or exception.get("eligibility_scope") != "severe_disability_certificate"
+            or exception.get("deadline_kind") != "year_round"):
+        return False
+    excerpt = exception.get("evidence_excerpt")
+    return isinstance(excerpt, str) and len(excerpt) <= 500 and bool(re.search(
+        r"extra\s+scholarship\s+for\s+applicants\s+with\s+a\s+certificate\s+of\s+"
+        r"severe\s+disability\.\s*We\s+accept\s+applications\s+for\s+this\s+"
+        r"extra\s+scholarship\s+all\s+year\s+round\.", excerpt, re.I,
+    ))
+
+
 def call_key(row: Mapping[str, Any]) -> str:
     """Stable historical URL/intake identity; do not change existing keys."""
     parsed = urlsplit(row["official_url"])

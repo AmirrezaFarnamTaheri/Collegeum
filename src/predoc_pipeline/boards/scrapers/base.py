@@ -170,7 +170,7 @@ async def generic_fetch_detail(http: HttpClient, post: JobPostSchema) -> str | N
     if direct:
         post.extra["final_url"] = post.url
         return await workday_api_detail(http, *direct, post)
-    resp = await http.request("GET", post.url)
+    resp = await http.request("GET", post.extra.get("euraxess_vacancy_url") or post.url)
     final = str(resp.url)
     post.extra["final_url"] = final
     wd = workday_parts_from_url(final)
@@ -185,4 +185,7 @@ async def generic_fetch_detail(http: HttpClient, post: JobPostSchema) -> str | N
         if pdf_text:
             return pdf_text
 
+    from ..official_employer import remember_employer_links
+
+    remember_employer_links(post, resp.text, final)
     return html_to_text(resp.text, max_chars=20000)

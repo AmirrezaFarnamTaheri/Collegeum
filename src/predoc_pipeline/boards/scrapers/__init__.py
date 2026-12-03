@@ -5,6 +5,7 @@ from . import (  # noqa: F401
     econjobmarket_ads,
     emply_embedded,
     eth_softfactors,
+    institute_jobs,
     link_scan,
     linkedin_scraper,
     official_research,

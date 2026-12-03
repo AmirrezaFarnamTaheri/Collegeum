@@ -27,7 +27,7 @@ from ..boards.utils.dates import extract_deadline
 from ..boards.utils.geo import detect_location
 from .career import load_career, save_career
 from .life_health import read_life_health, write_life_health
-from .rotation import load_rotation, save_rotation
+from .rotation import load_rotation, poll_interval_due, save_rotation
 
 CATEGORY = "life_sciences_phd"
 MAX_SOURCES = 12  # Sources attempted per scheduled run
@@ -267,7 +267,8 @@ def classify_post_decision(
         "title": post.title[:200],
         "employer": (post.institution or "Research institution")[:160],
         "location": (raw_location or country)[:100],
-        "country": country, "source": post.source[:80], "url": post.url,
+        "country": country, "source": post.source[:80],
+        "url": post.extra.get("euraxess_vacancy_url") or post.url,
         "research_priority": "focus" if primary else "related",
         "funding_status": "unverified",
     }
@@ -313,6 +314,7 @@ def load_life_sources(sources_path: str | Path) -> list[Any]:
 def select_sources(
     sources_path: str | Path, rotation_path: str | Path | None = None,
     health_path: str | Path | None = None,
+    *, timestamp: datetime | None = None,
 ) -> set[str]:
     """Rotate oldest attempts, prioritizing feeds lacking a recorded health result.
 
@@ -349,7 +351,17 @@ def select_sources(
         and s.type == "linkedin"
         and s.opt("checkpoint_path")
     }
-    other_sources = [s for s in sources if s.name not in dedicated]
+    now = (timestamp or datetime.now(UTC)).astimezone(UTC)
+    interval_sources = [
+        s for s in sources if type(s.opt("poll_interval_hours")) in (int, float)
+        and s.opt("poll_interval_hours") > 0
+    ]
+    due = [s for s in interval_sources if poll_interval_due(
+        attempts.get(s.name), s.opt("poll_interval_hours"), now
+    )]
+    dedicated.update(s.name for s in sorted(due, key=priority)[:MAX_SOURCES - len(dedicated)])
+    interval_names = {s.name for s in interval_sources}
+    other_sources = [s for s in sources if s.name not in dedicated | interval_names]
     rotating = sorted(other_sources, key=priority)[:MAX_SOURCES - len(dedicated)]
     return dedicated | {s.name for s in rotating}
 

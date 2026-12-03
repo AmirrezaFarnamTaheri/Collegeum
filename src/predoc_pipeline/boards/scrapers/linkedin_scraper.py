@@ -591,4 +591,8 @@ class LinkedInScraper(BaseScraper):
             if detail.status == "access_challenge":
                 self._record_access_denial()
                 raise FetchError("access_interstitial", status=200)
+            if detail.text:
+                from ..official_employer import remember_employer_links
+
+                remember_employer_links(post, html, post.url)
             return detail.text

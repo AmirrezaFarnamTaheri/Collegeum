@@ -380,6 +380,40 @@ def _date_candidates(text: str, *, kind: str, now: datetime) -> list[tuple[date,
     return candidates
 
 
+_GRADAB_URL = "https://iab.de/en/gradab/application/"
+_GRADAB_ID = "iab-gradab-doctoral-scholarships"
+_GRADAB_EXCEPTION = re.compile(
+    r"We\s+provide\s+an\s+extra\s+scholarship\s+for\s+applicants\s+with\s+"
+    r"a\s+certificate\s+of\s+severe\s+disability\.\s*We\s+accept\s+applications\s+"
+    r"for\s+this\s+extra\s+scholarship\s+all\s+year\s+round\.", re.I,
+)
+
+
+def _gradab_source(source: dict[str, Any], url: str) -> bool:
+    return (source.get("deadline_profile") == "gradab"
+            and source.get("id") == _GRADAB_ID and source.get("url") == _GRADAB_URL
+            and url == _GRADAB_URL and source.get("mode") == "detail"
+            and source.get("country_code") == "DE")
+
+
+def _gradab_deadline(article: str, now: datetime) -> tuple[str, str | None, int | None, str | None]:
+    """The dated regular scholarship call; disability exception is separate."""
+    starts = list(re.finditer(r"Commencement of the programme:\s*", article, re.I))
+    deadlines = list(re.finditer(r"Application deadline:\s*", article, re.I))
+    if len(starts) != 1 or len(deadlines) != 1:
+        return "ambiguous_deadline", None, None, None
+    intake_match = DATE_RE.match(article, starts[0].end())
+    cutoff_match = DATE_RE.match(article, deadlines[0].end())
+    intake = _date(intake_match) if intake_match else None
+    cutoff = _date(cutoff_match) if cutoff_match else None
+    if (intake is None or cutoff is None or cutoff > intake
+            or intake.year not in {now.year, now.year + 1, now.year + 2}):
+        return "no_explicit_deadline", None, None, None
+    excerpt = article[deadlines[0].start():cutoff_match.end()] if cutoff_match else None
+    status = "closed" if cutoff < now.date() else "verified"
+    return status, cutoff.isoformat(), intake.year, excerpt
+
+
 def extract_call(
     html: str, *, url: str, source: dict[str, Any], now: datetime,
 ) -> dict[str, Any]:
@@ -395,6 +429,10 @@ def extract_call(
     # University CMS superscripts can render ordinal dates as "30 th April".
     article = re.sub(r"(\d{1,2})\s+(st|nd|rd|th)\b", r"\1\2", article, flags=re.I)
     title = (parsed.headings[0] if parsed.headings else source.get("title", "")).strip()
+    gradab = _gradab_source(source, url)
+    gradab_call = gradab and bool(re.search(r"\bDoctoral scholarships\b", article, re.I))
+    if gradab_call:
+        title = "GradAB Doctoral Scholarships in Labour Market Research"
     label = f"{title} {source.get('title', '')}"
     invalid = (not title or len(title) > 150
                or not (SUBJECT.search(label + " " + article[:1800])
@@ -405,7 +443,7 @@ def extract_call(
                or not safe_official_url(url, source["url"]))
     # Mentioning scholarship terms somewhere in a generic admissions page
     # does not create an independent current funding call.
-    relevant = CALL_TITLE.search(label) is not None
+    relevant = gradab_call if gradab else CALL_TITLE.search(label) is not None
     status = "unrelated" if invalid or not relevant else "no_explicit_deadline"
     kind = ("phd_bursary" if re.search(r"\bbursar(?:y|ies)\b", label, re.I)
             else "phd_studentship" if "studentship" in (label + " " + article[:500]).lower()
@@ -426,6 +464,17 @@ def extract_call(
             chosen = values[0]
             date_iso, deadline_kind, excerpt = (chosen[0].isoformat(), chosen[1], chosen[2])
             status = "verified"
+    deadline_exception = None
+    if gradab_call and status != "unrelated":
+        status, date_iso, intake_year, excerpt = _gradab_deadline(article, now)
+        deadline_kind = "scholarship" if date_iso else None
+        special = _GRADAB_EXCEPTION.search(article)
+        if special:
+            deadline_exception = {
+                "eligibility_scope": "severe_disability_certificate",
+                "deadline_kind": "year_round", "evidence_url": url,
+                "evidence_excerpt": special.group(0),
+            }
     recommended = None
     if kind == "phd_studentship":
         rec = re.search(r"(?:strongly\s+advise|recommend)\s+submitting\s+your\s+"
@@ -477,6 +526,7 @@ def extract_call(
         "intake_year": intake_year,
         "deadline_iso": date_iso,
         "deadline_kind": deadline_kind,
+        "deadline_exception": deadline_exception,
         "recommended_admission_iso": recommended,
         "evidence_url": url if date_iso else None,
         "evidence_excerpt": excerpt,
@@ -593,6 +643,9 @@ def validate_sources(config: Any) -> None:
                                                       "FR", "NL", "IT", "SE", "NO",
                                                       "DK", "CH", "AT", "BE"}):
             raise ValueError("Unapproved or malformed official-call source")
+        if (source.get("deadline_profile") is not None
+                and not _gradab_source(source, url)):
+            raise ValueError("Unreviewed source-specific funding deadline profile")
         if url in urls:
             raise ValueError("Duplicate official-call URL in source registry")
         # Opt-in PDF/DOCX approvals are review only. No document is

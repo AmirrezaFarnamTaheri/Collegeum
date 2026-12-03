@@ -84,6 +84,24 @@ def _normalise_host(host: str, *, strip_www: bool = True) -> str:
     return host
 
 
+def euraxess_vacancy_identity(url: str) -> str | None:
+    """Stable numeric identity; never use this rewritten URL for navigation."""
+    if not isinstance(url, str) or not url or len(url) > 1024 or any(
+        ord(char) <= 32 or ord(char) == 127 for char in url
+    ):
+        return None
+    try:
+        parsed = urlsplit(url)
+        if (parsed.scheme != "https" or parsed.hostname != "euraxess.ec.europa.eu"
+                or parsed.port not in (None, 443) or parsed.username is not None
+                or parsed.password is not None
+                or not re.fullmatch(r"/jobs/[0-9]+/?", parsed.path)):
+            return None
+    except ValueError:
+        return None
+    return "https://euraxess.ec.europa.eu" + parsed.path.rstrip("/")
+
+
 def canonicalize_url(
     url: str, *, drop_tracking: bool = True, preserve_www: bool = False
 ) -> str:
@@ -94,6 +112,9 @@ def canonicalize_url(
     raw = (url or "").strip()
     if not raw:
         return ""
+    euraxess = euraxess_vacancy_identity(raw)
+    if euraxess:
+        return euraxess
     if "://" not in raw and not raw.startswith("//"):
         raw = "https://" + raw.lstrip("/")
 
@@ -147,6 +168,8 @@ def clean_url(url: str) -> str:
     resolve. Ordinary anchors are dropped; SPA route fragments are retained.
     """
     raw = (url or "").strip()
+    if euraxess_vacancy_identity(raw):
+        return raw  # provider-confirmed exact vacancy URL
     if not raw or raw.lower().startswith(("mailto:", "tel:", "javascript:", "data:")):
         return ""
     if "://" not in raw and not raw.startswith("//"):

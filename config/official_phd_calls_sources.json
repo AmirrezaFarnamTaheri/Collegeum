@@ -111,6 +111,15 @@
       "mode": "detail",
       "url": "https://www.reading.ac.uk/doctoral-researcher-college/funding/phd-studentships/uor-phd-bursaries",
       "subject_scope": "multidisciplinary"
+    },
+    {
+      "id": "iab-gradab-doctoral-scholarships",
+      "institution": "Institute for Employment Research (IAB) and FAU Erlangen-Nuremberg",
+      "country_code": "DE",
+      "mode": "detail",
+      "url": "https://iab.de/en/gradab/application/",
+      "title": "GradAB Doctoral Scholarships in Labour Market Research",
+      "deadline_profile": "gradab"
     }
   ]
 }

@@ -16,6 +16,12 @@ REVIEWED_UNIVERSITIES = {
     "maastricht_university_research", "utrecht_university_research",
 }
 
+REVIEWED_DECEMBER = {
+    "rfberlin_research", "ifn_stockholm_research", "mpi_demographic_research",
+    "mpi_innovation_competition", "mpi_tax_public_finance", "mpi_study_societies",
+    "pik_potsdam_research", "mpi_behavioral_economics", "mpi_geoanthropology",
+}
+
 
 def test_robots_denied_providers_are_not_scheduled_as_healthy():
     boards = {source.name: source for source in load_board_sources(REGISTRY)}
@@ -27,13 +33,13 @@ def test_robots_denied_providers_are_not_scheduled_as_healthy():
 
 def test_ifau_joins_verified_empty_coverage_without_reenabling_failed_sources():
     boards = load_board_sources(REGISTRY)
-    reviewed = REVIEWED_NOVEMBER | REVIEWED_UNIVERSITIES
+    reviewed = REVIEWED_NOVEMBER | REVIEWED_UNIVERSITIES | REVIEWED_DECEMBER
     legacy = [source for source in boards if source.name not in reviewed]
     assert len(legacy) == 144
     # Mannheim remains disabled after a robots.txt denial. The Federal
     # Reserve Board navigation-only index is also disabled after its verified
     # internship guidance page was mispublished as a vacancy (listing 201).
-    assert sum(source.enabled for source in legacy) == 75
+    assert sum(source.enabled for source in legacy) == 77
     additions = [source for source in boards if source.name in REVIEWED_NOVEMBER]
     assert {source.name for source in additions} == REVIEWED_NOVEMBER
     assert all(source.enabled and source.type == "official_research"

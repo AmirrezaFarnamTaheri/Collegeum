@@ -170,6 +170,7 @@ def _listing_row(
         "degree_note": listing.degree_note,
         "start_term": listing.start_term,
         "start_date": listing.start_date,
+        "official_evidence": hints.get("official_evidence"),
     }
 
 
@@ -325,6 +326,62 @@ def _really_same(db: Database, other_id: int, listing: PredocListing, item: RawI
 def _surnames(names: str | None) -> set[str]:
     parts = re.split(r",|;|&|\band\b", names or "", flags=re.IGNORECASE)
     return {p.split()[-1].strip(".").lower() for p in parts if p.split()}
+
+
+def _official_refresh_matches(
+    db: Database, existing: Any, listing: PredocListing, item: RawItem,
+    official: dict[str, Any],
+) -> bool:
+    """Employer authority does not prove that two adverts are the same vacancy."""
+    from .core.identity import normalize_institution
+    from .core.official_vacancy import load_official_evidence
+    from .core.urls import canonicalize_url
+
+    def cohorts(title: str, summary: str) -> set[str]:
+        years = set(re.findall(r"\b20\d{2}\b", title))
+        for pattern in (r"\b(?:intake|cohort|entry)\s+(20\d{2})\b",
+                        r"\b(20\d{2})\s+(?:intake|cohort|entry)\b"):
+            years.update(re.findall(pattern, summary, re.I))
+        return years
+
+    old_years = cohorts(existing["title"], existing["summary"] or "")
+    new_years = cohorts(listing.title, listing.summary)
+    if old_years and new_years and old_years != new_years:
+        return False
+    proof = official["identity"]
+    if proof.get("discovery_url") and (
+        canonicalize_url(proof["discovery_url"]) != canonicalize_url(item.source_url)
+    ):
+        return False
+    saved_proof = load_official_evidence(existing["official_evidence"])
+    if saved_proof and proof.get("requisition_id"):
+        saved_identity = saved_proof["identity"]
+        if saved_identity.get("requisition_id"):
+            # A matching employer requisition is stronger than the heuristic
+            # same-board URL veto: employers can move or repost the same job.
+            # Explicit conflicting cohort evidence was rejected above.
+            return bool(saved_identity["requisition_id"] == proof["requisition_id"]
+                        and saved_identity["employer_domain"] == proof["employer_domain"])
+    if not _really_same(db, int(existing["id"]), listing, item):
+        return False
+    # A reused admissions/careers page has no vacancy-specific identity. A
+    # numbered advert/reference or a matching employer requisition is needed.
+    def specific(url: str) -> bool:
+        from urllib.parse import urlsplit
+
+        parsed = urlsplit(url)
+        return bool(re.search(r"\d{3,}", parsed.path + "?" + parsed.query))
+
+    if (canonicalize_url(existing["source_url"]) == canonicalize_url(item.source_url)
+            and specific(item.source_url)):
+        return True
+    return (
+        canonicalize_url(existing["apply_url"]) == canonicalize_url(official["source_url"])
+        and specific(official["source_url"])
+        and existing["title"].strip().casefold() == listing.title.strip().casefold()
+        and normalize_institution(existing["institution"])
+        == normalize_institution(listing.institution)
+    )
 
 
 def _dedupe_institution(listing: PredocListing, item: RawItem) -> str:
@@ -547,6 +604,20 @@ def _post_extract(
         )
         return None
 
+    from .core.official_vacancy import load_official_evidence
+
+    official = load_official_evidence(item.hints.get("official_evidence"))
+    if official:
+        facts = official["facts"]
+        domain_fields = {key: value for key, value in facts.items()
+                         if key in PredocListing.model_fields}
+        location = listing.location.model_dump()
+        location.update({key: value for key, value in facts.items()
+                         if key in {"country", "city", "is_remote"}})
+        listing = PredocListing.model_validate(
+            {**listing.model_dump(), **domain_fields, "location": location},
+        )
+
     broken_link = application_url_issue(listing.apply_url)
     if broken_link or authentication_page_text(listing.summary) or authentication_page_text(
         item.text
@@ -641,7 +712,17 @@ def _post_extract(
         existing = db.listing_by_url(listing.apply_url)
 
     if existing is not None:
+        if official and not _official_refresh_matches(db, existing, listing, item, official):
+            stats.gated += 1
+            reason = "official-identity-conflict"
+            stats.gate_reasons[reason] = stats.gate_reasons.get(reason, 0) + 1
+            db.mark_seen(source_key, source=item.source, decision="rejected", reason=reason,
+                         content_hash=digest)
+            return None
         stats.duplicates += 1
+        if official:
+            db.apply_official_evidence(int(existing["id"]), official)
+            stats.refreshed += 1
         # Only refresh the exact application identity. A shared programme or
         # publisher URL alone does not establish the same vacancy/cohort.
         if (existing["url_hash"] == apply_key
@@ -651,7 +732,7 @@ def _post_extract(
                 and _really_same(db, int(existing["id"]), listing, item)):
             facts = _listing_row(listing, source=item.source, signature=None, hints=item.hints)
             for key in ("url_hash", "apply_url", "source_url", "source", "first_seen_at",
-                        "last_seen_at", "status", "signature"):
+                        "last_seen_at", "status", "signature", "official_evidence"):
                 facts.pop(key)
             # Partial extraction must not erase previously observed nullable facts.
             facts = _meaningful_refresh_facts(facts)

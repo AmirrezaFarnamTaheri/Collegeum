@@ -79,10 +79,10 @@ def test_ifo_scrapes_current_careers_page_and_uses_job_titles_not_link_labels():
         '</article>'
         '<footer><a href="/karriere-am-ifo">Karriere am ifo</a></footer>'
     )
-    transport = FixtureHttp("https://www.ifo.de/karriere-am-ifo", html)
+    transport = FixtureHttp("https://www.ifo.de/karriere-am-ifo-institut", html)
     result = asyncio.run(_scrape_all([SCRAPERS[config.type](config, transport)], 1, 5))[0]
     assert result.ok and result.as_stats()["errors"] == 0
-    assert transport.requests == ["https://www.ifo.de/karriere-am-ifo"]
+    assert transport.requests == ["https://www.ifo.de/karriere-am-ifo-institut"]
     assert len(result.posts) == 2
     assert {p.title for p in result.posts} == {
         "Research Economist (w/m/d) in Education", "Postdoctoral Researcher (f/m/d)",
@@ -120,7 +120,7 @@ def test_ifo_live_qz_link_custom_element_recovers_postdoc_advert():
       </div>
     </section>
     """
-    transport = FixtureHttp("https://www.ifo.de/karriere-am-ifo", html)
+    transport = FixtureHttp("https://www.ifo.de/karriere-am-ifo-institut", html)
     result = asyncio.run(_scrape_all([SCRAPERS[config.type](config, transport)], 1, 5))[0]
     assert result.ok
     assert result.as_stats()["errors"] == 0
@@ -133,7 +133,7 @@ def test_ifo_live_qz_link_custom_element_recovers_postdoc_advert():
         "postdoctoral-researcher-fmd-ifo-center-international-economics"
     )
     assert "international economics" in result.posts[0].description_snippet.lower()
-    assert transport.requests == ["https://www.ifo.de/karriere-am-ifo"]
+    assert transport.requests == ["https://www.ifo.de/karriere-am-ifo-institut"]
 
 
 def test_other_link_scan_sources_ignore_qz_links_by_default():

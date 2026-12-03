@@ -25,6 +25,8 @@ if __package__:
         _institutional_url,
         _parse_date,
         _timestamp,
+        programme_identity,
+        read_catalogue,
     )
 else:
     from update_phd_admissions import (
@@ -37,6 +39,8 @@ else:
         _institutional_url,
         _parse_date,
         _timestamp,
+        programme_identity,
+        read_catalogue,
     )
 
 EXPECTED_PROGRAMMES = 251
@@ -81,6 +85,9 @@ ACTION = {
 
 
 def _identity(row: dict) -> tuple[str, str]:
+    if row.get("programme_id"):
+        country, programme = programme_identity(row)
+        return programme, country
     return row.get("institution", ""), row.get("country_code", "")
 
 
@@ -212,6 +219,7 @@ def audit_catalogues(seeds: dict, public: dict, *, now: datetime) -> dict:
         reason = issues[0] if issues else "current_deadline"
         programmes.append({
             "institution": seed["institution"],
+            "programme_id": seed.get("programme_id"),
             "country_code": seed["country_code"],
             "official_programme_url": lead_url,
             "status": status,
@@ -302,8 +310,7 @@ def main(argv: list[str] | None = None) -> int:
         parser.error("--now must be an ISO timestamp with a timezone")
     try:
         report = audit_catalogues(
-            json.loads(args.seeds.read_text(encoding="utf-8")),
-            json.loads(args.catalogue.read_text(encoding="utf-8")), now=now,
+            read_catalogue(args.seeds), read_catalogue(args.catalogue), now=now,
         )
     except (OSError, ValueError) as exc:
         parser.error(str(exc))
