@@ -47,9 +47,10 @@ def test_life_linkedin_runs_every_cycle_without_starving_official_feeds(tmp_path
     enabled = {s.name for s in load_life_sources(path) if s.enabled}
     never_seen = enabled - {"life_linkedin"}
     observed: set[str] = set()
-    for cycle in range(4):
+    # EURAXESS reserves due slots twice daily; measure a full day of rotation.
+    for cycle in range(6):
         now = datetime(2026, 11, 1, 8, tzinfo=UTC) + timedelta(hours=4 * cycle)
-        selected = select_sources(path, ledger)
+        selected = select_sources(path, ledger, timestamp=now)
         assert len(selected) == MAX_SOURCES
         assert "life_linkedin" in selected
         observed |= (selected - {"life_linkedin"})

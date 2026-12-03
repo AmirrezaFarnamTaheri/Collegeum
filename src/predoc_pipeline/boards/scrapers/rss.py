@@ -59,6 +59,10 @@ def _rss_job_workplace(text: str) -> tuple[str | None, str | None]:
 
 def recent_vacancy_url(link: str, allowed_hosts: set[str]) -> str | None:
     """Normalize a trusted, numeric vacancy URL for bounded recent-feed sources."""
+    if not isinstance(link, str) or not link or len(link) > 1024 or any(
+        ord(char) <= 32 or ord(char) == 127 for char in link
+    ):
+        return None
     try:
         parsed = urlsplit(link)
         host = parsed.hostname
@@ -72,6 +76,8 @@ def recent_vacancy_url(link: str, allowed_hosts: set[str]) -> str | None:
             return None
     except ValueError:
         return None
+    if host == "euraxess.ec.europa.eu":
+        return euraxess_vacancy_identity(link)
     return f"https://{host}{parsed.path.rstrip('/')}"
 
 

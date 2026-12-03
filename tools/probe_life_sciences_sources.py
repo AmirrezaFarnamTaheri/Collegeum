@@ -215,6 +215,7 @@ def check_sources(
 
         endpoints: list[dict[str, Any]] = []
         vacancy_urls: set[str] = set()
+        original_urls: dict[str, str] = {}
         rss_entry_count = 0
         recent_limit = source.opt("rss_recent_limit") if source.type == "rss" else None
         saturated_feeds = 0
@@ -249,13 +250,13 @@ def check_sources(
                             status = "invalid_feed"
                         if len(feed.entries) >= recent_limit:
                             saturated_feeds += 1
-                        links = {
-                            canonical for entry in feed.entries
-                            if entry.get("title")
-                            and (canonical := recent_vacancy_url(
-                                entry.get("link") or "", allowed_hosts
-                            )) is not None
-                        }
+                        links = set()
+                        for entry in feed.entries:
+                            original = entry.get("link") or ""
+                            canonical = recent_vacancy_url(original, allowed_hosts)
+                            if entry.get("title") and canonical is not None:
+                                links.add(canonical)
+                                original_urls.setdefault(canonical, original)
                         matched = len(links)
                         vacancy_urls.update(links)
                         if source.opt("query_result_diversity_required") is True:
@@ -353,7 +354,7 @@ def check_sources(
                         parsed = urlsplit(candidate)
                         if (parsed.scheme == "https" and parsed.hostname == expected_host
                                 and not parsed.username and not parsed.password):
-                            same_origin.append(candidate)
+                            same_origin.append(original_urls.get(candidate, candidate))
                     except ValueError:
                         continue
             statuses: dict[str, int] = {}
