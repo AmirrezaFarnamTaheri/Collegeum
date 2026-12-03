@@ -169,3 +169,40 @@ def test_euraxess_scheduled_poll_interval_is_twelve_hours():
                                  history=history) == set()
     assert scheduled_sources([source], timestamp=start + timedelta(hours=12),
                              history=history) == {"euraxess"}
+
+
+def test_euraxess_probe_fetches_exact_provider_url_but_deduplicates_numeric_id(tmp_path):
+    from types import SimpleNamespace
+
+    from tools.probe_life_sciences_sources import check_sources
+
+    config = tmp_path / "life_sciences.toml"
+    feed_url = "https://euraxess.ec.europa.eu/job-feed/extra?keywords=genomics"
+    original = "https://euraxess.ec.europa.eu/jobs/123/?z=2&a=1"
+    config.write_text(
+        '[[board]]\nname = "life_euraxess"\ntype = "rss"\n'
+        f'url = "{feed_url}"\n'
+        'allowed_link_hosts = ["euraxess.ec.europa.eu"]\n'
+        'rss_recent_limit = 20\nrss_recent_window_days = 15\n'
+        'rss_cached_results_possible = true\n',
+        encoding="utf-8",
+    )
+    xml = (
+        "<rss version='2.0'><channel><title>Jobs</title>"
+        f"<item><title>PhD</title><link>{original.replace('&', '&amp;')}</link></item>"
+        "<item><title>PhD</title><link>https://euraxess.ec.europa.eu/jobs/123</link></item>"
+        "</channel></rss>"
+    )
+    calls = []
+
+    class Client:
+        def get(self, url, *, use_cache=False):
+            calls.append(url)
+            return SimpleNamespace(status=200, ok=True, text=xml)
+
+    report = check_sources(Client(), config, limit=1, detail_sample_limit=1)
+    observed = report["sources"]["life_euraxess"]
+    assert calls == [feed_url, original]
+    assert observed["vacancy_links"] == 1
+    assert observed["detail_probe"]["sampled"] == 1
+    assert "/jobs/123" not in str(observed)

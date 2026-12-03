@@ -277,8 +277,10 @@ def test_source_round_robin_covers_every_enabled_provider(tmp_path: Path) -> Non
     enabled = {s.name for s in life_sciences.load_life_sources(CATALOG) if s.enabled}
     assert len(enabled) == 40
     seen: set[str] = set()
+    start = datetime(2026, 12, 2, tzinfo=UTC)
     for iteration in range(4):
-        selected = life_sciences.select_sources(CATALOG, journal)
+        now = start + timedelta(minutes=iteration)
+        selected = life_sciences.select_sources(CATALOG, journal, timestamp=now)
         assert len(selected) == life_sciences.MAX_SOURCES
         assert "life_linkedin" in selected  # dedicated due-query worker each cycle
         unseen = enabled - seen
@@ -290,13 +292,30 @@ def test_source_round_robin_covers_every_enabled_provider(tmp_path: Path) -> Non
         assert len((selected & unseen) - {"life_linkedin"}) == expected_fresh
         seen.update(selected)
         save_rotation(
-            journal, selected, timestamp=datetime.now(UTC) + timedelta(minutes=iteration),
+            journal, selected, timestamp=now,
         )
     assert seen == enabled
     assert all(
         name not in enabled
         for name in ("life_benelux_ku_leuven", "life_dach_mdc_jobs")
     )
+
+
+def test_euraxess_life_rotation_polls_twice_daily_without_starvation(tmp_path: Path) -> None:
+    journal = tmp_path / "life_rotation.json"
+    enabled = {s.name for s in life_sciences.load_life_sources(CATALOG) if s.enabled}
+    euraxess = {name for name in enabled if name.startswith("life_euraxess")}
+    start = datetime(2026, 12, 2, tzinfo=UTC)
+    seen: set[str] = set()
+    for iteration in range(6):
+        now = start + timedelta(hours=4 * iteration)
+        selected = life_sciences.select_sources(CATALOG, journal, timestamp=now)
+        assert len(selected) == life_sciences.MAX_SOURCES
+        assert selected & euraxess == (euraxess if iteration % 3 == 0 else set())
+        assert "life_linkedin" in selected
+        seen.update(selected)
+        save_rotation(journal, selected, timestamp=now)
+    assert seen == enabled
 
 
 def test_doctoral_posts_are_prioritized_when_a_board_has_many_staff_jobs(
