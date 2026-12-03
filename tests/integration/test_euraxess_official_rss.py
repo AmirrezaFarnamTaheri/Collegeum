@@ -157,6 +157,7 @@ def test_euraxess_original_link_retained_separately_from_numeric_identity():
 
 def test_euraxess_scheduled_poll_interval_is_twelve_hours():
     from datetime import UTC, datetime, timedelta
+
     from predoc_pipeline.boards.config import SourceConfig
     from predoc_pipeline.ingest.rotation import scheduled_sources
 

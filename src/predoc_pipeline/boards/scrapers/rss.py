@@ -7,10 +7,9 @@ from datetime import UTC, date, datetime
 from typing import Any
 from urllib.parse import urlsplit
 
-from ...core.urls import euraxess_vacancy_identity
-
 import feedparser
 
+from ...core.urls import euraxess_vacancy_identity
 from ..models import JobPostSchema
 from ..utils.dates import extract_deadline, parse_date
 from ..utils.geo import detect_location
