@@ -35,3 +35,14 @@ The extra scholarship accepting applications throughout the year applies only to
 - The final integrated Python suite passed 3,336 tests and 1,089 subtests, including the source and funding-policy regressions. Eight rendered-browser tests were skipped because Playwright/Chromium was unavailable. Ruff and source-module mypy checks pass; the full gate record is in [integration-validation-20261203.md](integration-validation-20261203.md).
 - A production `HttpClient` smoke in this managed workspace stopped at its public-DNS safety check (`DNS lookup failed`) before making network requests. That protection was retained. Public-read research and fixture replay are therefore evidence of endpoint/parser contracts, not a claim that a GitHub runner has already completed an ingestion run.
 - Actual access restrictions remain explicit. No CAPTCHA, robots rule, authentication boundary, or restricted recruitment endpoint was bypassed. A future runner fetch may still report a real source outage, and it must not be relabelled healthy empty.
+
+### Recovery review correction
+
+The shared institute/B-ite access wrapper now checks robots permission before
+each HTTP redirect destination using the existing HTTP client's URL policy.
+Robots retrieval remains on its original source origin, and the shared parser
+rejects empty, HTML, JSON and malformed successful responses as unavailable
+permission. The source-wide request lock and stop-after-denial behavior remain
+in place. Regression tests reproduced both unchecked redirect requests and
+malformed robots bodies granting access before the correction; permitted
+redirects still preserve the descriptive Collegeum identity and cached policy.
