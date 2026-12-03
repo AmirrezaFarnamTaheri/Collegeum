@@ -45,6 +45,19 @@ def load_rotation(path: str | Path) -> dict[str, Any]:
         return {"attempts": {}, "last_slot": None}
 
 
+def poll_interval_due(stamp: Any, hours: float, now: datetime) -> bool:
+    """Use elapsed time for provider refresh recommendations, not cron slots."""
+    if isinstance(stamp, str):
+        try:
+            previous = datetime.fromisoformat(stamp.replace("Z", "+00:00"))
+            if previous.tzinfo is not None:
+                elapsed = (now - previous).total_seconds()
+                return not 0 <= elapsed < hours * 3600
+        except ValueError:
+            pass
+    return True
+
+
 def scheduled_sources(
     sources: list[Any], *, timestamp: datetime | None = None,
     history: dict[str, Any] | None = None,
@@ -53,8 +66,12 @@ def scheduled_sources(
     now = (timestamp or datetime.now(UTC)).astimezone(UTC)
     slot = _slot(now)
     enabled = {s.name for s in sources if s.enabled}
-    if len(enabled) < 2:
-        return enabled
+    intervals = {
+        s.name: s.opt("poll_interval_hours") for s in sources
+        if s.enabled and callable(getattr(s, "opt", None))
+        and type(s.opt("poll_interval_hours")) in (int, float)
+        and s.opt("poll_interval_hours") > 0
+    }
     data = history or {}
     attempts = data.get("attempts", {})
     if not isinstance(attempts, dict):
@@ -64,6 +81,13 @@ def scheduled_sources(
     selected = set()
     for name in enabled:
         stamp = attempts.get(name)
+        if name in intervals:
+            if poll_interval_due(stamp, intervals[name], now):
+                selected.add(name)
+            continue
+        if len(enabled) < 2:
+            selected.add(name)
+            continue
         if isinstance(stamp, str):
             try:
                 previous = datetime.fromisoformat(stamp.replace("Z", "+00:00"))

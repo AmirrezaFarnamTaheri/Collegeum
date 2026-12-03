@@ -237,7 +237,7 @@ def to_raw_item(post: JobPostSchema, verdict: Verdict, *, detail: str = "",
     }
     return RawItem(
         source=post.source,
-        source_url=post.url,
+        source_url=post.extra.get("euraxess_vacancy_url") or post.url,
         title=post.title,
         text=text[:12000],
         apply_url_hint=apply_hint,

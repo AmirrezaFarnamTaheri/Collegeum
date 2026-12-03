@@ -308,7 +308,8 @@ def check_sources(
                 query_result_signal = "indeterminate"
             elif identical_nonempty_query_results(query_observations):
                 query_result_signal = "identical_nonempty"
-                status = "partial"
+                if not (recent_limit and source.opt("rss_cached_results_possible") is True):
+                    status = "partial"
             else:
                 query_result_signal = "distinct_nonempty"
         if recent_limit and saturated_feeds and status == "ok":
@@ -326,7 +327,9 @@ def check_sources(
         if recent_limit:
             report["sources"][source.name].update({
                 "coverage": "bounded_recent_feed",
-                "advertised_daily_limit": recent_limit,
+                "advertised_response_limit": recent_limit,
+                "advertised_window_days": source.opt("rss_recent_window_days"),
+                "cached_results_possible": source.opt("rss_cached_results_possible") is True,
                 "saturated_feeds": saturated_feeds,
             })
         if query_result_signal is not None:

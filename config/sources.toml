@@ -130,7 +130,11 @@ group = "aggregator"
 urls = ["https://euraxess.ec.europa.eu/job-feed/extra?keywords=predoctoral&positions=research_support_positions", "https://euraxess.ec.europa.eu/job-feed/extra?keywords=pre-doctoral&positions=research_support_positions", "https://euraxess.ec.europa.eu/job-feed/extra?keywords=research%20assistant%20economics&positions=research_support_positions", "https://euraxess.ec.europa.eu/job-feed/extra?keywords=barcelona%20school%20of%20economics&positions=research_support_positions", "https://euraxess.ec.europa.eu/job-feed/extra?keywords=predoctoral&positions=other_positions", "https://euraxess.ec.europa.eu/job-feed/extra?keywords=pre-doctoral&positions=other_positions", "https://euraxess.ec.europa.eu/job-feed/extra?keywords=research%20assistant%20economics&positions=other_positions", "https://euraxess.ec.europa.eu/job-feed/extra?keywords=barcelona%20school%20of%20economics&positions=other_positions"]
 allowed_link_hosts = ["euraxess.ec.europa.eu"]
 include_url_contains = ["/jobs/"]
-rss_recent_limit = 10
+rss_recent_limit = 20
+rss_recent_window_days = 15
+rss_cached_results_possible = true
+query_result_diversity_required = true
+poll_interval_hours = 12
 min_interval = 3.0
 infer_country_from_summary = true
 

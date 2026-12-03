@@ -7,6 +7,8 @@ from datetime import UTC, date, datetime
 from typing import Any
 from urllib.parse import urlsplit
 
+from ...core.urls import euraxess_vacancy_identity
+
 import feedparser
 
 from ..models import JobPostSchema
@@ -121,6 +123,7 @@ class RSSScraper(BaseScraper):
         posts: list[JobPostSchema] = []
         recent_limit = self.opt("rss_recent_limit")
         saturated = 0
+        cached_possible = self.opt("rss_cached_results_possible") is True
         observed: list[tuple[str, set[str]]] = []
         for index, xml in enumerate(raw_data):
             feed = feedparser.parse(xml)
@@ -135,6 +138,7 @@ class RSSScraper(BaseScraper):
             start = len(posts)
             for e in feed.entries:
                 link = e.get("link") or ""
+                original_link = link
                 if recent_limit:
                     canonical = recent_vacancy_url(link, permitted_hosts)
                     if canonical is None:
@@ -190,7 +194,12 @@ class RSSScraper(BaseScraper):
                         location=location, country=country,
                         date_posted=_entry_date(e), deadline=deadline, deadline_text=deadline_text,
                         description_snippet=truncate(text, 600),
-                        extra={"categories": cats} if cats else {},
+                        extra={
+                            **({"categories": cats} if cats else {}),
+                            **({"euraxess_vacancy_url": original_link}
+                               if recent_limit and euraxess_vacancy_identity(original_link)
+                               else {}),
+                        },
                     )
                 except (ValueError, OverflowError):
                     self.discovery_parse_errors.append("feed entry has invalid posting fields")
@@ -200,7 +209,9 @@ class RSSScraper(BaseScraper):
         if recent_limit:
             self.search_diagnostics = {
                 "coverage": "bounded_recent_feed",
-                "advertised_daily_limit": recent_limit,
+                "advertised_response_limit": recent_limit,
+                "advertised_window_days": self.opt("rss_recent_window_days"),
+                "cached_results_possible": cached_possible,
                 "feeds_expected": len(self.urls()),
                 "feeds_received": len(raw_data),
                 "saturated_feeds": saturated,
@@ -212,6 +223,9 @@ class RSSScraper(BaseScraper):
         ):
             from ...core.query_result_diversity import identical_nonempty_query_results
 
-            if identical_nonempty_query_results(observed):
+            identical = identical_nonempty_query_results(observed)
+            if recent_limit:
+                self.search_diagnostics["identical_nonempty_results"] = identical
+            if identical and not cached_possible:
                 self.discovery_limits.append("identical nonempty RSS query results")
         return posts

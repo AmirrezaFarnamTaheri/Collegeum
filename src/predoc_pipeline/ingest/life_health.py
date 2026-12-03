@@ -57,6 +57,20 @@ def write_life_health(
                 "detail_failures": int(new.get("detail_failures", 0)),
                 "last_checked_at": now,
             })
+            search = new.get("search_diagnostics")
+            if isinstance(search, dict) and search.get("coverage") == "bounded_recent_feed":
+                entry["search_diagnostics"] = {
+                    "coverage": "bounded_recent_feed",
+                    **{k: search[k] for k in (
+                        "advertised_response_limit", "advertised_window_days",
+                        "feeds_expected", "feeds_received", "saturated_feeds",
+                    ) if type(search.get(k)) is int and 0 <= search[k] <= 1000000},
+                    **{k: search[k] for k in (
+                        "cached_results_possible", "identical_nonempty_results",
+                    ) if type(search.get(k)) is bool},
+                }
+            else:
+                entry.pop("search_diagnostics", None)
             if entry["status"] in ("discovered", "verified_empty"):
                 entry["last_success_at"] = now
         records[name] = entry
