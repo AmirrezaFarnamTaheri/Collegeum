@@ -17,7 +17,10 @@ def test_euraxess_uses_official_rss_for_both_pipelines():
     for source in sources:
         assert source.type == "rss"
         assert source.opt("allowed_link_hosts") == ["euraxess.ec.europa.eu"]
-        assert source.opt("rss_recent_limit") == 10
+        assert source.opt("rss_recent_limit") == 20
+        assert source.opt("rss_recent_window_days") == 15
+        assert source.opt("rss_cached_results_possible") is True
+        assert source.opt("poll_interval_hours") == 12
         assert source.min_interval >= 3
         assert not source.field_implied
         for url in source.opt("urls"):
@@ -107,3 +110,61 @@ def test_incomplete_rss_fetch_does_not_diagnose_identical_queries():
            "<link>https://euraxess.ec.europa.eu/jobs/123</link></item></channel></rss>")
     scraper.parse_postings([xml, xml])
     assert not scraper.discovery_limits
+
+
+def test_euraxess_cached_identical_results_are_observation_not_failure():
+    from predoc_pipeline.boards.config import SourceConfig
+    from predoc_pipeline.boards.scrapers.rss import RSSScraper
+
+    scraper = RSSScraper(SourceConfig(
+        name="euraxess", type="rss", rss_recent_limit=20,
+        rss_recent_window_days=15, rss_cached_results_possible=True,
+        query_result_diversity_required=True,
+        allowed_link_hosts=["euraxess.ec.europa.eu"],
+        urls=["https://example.org/a", "https://example.org/b"],
+    ), None)
+    items = "".join(
+        f"<item><title>PhD {i}</title><link>https://euraxess.ec.europa.eu/jobs/{i}</link></item>"
+        for i in range(19)
+    )
+    xml = f"<rss version='2.0'><channel><title>Jobs</title>{items}</channel></rss>"
+    posts = scraper.parse_postings([xml, xml])
+    assert len(posts) == 38
+    assert not scraper.discovery_limits
+    assert scraper.search_diagnostics["identical_nonempty_results"] is True
+    assert scraper.search_diagnostics["advertised_response_limit"] == 20
+    assert scraper.search_diagnostics["advertised_window_days"] == 15
+    assert "advertised_daily_limit" not in scraper.search_diagnostics
+    assert scraper.search_diagnostics["saturated_feeds"] == 0
+
+
+def test_euraxess_original_link_retained_separately_from_numeric_identity():
+    from predoc_pipeline.boards.config import SourceConfig
+    from predoc_pipeline.boards.scrapers.rss import RSSScraper
+
+    original = "https://euraxess.ec.europa.eu/jobs/123/?z=2&amp;a=1"
+    scraper = RSSScraper(SourceConfig(
+        name="euraxess", type="rss", rss_recent_limit=20,
+        rss_recent_window_days=15, rss_cached_results_possible=True,
+        allowed_link_hosts=["euraxess.ec.europa.eu"],
+    ), None)
+    xml = ("<rss version='2.0'><channel><title>Jobs</title>"
+           f"<item><title>PhD</title><link>{original}</link></item></channel></rss>")
+    post, = scraper.parse_postings([xml])
+    assert post.url == "https://euraxess.ec.europa.eu/jobs/123"
+    assert post.extra["euraxess_vacancy_url"] == original.replace("&amp;", "&")
+
+
+def test_euraxess_scheduled_poll_interval_is_twelve_hours():
+    from datetime import UTC, datetime, timedelta
+    from predoc_pipeline.boards.config import SourceConfig
+    from predoc_pipeline.ingest.rotation import scheduled_sources
+
+    source = SourceConfig(name="euraxess", type="rss", poll_interval_hours=12)
+    start = datetime(2026, 12, 2, 0, tzinfo=UTC)
+    history = {"attempts": {"euraxess": start.isoformat()}}
+    for hours in (0, 4, 8, 11):
+        assert scheduled_sources([source], timestamp=start + timedelta(hours=hours),
+                                 history=history) == set()
+    assert scheduled_sources([source], timestamp=start + timedelta(hours=12),
+                             history=history) == {"euraxess"}
