@@ -27,7 +27,7 @@
     {
       "institution": "Aarhus University",
       "country_code": "DK",
-      "official_programme_url": "https://econ.au.dk/about-us/news-and-events/single-event-item/artikel/phd-information-meeting",
+      "official_programme_url": "https://studerende.au.dk/en/studies/subject-portals/business-administration/currently/events/event/artikel/information-meeting-about-the-phd-programme-in-economics-2",
       "programme_structure_hint": null,
       "programme_id": "dk-aarhus-university-economics-phd",
       "programme_name": "Economics PhD",
@@ -1217,7 +1217,7 @@
     {
       "institution": "LMU Munich",
       "country_code": "DE",
-      "official_programme_url": "https://www.econ.lmu.de/en/faculty/mgse/program-application/index.html",
+      "official_programme_url": "https://www.econ.lmu.de/en/faculty/mgse/program-application/",
       "programme_structure_hint": "PhD only",
       "programme_id": "de-lmu-munich-economics-phd",
       "programme_name": "Economics PhD",

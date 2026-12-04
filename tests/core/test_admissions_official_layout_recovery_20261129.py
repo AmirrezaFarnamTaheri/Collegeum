@@ -84,3 +84,21 @@ def test_generic_aarhus_assessment_page_does_not_prove_economics_scope():
     to 1 February 2027 at 23.59 CET.</p>
     """
     assert collect_official_deadline(html, now=NOW, source_url=url)[0] != "verified"
+
+
+def test_aarhus_alternative_official_student_portal_route():
+    url = ("https://studerende.au.dk/en/studies/subject-portals/business-administration/"
+           "currently/events/event/artikel/information-meeting-about-the-phd-programme-in-economics-2")
+    html = """
+    <h1>Information meeting about the PhD programme in Economics</h1>
+    <p>The PhD programme in Economics and Business Economics at Aarhus BSS
+    offers an outstanding opportunity to advance your research skills.</p>
+    <p>Next application deadline for PhD: 1 February 2027.</p>
+    """
+    assert collect_official_deadline(html, now=NOW, source_url=url)[:2] == (
+        "verified", "2027-02-01",
+    )
+    assert collect_official_deadline(
+        html.replace("Economics and Business Economics", "Political Science"),
+        now=NOW, source_url=url,
+    )[0] != "verified"
