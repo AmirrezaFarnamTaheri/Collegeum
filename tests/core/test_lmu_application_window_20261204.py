@@ -1,6 +1,6 @@
 """LMU's explicitly dated doctoral application window, not a course cutoff."""
-from datetime import UTC, datetime
 import unittest
+from datetime import UTC, datetime
 
 from tools.update_phd_admissions import collect_official_deadline
 
@@ -8,7 +8,7 @@ from tools.update_phd_admissions import collect_official_deadline
 NOW = datetime(2026, 12, 4, tzinfo=UTC)
 LMU = "https://www.econ.lmu.de/en/faculty/mgse/program-application/"
 HTML = """
-<h1>Program &amp; Application</h1>
+<h1>All about the program</h1>
 <h2>Application Fast Facts</h2>
 <ul><li>Applications are only accepted through our online tool. The tool
 will be open from December 2, 2026 until January 31, 2027.</li></ul>
