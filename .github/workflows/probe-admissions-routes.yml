@@ -2,10 +2,11 @@ name: probe-admissions-routes
 
 on:
   push:
-    branches: ['fix/admissions-source-diagnostics-20261204', 'fix/official-calendar-layouts-20261204']
+    branches: ['fix/admissions-source-diagnostics-20261204', 'fix/official-calendar-layouts-20261204', 'fix/admissions-access-and-linked-calendars-20261204']
     paths:
       - tools/probe_admission_routes.py
       - tools/update_phd_admissions.py
+      - tools/official_robots.py
       - 'tools/phd_admissions_*.py'
       - .github/workflows/probe-admissions-routes.yml
   workflow_dispatch:

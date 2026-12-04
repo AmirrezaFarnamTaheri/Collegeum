@@ -87,7 +87,7 @@ USER_AGENT = "CollegeumAdmissionsMonitor/1.0 (+https://github.com/AmirrezaFarnam
 CHECK_INTERVAL = timedelta(days=11)
 # Bump only when official HTML interpretation changes. Readable negatives
 # checked with an older revision receive one safe early recheck.
-EXTRACTOR_REVISION = "2026-12-04-admissions-v29"
+EXTRACTOR_REVISION = "2026-12-04-admissions-v30"
 EXPIRY = timedelta(days=14)
 MAX_HTML_BYTES = 1024 * 1024
 MAX_ROBOTS_BYTES = 256 * 1024
@@ -2934,14 +2934,80 @@ def refresh(seeds: dict, public: dict, *, now: datetime, batch_size: int,
     return result
 
 
+def recovered_source_indices(rows, reviews, *, now: datetime) -> list[int]:
+    """A reviewed readable result permits one early recheck, never an override.
+
+    No dates are imported. The normal fetcher must check robots again. Evidence
+    is limited to exact seed URLs, expires after 48 hours and cannot override
+    explicit policy denials, newer observations or a changed source contract.
+    """
+    if not isinstance(reviews, list) or len(reviews) > 40 or now.tzinfo is None:
+        raise ValueError("Invalid reviewed access-recovery cohort")
+    reviewed = {}
+    required = {"programme_id", "official_programme_url", "checked_at",
+                "observed_status", "observed_url"}
+    for item in reviews:
+        if not isinstance(item, dict) or set(item) != required:
+            raise ValueError("Malformed reviewed access recovery")
+        identity = item["programme_id"]
+        url = item["official_programme_url"]
+        observed = item["observed_url"]
+        stamp = _timestamp(item["checked_at"])
+        if (not isinstance(identity, str)
+                or not re.fullmatch(r"[a-z0-9][a-z0-9._-]{0,119}", identity)
+                or identity in reviewed or stamp is None
+                or item["observed_status"] not in {
+                    "verified", "no_explicit_deadline", "ambiguous_deadline",
+                }
+                or not isinstance(url, str) or not isinstance(observed, str)
+                or _institutional_url(url, url, for_provenance=True) is None
+                or _institutional_url(observed, url, for_provenance=True) is None):
+            raise ValueError("Invalid reviewed access recovery")
+        reviewed[identity] = (url, stamp)
+    selected = []
+    for index, row in enumerate(rows):
+        if row.get("status") not in {"robots_unavailable", "fetch_failed"}:
+            continue
+        proof = reviewed.get(row.get("programme_id"))
+        if proof is None:
+            continue
+        url, stamp = proof
+        previous = _timestamp(row.get("checked_at"))
+        if (row.get("official_programme_url") == url and previous is not None
+                and previous < stamp <= now and now - stamp <= timedelta(hours=48)):
+            selected.append(index)
+    return selected
+
+
+def read_reviewed_recoveries() -> list[dict]:
+    path = ROOT / "config/phd_admissions_access_recoveries.json"
+    if not path.exists():
+        return []
+    if path.stat().st_size > 64 * 1024:
+        raise ValueError("Unbounded reviewed access recoveries")
+    data = read_catalogue(path)
+    if (not isinstance(data, dict)
+            or set(data) != {"kind", "version", "probe_run", "reviews"}
+            or data["kind"] != "reviewed_admissions_access_recoveries" or data["version"] != 1
+            or not isinstance(data["probe_run"], str)
+            or re.fullmatch(
+                r"https://github\.com/AmirrezaFarnamTaheri/Collegeum/actions/runs/\d+",
+                data["probe_run"],
+            ) is None):
+        raise ValueError("Invalid reviewed access-recovery manifest")
+    return data["reviews"]
+
+
 def refresh_inconclusive(
     seeds: dict, public: dict, *, now: datetime, batch_size: int = 40,
     fetcher=check_official_url, include_due_unresolved: bool = False, workers: int = 1,
+    recovery_reviews: list[dict] | None = None,
 ) -> dict:
     """Review readable misses, ambiguous evidence and new links exactly once.
 
     Optionally include failed and restricted sources due under normal cadence.
-    Never retry provider-blocked or failed sources early. Snapshot the cohort
+    Never retry failed sources early except with fresh reviewed proof of recovered
+    access. Explicit robots denials always retain normal cadence. Snapshot the cohort
     before refreshing: a confirmed date must not cause a row to be skipped.
     Scheduled runs retain their independent 25-source budget.
     """
@@ -2963,6 +3029,9 @@ def refresh_inconclusive(
             and eligible_for_check(row, now=now)
         )
     ]
+    indices = sorted(set(indices) | set(recovered_source_indices(
+        public["programmes"], recovery_reviews or [], now=now,
+    )))
     updated = public
     for start in range(0, len(indices), batch_size):
         updated = refresh(
@@ -3009,6 +3078,7 @@ def main(argv: list[str] | None = None) -> int:
         updated = refresh_inconclusive(
             seeds, public, now=now, batch_size=min(args.batch_size, 40),
             include_due_unresolved=args.include_due_unresolved, workers=args.workers,
+            recovery_reviews=read_reviewed_recoveries(),
         )
     else:
         updated = refresh(

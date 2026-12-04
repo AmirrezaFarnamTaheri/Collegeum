@@ -21,30 +21,18 @@ else:
     import update_phd_admissions as checker
 
 TARGETS = {
-    "lmu": "https://www.econ.lmu.de/en/faculty/mgse/program-application/",
-    "lmu_home": "https://www.econ.lmu.de/en/faculty/mgse/index.html",
-    "aarhus": (
-        "https://studerende.au.dk/en/studies/subject-portals/business-administration/"
-        "currently/events/event/artikel/information-meeting-about-the-phd-programme-in-economics-2"
-    ),
-    "bonn": "https://www.econ.uni-bonn.de/bgse/en/doctoral-program/program-overview",
-    "barcelona": "https://www.ub.edu/school-economics/phd-in-economics/",
-    "sciences_po": "https://www.sciencespo.fr/ecole-recherche/en/admissions/phd/",
-    "kiel": (
-        "https://www.uni-kiel.de/en/wiso/faculty/doctorate-habilitation/"
-        "doctoral-programme-quantitative-economics/structure-and-sequence"
-    ),
-    "nagoya": "https://www.nagoya-cu.ac.jp/admissions/graduate/schedule/",
-    "jonkoping": (
-        "https://ju.se/en/about-us/jonkoping-international-business-school/"
-        "research/doctoral-programmes"
-    ),
+    "ip_paris": "https://www.ip-paris.fr/en/education/phd-track/phd-track-economics",
+    "uppsala": "https://www.uu.se/en/department/economics/education/phd-programme-in-economics/applications-and-admissions",
+    "hohenheim": "https://wiso.uni-hohenheim.de/en/doctoral-study-program",
+    "jonkoping_admission": "https://ju.se/en/research/doctoral-programmes/doctoral-programmes-at-jibs.html",
+    "ecares": "https://ecares.ulb.be/phd/apply/",
     "sse": "https://www.hhs.se/education/phd/economics/economics-application/",
-    "gsefm": "https://www.gsefm.eu/applicants/application-dossiers-and-deadlines",
+    "gsefm": "https://www.gsefm.eu/applicants/application-dossiers-and-deadlines"
 }
 INTEREST = re.compile(
     r"deadline|application (?:period|opens|closes|window)|join the programme|"
     r"supervis|formal applications|admissions timeline|apply now|"
+    r"rolling basis|at any time|advertised|admitted without|three stages|"
     r"経済学研究科|博士後期課程|出願期間|一般選抜|冬季選抜", re.I,
 )
 
@@ -60,7 +48,13 @@ def public_url(value: str) -> str:
 
 def body_summary(data: bytes, url: str) -> dict:
     if urlsplit(url).path == "/robots.txt":
-        return {"bytes": len(data), "kind": "robots"}
+        policy = checker.urllib.robotparser.RobotFileParser()
+        try:
+            checker.parse_official_robots(data, policy)
+            valid = True
+        except ValueError:
+            valid = False
+        return {"bytes": len(data), "kind": "robots", "valid_policy": valid}
     html = data.decode("utf-8", errors="replace")
     problem = checker.official_html_response_problem(html, max_bytes=checker.MAX_HTML_BYTES)
     summary = {"bytes": len(data), "sha256": hashlib.sha256(data).hexdigest(),
@@ -69,14 +63,23 @@ def body_summary(data: bytes, url: str) -> dict:
         parsed = checker.PageText()
         parsed.feed(html[:checker.MAX_HTML_BYTES])
         summary["headings"] = parsed.headings[:8]
+        if "phd-track" in urlsplit(url).path:
+            summary["economics_links"] = [
+                [public_url(checker.urllib.parse.urljoin(url, href)), label[:100]]
+                for href, label in parsed.links if "phd-track-economics" in href
+            ][:8]
         # Capture bounded local structure, including link-split punctuation and
         # multi-line calendar rows, without persisting complete source pages.
         route = urlsplit(url).path
-        if "/mgse/" in route or "apply-now-phd" in route or "/admissions/phd/" in route:
+        if any(marker in route for marker in (
+            "/mgse/", "apply-now-phd", "/admissions/phd/", "phd-track",
+            "/sef/postgraduate/phd/", "economics-2-years-mres", "doctoral-program",
+        )):
             interesting = re.compile(
                 r"Application Fast Facts|application (?:tool|portal)|Formal applications|"
                 r"have two periods|First period|Second period|Admissions timeline|"
                 r"admissions? campaign|no later than|admission decision|"
+                r"application period|academic year|application deadline|funding stream|"
                 r"Economics, Law and Political Science|Interview schedule", re.I,
             )
             blocks = parsed.tagged_blocks

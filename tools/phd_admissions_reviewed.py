@@ -36,6 +36,8 @@ def collect_deadline(parser, *, now, source_url, date_pattern, parse_date):
          "/en/studies/subject-portals/business-administration/currently/events/"
          "event/artikel/information-meeting-about-the-phd-programme-in-economics-2"),
         ("cemfi.es", "/programs/phd/admissions.asp"),
+        ("uu.se", "/en/department/economics/education/phd-programme-in-economics/"
+         "applications-and-admissions"),
         ("econ.lmu.de", "/en/faculty/mgse/program-application"),
         ("econ.lmu.de", "/en/faculty/mgse/program-application/index.html"),
     }
@@ -87,6 +89,37 @@ def collect_deadline(parser, *, now, source_url, date_pattern, parse_date):
                 continue
             candidates.append((day, f"MGSE doctoral application deadline: {closing.group()}"))
         return _choose(candidates, now, incomplete)
+
+    if host == "uu.se":
+        if not (any(re.fullmatch(r"Applications and admissions to the PhD programme", h, re.I)
+                    for h in parser.headings)
+                and any(re.fullmatch(
+                    r"The application period for our PhD positions in Economics is now open[.]?",
+                    block, re.I,
+                ) for block in parser.blocks)):
+            return _EMPTY
+        fields = {}
+        for tag, block in parser.tagged_blocks:
+            prose = re.match(
+                r"The application period opens \d{1,2}\s+[A-Za-z]+,\s*"
+                r"and the deadline for submitting your application is\s+", block, re.I,
+            )
+            schedule = re.match(r"The application deadline is\s+", block, re.I)
+            key, label = ("prose", prose) if prose else ("schedule", schedule)
+            if label is None:
+                continue
+            if (key == "schedule" and tag != "li") or key in fields:
+                return _AMBIGUOUS
+            match = date_pattern.match(block, label.end())
+            day = parse_date(match) if match else None
+            if day is None or not re.fullmatch(r"\s*[.]?\s*", block[match.end():]):
+                return _EMPTY
+            fields[key] = (day, block)
+        if fields.keys() != {"prose", "schedule"}:
+            return _EMPTY
+        if fields["prose"][0] != fields["schedule"][0]:
+            return _AMBIGUOUS
+        return _choose([fields["prose"]], now)
 
     if host == "gsas.harvard.edu":
         if not any(re.fullmatch(r"Economics", h, re.I) for h in parser.headings):
