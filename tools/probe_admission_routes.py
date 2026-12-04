@@ -21,6 +21,7 @@ else:
     import update_phd_admissions as checker
 
 TARGETS = {
+    "toulouse": "https://www.tse-fr.eu/doctoral-program",
     "ip_paris": "https://www.ip-paris.fr/en/education/phd-track/phd-track-economics",
     "uppsala": "https://www.uu.se/en/department/economics/education/phd-programme-in-economics/applications-and-admissions",
     "hohenheim": "https://wiso.uni-hohenheim.de/en/doctoral-study-program",
@@ -74,12 +75,14 @@ def body_summary(data: bytes, url: str) -> dict:
         if any(marker in route for marker in (
             "/mgse/", "apply-now-phd", "/admissions/phd/", "phd-track",
             "/sef/postgraduate/phd/", "economics-2-years-mres", "doctoral-program",
+            "master-economic-theory-and-econometrics",
         )):
             interesting = re.compile(
                 r"Application Fast Facts|application (?:tool|portal)|Formal applications|"
                 r"have two periods|First period|Second period|Admissions timeline|"
                 r"admissions? campaign|no later than|admission decision|"
                 r"application period|academic year|application deadline|funding stream|"
+                r"campaign|Doctoral track|M2 Economic Theory|"
                 r"Economics, Law and Political Science|Interview schedule", re.I,
             )
             blocks = parsed.tagged_blocks
