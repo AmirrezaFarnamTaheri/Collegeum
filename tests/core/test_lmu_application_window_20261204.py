@@ -4,7 +4,6 @@ from datetime import UTC, datetime
 
 from tools.update_phd_admissions import collect_official_deadline
 
-
 NOW = datetime(2026, 12, 4, tzinfo=UTC)
 LMU = "https://www.econ.lmu.de/en/faculty/mgse/program-application/"
 HTML = """
