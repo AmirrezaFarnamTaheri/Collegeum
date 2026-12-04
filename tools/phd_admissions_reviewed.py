@@ -33,12 +33,53 @@ def collect_deadline(parser, *, now, source_url, date_pattern, parse_date):
         ("econ.au.dk",
          "/about-us/news-and-events/single-event-item/artikel/phd-information-meeting"),
         ("cemfi.es", "/programs/phd/admissions.asp"),
+        ("econ.lmu.de", "/en/faculty/mgse/program-application"),
+        ("econ.lmu.de", "/en/faculty/mgse/program-application/index.html"),
     }
     if route not in known:
         return None
     if (source.scheme != "https" or source.username or source.password
             or source.port not in (None, 443)):
         return _EMPTY
+
+    # MGSE's application-tool window is explicitly dated. Require the exact
+    # admissions section and role sentence, not course/registration dates.
+    if host == "econ.lmu.de":
+        if not any(re.fullmatch(r"All about the program|Program & Application", h, re.I)
+                   for h in parser.headings):
+            return _EMPTY
+        sections = []
+        active = None
+        for tag, block in parser.tagged_blocks:
+            if re.fullmatch(r"h[1-6]", tag):
+                active = [] if re.fullmatch(r"Application Fast Facts", block, re.I) else None
+                if active is not None:
+                    sections.append(active)
+            elif active is not None:
+                active.append(block)
+        if len(sections) != 1:
+            return _EMPTY
+        candidates = []
+        incomplete = False
+        for block in sections[0]:
+            role = re.match(
+                r"Applications are only accepted through our online tool[.]\s*"
+                r"The tool will be open from\s+", block, re.I,
+            )
+            if not role:
+                continue
+            opening = date_pattern.match(block, role.end())
+            connector = re.match(r"\s+until\s+", block[opening.end():], re.I) if opening else None
+            closing = (date_pattern.match(block, opening.end() + connector.end())
+                       if connector else None)
+            start = parse_date(opening) if opening else None
+            day = parse_date(closing) if closing else None
+            if (start is None or day is None or start > day
+                    or not re.fullmatch(r"\s*\.?\s*", block[closing.end():])):
+                incomplete = True
+                continue
+            candidates.append((day, f"MGSE doctoral application deadline: {closing.group()}"))
+        return _choose(candidates, now, incomplete)
 
     if host == "gsas.harvard.edu":
         if not any(re.fullmatch(r"Economics", h, re.I) for h in parser.headings):
