@@ -44,6 +44,7 @@ class BaseScraper(ABC):
         self.discovery_fetch_errors: list[str] = []
         self.discovery_parse_errors: list[str] = []
         self.discovery_limits: list[str] = []
+        self.verified_empty_evidence = False
         if cfg.min_interval is not None:
             for u in self.urls():
                 http.set_host_interval(u, cfg.min_interval)
@@ -113,6 +114,7 @@ class BaseScraper(ABC):
         self.discovery_fetch_errors.clear()
         self.discovery_parse_errors.clear()
         self.discovery_limits.clear()
+        self.verified_empty_evidence = False
         try:
             raw = await self.fetch_raw_postings()
         except SourceSkipped:

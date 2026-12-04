@@ -78,6 +78,11 @@ class SourceResult:
                 "limit": len(self.scraper.discovery_limits),
             },
         }
+        # A successful, explicitly corroborated empty index is not an outage.
+        # Never trust a previous run, a failed/partial result, or a skipped fetch.
+        if (self.ok and not self.skipped and not self.posts and not stats["errors"]
+                and getattr(self.scraper, "verified_empty_evidence", False) is True):
+            stats["verified_empty_evidence"] = True
         # A successful LinkedIn guest response is NOT proof of search
         # completeness. Preserve request/rotation/limit observations next
         # to the usual source health, without marking intentional rotation

@@ -1012,12 +1012,12 @@ name = "gothenburg_jobs"
 type = "link_scan"
 enabled = true
 group = "university"
-url = "https://www.gu.se/en/work-at-the-university-of-gothenburg/vacancies"
+url = "https://www.gu.se/en/vacancies"
 institution = "University of Gothenburg"
 country = "Sweden"
 may_be_empty = true
 selectors = { item = 'table.table--vacancies tr:has(a[href*="rmpage=job"][href*="rmjob="])', title = 'a[href*="rmjob="]', link = 'a[href*="rmjob="]', deadline = "td:nth-child(4) .description" }
-note = "Official university vacancy table with substantive ReachMee detail pages. Broad academic/administrative mix; no implied research field. Swedish/English translations can share a reference number; downstream duplicate handling remains necessary. Current response contains 62 rows."
+note = "Official university vacancy table with substantive ReachMee detail pages. Broad academic/administrative mix; no implied research field. Swedish/English translations can share a reference number; downstream duplicate handling remains necessary. Canonical vacancies route reviewed 2026-12-04; verify actual current cards, not historical row counts."
 
 [[board]]
 name = "umea_usbe_jobs"

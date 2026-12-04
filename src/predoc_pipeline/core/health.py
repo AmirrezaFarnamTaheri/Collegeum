@@ -14,7 +14,9 @@ def source_status(data: dict[str, Any]) -> str:
     if not data.get("items") and not data.get("unchanged"):
         # A completed fetch which unexpectedly yields zero vacancies is not
         # evidence that the feed is healthy. Small/seasonal boards may opt out.
-        if data.get("fetched") and not data.get("may_be_empty", False):
+        verified_empty = (data.get("ok") is True
+                          and data.get("verified_empty_evidence") is True)
+        if data.get("fetched") and not (data.get("may_be_empty", False) or verified_empty):
             return "failed"
         return "empty"
     return "successful"
@@ -86,6 +88,10 @@ def public_source_stats(stats: dict[str, Any]) -> dict[str, Any]:
             "kind", "items", "raw", "relevant", "new", "fetched", "errors", "ok",
             "skipped", "may_be_empty", "seconds", "unchanged", "known", "deferred", "rejected",
         }}
+        if (data.get("verified_empty_evidence") is True and data.get("ok") is True
+                and data.get("fetched") and not data.get("skipped")
+                and not data.get("errors") and not data.get("items")):
+            public["verified_empty_evidence"] = True
         # Structured, allowlisted diagnostics avoid publishing untrusted URLs or
         # exception bodies while preserving the distinction between fetch,
         # parsing and bounded-pagination failures.
