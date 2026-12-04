@@ -231,6 +231,28 @@
       "sent_at": "2026-11-28T22:18:46Z",
       "state": "confirmed"
     },
+    "94e2083bbd95f699e2e2303d0e177740": {
+      "attempted_at": "2026-12-04T17:23:21Z",
+      "country_code": "FR",
+      "deadline_iso": "2027-01-14",
+      "evidence_url": "https://www.ip-paris.fr/en/education/graduate-programs/phd-track",
+      "institution": "Polytechnic Institute of Paris",
+      "message_id": 204,
+      "programme_id": "fr-polytechnic-institute-of-paris-economics-phd",
+      "sent_at": "2026-12-04T17:23:21Z",
+      "state": "confirmed"
+    },
+    "996a19fd6f5641d460ce4bf231ab5ade": {
+      "attempted_at": "2026-12-04T17:23:21Z",
+      "country_code": "SE",
+      "deadline_iso": "2027-01-15",
+      "evidence_url": "https://www.uu.se/en/department/economics/education/phd-programme-in-economics/applications-and-admissions",
+      "institution": "Uppsala University",
+      "message_id": 205,
+      "programme_id": "se-uppsala-university-economics-phd",
+      "sent_at": "2026-12-04T17:23:21Z",
+      "state": "confirmed"
+    },
     "a058ef2c0d86c9532294dc4b78fa880d": {
       "attempted_at": "2026-11-19T21:14:57Z",
       "country_code": "IT",
