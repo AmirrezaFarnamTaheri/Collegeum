@@ -1,0 +1,37 @@
+name: probe-admissions-routes
+
+on:
+  push:
+    branches: ['fix/admissions-source-diagnostics-20261204']
+    paths:
+      - tools/probe_admission_routes.py
+      - .github/workflows/probe-admissions-routes.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: collegeum-readonly-admission-route-probe
+  cancel-in-progress: false
+
+jobs:
+  probe:
+    if: github.repository == 'AmirrezaFarnamTaheri/Collegeum'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - run: python3 -S tools/probe_admission_routes.py
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: admissions-route-probe-${{ github.run_id }}
+          path: build/admissions-route-probe.json
+          retention-days: 7
+          if-no-files-found: warn
