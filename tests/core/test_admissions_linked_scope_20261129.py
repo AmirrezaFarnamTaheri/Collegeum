@@ -125,6 +125,18 @@ class LinkedScopeTests(unittest.TestCase):
             BARCELONA_CAL: BARCELONA_DATE.replace("February 25, 2027", "February 25"),
         })["status"], "verified")
 
+    def test_barcelona_two_periods_in_one_paragraph(self):
+        calendar = BARCELONA_DATE.replace(
+            "Resolutions on April 6, 2027.</p>\n<p>Second period:",
+            "Resolutions on April 6, 2027.<br>Second period:",
+        )
+        pages = {BARCELONA: BARCELONA_SCOPE, BARCELONA_CAL: calendar}
+        self.assertEqual(check(BARCELONA, pages)["deadline_iso"], "2027-02-25")
+        self.assertEqual(
+            check(BARCELONA, pages, now=datetime(2027, 2, 26, tzinfo=UTC))["deadline_iso"],
+            "2027-04-22",
+        )
+
     def test_calendar_alone_does_not_promote_shared_programme_deadline(self):
         for url, html in ((HKU, HKU_DATE), (LINGNAN_CAL, LINGNAN_DATE)):
             self.assertNotEqual(

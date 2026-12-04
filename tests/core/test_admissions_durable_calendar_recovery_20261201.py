@@ -130,6 +130,16 @@ class DurableCalendarRecoveryTests(unittest.TestCase):
             )
         self.assertNotEqual(check(BONN, pages, denied=(BONN_NEWS,))[0]["status"], "verified")
 
+    def test_bonn_identical_repeated_title_is_not_another_programme(self):
+        title = "Apply Now: BGSE Application Portal Open for 2027 Intake"
+        article = BONN_ARTICLE.replace(title, f"{title} {title}")
+        pages = {BONN: BONN_PROGRAMME, BONN_HOME: BONN_INDEX, BONN_NEWS: article}
+        self.assertEqual(check(BONN, pages)[0]["deadline_iso"], "2027-01-15")
+        mixed = article.replace(f"{title} {title}", f"{title} Another programme")
+        self.assertNotEqual(
+            check(BONN, {**pages, BONN_NEWS: mixed})[0]["status"], "verified",
+        )
+
     def test_bonn_discovers_future_intake_without_constant_date_or_url(self):
         news = BONN_NEWS.replace("2027", "2028")
         result, requested = check(BONN, {

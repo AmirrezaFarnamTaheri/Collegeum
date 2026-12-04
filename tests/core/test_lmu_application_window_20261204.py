@@ -41,6 +41,13 @@ class MunichApplicationWindowTests(unittest.TestCase):
                     "verified",
                 )
 
+    def test_markup_split_punctuation_keeps_the_application_role(self):
+        html = HTML.replace("online tool.", '<a href="/tool">online tool</a>.')
+        self.assertEqual(
+            collect_official_deadline(html, now=NOW, source_url=LMU)[:2],
+            ("verified", "2027-01-31"),
+        )
+
     def test_expired_window_is_not_current(self):
         self.assertNotEqual(
             collect_official_deadline(
