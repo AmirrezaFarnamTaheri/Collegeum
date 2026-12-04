@@ -1,7 +1,7 @@
 {
   "kind": "economics_phd_admissions_observations",
   "scope": "official_programme_sources_only",
-  "generated_at": "2026-12-03T20:59:35Z",
+  "generated_at": "2026-12-04T04:20:13Z",
   "source": {
     "name": "Economics PhD App Deadlines",
     "author": "Paul L. Tran",
@@ -849,13 +849,13 @@
       "official_programme_url": "https://www.gsas.columbia.edu/content/economics-phd",
       "programme_structure_hint": null,
       "status": "fetch_failed",
-      "checked_at": "2026-11-22T21:44:32Z",
+      "checked_at": "2026-12-04T04:20:13Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "official_details": {},
       "investigated_urls": [],
-      "extractor_revision": "2026-11-23-admissions-v6"
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "Complutesnse University of Madrid",
@@ -1534,13 +1534,13 @@
       "official_programme_url": "https://gsas.harvard.edu/program/economics",
       "programme_structure_hint": null,
       "status": "fetch_failed",
-      "checked_at": "2026-11-22T21:06:08Z",
+      "checked_at": "2026-12-04T04:20:13Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "official_details": {},
       "investigated_urls": [],
-      "extractor_revision": "2026-11-23-admissions-v3"
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "Hebrew University of Jerusalem",
@@ -3722,13 +3722,13 @@
       "official_programme_url": "https://grad.ucla.edu/programs/social-sciences/economics-department/economics/",
       "programme_structure_hint": null,
       "status": "robots_unavailable",
-      "checked_at": "2026-11-22T21:28:04Z",
+      "checked_at": "2026-12-04T04:20:13Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "official_details": {},
       "investigated_urls": [],
-      "extractor_revision": "2026-11-23-admissions-v5"
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "UC, Merced",

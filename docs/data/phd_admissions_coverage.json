@@ -1,7 +1,7 @@
 {
   "kind": "economics_phd_admissions_coverage_audit",
-  "audited_at": "2026-12-03T20:59:45Z",
-  "catalogue_generated_at": "2026-12-03T20:59:35Z",
+  "audited_at": "2026-12-04T04:20:14Z",
+  "catalogue_generated_at": "2026-12-04T04:20:13Z",
   "scope": "stored_evidence_only_no_network",
   "metadata_issues": [],
   "unexpected_observations": [],
@@ -1037,14 +1037,14 @@
         "fetch_failed"
       ],
       "next_action": "Check whether the official URL moved or needs an alternative readable university page.",
-      "checked_at": "2026-11-22T21:44:32Z",
-      "next_scheduled_check_due_at": "2026-12-03T21:44:32Z",
+      "checked_at": "2026-12-04T04:20:13Z",
+      "next_scheduled_check_due_at": "2026-12-15T04:20:13Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-23-admissions-v6"
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "Complutesnse University of Madrid",
@@ -1939,14 +1939,14 @@
         "fetch_failed"
       ],
       "next_action": "Check whether the official URL moved or needs an alternative readable university page.",
-      "checked_at": "2026-11-22T21:06:08Z",
-      "next_scheduled_check_due_at": "2026-12-03T21:06:08Z",
+      "checked_at": "2026-12-04T04:20:13Z",
+      "next_scheduled_check_due_at": "2026-12-15T04:20:13Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-23-admissions-v3"
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "Hebrew University of Jerusalem",
@@ -4834,14 +4834,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-22T21:28:04Z",
-      "next_scheduled_check_due_at": "2026-12-03T21:28:04Z",
+      "checked_at": "2026-12-04T04:20:13Z",
+      "next_scheduled_check_due_at": "2026-12-15T04:20:13Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-23-admissions-v5"
+      "extractor_revision": "2026-12-01-admissions-v25"
     },
     {
       "institution": "UC, Merced",
