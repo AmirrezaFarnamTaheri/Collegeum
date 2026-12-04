@@ -73,7 +73,7 @@ class ReviewedRouteTests(unittest.TestCase):
         ):
             with self.subTest(final=final):
                 result = investigate_official_pages(
-                    LMU, now=NOW, fetch_html=lambda _: (HTML, final),
+                    LMU, now=NOW, fetch_html=lambda _, final=final: (HTML, final),
                     robots_allowed=lambda _: True, max_pages=1,
                 )
                 self.assertEqual(result["status"], "unsafe_redirect")
