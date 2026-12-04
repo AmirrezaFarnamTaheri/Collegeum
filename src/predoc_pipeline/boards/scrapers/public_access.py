@@ -14,8 +14,10 @@ from ..http import FetchError, HttpClient
 class PublicAccess:
     """Stop a source's requests to a denied host, including concurrent details."""
 
-    def __init__(self, http: HttpClient):
+    def __init__(self, http: HttpClient, *,
+                 user_agent: str = "Collegeum/1.0 (official vacancy monitor)"):
         self.http = http
+        self.user_agent = user_agent
         self._robots: dict[str, RobotFileParser] = {}
         self._blocked: set[str] = set()
         self._lock = asyncio.Lock()
@@ -38,7 +40,7 @@ class PublicAccess:
                 response = await self.http.request(
                     "GET",
                     f"{parts.scheme}://{host}/robots.txt",
-                    headers={"User-Agent": "Collegeum/1.0 (official vacancy monitor)"},
+                    headers={"User-Agent": self.user_agent},
                     url_policy=same_origin,
                 )
                 robot.parse(_safe_robots_lines(response.content))
@@ -64,15 +66,15 @@ class PublicAccess:
             async def permit(target: str) -> None:
                 nonlocal current_host
                 current_host = urlsplit(target).netloc.lower()
-                await self._permit(target)
                 if supplied_policy is not None:
                     await supplied_policy(target)
+                await self._permit(target)
 
             await permit(url)
             try:
                 headers = {
                     **kwargs.pop("headers", {}),
-                    "User-Agent": "Collegeum/1.0 (official vacancy monitor)",
+                    "User-Agent": self.user_agent,
                 }
                 return await self.http.request(
                     method, url, headers=headers, url_policy=permit, **kwargs,

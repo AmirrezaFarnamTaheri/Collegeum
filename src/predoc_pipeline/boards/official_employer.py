@@ -12,16 +12,15 @@ import json
 import re
 from typing import Any
 from urllib.parse import parse_qs, urljoin, urlsplit
-from urllib.robotparser import RobotFileParser
 
 from bs4 import BeautifulSoup
 
 from ..core.timeparse import format_ts
-from ..ingest.http import _safe_robots_lines
 from ..utils.pdf import extract_pdf_text, is_pdf
 from .config import EnrichConfig
 from .http import FetchError, HttpClient
 from .models import JobPostSchema
+from .scrapers.public_access import PublicAccess
 from .utils.dates import extract_deadline
 from .utils.text import html_to_text, normalize_title
 
@@ -137,34 +136,7 @@ class OfficialEmployerEnricher:
     def __init__(self, cfg: EnrichConfig):
         self.cfg = cfg
         self.remaining = cfg.max_official_lookups_per_run
-        self.policies: dict[str, RobotFileParser | None] = {}
-        self.policy_locks: dict[str, asyncio.Lock] = {}
-
-    async def _permit(self, http: HttpClient, url: str, domains: tuple[str, ...]) -> None:
-        if not _host_matches(url, domains):
-            raise FetchError("URL is outside the approved employer domains")
-        parts = urlsplit(url)
-        origin = f"{parts.scheme}://{parts.netloc}"
-        async with self.policy_locks.setdefault(origin, asyncio.Lock()):
-            if origin not in self.policies:
-                try:
-                    response = await http.request("GET", origin + "/robots.txt",
-                                                  allowed_hosts=domains, headers=_HEADERS)
-                    parser = RobotFileParser()
-                    parser.parse(_safe_robots_lines(response.content))
-                    self.policies[origin] = parser
-                except FetchError as exc:
-                    if exc.status == 404:
-                        parser = RobotFileParser()
-                        parser.parse(["User-agent: *", "Allow: /"])
-                        self.policies[origin] = parser
-                    else:
-                        self.policies[origin] = None
-                except ValueError:
-                    self.policies[origin] = None
-        policy = self.policies[origin]
-        if policy is None or not policy.can_fetch("Collegeum", url):
-            raise FetchError("Official employer robots permission unavailable")
+        self.access_by_client: dict[HttpClient, PublicAccess] = {}
 
     async def enrich(self, http: HttpClient, post: JobPostSchema) -> str | None:
         if not self.cfg.official_employer_enrichment or not _host_matches(post.url, _AGGREGATORS):
@@ -189,14 +161,19 @@ class OfficialEmployerEnricher:
     async def _follow(self, http: HttpClient, post: JobPostSchema,
                       domains: tuple[str, ...], urls: list[str]) -> str | None:
         async def permit(url: str) -> None:
-            await self._permit(http, url, domains)
+            if not _host_matches(url, domains):
+                raise FetchError("URL is outside the approved employer domains")
+
+        access = self.access_by_client.setdefault(
+            http, PublicAccess(http, user_agent=_HEADERS["User-Agent"]),
+        )
 
         for url in urls[:self.cfg.max_official_candidates]:
             if not _host_matches(url, domains):
                 continue
             try:
-                response = await http.request("GET", url, allowed_hosts=domains,
-                                              url_policy=permit, headers=_HEADERS)
+                response = await access.request("GET", url, allowed_hosts=domains,
+                                                url_policy=permit, stop_on_429=True)
             except FetchError as exc:
                 if exc.status == 404:
                     continue  # another directly linked advert can replace a removed URL
