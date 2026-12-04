@@ -149,6 +149,17 @@
       "sent_at": "2026-11-28T16:54:04Z",
       "state": "confirmed"
     },
+    "5dbf39989d253336180315c316b1cac9": {
+      "attempted_at": "2026-12-04T09:37:38Z",
+      "country_code": "DE",
+      "deadline_iso": "2027-01-15",
+      "evidence_url": "https://www.kielinstitut.de/de/institut/advanced-studies-program/how-to-apply/",
+      "institution": "Kiel Institute for the World Economy",
+      "message_id": 198,
+      "programme_id": "de-kiel-asp-international-economics",
+      "sent_at": "2026-12-04T09:37:38Z",
+      "state": "confirmed"
+    },
     "6d312c5c3ca3fce1cf68812bbb63334e": {
       "attempted_at": "2026-11-19T20:07:47Z",
       "country_code": "FI",
@@ -236,6 +247,17 @@
       "institution": "University of Cologne",
       "message_id": 176,
       "sent_at": "2026-11-25T14:20:42Z",
+      "state": "confirmed"
+    },
+    "df2611650d4a0a24b0ad1bac3a2ba613": {
+      "attempted_at": "2026-12-04T09:37:38Z",
+      "country_code": "DE",
+      "deadline_iso": "2027-01-15",
+      "evidence_url": "https://www.iwh-halle.de/en/doctoral-programme/admission/open-calls-for-phd-intake",
+      "institution": "Halle Institute for Economic Research (IWH)",
+      "message_id": 197,
+      "programme_id": "de-iwh-doctoral-economics",
+      "sent_at": "2026-12-04T09:37:38Z",
       "state": "confirmed"
     },
     "e16db47d3ea20ac432a2d0366d8b25a6": {
