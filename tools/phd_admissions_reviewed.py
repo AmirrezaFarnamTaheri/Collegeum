@@ -32,6 +32,9 @@ def collect_deadline(parser, *, now, source_url, date_pattern, parse_date):
         ("gsas.harvard.edu", "/program/economics"),
         ("econ.au.dk",
          "/about-us/news-and-events/single-event-item/artikel/phd-information-meeting"),
+        ("studerende.au.dk",
+         "/en/studies/subject-portals/business-administration/currently/events/"
+         "event/artikel/information-meeting-about-the-phd-programme-in-economics-2"),
         ("cemfi.es", "/programs/phd/admissions.asp"),
         ("econ.lmu.de", "/en/faculty/mgse/program-application"),
         ("econ.lmu.de", "/en/faculty/mgse/program-application/index.html"),
@@ -105,7 +108,7 @@ def collect_deadline(parser, *, now, source_url, date_pattern, parse_date):
     # The department's public information page explicitly identifies the
     # Economics doctoral programme and its application deadline. The central
     # assessment calendar alone does not establish Economics applicability.
-    if host == "econ.au.dk":
+    if host in {"econ.au.dk", "studerende.au.dk"}:
         if not re.search(
             r"\bPhD programme in Economics and Business Economics at Aarhus BSS\b",
             parser.text(), re.I,
