@@ -66,7 +66,7 @@ class FurtherCalendarTests(unittest.TestCase):
             "verified",
         )
         for changed in (
-            IP_DATES.replace("PhD Track Program", "Master's Program"),
+            IP_DATES.replace("PhD Track\nProgram", "Master's Program"),
             IP_DATES.replace("January 14, 2027", "January 14"),
             IP_DATES.replace("January 14, 2027", "January 14, 2028"),
             IP_DATES.replace('href="/en/education/phd-track/phd-track-economics"',

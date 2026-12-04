@@ -1,0 +1,77 @@
+{
+  "kind": "reviewed_admissions_access_recoveries",
+  "version": 1,
+  "probe_run": "https://github.com/AmirrezaFarnamTaheri/Collegeum/actions/runs/47375316909",
+  "reviews": [
+    {
+      "programme_id": "us-university-of-hawaii-at-manoa-economics-phd",
+      "official_programme_url": "https://www.economics.hawaii.edu/grad/prospective.html",
+      "checked_at": "2026-12-04T16:23:11.234518+00:00",
+      "observed_status": "no_explicit_deadline",
+      "observed_url": "https://www.economics.hawaii.edu/grad/prospective.html"
+    },
+    {
+      "programme_id": "se-uppsala-university-economics-phd",
+      "official_programme_url": "https://www.uu.se/en/department/economics/education/phd-programme-in-economics/applications-and-admissions",
+      "checked_at": "2026-12-04T16:23:11.234518+00:00",
+      "observed_status": "no_explicit_deadline",
+      "observed_url": "https://www.uu.se/en/department/economics/education/phd-programme-in-economics/applications-and-admissions"
+    },
+    {
+      "programme_id": "us-washington-state-university-economics-phd",
+      "official_programme_url": "https://gradschool.wsu.edu/degrees/doctor-of-philosophy-economics/",
+      "checked_at": "2026-12-04T16:23:11.234518+00:00",
+      "observed_status": "no_explicit_deadline",
+      "observed_url": "https://gradschool.wsu.edu/degrees/doctor-of-philosophy-economics/"
+    },
+    {
+      "programme_id": "se-lund-university-economics-phd",
+      "official_programme_url": "https://www.lusem.lu.se/organisation/department-economics/doctoral-studies-department-economics/application-phd-programme-economics",
+      "checked_at": "2026-12-04T16:23:11.234518+00:00",
+      "observed_status": "no_explicit_deadline",
+      "observed_url": "https://www.lusem.lu.se/organisation/department-economics/doctoral-studies-economics/application-doctoral-studies-economics"
+    },
+    {
+      "programme_id": "us-colorado-state-university-economics-phd",
+      "official_programme_url": "https://economics.colostate.edu/graduate/graduate-admissions-and-funding/",
+      "checked_at": "2026-12-04T16:23:11.234518+00:00",
+      "observed_status": "no_explicit_deadline",
+      "observed_url": "https://economics.colostate.edu/graduate/graduate-admissions-and-funding/"
+    },
+    {
+      "programme_id": "jp-tohoku-university-economics-phd",
+      "official_programme_url": "https://www.econ.tohoku.ac.jp/en/gpem/gpem-admission",
+      "checked_at": "2026-12-04T16:23:11.234518+00:00",
+      "observed_status": "verified",
+      "observed_url": "https://www.econ.tohoku.ac.jp/en/gpem/gpem-admission"
+    },
+    {
+      "programme_id": "uk-swansea-university-economics-phd",
+      "official_programme_url": "https://www.swansea.ac.uk/postgraduate/research/social-sciences/economics/phd-mphil-economics/#how-to-apply=is-expanded",
+      "checked_at": "2026-12-04T16:23:11.234518+00:00",
+      "observed_status": "no_explicit_deadline",
+      "observed_url": "https://www.swansea.ac.uk/postgraduate/research/social-sciences/economics/phd-mphil-economics/"
+    },
+    {
+      "programme_id": "us-washington-university-in-st-louis-economics-phd",
+      "official_programme_url": "https://gradstudies.artsci.washu.edu/browse/economics",
+      "checked_at": "2026-12-04T16:23:11.234518+00:00",
+      "observed_status": "no_explicit_deadline",
+      "observed_url": "https://gradstudies.artsci.washu.edu/browse/economics"
+    },
+    {
+      "programme_id": "ca-york-university-economics-phd",
+      "official_programme_url": "https://futurestudents.yorku.ca/graduate/programs/economics",
+      "checked_at": "2026-12-04T16:23:11.234518+00:00",
+      "observed_status": "ambiguous_deadline",
+      "observed_url": "https://futurestudents.yorku.ca/graduate/programs/economics"
+    },
+    {
+      "programme_id": "ca-carleton-university-economics-phd",
+      "official_programme_url": "https://carleton.ca/economics/phd-requirements-for-international-applicants/",
+      "checked_at": "2026-12-04T16:23:11.234518+00:00",
+      "observed_status": "no_explicit_deadline",
+      "observed_url": "https://carleton.ca/economics/phd-requirements-for-international-applicants/"
+    }
+  ]
+}
