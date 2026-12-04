@@ -80,6 +80,10 @@ def companion_url(url):
 def companion_urls(url):
     """Reviewed companion pages, with no change to the caller's request budget."""
     route = _route(url)
+    # This reviewed Japanese calendar establishes its own school, doctoral
+    # phase and general-selection scope; no generic shared date is inherited.
+    if route == ("nagoya-cu.ac.jp", "/english/faculty/admissions/econ"):
+        return ("https://www.nagoya-cu.ac.jp/admissions/graduate/schedule/",)
     if route in _DURABLE_COMPANIONS:
         return _DURABLE_COMPANIONS[route]
     single = companion_url(url)
