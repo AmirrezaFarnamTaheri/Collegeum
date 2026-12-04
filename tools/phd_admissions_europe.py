@@ -175,12 +175,33 @@ def collect_deadline(parser, *, now, source_url, date_pattern, parse_date):
                     break
                 blocks.append(value)
             sections.append(blocks)
+        if not sections:
+            # The live template may omit the timeline subheading entirely.
+            # Accept only the direct Deadlines body before its first child
+            # heading; an interview or funding section cannot substitute.
+            for index, (tag, value) in enumerate(parser.tagged_blocks):
+                if not re.fullmatch(r"h[1-6]", tag) or value != "Deadlines":
+                    continue
+                direct = []
+                for child_tag, child in parser.tagged_blocks[index + 1:]:
+                    if re.fullmatch(r"h[1-6]", child_tag):
+                        break
+                    direct.append(child)
+                sections.append(direct)
         if len(sections) != 1 or not any(
             re.search(r"application must be complete and submitted "
                       r"no later than the deadline for the programme concerned", b, re.I)
             for b in sections[0]
         ):
             return empty
+        # The cycle is explicitly named on the same doctoral admissions page.
+        intakes = {
+            int(match.group(1)) for block in _section(parser, r"Deadlines")
+            if (match := re.search(r"admission campaign for the (20\d{2}) intake\b", block, re.I))
+        }
+        if len(intakes) != 1:
+            return empty
+        intake = next(iter(intakes))
         rounds = []
         for block in sections[0]:
             if "for an admission decision" not in block:
@@ -192,7 +213,7 @@ def collect_deadline(parser, *, now, source_url, date_pattern, parse_date):
             ):
                 return empty
             day = parse_date(match)
-            if day is None:
+            if day is None or day.year != intake:
                 return empty
             rounds.append((day, f"PhD application deadline: {match.group()} (Paris time)"))
         if len(rounds) != 2 or rounds[0][0] >= rounds[1][0]:
