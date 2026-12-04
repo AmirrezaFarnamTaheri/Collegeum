@@ -130,7 +130,11 @@ group = "aggregator"
 urls = ["https://euraxess.ec.europa.eu/job-feed/extra?keywords=predoctoral&positions=research_support_positions", "https://euraxess.ec.europa.eu/job-feed/extra?keywords=pre-doctoral&positions=research_support_positions", "https://euraxess.ec.europa.eu/job-feed/extra?keywords=research%20assistant%20economics&positions=research_support_positions", "https://euraxess.ec.europa.eu/job-feed/extra?keywords=barcelona%20school%20of%20economics&positions=research_support_positions", "https://euraxess.ec.europa.eu/job-feed/extra?keywords=predoctoral&positions=other_positions", "https://euraxess.ec.europa.eu/job-feed/extra?keywords=pre-doctoral&positions=other_positions", "https://euraxess.ec.europa.eu/job-feed/extra?keywords=research%20assistant%20economics&positions=other_positions", "https://euraxess.ec.europa.eu/job-feed/extra?keywords=barcelona%20school%20of%20economics&positions=other_positions"]
 allowed_link_hosts = ["euraxess.ec.europa.eu"]
 include_url_contains = ["/jobs/"]
-rss_recent_limit = 10
+rss_recent_limit = 20
+rss_recent_window_days = 15
+rss_cached_results_possible = true
+query_result_diversity_required = true
+poll_interval_hours = 12
 min_interval = 3.0
 infer_country_from_summary = true
 
@@ -456,26 +460,29 @@ note = "OFF: insead.edu returns HTTP 403 to GitHub runner IPs (persistent across
 name = "ifo"
 type = "link_scan"
 group = "research_institute"
-url = "https://www.ifo.de/karriere-am-ifo"
+url = "https://www.ifo.de/karriere-am-ifo-institut"
 # The 2026 ifo site renders its vacancy links as <qz-link>, not standard <a>.
 # Use the established structured-selector path for both live and legacy cards.
 selectors = { item = "div.bg-theme-primary-fg, div.views-row, article.teaser", title = "h5", link = "qz-link[href*='stellenangebot'], a[href*='stellenangebot']" }
 institution = "ifo Institute"
 country = "Germany"
 field_implied = true
-note = "Leibniz Institute for Economic Research at the University of Munich; matches official job-card custom elements and older HTML links."
+note = "Reviewed 2026-12-03 canonical careers endpoint; matches official qz-link job cards and older HTML links."
 
 [[board]]
 name = "diw_berlin"
-type = "link_scan"
+type = "institute_jobs"
 enabled = false
 group = "research_institute"
-url = "https://www.diw.de/karriere"
-link_pattern = 'diw\.de/.*karriere'
+site_profile = "diw"
+url = "https://www.diw.de/de/diw_01.c.618535.de/karriere/stellenangebote.html"
 institution = "DIW Berlin"
 country = "Germany"
-field_implied = true
-note = "OFF: diw.de returns HTTP 403 to GitHub runner IPs (persistent across every run since September 2026)."
+field_implied = false
+may_be_empty = false
+source_timeout_seconds = 60.0
+min_interval = 1.5
+note = "Reviewed 2026-12-03: public canonical index recovered and UUIDs parsed. OFF: official P&I /bewerber-web/ ATS disallowed by robots; no detail fetch or false healthy empty."
 
 [[board]]
 name = "zew"
@@ -1752,18 +1759,20 @@ note = "Candidate only; runner validation and vacancy-level eligibility required
 # ---------------------------------------------------------------------------
 [[board]]
 name = "wifo_austria_jobs"
-type = "link_scan"
+type = "institute_jobs"
 enabled = true
 group = "research_institute"
+site_profile = "wifo"
 url = "https://www.wifo.ac.at/en/latest-news/career/"
 institution = "Austrian Institute of Economic Research (WIFO)"
 country = "Austria"
 field_implied = false
-may_be_empty = true
-source_timeout_seconds = 45.0
-link_pattern = '^https://www\.wifo\.ac\.at/en/news/wifo-is-looking-for-a-(?:phd-candidate|prae-doc)[a-z0-9-]*/?$'
-title_allow_pattern = '^(?:WIFO is Looking for a )?PhD Candidate,\s*Prae-Doc\b'
-note = "Verified official WIFO economic research Prae-Doc ad (15 November 2026 deadline); allow only specific doctoral adverts; no implied field."
+may_be_empty = false
+source_timeout_seconds = 60.0
+min_interval = 1.5
+note = "Reviewed 2026-12-03: broadened doctoral, assistant, associate and economist discovery; alert subscription and applicant pools never count as vacancies. Detail and field evidence required."
+link_pattern = '^https://www\.wifo\.ac\.at/en/news/wifo-is-looking-for-[a-z0-9-]+/?$'
+title_allow_pattern = '(?i)\b(?:PhD|Prae-?Doc|Pre-?Doc|Research (?:Assistant|Associate|Officer)|Economist|Doctoral)\b'
 
 [[board]]
 name = "ceps_brussels_research"
@@ -1782,17 +1791,18 @@ note = "Verified two dated official CEPS research-assistant PDFs with 8 November
 
 [[board]]
 name = "iab_germany_labour"
-type = "link_scan"
+type = "institute_jobs"
 enabled = false
 group = "research_institute"
+site_profile = "iab"
 url = "https://iab.de/karriere/"
 institution = "Institute for Employment Research (IAB)"
 country = "Germany"
 field_implied = false
 may_be_empty = false
-source_timeout_seconds = 45.0
-link_pattern = "^$"
-note = "Unverified candidate; official_research_jobs; pattern_pending; only activate after stable job-identity parser and eligibility checks."
+source_timeout_seconds = 60.0
+min_interval = 1.5
+note = "Reviewed 2026-12-03: stable official BA posting IDs discovered. OFF: recruiting.arbeitsagentur.de robots HTTP 403, so detail access is unverified. GradAB is monitored separately as a funded call."
 
 [[board]]
 name = "ifau_sweden_labour"
@@ -1813,17 +1823,18 @@ note = "Current IFAU official page explicitly reports no openings (2026-10-30). 
 
 [[board]]
 name = "liser_luxembourg_jobs"
-type = "link_scan"
-enabled = false
+type = "institute_jobs"
+enabled = true
 group = "research_institute"
-url = "https://jobs.liser.lu/"
+site_profile = "liser"
+url = "https://jobs.liser.lu/search/"
 institution = "Luxembourg Institute of Socio-Economic Research"
 country = "Luxembourg"
 field_implied = false
 may_be_empty = false
-source_timeout_seconds = 45.0
-link_pattern = "^$"
-note = "Unverified candidate; official_recruitment_portal; pattern_pending; only activate after stable job-identity parser and eligibility checks."
+source_timeout_seconds = 60.0
+min_interval = 1.5
+note = "Reviewed 2026-12-03: public search table, numeric vacancy IDs and scoped duties/requirements; homepage is only recruitment guidance. Mandatory matching detail; no implied economics."
 
 [[board]]
 name = "esri_ireland_jobs"
@@ -1911,17 +1922,18 @@ note = "Unverified candidate; official_ats_job; complex_peoplesoft_query; only a
 
 [[board]]
 name = "vatt_finland_jobs"
-type = "link_scan"
-enabled = false
+type = "institute_jobs"
+enabled = true
 group = "research_institute"
+site_profile = "vatt"
 url = "https://valtiolle.fi/fi/tyopaikat/valtion-taloudellinen-tutkimuskeskus-vatt/"
 institution = "VATT Institute for Economic Research"
 country = "Finland"
 field_implied = false
 may_be_empty = false
-source_timeout_seconds = 45.0
-link_pattern = "^$"
-note = "Unverified candidate; official_government_recruitment; nonresearch_adverts_check; only activate after stable job-identity parser and eligibility checks."
+source_timeout_seconds = 60.0
+min_interval = 1.5
+note = "Reviewed 2026-12-03: employer ID 222, explicit zero total and no-results notice verified together. Future custom-element job cards require matching employer/ID and official advert."
 
 [[board]]
 name = "aalto_finland_research"
@@ -2162,3 +2174,145 @@ may_be_empty = false
 min_interval = 2.0
 source_timeout_seconds = 90.0
 note = "Official English research adverts. Canonical slug, title, HireServe requisition identity and structured closing date must agree. The verified role title plus Your job and Your qualities sections establish subject relevance; general faculty descriptions remain excluded."
+
+[[board]]
+name = "rfberlin_research"
+type = "institute_jobs"
+enabled = true
+group = "research_institute"
+site_profile = "rfberlin"
+url = "https://www.rfberlin.com/careers/"
+institution = "RFBerlin - Rockwool Foundation Berlin"
+country = "Germany"
+field_implied = false
+may_be_empty = false
+source_timeout_seconds = 60.0
+min_interval = 1.5
+note = "Reviewed 2026-12-03 official institute vacancy identity and detail contract. Careers guidance is not an active vacancy; current job-specific eligibility and enrolment conditions are preserved."
+
+
+[[board]]
+name = "ifn_stockholm_research"
+type = "institute_jobs"
+enabled = true
+group = "research_institute"
+site_profile = "ifn"
+url = "https://www.ifn.se/en/careers/"
+institution = "Research Institute of Industrial Economics (IFN)"
+country = "Sweden"
+field_implied = false
+may_be_empty = false
+source_timeout_seconds = 60.0
+min_interval = 1.5
+note = "Reviewed 2026-12-03 official institute vacancy identity and detail contract. Careers guidance is not an active vacancy; current job-specific eligibility and enrolment conditions are preserved."
+
+
+[[board]]
+name = "mpi_demographic_research"
+type = "institute_jobs"
+enabled = true
+group = "research_institute"
+site_profile = "mpidr"
+url = "https://www.demogr.mpg.de/en/career_6122/jobs_fellowships_1910/"
+institution = "Max Planck Institute for Demographic Research"
+country = "Germany"
+field_implied = false
+may_be_empty = false
+source_timeout_seconds = 60.0
+min_interval = 1.5
+note = "Reviewed 2026-12-03 official institute vacancy identity and detail contract. Careers guidance is not an active vacancy; current job-specific eligibility and enrolment conditions are preserved."
+
+
+[[board]]
+name = "mpi_innovation_competition"
+type = "institute_jobs"
+enabled = true
+group = "research_institute"
+site_profile = "mpi_innovation"
+url = "https://www.ip.mpg.de/en/the-institute/employment-opportunities"
+institution = "Max Planck Institute for Innovation and Competition"
+country = "Germany"
+field_implied = false
+may_be_empty = false
+source_timeout_seconds = 60.0
+min_interval = 1.5
+note = "Reviewed 2026-12-03 official institute vacancy identity and detail contract. Careers guidance is not an active vacancy; current job-specific eligibility and enrolment conditions are preserved."
+
+
+[[board]]
+name = "mpi_tax_public_finance"
+type = "institute_jobs"
+enabled = false
+group = "research_institute"
+site_profile = "mpi_tax"
+url = "https://www.tax.mpg.de/en/institute/job_offers"
+institution = "Max Planck Institute for Tax Law and Public Finance"
+country = "Germany"
+field_implied = false
+may_be_empty = false
+source_timeout_seconds = 60.0
+min_interval = 1.5
+note = "Reviewed 2026-12-03: official index and public-finance assistant PDF identity verified; OFF because robots disallows /fileadmin/ vacancy documents. PhD programme admissions remain separate; no prohibited PDF fetch."
+
+
+[[board]]
+name = "mpi_study_societies"
+type = "link_scan"
+enabled = false
+group = "research_institute"
+url = "https://www.mpifg.de/karriere/ausschreibungen_en"
+link_pattern = '^https://www\.mpifg\.de/[0-9]+/[a-z0-9-]*(?:job|stellen|assistant|researcher|doctoral)[a-z0-9-]*/?$'
+institution = "Max Planck Institute for the Study of Societies"
+country = "Germany"
+field_implied = false
+note = "Reviewed 2026-12-03: official index exists; robots retrieval returned HTTP 503. OFF until permitted public detail/identity contract can be verified; IMPRS-SPCE admissions monitored separately."
+
+[[board]]
+name = "pik_potsdam_research"
+type = "link_scan"
+enabled = false
+group = "research_institute"
+url = "https://www.pik-potsdam.de/de/aktuelles/stellen"
+link_pattern = '^https://www\.pik-potsdam\.de/(?:en|de)/[a-z0-9/-]+/(?:phd|research-assistant|doctoral)[a-z0-9-]+/?$'
+institution = "Potsdam Institute for Climate Impact Research"
+country = "Germany"
+field_implied = false
+note = "Reviewed 2026-12-03: official index embeds potsdam.pi-asp.de; provider robots disallows /bewerber-web/. OFF; public careers guidance is not a vacancy and no access workaround is used."
+
+[[board]]
+name = "mpi_behavioral_economics"
+type = "bite_jobs"
+enabled = true
+group = "research_institute"
+site_profile = "mpi_behavioral"
+url = "https://www.econ.mpg.de/en/vacancies"
+widget_url = "https://cs-assets.b-ite.com/max-gemeinschaftsguetern/jobs-api/max-listing.min.js"
+api_url = "https://jobs.b-ite.com/api/v1/postings/search"
+origin = "https://www.econ.mpg.de/en/vacancies"
+job_host = "career.coll.mpg.de"
+institution = "Max Planck Institute for Behavioral Economics"
+country = "Germany"
+field_implied = false
+may_be_empty = true
+source_timeout_seconds = 60.0
+min_interval = 1.5
+note = "Reviewed 2026-12-03: official public widget, exact employer host and vacancy identity, bounded pagination, mandatory matching tasks/profile evidence. No static API key is stored; explicit zero counts verified."
+
+[[board]]
+name = "mpi_geoanthropology"
+type = "bite_jobs"
+enabled = true
+group = "research_institute"
+site_profile = "mpi_geoanthropology"
+url = "https://www.gea.mpg.de/12033/job-offers"
+widget_url = "https://cs-assets.b-ite.com/max-planck-institute-for-the-science-of-human-history/jobs-api/main-listing-en.js"
+api_url = "https://jobs.b-ite.com/api/v1/postings/search"
+origin = "https://www.gea.mpg.de/12033/job-offers"
+job_host = "bewerbermanagement.net"
+institution = "Max Planck Institute of Geoanthropology"
+country = "Germany"
+field_implied = false
+may_be_empty = true
+source_timeout_seconds = 60.0
+min_interval = 1.5
+note = "Reviewed 2026-12-03: official public widget, exact employer host and vacancy identity, bounded pagination, mandatory matching tasks/profile evidence. No static API key is stored; explicit zero counts verified."

@@ -6,10 +6,25 @@ catalogue JSON. Safest recovery is to discard only the unpublished local
 snapshot and re-run robots-aware verification on the new authoritative main,
 not to force-push, take the old JSON, or clear source restrictions.
 """
+import shlex
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 WORKFLOW = ROOT / ".github" / "workflows" / "phd-admissions-refresh.yml"
+
+
+def _bounded_recovery_command(body: str) -> tuple[int, list[str]]:
+    for index, line in enumerate(body.splitlines()):
+        if not line.strip().startswith("python3 -S tools/update_phd_admissions.py "):
+            continue
+        command = shlex.split(line.strip())
+        if "--recheck-all-readable" not in command:
+            continue
+        assert command[command.index("--batch-size") + 1] == "40"
+        assert command[command.index("--workers") + 1] == "4"
+        assert "--include-due-unresolved" in command
+        return index, command
+    raise AssertionError("Missing bounded official admissions recovery command")
 
 
 def test_admissions_rebase_conflict_rechecks_latest_authoritative_sources():
@@ -21,10 +36,7 @@ def test_admissions_rebase_conflict_rechecks_latest_authoritative_sources():
     assert "git rebase --abort" in publish
     assert "git reset --hard origin/main" in publish
     assert "python3 -S tools/update_phd_admissions.py --check" in publish
-    assert (
-        "python3 -S tools/update_phd_admissions.py "
-        "--batch-size 40 --recheck-all-readable"
-    ) in publish
+    _bounded_recovery_command(publish)
     assert "python3 -S tools/update_official_calls.py --check" in publish
     assert "python3 -S tools/update_official_calls.py" in publish
 
@@ -58,8 +70,11 @@ def test_recovery_keeps_official_source_policy_and_isolated_refresh():
 def test_recovery_regenerates_and_stages_coverage_with_fresh_observations():
     body = WORKFLOW.read_text(encoding="utf-8")
     recover = body.split("recover_from_latest_main() {", 1)[1].split("\n          }", 1)[0]
-    refresh = recover.index("--batch-size 40 --recheck-all-readable")
-    audit = recover.index("tools/audit_phd_admissions.py --json")
-    stage = recover.index("git add -- docs/data/phd_admissions.json")
+    refresh, _ = _bounded_recovery_command(recover)
+    lines = recover.splitlines()
+    audit = next(i for i, line in enumerate(lines)
+                 if "tools/audit_phd_admissions.py --json" in line)
+    stage = next(i for i, line in enumerate(lines)
+                 if "git add -- docs/data/phd_admissions.json" in line)
     assert refresh < audit < stage
-    assert "docs/data/phd_admissions_coverage.json" in recover[stage:].splitlines()[0]
+    assert "docs/data/phd_admissions_coverage.json" in lines[stage]

@@ -25,8 +25,8 @@ from typing import Any
 _CORE_SRC = str(Path(__file__).resolve().parents[1] / "src")
 if _CORE_SRC not in sys.path:
     sys.path.insert(0, _CORE_SRC)
+from predoc_pipeline.core.admissions_intelligence import delivery_keys, read_catalogue  # noqa: E402
 from predoc_pipeline.core.official_admissions_evidence import (  # noqa: E402
-    admission_delivery_key,
     eligible_official_admissions_rows,
 )
 from predoc_pipeline.core.official_call_evidence import eligible_official_calls  # noqa: E402
@@ -334,8 +334,8 @@ def evaluate_admissions_trigger(
             checked = _timestamp(row.get("checked_at"))
         except (ValueError, TypeError, OverflowError):
             continue
-        key = admission_delivery_key(row)
-        receipt = ledger["deliveries"].get(key)
+        receipt = next((ledger["deliveries"][alias] for alias in delivery_keys(row)
+                        if alias in ledger["deliveries"]), None)
         if receipt is None and checked > latest:
             return Decision(True, "new-verified-admissions-awaiting-publisher")
         if isinstance(receipt, dict) and receipt.get("state") == "reissue_authorized":
@@ -678,9 +678,7 @@ def main(argv: list[str] | None = None) -> int:
         decision = evaluate(health, runs, now=now)
         cadence = audit_cadence(runs, now=now)
         if args.admissions_trigger and not decision.dispatch:
-            admission_catalog = json.loads(
-                Path("docs/data/phd_admissions.json").read_text(encoding="utf-8")
-            )
+            admission_catalog = read_catalogue("docs/data/phd_admissions.json")
             admission_ledger = json.loads(
                 Path("data/phd_admissions_telegram.json").read_text(encoding="utf-8")
             )

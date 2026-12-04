@@ -302,6 +302,31 @@
       "index_empty": false,
       "unsupported_documents": 0,
       "checked_at": "2026-12-04T08:23:40Z"
+    },
+    {
+      "blocked_details": 0,
+      "candidate_count": 1,
+      "checked_at": "2026-12-03T17:11:13Z",
+      "content_problem": null,
+      "discovered_links": 0,
+      "document_candidates": [],
+      "document_links_by_format": {
+        "doc": 0,
+        "docx": 0,
+        "pdf": 0
+      },
+      "document_only_index": false,
+      "failed_details": 0,
+      "html_index_empty": false,
+      "id": "iab-gradab-doctoral-scholarships",
+      "index_empty": false,
+      "index_url": "https://iab.de/en/gradab/application/",
+      "institution": "Institute for Employment Research (IAB) and FAU Erlangen-Nuremberg",
+      "mode": "detail",
+      "new_html_links": 0,
+      "rechecked_links": 0,
+      "status": "ok",
+      "unsupported_documents": 0
     }
   ],
   "calls": [
@@ -529,6 +554,37 @@
       "location_evidence": "UK: official national institutional domain reading.ac.uk",
       "location_evidence_url": "https://www.reading.ac.uk/doctoral-researcher-college/funding/phd-studentships/uor-phd-bursaries",
       "checked_at": "2026-12-04T08:23:40Z"
+    },
+    {
+      "checked_at": "2026-12-03T17:11:13Z",
+      "country_code": "DE",
+      "deadline_exception": {
+        "deadline_kind": "year_round",
+        "eligibility_scope": "severe_disability_certificate",
+        "evidence_excerpt": "We provide an extra scholarship for applicants with a certificate of severe disability. We accept applications for this extra scholarship all year round.",
+        "evidence_url": "https://iab.de/en/gradab/application/"
+      },
+      "deadline_iso": "2027-03-14",
+      "deadline_kind": "scholarship",
+      "eligibility_evidence_excerpt": null,
+      "eligibility_scope": null,
+      "evidence_excerpt": "Application deadline: 14 March 2027",
+      "evidence_url": "https://iab.de/en/gradab/application/",
+      "funding_evidence_excerpt": null,
+      "funding_scope": null,
+      "institution": "Institute for Employment Research (IAB) and FAU Erlangen-Nuremberg",
+      "intake_year": 2027,
+      "kind": "phd_scholarship",
+      "location_evidence": "DE: official national institutional domain iab.de",
+      "location_evidence_url": "https://iab.de/en/gradab/application/",
+      "official_url": "https://iab.de/en/gradab/application/",
+      "posting_group": null,
+      "posting_group_expected": null,
+      "recommended_admission_iso": null,
+      "source_id": "iab-gradab-doctoral-scholarships",
+      "status": "verified",
+      "subject_scope": "multidisciplinary",
+      "title": "GradAB Doctoral Scholarships in Labour Market Research"
     }
   ]
 }

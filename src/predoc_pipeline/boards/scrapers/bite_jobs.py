@@ -12,10 +12,15 @@ import re
 from typing import Any
 from urllib.parse import urlsplit
 
+from bs4 import BeautifulSoup
+
+from ..config import SourceConfig
+from ..http import HttpClient
 from ..models import JobPostSchema
 from ..utils.dates import parse_iso_datetime
-from ..utils.text import clean_ws, html_to_text, truncate
+from ..utils.text import clean_ws, html_to_text, normalize_title, truncate
 from .base import BaseScraper, register
+from .public_access import PublicAccess
 
 _KEY = re.compile(r"""\bkey\s*:\s*["']([a-fA-F0-9]{40})["']""")
 _ID = re.compile(r"[a-f0-9]{40}", re.I)
@@ -41,6 +46,20 @@ _HELMHOLTZ_COHORTS = (
     ("main-listing-de", "Homepage_deutsch", "de",
      _HELMHOLTZ_DE, _HELMHOLTZ_DE_SITE),
 )
+
+_MPI_PROFILES = {
+    "mpi_behavioral": {
+        "url": "https://www.econ.mpg.de/en/vacancies",
+        "widget_url": "https://cs-assets.b-ite.com/max-gemeinschaftsguetern/jobs-api/max-listing.min.js",
+        "job_host": "career.coll.mpg.de",
+    },
+    "mpi_geoanthropology": {
+        "url": "https://www.gea.mpg.de/12033/job-offers",
+        "widget_url": "https://cs-assets.b-ite.com/max-planck-institute-for-the-science-of-human-history/jobs-api/main-listing-en.js",
+        "job_host": "bewerbermanagement.net",
+    },
+}
+
 
 
 def _public_helmholtz_field(value: object) -> str:
@@ -82,6 +101,106 @@ class BiteJobsScraper(BaseScraper):
     """Parse the same public search response used by ZEW's B-ite embedded widget."""
 
     type_name = "bite_jobs"
+
+    def __init__(self, cfg: SourceConfig, http: HttpClient):
+        super().__init__(cfg, http)
+        self._public_access = PublicAccess(http)
+
+    @property
+    def requires_verified_detail(self) -> bool:
+        return self.opt("site_profile") in _MPI_PROFILES
+
+    async def _fetch_mpi(self, profile: str) -> list[Any]:
+        contract = _MPI_PROFILES[profile]
+        if (any(self.opt(key) != value for key, value in contract.items())
+                or self.opt("api_url") != _SEARCH_API or self.cfg.field_implied):
+            raise ValueError("Unreviewed MPI public widget configuration")
+        self.verified_empty_evidence = False
+        response = await self._public_access.request("GET", contract["widget_url"])
+        if str(response.url) != contract["widget_url"]:
+            raise ValueError("MPI public widget redirected away from reviewed endpoint")
+        script = response.text
+        if profile == "mpi_behavioral":
+            key = re.search(r'\br=["\']([a-f0-9]{40})["\']', script)
+            valid = "__BiteJobsApiV4Loaded" in script and "filters:{channel:0}" in script
+        else:
+            key = _KEY.search(script)
+            valid = 'api("main-listing-en", 0, "en")' in script
+        if not key or not valid:
+            raise ValueError("MPI public widget identity or channel changed")
+        rows: list[Any] = []
+        seen: set[str] = set()
+        offset = 0
+        for _ in range(5):
+            payload = {"key": key.group(1), "channel": 0, "locale": "en",
+                       "sort": {"by": "title", "order": "asc"}, "page": {"offset": offset}}
+            try:
+                response = await self._public_access.request("POST", _SEARCH_API, json=payload)
+                data = response.json()
+            except Exception as exc:
+                if not rows:
+                    raise
+                self.discovery_fetch_errors.append(type(exc).__name__)
+                break
+            page = data.get("page") if isinstance(data, dict) else None
+            batch = data.get("jobPostings") if isinstance(data, dict) else None
+            if (not isinstance(page, dict) or type(page.get("total")) is not int
+                    or page["total"] < 0 or type(page.get("offset")) is not int
+                    or page.get("offset") != offset or not isinstance(batch, list)
+                    or len(batch) > 200 or offset + len(batch) > page["total"]):
+                self.discovery_parse_errors.append("Invalid MPI public vacancy pagination")
+                break
+            ids = [row.get("id") for row in batch if isinstance(row, dict)]
+            if (len(ids) != len(batch) or any(not isinstance(i, str) for i in ids)
+                    or len(set(ids)) != len(ids) or seen.intersection(ids)):
+                self.discovery_parse_errors.append("Conflicting or repeated MPI vacancy page")
+                break
+            seen.update(identity for identity in ids if isinstance(identity, str))
+            rows.extend(batch)
+            offset += len(batch)
+            if offset == page["total"]:
+                self.verified_empty_evidence = not rows
+                return rows
+            if not batch:
+                self.discovery_parse_errors.append("Incomplete MPI vacancy pagination")
+                break
+        else:
+            self.discovery_limits.append("MPI public vacancy page cap reached")
+        return rows
+
+    async def fetch_detail(self, post: JobPostSchema) -> str | None:
+        profile = self.opt("site_profile")
+        if profile not in _MPI_PROFILES:
+            return await super().fetch_detail(post)
+        from .institute_jobs import _sections
+        post.extra.pop("official_detail_verified", None)
+        post.extra["official_detail_failure_stage"] = "parse"
+        contract = _MPI_PROFILES[profile]
+        identity = post.extra.get("bite_job_id", "")
+        if (not isinstance(identity, str) or not _ID.fullmatch(identity)
+                or not _valid_posting_url(post.url, contract["job_host"], identity)):
+            raise ValueError("MPI advert identity differs from official widget")
+        post.extra["official_detail_failure_stage"] = "fetch"
+        response = await self._public_access.request("GET", post.url)
+        post.extra["official_detail_failure_stage"] = "parse"
+        final = str(response.url)
+        if not _valid_posting_url(final, contract["job_host"], identity):
+            raise ValueError("MPI advert redirected to a different vacancy")
+        soup = BeautifulSoup(response.text, "lxml")
+        titles = soup.select(".__bjp-jobofferWrapper h1")
+        bodies = soup.select(".__bjp-content" if profile == "mpi_behavioral" else ".__bjp-content--left")
+        if len(titles) != 1 or len(bodies) != 1:
+            raise ValueError("MPI advert layout changed")
+        if normalize_title(titles[0].get_text(" ")) != normalize_title(post.title):
+            raise ValueError("MPI advert title differs from official widget")
+        subject = _sections(bodies[0], {"your tasks", "your profile", "tasks", "profile"})
+        content = html_to_text(str(bodies[0]), max_chars=20000)
+        if len(content) < 120 or len(subject) < 60:
+            raise ValueError("MPI advert lacks duties and requirements")
+        post.extra.update(official_detail_verified=True,
+                          official_subject_text=f"{post.title}\n{subject}", final_url=final)
+        post.extra.pop("official_detail_failure_stage", None)
+        return f"{post.title}\n{content}"
 
     async def _fetch_helmholtz(self) -> list[Any]:
         """Read both publisher-declared job cohorts without duplicate identities.
@@ -197,6 +316,8 @@ class BiteJobsScraper(BaseScraper):
 
     async def fetch_raw_postings(self) -> list[Any]:
         profile = self.opt("site_profile")
+        if profile in _MPI_PROFILES:
+            return await self._fetch_mpi(profile)
         if profile == "helmholtz_munich":
             return await self._fetch_helmholtz()
         if profile not in (None, "zew"):
@@ -285,7 +406,8 @@ class BiteJobsScraper(BaseScraper):
     def parse_postings(self, raw_data: list[Any]) -> list[JobPostSchema]:
         profile = self.opt("site_profile")
         expected = (
-            _HELMHOLTZ_JOB_HOST if profile == "helmholtz_munich"
+            _MPI_PROFILES[profile]["job_host"] if profile in _MPI_PROFILES
+            else _HELMHOLTZ_JOB_HOST if profile == "helmholtz_munich"
             else "jobs.zew.de"
         )
         host = self.opt("job_host", expected)

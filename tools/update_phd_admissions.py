@@ -18,6 +18,7 @@ import urllib.parse
 import urllib.request
 import urllib.robotparser
 from collections.abc import Callable
+from concurrent.futures import ThreadPoolExecutor
 from datetime import UTC, date, datetime, timedelta
 from html.parser import HTMLParser
 from pathlib import Path
@@ -35,6 +36,12 @@ if __package__:
         discover_calendar_announcement,
         requires_linked_scope,
     )
+    from .phd_admissions_profiles import (
+        extract_profile,
+        labelled_application_deadline,
+        merge_profiles,
+        refresh_profile,
+    )
     from .phd_admissions_reviewed import collect_deadline as reviewed_deadline
     from .phd_admissions_tohoku import collect_deadline as tohoku_deadline
     from .phd_admissions_us import collect_deadline as us_deadline
@@ -50,18 +57,35 @@ else:
         discover_calendar_announcement,
         requires_linked_scope,
     )
+    from phd_admissions_profiles import (
+        extract_profile,
+        labelled_application_deadline,
+        merge_profiles,
+        refresh_profile,
+    )
     from phd_admissions_reviewed import collect_deadline as reviewed_deadline
     from phd_admissions_tohoku import collect_deadline as tohoku_deadline
     from phd_admissions_us import collect_deadline as us_deadline
 
 ROOT = Path(__file__).resolve().parents[1]
+_CORE_SRC = str(ROOT / "src")
+if _CORE_SRC not in sys.path:
+    sys.path.insert(0, _CORE_SRC)
+from predoc_pipeline.core.admissions_intelligence import (  # noqa: E402
+    catalogue_within_budget,
+    programme_identity,
+    read_catalogue,
+    validate_community_reports,
+    validate_profile,
+)
+
 SEEDS = ROOT / "config/phd_admissions_seeds.json"
 PUBLIC = ROOT / "docs/data/phd_admissions.json"
 USER_AGENT = "CollegeumAdmissionsMonitor/1.0 (+https://github.com/AmirrezaFarnamTaheri/Collegeum)"
 CHECK_INTERVAL = timedelta(days=11)
 # Bump only when official HTML interpretation changes. Readable negatives
 # checked with an older revision receive one safe early recheck.
-EXTRACTOR_REVISION = "2026-12-01-admissions-v25"
+EXTRACTOR_REVISION = "2026-12-03-admissions-v26"
 EXPIRY = timedelta(days=14)
 MAX_HTML_BYTES = 1024 * 1024
 MAX_ROBOTS_BYTES = 256 * 1024
@@ -2314,6 +2338,7 @@ def investigate_official_pages(
     dates: list[tuple[str, str, str]] = []
     masters_stage_dates: list[tuple[str, str, str]] = []
     details: dict[str, dict[str, str]] = {}
+    profiles: list[dict] = []
     conflicts: set[str] = set()
     ambiguous = False
     first_error: str | None = None
@@ -2348,6 +2373,10 @@ def investigate_official_pages(
         )
         page_parser = PageText()
         page_parser.feed(html[:MAX_HTML_BYTES])
+        profiles.append(extract_profile(
+            page_parser, evidence_url=final_url, now=now,
+            date_pattern=DATE_PATTERN, parse_date=_parse_date, programme_pattern=PROGRAMME,
+        ))
         if companions and requires_linked_scope(final_url):
             linked_pages[final_url] = page_parser
         masters_admissions = any(
@@ -2454,6 +2483,11 @@ def investigate_official_pages(
     # PhD Track programme page established the first-year doctoral linkage.
     elif "admission_route" in details:
         dates.extend(masters_stage_dates)
+    profile = merge_profiles(profiles)
+    labelled = labelled_application_deadline(profile, now=now)
+    if labelled is not None and linked is None and not companions and not masters_stage_dates:
+        dates = [labelled]
+        ambiguous = False
     distinct = {day for day, _, _ in dates}
     if ambiguous or len(distinct) > 1:
         status = "ambiguous_deadline"
@@ -2470,6 +2504,7 @@ def investigate_official_pages(
         "evidence_url": chosen[1] if chosen else None,
         "evidence_excerpt": chosen[2] if chosen else None,
         "official_details": details,
+        "admissions_profile": profile,
         "investigated_urls": investigated,
     }
 
@@ -2489,7 +2524,7 @@ def eligible_for_check(entry: dict, *, now: datetime) -> bool:
 
 
 def _key(item: dict) -> tuple[str, str]:
-    return item["institution"], item["country_code"]
+    return programme_identity(item)
 
 
 def validate_catalogues(seeds: dict, public: dict) -> None:
@@ -2507,11 +2542,18 @@ def validate_catalogues(seeds: dict, public: dict) -> None:
         raise ValueError("Unexpected seed count")
     if not isinstance(observations, list) or len(observations) != len(rows):
         raise ValueError("Unexpected public count")
+    if not catalogue_within_budget(rows) or not catalogue_within_budget(observations):
+        raise ValueError("Admissions catalogue exceeds bounded record/input size")
     if len({_key(r) for r in rows}) != len(rows):
         raise ValueError("Duplicate seeds")
+    aliases = [row["legacy_delivery_key"] for row in rows if "legacy_delivery_key" in row]
+    if len(aliases) != len(set(aliases)):
+        raise ValueError("A legacy receipt can only belong to its original programme")
     if [_key(r) for r in rows] != [_key(r) for r in observations]:
         raise ValueError("Seed/observation ordering mismatch")
     for seed, observation in zip(rows, observations, strict=True):
+        validate_profile(seed)
+        validate_profile(observation, seed)
         if not isinstance(seed.get("institution"), str) or not isinstance(
             seed.get("country_code"), str
         ):
@@ -2662,9 +2704,42 @@ def check_official_url(url: str, *, now: datetime) -> dict:
         max_pages=page_budget,
     )
 
+def _fetch_selected_programmes(
+    programmes: list[dict], selected: set[int], *, now: datetime, fetcher, workers: int,
+) -> dict[int, dict]:
+    """Bounded parallel I/O across distinct canonical institutional hosts.
+
+    Checks for the same host (including www aliases) are kept sequential.
+    Each check still runs the original robots-aware, bounded verifier.
+    Applying results in catalogue order makes concurrency observationally
+    equivalent to a serial check against the same source responses.
+    """
+    def fetch_group(indices: list[int]) -> list[tuple[int, dict]]:
+        return [
+            (index, fetcher(programmes[index]["official_programme_url"], now=now))
+            for index in indices
+        ]
+
+    if workers == 1:
+        return dict(fetch_group(sorted(selected)))
+    groups: dict[str, list[int]] = {}
+    for index in sorted(selected):
+        url = programmes[index]["official_programme_url"]
+        host = (urllib.parse.urlsplit(url).hostname or "").casefold().removeprefix("www.")
+        groups.setdefault(host, []).append(index)
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        return {
+            index: observation
+            for group in pool.map(fetch_group, groups.values())
+            for index, observation in group
+        }
+
+
 def refresh(seeds: dict, public: dict, *, now: datetime, batch_size: int,
             recheck_no_explicit: bool = False, fetcher=check_official_url,
-            selected_indices: list[int] | None = None) -> dict:
+            selected_indices: list[int] | None = None, workers: int = 1) -> dict:
+    if isinstance(workers, bool) or not isinstance(workers, int) or not 1 <= workers <= 4:
+        raise ValueError("workers must be an integer in 1..4")
     if batch_size < 1 or batch_size > 40:
         raise ValueError("batch_size must be 1..40")
     validate_catalogues(seeds, public)
@@ -2741,18 +2816,35 @@ def refresh(seeds: dict, public: dict, *, now: datetime, batch_size: int,
     # to discovery; unused capacity is work-conservingly shared. This avoids
     # the growing verified cohort starving every 25-programme push refresh.
     remaining = max(0, batch_size - len(unvisited))
-    if readable_negatives:
-        maintenance = min(len(needs_details), remaining // 4)
-        if remaining >= 2 and needs_details:
-            maintenance = max(1, maintenance)
+    recovery = readable_negatives + revision_misses
+    if recovery:
+        # A parser upgrade may create hundreds of early-readable rechecks.
+        # Reserve normal-cadence capacity for expired/verified evidence and
+        # due access failures even during ordinary scheduled refreshes.
+        # Recently blocked sources never enter the due-maintenance cohort.
+        due_maintenance = [
+            i for i in due
+            if programmes[i].get("status") not in {
+                "no_explicit_deadline", "ambiguous_deadline", "unverified",
+            }
+            and (checked := _timestamp(programmes[i].get("checked_at"))) is not None
+            and now - checked >= CHECK_INTERVAL
+        ]
+        quota = max(1, remaining // 4) if remaining >= 2 else 0
+        # Preserve the verified-enrichment allocation from parser-change
+        # pushes. Due retries use a separate share of the recovery budget,
+        # without consuming the last discovery slot or displacing enrichment.
+        verified_slots = min(len(needs_details), max(quota, remaining - len(recovery)))
+        retry_slots = min(len(due_maintenance), quota, max(0, remaining - verified_slots - 1))
+        reserved = set(due_maintenance)
+        order = (
+            unvisited + needs_details[:verified_slots] + due_maintenance[:retry_slots]
+            + recovery + needs_details[verified_slots:] + due_maintenance[retry_slots:]
+            + [i for i in due if i not in reserved]
+        )
     else:
-        maintenance = len(needs_details)
-    selected = set(
-        (
-            unvisited + needs_details[:maintenance] + readable_negatives
-            + revision_misses + needs_details[maintenance:] + due
-        )[:batch_size]
-    )
+        order = unvisited + needs_details + due
+    selected = set(order[:batch_size])
     if selected_indices is not None:
         if (
             len(selected_indices) > batch_size
@@ -2762,6 +2854,9 @@ def refresh(seeds: dict, public: dict, *, now: datetime, batch_size: int,
         ):
             raise ValueError("Invalid bounded source selection")
         selected = set(selected_indices)
+    fetched = _fetch_selected_programmes(
+        programmes, selected, now=now, fetcher=fetcher, workers=workers,
+    )
     stamp = now.isoformat(timespec="seconds").replace("+00:00", "Z")
     for index, entry in enumerate(programmes):
         old = _timestamp(entry.get("checked_at"))
@@ -2777,16 +2872,21 @@ def refresh(seeds: dict, public: dict, *, now: datetime, batch_size: int,
             entry.update(official_details={}, investigated_urls=[])
         if index not in selected:
             continue
-        result = fetcher(entry["official_programme_url"], now=now)
+        result = fetched[index]
         status = result.get("status")
         if status not in STATUSES - {"unverified", "stale"}:
             raise ValueError("Untrusted verifier status")
+        profile = refresh_profile(
+            entry.get("admissions_profile"), result.get("admissions_profile"),
+            checked_urls=result.get("investigated_urls") or [],
+        )
         entry.update(
             status=status, checked_at=stamp, deadline_iso=None,
             extractor_revision=EXTRACTOR_REVISION,
             evidence_url=None, evidence_excerpt=None,
             official_details=result.get("official_details") or {},
             investigated_urls=result.get("investigated_urls") or [],
+            admissions_profile=profile,
         )
         if status == "verified":
             entry.update(deadline_iso=result["deadline_iso"],
@@ -2801,7 +2901,7 @@ def refresh(seeds: dict, public: dict, *, now: datetime, batch_size: int,
 
 def refresh_inconclusive(
     seeds: dict, public: dict, *, now: datetime, batch_size: int = 40,
-    fetcher=check_official_url, include_due_unresolved: bool = False,
+    fetcher=check_official_url, include_due_unresolved: bool = False, workers: int = 1,
 ) -> dict:
     """Review readable misses, ambiguous evidence and new links exactly once.
 
@@ -2810,6 +2910,8 @@ def refresh_inconclusive(
     before refreshing: a confirmed date must not cause a row to be skipped.
     Scheduled runs retain their independent 25-source budget.
     """
+    if isinstance(workers, bool) or not isinstance(workers, int) or not 1 <= workers <= 4:
+        raise ValueError("workers must be an integer in 1..4")
     if not 1 <= batch_size <= 40:
         raise ValueError("batch_size must be 1..40")
     validate_catalogues(seeds, public)
@@ -2830,7 +2932,7 @@ def refresh_inconclusive(
     for start in range(0, len(indices), batch_size):
         updated = refresh(
             seeds, updated, now=now, batch_size=batch_size, fetcher=fetcher,
-            selected_indices=indices[start:start + batch_size],
+            selected_indices=indices[start:start + batch_size], workers=workers,
         )
     return updated
 
@@ -2839,6 +2941,10 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true", help="Validate offline; never fetch")
     parser.add_argument("--batch-size", type=int, default=25)
+    parser.add_argument(
+        "--workers", type=int, choices=range(1, 5), default=1,
+        help="Parallel institutional hosts (same host always sequential)",
+    )
     parser.add_argument(
         "--recheck-all-readable", action="store_true",
         help="One-off review of readable misses, ambiguous dates and new links",
@@ -2852,9 +2958,14 @@ def main(argv: list[str] | None = None) -> int:
         help="On trusted parser updates, retry accessible uncorroborated pages",
     )
     args = parser.parse_args(argv)
-    seeds = json.loads(SEEDS.read_text(encoding="utf-8"))
-    public = json.loads(PUBLIC.read_text(encoding="utf-8"))
+    seeds = read_catalogue(SEEDS)
+    public = read_catalogue(PUBLIC)
     validate_catalogues(seeds, public)
+    reports = ROOT / "docs/data/admissions_community_reports.json"
+    if reports.exists():
+        validate_community_reports(read_catalogue(reports), {
+            row["programme_id"] for row in public["programmes"] if row.get("programme_id")
+        })
     if args.check:
         print("PhD admissions: catalogue and provenance valid; network not used")
         return 0
@@ -2862,12 +2973,12 @@ def main(argv: list[str] | None = None) -> int:
     if args.recheck_all_readable:
         updated = refresh_inconclusive(
             seeds, public, now=now, batch_size=min(args.batch_size, 40),
-            include_due_unresolved=args.include_due_unresolved,
+            include_due_unresolved=args.include_due_unresolved, workers=args.workers,
         )
     else:
         updated = refresh(
             seeds, public, now=now, batch_size=args.batch_size,
-            recheck_no_explicit=args.recheck_no_explicit,
+            recheck_no_explicit=args.recheck_no_explicit, workers=args.workers,
         )
     PUBLIC.write_text(json.dumps(updated, ensure_ascii=False, indent=2) + "\n",
                       encoding="utf-8")

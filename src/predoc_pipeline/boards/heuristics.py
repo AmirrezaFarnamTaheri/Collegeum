@@ -318,6 +318,9 @@ class Enricher:
             return set()
         sem = asyncio.Semaphore(self.cfg.detail_concurrency)
         ok: set[str] = set()
+        from .official_employer import OfficialEmployerEnricher
+
+        official = OfficialEmployerEnricher(self.cfg)
 
         async def one(scraper: Any, post: JobPostSchema) -> None:
             async with sem:
@@ -335,6 +338,13 @@ class Enricher:
                     return
                 if not text:
                     return
+                http = getattr(scraper, "http", None) or self.http
+                if http is not None:
+                    try:
+                        text = await official.enrich(http, post) or text
+                    except Exception as exc:  # noqa: BLE001 - optional evidence is best-effort
+                        post.extra["official_enrichment_status"] = "unavailable"
+                        log.info("official employer detail unavailable for %s: %s", post.url, exc)
                 apply_heuristics(post, text)
                 ok.add(post.job_id)
 

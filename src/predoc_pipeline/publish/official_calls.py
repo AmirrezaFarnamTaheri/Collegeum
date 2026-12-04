@@ -117,6 +117,13 @@ def _message(row: dict[str, Any]) -> tuple[str, dict[str, Any]]:
         f"📅 <b>{'Funding' if row['deadline_kind'] == 'funding' else 'Call'} "
         f"deadline: {escape(deadline)}</b>",
     ]
+    from ..core.official_call_rules import valid_deadline_exception
+    if row.get("deadline_exception") and valid_deadline_exception(row):
+        lines.append(
+            "♿ Separate extra scholarship: applications are accepted year-round only "
+            "from applicants with a certificate of severe disability; the general "
+            "deadline above still applies to other applicants."
+        )
     recommended = row.get("recommended_admission_iso")
     if isinstance(recommended, str) and DATE_RE.fullmatch(recommended):
         try:

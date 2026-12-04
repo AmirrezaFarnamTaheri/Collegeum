@@ -15,6 +15,7 @@ from html import escape
 from pathlib import Path
 from typing import Any
 
+from ..core.admissions_intelligence import delivery_keys, read_catalogue
 from ..core.official_admissions_evidence import (
     COUNTRY_NAMES,
     admission_delivery_key,
@@ -223,7 +224,7 @@ def _message(row: dict[str, Any]) -> tuple[str, dict[str, Any]]:
 def authorize_reissue(
     receipt_path: str | Path, *, institution: str, country_code: str,
     original_message_id: int, deleted_confirmed: bool,
-    now: datetime | None = None,
+    now: datetime | None = None, programme_id: str | None = None,
 ) -> None:
     """Allow one replacement only after an operator confirms *actual* removal.
 
@@ -236,7 +237,10 @@ def authorize_reissue(
         raise ValueError("Expected positive original Telegram message ID")
     ledger_path = Path(receipt_path)
     ledger = _read_receipts(ledger_path)
-    key = _delivery_key({"institution": institution, "country_code": country_code})
+    identity = {"institution": institution, "country_code": country_code}
+    if programme_id is not None:
+        identity["programme_id"] = programme_id
+    key = _delivery_key(identity)
     old = ledger["deliveries"].get(key)
     if not isinstance(old, dict) or old.get("state") != "confirmed":
         raise ValueError("Only a confirmed delivery can be replaced")
@@ -280,8 +284,8 @@ def publish_official_admissions(
         raise ValueError("Maximum 1..10 admissions per run")
     stamp = now or datetime.now(UTC)
     try:
-        catalog = json.loads(Path(catalog_path).read_text(encoding="utf-8"))
-    except (OSError, json.JSONDecodeError) as exc:
+        catalog = read_catalogue(catalog_path)
+    except (OSError, ValueError) as exc:
         log.warning("telegram_admissions_catalog_unavailable", error=str(exc))
         return 0
     if not isinstance(catalog, dict):
@@ -296,13 +300,15 @@ def publish_official_admissions(
         if sent >= max_messages:
             break
         key = _delivery_key(row)
-        previous = ledger["deliveries"].get(key)
+        previous = next((ledger["deliveries"][alias] for alias in delivery_keys(row)
+                         if alias in ledger["deliveries"]), None)
         deadline = date.fromisoformat(row["deadline_iso"])
         if previous is not None and _has_prior_send(previous, deadline=deadline, now=stamp):
             continue
         attempt = {
             "state": "pending",
             "institution": row["institution"],
+            "programme_id": row.get("programme_id"),
             "country_code": row["country_code"],
             "deadline_iso": row["deadline_iso"],
             "evidence_url": row["evidence_url"],

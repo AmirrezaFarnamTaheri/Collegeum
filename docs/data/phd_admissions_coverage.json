@@ -1,32 +1,32 @@
 {
   "kind": "economics_phd_admissions_coverage_audit",
-  "audited_at": "2026-12-04T08:23:40Z",
-  "catalogue_generated_at": "2026-12-04T08:23:40Z",
+  "audited_at": "2026-12-04T09:10:38Z",
+  "catalogue_generated_at": "2026-12-04T09:10:38Z",
   "scope": "stored_evidence_only_no_network",
   "metadata_issues": [],
   "unexpected_observations": [],
   "summary": {
-    "total_programmes": 450,
-    "current_confirmed_deadlines": 51,
-    "remaining_programmes": 399,
+    "total_programmes": 463,
+    "current_confirmed_deadlines": 57,
+    "remaining_programmes": 406,
     "all_programmes_have_current_deadlines": false,
-    "programmes_with_reviewed_sources": 280,
-    "reviewed_source_count": 725,
+    "programmes_with_reviewed_sources": 293,
+    "reviewed_source_count": 743,
     "status_counts": {
       "ambiguous_deadline": 1,
       "fetch_failed": 45,
-      "no_explicit_deadline": 228,
+      "no_explicit_deadline": 235,
       "robots_disallowed": 2,
       "robots_unavailable": 106,
       "stale": 12,
       "unsafe_redirect": 5,
-      "verified": 51
+      "verified": 57
     },
     "reason_counts": {
       "ambiguous_deadline": 1,
-      "current_deadline": 51,
+      "current_deadline": 57,
       "fetch_failed": 45,
-      "no_explicit_deadline": 228,
+      "no_explicit_deadline": 235,
       "robots_disallowed": 2,
       "robots_unavailable": 106,
       "stale": 12,
@@ -54,7 +54,8 @@
         "https://www.aalto.fi/en/doctoral-education/how-to-apply-for-doctoral-studies",
         "https://www.aalto.fi/en/study-options/aalto-doctoral-programme-in-business-economics-and-finance"
       ],
-      "extractor_revision": "2026-11-28-admissions-v20"
+      "extractor_revision": "2026-11-28-admissions-v20",
+      "programme_id": "fi-aalto-university-economics-phd"
     },
     {
       "institution": "Aarhus University",
@@ -74,7 +75,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v23"
+      "extractor_revision": "2026-11-29-admissions-v23",
+      "programme_id": "dk-aarhus-university-economics-phd"
     },
     {
       "institution": "Aix-Marseille School of Economics",
@@ -94,7 +96,8 @@
       "investigated_urls": [
         "https://www.amse-aixmarseille.fr/en/study/phd/how-apply"
       ],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v19",
+      "programme_id": "fr-aix-marseille-school-of-economics-economics-phd"
     },
     {
       "institution": "American University",
@@ -114,7 +117,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v23"
+      "extractor_revision": "2026-11-29-admissions-v23",
+      "programme_id": "us-american-university-economics-phd"
     },
     {
       "institution": "Arizona State University",
@@ -136,7 +140,8 @@
       "investigated_urls": [
         "https://wpcarey.asu.edu/economics-degrees/phd-admissions"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-arizona-state-university-economics-phd"
     },
     {
       "institution": "Aston University",
@@ -156,7 +161,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-24-admissions-v17"
+      "extractor_revision": "2026-11-24-admissions-v17",
+      "programme_id": "uk-aston-university-economics-phd"
     },
     {
       "institution": "Ateneo de Manila University",
@@ -176,7 +182,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v23"
+      "extractor_revision": "2026-11-29-admissions-v23",
+      "programme_id": "ph-ateneo-de-manila-university-economics-phd"
     },
     {
       "institution": "Athens University of Economics and Business",
@@ -198,7 +205,8 @@
       "investigated_urls": [
         "https://dept.aueb.gr/en/econ/content/doctoral-program-department-economics"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "gr-athens-university-of-economics-and-business-economics-phd"
     },
     {
       "institution": "Auburn University",
@@ -218,7 +226,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v23"
+      "extractor_revision": "2026-11-29-admissions-v23",
+      "programme_id": "us-auburn-university-economics-phd"
     },
     {
       "institution": "Auckland University of Technology",
@@ -238,7 +247,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v23"
+      "extractor_revision": "2026-11-29-admissions-v23",
+      "programme_id": "nz-auckland-university-of-technology-economics-phd"
     },
     {
       "institution": "Australian National University",
@@ -262,7 +272,8 @@
         "https://cbe.anu.edu.au/study/how-to-apply",
         "https://cbe.anu.edu.au/study/phd-and-mphil-degrees/phd-economics"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "au-australian-national-university-economics-phd"
     },
     {
       "institution": "Autonomous University of Barcelona",
@@ -286,7 +297,8 @@
         "https://www.uab.cat/web/estudiar/doctorado/mencion-doctor-internacional-1345672459871.html",
         "https://www.uab.cat/web/studies/phds/admission/admission-new-doctoral-studies-regulated-by-rd-99/2011-1345666996343.html"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "es-autonomous-university-of-barcelona-economics-phd"
     },
     {
       "institution": "Autonomous University of Madrid",
@@ -310,7 +322,8 @@
         "https://www.uam.es/uam/en/posgrado/escuela-doctorado-uam/acceso-admision",
         "https://www.uam.es/uam/posgrado/escuela-doctorado-uam/acceso-admision"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "es-autonomous-university-of-madrid-economics-phd"
     },
     {
       "institution": "Autonomous University of Nuevo León",
@@ -332,7 +345,8 @@
       "investigated_urls": [
         "https://posgrado.uanl.mx/ofertas_educativas/doctorado-en-ciencias-economicas/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "mx-autonomous-university-of-nuevo-leon-economics-phd"
     },
     {
       "institution": "Barcelona School of Economics",
@@ -354,7 +368,8 @@
         "https://bse.eu/masters-degrees/admissions",
         "https://bse.eu/masters-degrees/economics-finance/upf-phd-track"
       ],
-      "extractor_revision": "2026-11-28-admissions-v20"
+      "extractor_revision": "2026-11-28-admissions-v20",
+      "programme_id": "es-barcelona-school-of-economics-economics-phd"
     },
     {
       "institution": "Berlin School of Economics",
@@ -374,7 +389,8 @@
       "investigated_urls": [
         "https://berlinschoolofeconomics.de/phd-program/application"
       ],
-      "extractor_revision": "2026-11-28-admissions-v20"
+      "extractor_revision": "2026-11-28-admissions-v20",
+      "programme_id": "de-berlin-school-of-economics-economics-phd"
     },
     {
       "institution": "BI Norwegian Business School",
@@ -394,7 +410,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v23"
+      "extractor_revision": "2026-11-29-admissions-v23",
+      "programme_id": "no-bi-norwegian-business-school-economics-phd"
     },
     {
       "institution": "Bielefeld University",
@@ -418,7 +435,8 @@
         "https://www.uni-bielefeld.de/fakultaeten/wirtschaftswissenschaften/einrichtungen/bigsem/admission-financial-sup/admission-procedure/",
         "https://www.uni-bielefeld.de/fakultaeten/wirtschaftswissenschaften/einrichtungen/bigsem/admission-financial-sup/admission-requirements/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "de-bielefeld-university-economics-phd"
     },
     {
       "institution": "Bilkent University",
@@ -442,7 +460,8 @@
         "https://w3.bilkent.edu.tr/en/scholarships/",
         "https://w3.bilkent.edu.tr/en/tuition-fees/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "tr-bilkent-university-economics-phd"
     },
     {
       "institution": "Binghamton University",
@@ -467,7 +486,8 @@
         "https://www.binghamton.edu/admissions/graduate/cost-funding/",
         "https://www.binghamton.edu/apps/catalog/application-requirement/view/C22"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-binghamton-university-economics-phd"
     },
     {
       "institution": "Bocconi University",
@@ -488,7 +508,8 @@
         "https://www.unibocconi.it/en/programs/phd/admission-phd-programs/admission-results-ay-2027-28",
         "https://www.unibocconi.it/en/programs/phd/admission-phd-programs/preparing-apply"
       ],
-      "extractor_revision": "2026-11-28-admissions-v20"
+      "extractor_revision": "2026-11-28-admissions-v20",
+      "programme_id": "it-bocconi-university-economics-phd"
     },
     {
       "institution": "Boston College",
@@ -513,7 +534,8 @@
         "https://www.bc.edu/content/bc-web/schools/morrissey/departments/economics/graduate/phd-program-requirements.html",
         "https://www.bc.edu/content/bc-web/schools/morrissey/graduate/admission.html"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-boston-college-economics-phd"
     },
     {
       "institution": "Boston University",
@@ -538,7 +560,8 @@
         "https://www.bu.edu/cas/admissions/phd-mfa/apply/application-checklist/",
         "https://www.bu.edu/econ/admissions/apply-for-a-phd/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-boston-university-economics-phd"
     },
     {
       "institution": "Boğaziçi University",
@@ -560,7 +583,8 @@
       "investigated_urls": [
         "https://econ.bogazici.edu.tr/en/pages/ph-d/11695"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "tr-bogazici-university-economics-phd"
     },
     {
       "institution": "Bratislava University of Economics and Business",
@@ -584,7 +608,8 @@
         "https://admission.euba.sk/admission-and-enrollment/academic-calendar",
         "https://admission.euba.sk/programmes/economics-phd"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "sk-bratislava-university-of-economics-and-business-economics-phd"
     },
     {
       "institution": "Brown University",
@@ -604,7 +629,8 @@
       "investigated_urls": [
         "https://graduateprograms.brown.edu/graduate-program/economics-phd"
       ],
-      "extractor_revision": "2026-11-28-admissions-v20"
+      "extractor_revision": "2026-11-28-admissions-v20",
+      "programme_id": "us-brown-university-economics-phd"
     },
     {
       "institution": "Brunel University of London",
@@ -624,7 +650,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v19",
+      "programme_id": "uk-brunel-university-of-london-economics-phd"
     },
     {
       "institution": "Bucharest University of Economic Studies",
@@ -648,7 +675,8 @@
         "https://doctorat.ase.ro/en/admission/july-session/",
         "https://doctorat.ase.ro/en/phd-programs/economics-i/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "ro-bucharest-university-of-economic-studies-economics-phd"
     },
     {
       "institution": "Ca' Foscari University of Venice",
@@ -668,7 +696,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v23"
+      "extractor_revision": "2026-11-29-admissions-v23",
+      "programme_id": "it-ca-foscari-university-of-venice-economics-phd"
     },
     {
       "institution": "California Institute of Technology",
@@ -690,7 +719,8 @@
       "investigated_urls": [
         "https://www.hss.caltech.edu/graduate-studies/social-sciences-phd-program/admissions"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-california-institute-of-technology-economics-phd"
     },
     {
       "institution": "Cardiff University",
@@ -710,7 +740,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v19",
+      "programme_id": "uk-cardiff-university-economics-phd"
     },
     {
       "institution": "Carleton University",
@@ -730,7 +761,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "programme_id": "ca-carleton-university-economics-phd"
     },
     {
       "institution": "Carnegie Mellon University",
@@ -753,7 +785,8 @@
         "https://www.cmu.edu/sfs/",
         "https://www.cmu.edu/tepper/programs/phd/admissions"
       ],
-      "extractor_revision": "2026-11-28-admissions-v20"
+      "extractor_revision": "2026-11-28-admissions-v20",
+      "programme_id": "us-carnegie-mellon-university-economics-phd"
     },
     {
       "institution": "Catholic University of Louvain",
@@ -777,7 +810,8 @@
         "https://uclouvain.be/en/faculties/espo/esl/steps",
         "https://uclouvain.be/en/redirect/70/admission"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "be-catholic-university-of-louvain-economics-phd"
     },
     {
       "institution": "CEMFI",
@@ -797,7 +831,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v23"
+      "extractor_revision": "2026-11-29-admissions-v23",
+      "programme_id": "es-cemfi-economics-phd"
     },
     {
       "institution": "Central European University",
@@ -817,7 +852,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-28-admissions-v20"
+      "extractor_revision": "2026-11-28-admissions-v20",
+      "programme_id": "at-central-european-university-economics-phd"
     },
     {
       "institution": "Charles University",
@@ -839,7 +875,8 @@
         "https://ies.fsv.cuni.cz/en/admissions/doctoral-programs",
         "https://ies.fsv.cuni.cz/en/admissions/doctoral-programs/open-phd-positions"
       ],
-      "extractor_revision": "2026-11-28-admissions-v20"
+      "extractor_revision": "2026-11-28-admissions-v20",
+      "programme_id": "cz-charles-university-economics-phd"
     },
     {
       "institution": "Chinese University of Hong Kong",
@@ -859,7 +896,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-28-admissions-v20"
+      "extractor_revision": "2026-11-28-admissions-v20",
+      "programme_id": "hk-chinese-university-of-hong-kong-economics-phd"
     },
     {
       "institution": "Chinese University of Hong Kong, Shenzhen",
@@ -879,7 +917,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v19",
+      "programme_id": "cn-chinese-university-of-hong-kong-shenzhen-economics-phd"
     },
     {
       "institution": "CHRIST University",
@@ -899,7 +938,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "programme_id": "in-christ-university-economics-phd"
     },
     {
       "institution": "Chulalongkorn University",
@@ -919,7 +959,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "th-chulalongkorn-university-economics-phd"
     },
     {
       "institution": "City St George's, University of London",
@@ -939,7 +980,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v23"
+      "extractor_revision": "2026-11-29-admissions-v23",
+      "programme_id": "uk-city-st-george-s-university-of-london-economics-phd"
     },
     {
       "institution": "City University of Hong Kong",
@@ -959,7 +1001,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v23"
+      "extractor_revision": "2026-11-29-admissions-v23",
+      "programme_id": "hk-city-university-of-hong-kong-economics-phd"
     },
     {
       "institution": "City University of New York",
@@ -979,7 +1022,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v23"
+      "extractor_revision": "2026-11-29-admissions-v23",
+      "programme_id": "us-city-university-of-new-york-economics-phd"
     },
     {
       "institution": "Clemson University",
@@ -1004,7 +1048,8 @@
         "https://www.clemson.edu/business/academics/economics/phd/application.html",
         "https://www.clemson.edu/business/academics/economics/phd/prospective-students.html"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-clemson-university-economics-phd"
     },
     {
       "institution": "Colorado State University",
@@ -1024,7 +1069,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-23-admissions-v13"
+      "extractor_revision": "2026-11-23-admissions-v13",
+      "programme_id": "us-colorado-state-university-economics-phd"
     },
     {
       "institution": "Columbia University",
@@ -1044,7 +1090,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-columbia-university-economics-phd"
     },
     {
       "institution": "Complutesnse University of Madrid",
@@ -1067,7 +1114,8 @@
         "https://www.ucm.es/doctorado/programa-doctorado-economia-ucm/admision",
         "https://www.ucm.es/doctorado/programa-doctorado-economia-ucm/admision-matricula"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "es-complutesnse-university-of-madrid-economics-phd"
     },
     {
       "institution": "Concordia University",
@@ -1087,7 +1135,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "programme_id": "ca-concordia-university-economics-phd"
     },
     {
       "institution": "Copenhagen Business School",
@@ -1111,7 +1160,8 @@
         "https://www.cbs.dk/en/study-programmes/courses/registration-and-deadlines",
         "https://www.cbs.dk/en/study-programmes/courses/supplementary-courses-master-admission"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "dk-copenhagen-business-school-economics-phd"
     },
     {
       "institution": "Cornell University",
@@ -1133,7 +1183,8 @@
       "investigated_urls": [
         "https://economics.cornell.edu/prospective-incoming-grad-students"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-cornell-university-economics-phd"
     },
     {
       "institution": "Corvinus University of Budapest",
@@ -1157,7 +1208,8 @@
         "https://www.uni-corvinus.hu/post/landing-page/phd/?lang=en",
         "https://www.uni-corvinus.hu/post/landing-page/phd/economics/?lang=en"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "hu-corvinus-university-of-budapest-economics-phd"
     },
     {
       "institution": "Curtin University",
@@ -1181,7 +1233,8 @@
         "https://www.curtin.edu.au/study/apply/?udc=DR-ECFNPR",
         "https://www.curtin.edu.au/study/offering/course-rs-doctor-of-philosophy---economics-finance-and-property--dr-ecfnpr/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "au-curtin-university-economics-phd"
     },
     {
       "institution": "Dalhousie University",
@@ -1203,7 +1256,8 @@
       "investigated_urls": [
         "https://apply.dal.ca/portal/program-explorer?cmd=details_page&program=PHD-ECON"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "ca-dalhousie-university-economics-phd"
     },
     {
       "institution": "Deakin University",
@@ -1223,7 +1277,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v23"
+      "extractor_revision": "2026-11-29-admissions-v23",
+      "programme_id": "au-deakin-university-economics-phd"
     },
     {
       "institution": "DIW Berlin",
@@ -1244,7 +1299,8 @@
         "https://www.diw.de/de/diw_01.c.799242.de/application.html",
         "https://www.diw.de/en/diw_01.c.799242.en/application.html"
       ],
-      "extractor_revision": "2026-11-28-admissions-v20"
+      "extractor_revision": "2026-11-28-admissions-v20",
+      "programme_id": "de-diw-berlin-economics-phd"
     },
     {
       "institution": "Drexel University",
@@ -1267,7 +1323,8 @@
         "https://www.lebow.drexel.edu/admissions/doctorate/online-application",
         "https://www.lebow.drexel.edu/admissions/doctorate/phd-admissions/assistantships-and-financial-aid"
       ],
-      "extractor_revision": "2026-11-28-admissions-v20"
+      "extractor_revision": "2026-11-28-admissions-v20",
+      "programme_id": "us-drexel-university-economics-phd"
     },
     {
       "institution": "Duke University",
@@ -1290,7 +1347,8 @@
         "https://econ.duke.edu/phd-program/prospective-students/application-instructions",
         "https://econ.duke.edu/phd-program/prospective-students/funding"
       ],
-      "extractor_revision": "2026-11-28-admissions-v20"
+      "extractor_revision": "2026-11-28-admissions-v20",
+      "programme_id": "us-duke-university-economics-phd"
     },
     {
       "institution": "Durham University",
@@ -1310,7 +1368,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v23"
+      "extractor_revision": "2026-11-29-admissions-v23",
+      "programme_id": "uk-durham-university-economics-phd"
     },
     {
       "institution": "El Colegio de México",
@@ -1330,7 +1389,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v19",
+      "programme_id": "mx-el-colegio-de-mexico-economics-phd"
     },
     {
       "institution": "Emory University",
@@ -1353,7 +1413,8 @@
         "https://economics.emory.edu/doctoral/apply-to-phd/financial-support.html",
         "https://economics.emory.edu/doctoral/apply-to-phd/index.html"
       ],
-      "extractor_revision": "2026-11-28-admissions-v20"
+      "extractor_revision": "2026-11-28-admissions-v20",
+      "programme_id": "us-emory-university-economics-phd"
     },
     {
       "institution": "Erasmus University Rotterdam",
@@ -1373,7 +1434,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v23"
+      "extractor_revision": "2026-11-29-admissions-v23",
+      "programme_id": "nl-erasmus-university-rotterdam-economics-phd"
     },
     {
       "institution": "ESSEC Business School",
@@ -1395,7 +1457,8 @@
       "investigated_urls": [
         "https://essec.edu/en/program/program-phd/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "fr-essec-business-school-economics-phd"
     },
     {
       "institution": "ETC Zurich",
@@ -1418,7 +1481,8 @@
         "https://ethz.ch/en/doctorate/registration-admission.html",
         "https://ethz.ch/en/doctorate/registration-admission/zulassungsbedingungen.html"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "ch-etc-zurich-economics-phd"
     },
     {
       "institution": "European University Institute",
@@ -1441,7 +1505,8 @@
         "https://www.eui.eu/apply?id=doctoral-programme-in-economics",
         "https://www.eui.eu/apply?id=doctoral-programme-in-economics&subpage=conditionsOfAward"
       ],
-      "extractor_revision": "2026-11-28-admissions-v20"
+      "extractor_revision": "2026-11-28-admissions-v20",
+      "programme_id": "it-european-university-institute-economics-phd"
     },
     {
       "institution": "Federal University of Ceará",
@@ -1463,7 +1528,8 @@
       "investigated_urls": [
         "https://caen.ufc.br/pt/doutorado/selecao/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "br-federal-university-of-ceara-economics-phd"
     },
     {
       "institution": "Federal University of Minas Gerais",
@@ -1487,7 +1553,8 @@
         "https://cedeplar.ufmg.br/noticias/processo-seletivo/aberto-o-periodo-de-inscricoes-para-selecao-do-doutorado-em-economia",
         "https://cedeplar.ufmg.br/pos-graduacao/processos-seletivos"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "br-federal-university-of-minas-gerais-economics-phd"
     },
     {
       "institution": "Federal University of Pernambuco",
@@ -1507,7 +1574,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v19",
+      "programme_id": "br-federal-university-of-pernambuco-economics-phd"
     },
     {
       "institution": "Federal University of Rio de Janeiro",
@@ -1531,7 +1599,8 @@
         "https://www.ie.ufrj.br/pos-graduacao-j/pos-graduacao-em-economia-politica-internacional/selecao.html",
         "https://www.ie.ufrj.br/pos-graduacao-j/pos-graduacao-em-economia/ppge-selecao.html"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "br-federal-university-of-rio-de-janeiro-economics-phd"
     },
     {
       "institution": "FGV EPGE Brazilian School of Economics and Finance",
@@ -1551,7 +1620,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "programme_id": "br-fgv-epge-brazilian-school-of-economics-and-finance-economics-phd"
     },
     {
       "institution": "FGV São Paulo School of Economics (EESP)",
@@ -1573,7 +1643,8 @@
       "investigated_urls": [
         "https://eesp.fgv.br/cursos/pos-graduacao-academica-doutorado/doutorado-academico-economia"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "br-fgv-sao-paulo-school-of-economics-eesp-economics-phd"
     },
     {
       "institution": "Florida International University",
@@ -1593,7 +1664,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-florida-international-university-economics-phd"
     },
     {
       "institution": "Florida State University",
@@ -1613,7 +1685,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v23"
+      "extractor_revision": "2026-11-29-admissions-v23",
+      "programme_id": "us-florida-state-university-economics-phd"
     },
     {
       "institution": "Fordham University",
@@ -1636,7 +1709,8 @@
         "https://www.fordham.edu/graduate-school-of-arts-and-sciences/admissions/how-to-apply/application-deadlines/",
         "https://www.fordham.edu/graduate-school-of-arts-and-sciences/admissions/tuition-and-fees/"
       ],
-      "extractor_revision": "2026-11-28-admissions-v20"
+      "extractor_revision": "2026-11-28-admissions-v20",
+      "programme_id": "us-fordham-university-economics-phd"
     },
     {
       "institution": "Free University of Brussels",
@@ -1659,7 +1733,8 @@
         "https://ecares.ulb.be/phd/apply/",
         "https://ecares.ulb.be/phd/funding-fees/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "be-free-university-of-brussels-economics-phd"
     },
     {
       "institution": "Friedrich Schiller University Jena",
@@ -1679,7 +1754,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v19",
+      "programme_id": "de-friedrich-schiller-university-jena-economics-phd"
     },
     {
       "institution": "Fudan University",
@@ -1699,7 +1775,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v19",
+      "programme_id": "cn-fudan-university-economics-phd"
     },
     {
       "institution": "George Mason University",
@@ -1724,7 +1801,8 @@
         "https://economics.gmu.edu/programs/la-phd-econ",
         "https://economics.gmu.edu/programs/la-phd-econ/application"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-george-mason-university-economics-phd"
     },
     {
       "institution": "George Washington University",
@@ -1748,7 +1826,8 @@
         "https://economics.columbian.gwu.edu/faq-prospective-phd-students1",
         "https://economics.columbian.gwu.edu/ms-admissions-and-funding"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-george-washington-university-economics-phd"
     },
     {
       "institution": "Georgetown University",
@@ -1773,7 +1852,8 @@
         "https://econ.georgetown.edu/academics/phd/admissions/phd-faq/",
         "https://econ.georgetown.edu/academics/phd/program-requirements/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-georgetown-university-economics-phd"
     },
     {
       "institution": "Georgia Institute of Technology",
@@ -1797,7 +1877,8 @@
         "https://econ.gatech.edu/phd-economics",
         "https://econ.gatech.edu/resources/scholarships-fellowships"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-georgia-institute-of-technology-economics-phd"
     },
     {
       "institution": "Georgia State University",
@@ -1819,7 +1900,8 @@
       "investigated_urls": [
         "https://www.gsu.edu/program/economics-phd/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-georgia-state-university-economics-phd"
     },
     {
       "institution": "Ghent University",
@@ -1841,7 +1923,8 @@
       "investigated_urls": [
         "https://www.ugent.be/eb/economics/en/research/phd-economics"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "be-ghent-university-economics-phd"
     },
     {
       "institution": "Goethe-University Frankfurt",
@@ -1864,7 +1947,8 @@
         "https://www.gsefm.eu/applicants/application-dossiers-and-deadlines",
         "https://www.gsefm.eu/applicants/how-to-apply"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "de-goethe-university-frankfurt-economics-phd"
     },
     {
       "institution": "Griffith University",
@@ -1884,7 +1968,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v19",
+      "programme_id": "au-griffith-university-economics-phd"
     },
     {
       "institution": "Hanken School of Economics",
@@ -1906,7 +1991,8 @@
         "https://www.hanken.fi/en/apply/application/phd-programme/application-step-step",
         "https://www.hanken.fi/en/apply/programmes/phd-programme"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "fi-hanken-school-of-economics-economics-phd"
     },
     {
       "institution": "Hanyang University (Sustainable Development and Economics)",
@@ -1926,7 +2012,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v19",
+      "programme_id": "kr-hanyang-university-sustainable-development-and-economics-economics-phd"
     },
     {
       "institution": "Harvard University",
@@ -1946,7 +2033,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-harvard-university-economics-phd"
     },
     {
       "institution": "Hebrew University of Jerusalem",
@@ -1968,7 +2056,8 @@
       "investigated_urls": [
         "https://en.economics.huji.ac.il/bogen-internation-graduate-program/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "il-hebrew-university-of-jerusalem-economics-phd"
     },
     {
       "institution": "HEC Montréal",
@@ -1992,7 +2081,8 @@
         "https://www.hec.ca/en/programs/phd/admission-application",
         "https://www.hec.ca/en/programs/phd/phd-applied-economics"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "ca-hec-montreal-economics-phd"
     },
     {
       "institution": "HEC Paris",
@@ -2015,7 +2105,8 @@
         "https://www.hec.edu/fr/grande-ecole-masters/doubles-diplomes-en-admission-directe",
         "https://www.hec.edu/fr/grande-ecole-masters/doubles-diplomes/master-management-business-law-hec-paris-1/admission"
       ],
-      "extractor_revision": "2026-11-29-admissions-v21"
+      "extractor_revision": "2026-11-29-admissions-v21",
+      "programme_id": "fr-hec-paris-economics-phd"
     },
     {
       "institution": "Heinrich Heine University Düsseldorf",
@@ -2039,7 +2130,8 @@
         "https://www.wiwi.hhu.de/en/research/promotion-an-der-wirtschaftswissenschaftlichen-fakultaet-neu",
         "https://www.wiwi.hhu.de/en/research/promotion-an-der-wirtschaftswissenschaftlichen-fakultaet-neu/bewerbung-zur-promotion"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "de-heinrich-heine-university-dusseldorf-economics-phd"
     },
     {
       "institution": "Heriot-Watt University",
@@ -2059,7 +2151,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v23"
+      "extractor_revision": "2026-11-29-admissions-v23",
+      "programme_id": "uk-heriot-watt-university-economics-phd"
     },
     {
       "institution": "Hiroshima University",
@@ -2083,7 +2176,8 @@
         "https://www.hiroshima-u.ac.jp/en/gshs/admission",
         "https://www.hiroshima-u.ac.jp/en/gshs/d-keizaigakunyuushi"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "jp-hiroshima-university-economics-phd"
     },
     {
       "institution": "Hitotsubashi University",
@@ -2103,7 +2197,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v23"
+      "extractor_revision": "2026-11-29-admissions-v23",
+      "programme_id": "jp-hitotsubashi-university-economics-phd"
     },
     {
       "institution": "HKUST",
@@ -2123,7 +2218,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "programme_id": "hk-hkust-economics-phd"
     },
     {
       "institution": "Hokkaido University",
@@ -2147,7 +2243,8 @@
         "https://www.econ.hokudai.ac.jp/en/admission/admission_gs",
         "https://www.econ.hokudai.ac.jp/en/admission/e_application"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "jp-hokkaido-university-economics-phd"
     },
     {
       "institution": "Hong Kong Baptist University",
@@ -2167,7 +2264,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-28-admissions-v20"
+      "extractor_revision": "2026-11-28-admissions-v20",
+      "programme_id": "hk-hong-kong-baptist-university-economics-phd"
     },
     {
       "institution": "Hong Kong Shue Yan University",
@@ -2189,7 +2287,8 @@
       "investigated_urls": [
         "https://ef.hksyu.edu/Programmes/M.Phil.-Ph.D.-in-Economics"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "hk-hong-kong-shue-yan-university-economics-phd"
     },
     {
       "institution": "Imperial College London",
@@ -2209,7 +2308,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "programme_id": "uk-imperial-college-london-economics-phd"
     },
     {
       "institution": "Indian Institute of Science Education and Research Kolkata",
@@ -2231,7 +2331,8 @@
       "investigated_urls": [
         "https://apply.iiserkol.ac.in/phd/hss_application.html"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "in-indian-institute-of-science-education-and-research-kolkata-economics-phd"
     },
     {
       "institution": "Indian Institute of Technology Delhi",
@@ -2254,7 +2355,8 @@
         "https://econ.iitd.ac.in/admissions",
         "https://econ.iitd.ac.in/phd"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "in-indian-institute-of-technology-delhi-economics-phd"
     },
     {
       "institution": "Indiana University Bloomington",
@@ -2279,7 +2381,8 @@
         "https://economics.indiana.edu/graduate/how-to-apply/mseds-index.html",
         "https://economics.indiana.edu/graduate/how-to-apply/phd-index.html"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-indiana-university-bloomington-economics-phd"
     },
     {
       "institution": "Instituto Tecnológico Autónomo de México",
@@ -2299,7 +2402,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "programme_id": "mx-instituto-tecnologico-autonomo-de-mexico-economics-phd"
     },
     {
       "institution": "Iowa State University",
@@ -2324,7 +2428,8 @@
         "https://www.econ.iastate.edu/ms-program",
         "https://www.econ.iastate.edu/ms-program/ms-degree-requirements"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-iowa-state-university-economics-phd"
     },
     {
       "institution": "Johns Hopkins University",
@@ -2344,7 +2449,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v23"
+      "extractor_revision": "2026-11-29-admissions-v23",
+      "programme_id": "us-johns-hopkins-university-economics-phd"
     },
     {
       "institution": "Jönköping University",
@@ -2364,7 +2470,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v19",
+      "programme_id": "se-jonkoping-university-economics-phd"
     },
     {
       "institution": "Kansas State University",
@@ -2389,7 +2496,8 @@
         "https://www.k-state.edu/economics/academics/phd/",
         "https://www.k-state.edu/grad/admissions/application-process/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-kansas-state-university-economics-phd"
     },
     {
       "institution": "Keio University",
@@ -2411,7 +2519,8 @@
         "https://www.keio.ac.jp/en/admissions/grad/doctoral/gsecon/",
         "https://www.keio.ac.jp/ja/admissions/grad/doctoral/gsecon/"
       ],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "programme_id": "jp-keio-university-economics-phd"
     },
     {
       "institution": "King's College London",
@@ -2431,7 +2540,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v23"
+      "extractor_revision": "2026-11-29-admissions-v23",
+      "programme_id": "uk-king-s-college-london-economics-phd"
     },
     {
       "institution": "Kobe University",
@@ -2455,7 +2565,8 @@
         "https://www.kobe-u.ac.jp/en/campus-life/tuition/about-exemption-enrollment/",
         "https://www.kobe-u.ac.jp/en/schools/graduate/econ/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "jp-kobe-university-economics-phd"
     },
     {
       "institution": "Korea University",
@@ -2479,7 +2590,8 @@
         "https://graduate2.korea.ac.kr/admission/eligibility.html?wno=59",
         "https://graduate2.korea.ac.kr/admission/faqs.html"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "kr-korea-university-economics-phd"
     },
     {
       "institution": "KU Leuven",
@@ -2500,7 +2612,8 @@
         "https://feb.kuleuven.be/drc/Economics/research/econ-phd-application",
         "https://feb.kuleuven.be/research/economics/PHD/phdcall"
       ],
-      "extractor_revision": "2026-11-28-admissions-v20"
+      "extractor_revision": "2026-11-28-admissions-v20",
+      "programme_id": "be-ku-leuven-economics-phd"
     },
     {
       "institution": "Kyoto University",
@@ -2522,7 +2635,8 @@
         "https://www.econ.kyoto-u.ac.jp/kueac/application/doctoral/",
         "https://www.econ.kyoto-u.ac.jp/kueac/programme/doctoral-degree-requirements/"
       ],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "programme_id": "jp-kyoto-university-economics-phd"
     },
     {
       "institution": "Kyung Hee University",
@@ -2544,7 +2658,8 @@
       "investigated_urls": [
         "https://gskh.khu.ac.kr/gskh_eng/user/contents/view.do?menuNo=13200124"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "kr-kyung-hee-university-economics-phd"
     },
     {
       "institution": "Kyushu University",
@@ -2564,7 +2679,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-28-admissions-v20"
+      "extractor_revision": "2026-11-28-admissions-v20",
+      "programme_id": "jp-kyushu-university-economics-phd"
     },
     {
       "institution": "La Trobe University",
@@ -2584,7 +2700,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v19",
+      "programme_id": "au-la-trobe-university-economics-phd"
     },
     {
       "institution": "Lincoln University",
@@ -2604,7 +2721,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v23"
+      "extractor_revision": "2026-11-29-admissions-v23",
+      "programme_id": "nz-lincoln-university-economics-phd"
     },
     {
       "institution": "Lingnan University",
@@ -2626,7 +2744,8 @@
         "https://www.ln.edu.hk/rpg/admission/list-of-programmes",
         "https://www.ln.edu.hk/rpg/admission/list-of-programmes/collaborative-programmes/Double-PhD-Degree-Programme-in-Economics-with-Shandong-University"
       ],
-      "extractor_revision": "2026-11-29-admissions-v24"
+      "extractor_revision": "2026-11-29-admissions-v24",
+      "programme_id": "hk-lingnan-university-economics-phd"
     },
     {
       "institution": "Linnaeus University",
@@ -2646,7 +2765,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v19",
+      "programme_id": "se-linnaeus-university-economics-phd"
     },
     {
       "institution": "LMU Munich",
@@ -2666,7 +2786,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v23"
+      "extractor_revision": "2026-11-29-admissions-v23",
+      "programme_id": "de-lmu-munich-economics-phd"
     },
     {
       "institution": "London Business School",
@@ -2689,7 +2810,8 @@
         "https://www.london.edu/phd/how-to-apply?entry=true",
         "https://www.london.edu/recruiters-and-organisations/corporate-support-for-scholarships"
       ],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "programme_id": "uk-london-business-school-economics-phd"
     },
     {
       "institution": "London School of Economics and Political Science",
@@ -2709,7 +2831,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v23"
+      "extractor_revision": "2026-11-29-admissions-v23",
+      "programme_id": "uk-london-school-of-economics-and-political-science-economics-phd"
     },
     {
       "institution": "Loughborough University",
@@ -2733,7 +2856,8 @@
         "https://www.lboro.ac.uk/study/apply/doctoral-research/",
         "https://www.lboro.ac.uk/study/apply/support/admissions-policy/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "uk-loughborough-university-economics-phd"
     },
     {
       "institution": "Louisiana State University",
@@ -2758,7 +2882,8 @@
         "https://www.lsu.edu/business/economics/phd-economics.php",
         "https://www.lsu.edu/business/obss/admission.php"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-louisiana-state-university-economics-phd"
     },
     {
       "institution": "Luiss University",
@@ -2782,7 +2907,8 @@
         "https://phd.luiss.it/economics/bando-pnrr-missione-4-a-a-2023-24/",
         "https://phd.luiss.it/economics/open-calls/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "it-luiss-university-economics-phd"
     },
     {
       "institution": "Lund University",
@@ -2802,7 +2928,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-23-admissions-v11"
+      "extractor_revision": "2026-11-23-admissions-v11",
+      "programme_id": "se-lund-university-economics-phd"
     },
     {
       "institution": "Maastricht University",
@@ -2826,7 +2953,8 @@
         "https://www.maastrichtuniversity.nl/study/admission-enrolment/collegegeld/tuition-fees-when-starting-your-studies-february",
         "https://www.maastrichtuniversity.nl/study/admission-enrolment/tuition-fees/additional-tuition-fee-regulations-students-specific"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "nl-maastricht-university-economics-phd"
     },
     {
       "institution": "Macquarie University",
@@ -2846,7 +2974,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v22"
+      "extractor_revision": "2026-11-29-admissions-v22",
+      "programme_id": "au-macquarie-university-economics-phd"
     },
     {
       "institution": "Makerere University",
@@ -2868,7 +2997,8 @@
       "investigated_urls": [
         "https://bams.mak.ac.ug/phds/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "ug-makerere-university-economics-phd"
     },
     {
       "institution": "Massachusetts Institute of Technology",
@@ -2890,7 +3020,8 @@
         "https://economics.mit.edu/academic-programs/phd-program/admissions-faq",
         "https://economics.mit.edu/contact"
       ],
-      "extractor_revision": "2026-11-28-admissions-v20"
+      "extractor_revision": "2026-11-28-admissions-v20",
+      "programme_id": "us-massachusetts-institute-of-technology-economics-phd"
     },
     {
       "institution": "Massey University",
@@ -2914,7 +3045,8 @@
         "https://www.massey.ac.nz/study/admission-and-enrolment/application-checklists-for-domestic-students/",
         "https://www.massey.ac.nz/study/admission-and-enrolment/key-admission-and-course-enrolment-dates/admission-application-due-dates/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "nz-massey-university-economics-phd"
     },
     {
       "institution": "Maynooth University",
@@ -2938,7 +3070,8 @@
         "https://www.maynoothuniversity.ie/economics/scholarships",
         "https://www.maynoothuniversity.ie/study-maynooth/how-apply/postgraduate-applicants"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "ie-maynooth-university-economics-phd"
     },
     {
       "institution": "McGill University",
@@ -2960,7 +3093,8 @@
         "https://www.mcgill.ca/economics/category/tags/application-graduate-program",
         "https://www.mcgill.ca/economics/graduates/admissions"
       ],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "programme_id": "ca-mcgill-university-economics-phd"
     },
     {
       "institution": "McMaster University",
@@ -2980,7 +3114,8 @@
       "investigated_urls": [
         "https://applygrad.mcmaster.ca/portal/start_your_app?cmd=get_results&selectedterm=sept"
       ],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v19",
+      "programme_id": "ca-mcmaster-university-economics-phd"
     },
     {
       "institution": "Michigan State University",
@@ -3004,7 +3139,8 @@
         "https://econ.msu.edu/admissions",
         "https://econ.msu.edu/contact"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-michigan-state-university-economics-phd"
     },
     {
       "institution": "Middle East Technical University",
@@ -3026,7 +3162,8 @@
       "investigated_urls": [
         "https://program.metu.edu.tr/en/economics-doctorate-program"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "tr-middle-east-technical-university-economics-phd"
     },
     {
       "institution": "Monash University",
@@ -3046,7 +3183,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v23"
+      "extractor_revision": "2026-11-29-admissions-v23",
+      "programme_id": "au-monash-university-economics-phd"
     },
     {
       "institution": "Nagoya City University",
@@ -3066,7 +3204,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v19",
+      "programme_id": "jp-nagoya-city-university-economics-phd"
     },
     {
       "institution": "Nanjing University",
@@ -3090,7 +3229,8 @@
         "https://nubs.nju.edu.cn/nubs_en/17374/list.psp",
         "https://nubs.nju.edu.cn/nubs_en/65104/list.htm"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "cn-nanjing-university-economics-phd"
     },
     {
       "institution": "Nanyang Technological University",
@@ -3114,7 +3254,8 @@
         "https://www.ntu.edu.sg/admissions/graduate/programme/ph.d.-in-economics",
         "https://www.ntu.edu.sg/admissions/graduate/radmissionguide"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "sg-nanyang-technological-university-economics-phd"
     },
     {
       "institution": "National Chengchi University",
@@ -3137,7 +3278,8 @@
         "https://econo.nccu.edu.tw/PageDoc/Detail?fid=13209&id=31884",
         "https://econo.nccu.edu.tw/PageDoc/Detail?fid=3624&id=1186"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "tw-national-chengchi-university-economics-phd"
     },
     {
       "institution": "National Institute of Development Administration",
@@ -3157,7 +3299,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v19",
+      "programme_id": "th-national-institute-of-development-administration-economics-phd"
     },
     {
       "institution": "National Taiwan University",
@@ -3177,7 +3320,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-28-admissions-v20"
+      "extractor_revision": "2026-11-28-admissions-v20",
+      "programme_id": "tw-national-taiwan-university-economics-phd"
     },
     {
       "institution": "National Tsing Hua University (Taipei School of Economics and Political Science)",
@@ -3199,7 +3343,8 @@
       "investigated_urls": [
         "https://www.tse.nthu.edu.tw/page/admissions"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "tw-national-tsing-hua-university-taipei-school-of-economics-and-political-science-economics-phd"
     },
     {
       "institution": "National University of Colombia",
@@ -3221,7 +3366,8 @@
       "investigated_urls": [
         "https://fce.unal.edu.co/formacion/doctorado-en-ciencias-economicas/proceso-de-admision"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "co-national-university-of-colombia-economics-phd"
     },
     {
       "institution": "National University of Singapore",
@@ -3245,7 +3391,8 @@
         "https://fass.nus.edu.sg/ecs/requirements-for-economics-major/",
         "https://fass.nus.edu.sg/graduate/research/application-information/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "sg-national-university-of-singapore-economics-phd"
     },
     {
       "institution": "New York University",
@@ -3265,7 +3412,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v23"
+      "extractor_revision": "2026-11-29-admissions-v23",
+      "programme_id": "us-new-york-university-economics-phd"
     },
     {
       "institution": "Newcastle University",
@@ -3289,7 +3437,8 @@
         "https://www.ncl.ac.uk/careers/making-applications/interviews-assessments/",
         "https://www.ncl.ac.uk/postgraduate/degrees/8240f-66/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "uk-newcastle-university-economics-phd"
     },
     {
       "institution": "NHH Norwegian School of Economics",
@@ -3311,7 +3460,8 @@
         "https://www.nhh.no/en/study-programmes/phd-programme-at-nhh/admission/",
         "https://www.nhh.no/en/study-programmes/phd-programme-at-nhh/vacant-phd-positions/"
       ],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v19",
+      "programme_id": "no-nhh-norwegian-school-of-economics-economics-phd"
     },
     {
       "institution": "North Carolina State University",
@@ -3336,7 +3486,8 @@
         "https://poole.ncsu.edu/gradecon/admissions-financial-aid/faqs/",
         "https://poole.ncsu.edu/gradecon/admissions-financial-aid/requirements/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-north-carolina-state-university-economics-phd"
     },
     {
       "institution": "North-West University",
@@ -3358,7 +3509,8 @@
       "investigated_urls": [
         "https://commerce.nwu.ac.za/TRADE/PG_Studies"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "za-north-west-university-economics-phd"
     },
     {
       "institution": "Northern Illinois University",
@@ -3378,7 +3530,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "programme_id": "us-northern-illinois-university-economics-phd"
     },
     {
       "institution": "Northwestern University",
@@ -3401,7 +3554,8 @@
         "https://economics.northwestern.edu/graduate/goals-requirements/second-third-year-goals/economics-501-seminar.html",
         "https://economics.northwestern.edu/graduate/prospective/admissions.html"
       ],
-      "extractor_revision": "2026-11-29-admissions-v22"
+      "extractor_revision": "2026-11-29-admissions-v22",
+      "programme_id": "us-northwestern-university-economics-phd"
     },
     {
       "institution": "Norwegian University of Life Sciences",
@@ -3423,7 +3577,8 @@
       "investigated_urls": [
         "https://www.nmbu.no/en/studies/phd/economics-and-business"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "no-norwegian-university-of-life-sciences-economics-phd"
     },
     {
       "institution": "Norwegian University of Science and Technology",
@@ -3448,7 +3603,8 @@
         "https://www.ntnu.edu/studies/financing-and-scholarships",
         "https://www.ntnu.edu/studies/phol/economics"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "no-norwegian-university-of-science-and-technology-economics-phd"
     },
     {
       "institution": "Nova School of Business and Economics",
@@ -3468,7 +3624,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "programme_id": "pt-nova-school-of-business-and-economics-economics-phd"
     },
     {
       "institution": "NYU Stern School of Business",
@@ -3491,7 +3648,8 @@
         "https://www.stern.nyu.edu/programs-admissions/phd/academics/degree-requirements",
         "https://www.stern.nyu.edu/programs-admissions/phd/admissions/how-to-apply"
       ],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "programme_id": "us-nyu-stern-school-of-business-economics-phd"
     },
     {
       "institution": "Ohio State University",
@@ -3511,7 +3669,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-ohio-state-university-economics-phd"
     },
     {
       "institution": "Oklahoma State University",
@@ -3531,7 +3690,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v19",
+      "programme_id": "us-oklahoma-state-university-economics-phd"
     },
     {
       "institution": "Osaka University",
@@ -3551,7 +3711,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-28-admissions-v20"
+      "extractor_revision": "2026-11-28-admissions-v20",
+      "programme_id": "jp-osaka-university-economics-phd"
     },
     {
       "institution": "Pakistan Institute of Development Economics",
@@ -3575,7 +3736,8 @@
         "https://pide.org.pk/academics/admissions-faq-phd-mphil-programs/",
         "https://pide.org.pk/academics/phd-economics/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "pk-pakistan-institute-of-development-economics-economics-phd"
     },
     {
       "institution": "Paris Dauphine-PSL",
@@ -3595,7 +3757,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v19",
+      "programme_id": "fr-paris-dauphine-psl-economics-phd"
     },
     {
       "institution": "Paris School of Economics",
@@ -3618,7 +3781,8 @@
         "https://ed-economie.pantheonsorbonne.fr/candidater-luniversite-paris-1-pantheon-sorbonne",
         "https://ed-economie.pantheonsorbonne.fr/inscriptions/modalites-de-candidature-en-doctorat"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "fr-paris-school-of-economics-economics-phd"
     },
     {
       "institution": "Peking University",
@@ -3638,7 +3802,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v23"
+      "extractor_revision": "2026-11-29-admissions-v23",
+      "programme_id": "cn-peking-university-economics-phd"
     },
     {
       "institution": "Pennsylvania State University",
@@ -3658,7 +3823,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v23"
+      "extractor_revision": "2026-11-29-admissions-v23",
+      "programme_id": "us-pennsylvania-state-university-economics-phd"
     },
     {
       "institution": "Philipps University Marburg",
@@ -3682,7 +3848,8 @@
         "https://www.uni-marburg.de/en/interchange/funding-science",
         "https://www.uni-marburg.de/en/studying/before-studying/application-admission-deadlines/undergraduate-application"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "de-philipps-university-marburg-economics-phd"
     },
     {
       "institution": "Polytechnic Institute of Paris",
@@ -3705,7 +3872,8 @@
         "https://www.ip-paris.fr/en/education/phd-track/phd-track-economics",
         "https://www.ip-paris.fr/en/education/useful-information/admissions"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "fr-polytechnic-institute-of-paris-economics-phd"
     },
     {
       "institution": "Pontifical Catholic University of Chile",
@@ -3729,7 +3897,8 @@
         "https://doctorados.uc.cl/en/admissions/tuition-fees/",
         "https://doctorados.uc.cl/en/programa/doctoral-program-in-economics/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "cl-pontifical-catholic-university-of-chile-economics-phd"
     },
     {
       "institution": "Pontifical Catholic University of Peru",
@@ -3749,7 +3918,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v19",
+      "programme_id": "pe-pontifical-catholic-university-of-peru-economics-phd"
     },
     {
       "institution": "Pontifical Catholic University of Rio de Janeiro",
@@ -3769,7 +3939,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-28-admissions-v20"
+      "extractor_revision": "2026-11-28-admissions-v20",
+      "programme_id": "br-pontifical-catholic-university-of-rio-de-janeiro-economics-phd"
     },
     {
       "institution": "Prague University of Economics and Business",
@@ -3793,7 +3964,8 @@
         "https://phd.vse.cz/english/prospective-phd-candidates/prospective-phd-candidates/application-information/",
         "https://phd.vse.cz/english/prospective-phd-candidates/prospective-phd-candidates/doctoral-study-programmes/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "cz-prague-university-of-economics-and-business-economics-phd"
     },
     {
       "institution": "Princeton University",
@@ -3813,7 +3985,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v19",
+      "programme_id": "us-princeton-university-economics-phd"
     },
     {
       "institution": "Purdue University",
@@ -3835,7 +4008,8 @@
         "https://business.purdue.edu/phd/admissions.php",
         "https://business.purdue.edu/phd/funding.php"
       ],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "programme_id": "us-purdue-university-economics-phd"
     },
     {
       "institution": "Quaid-i-Azam University",
@@ -3857,7 +4031,8 @@
       "investigated_urls": [
         "https://eco.qau.edu.pk/phd-economics/admissions-in-phd-economics/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "pk-quaid-i-azam-university-economics-phd"
     },
     {
       "institution": "Queen Mary University of London",
@@ -3881,7 +4056,8 @@
         "https://www.qmul.ac.uk/sef/postgraduate/phd/mresphd-scholarships/",
         "https://www.qmul.ac.uk/sef/research/postdoctoral-funding-opportunities/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "uk-queen-mary-university-of-london-economics-phd"
     },
     {
       "institution": "Queen's University",
@@ -3901,7 +4077,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v23"
+      "extractor_revision": "2026-11-29-admissions-v23",
+      "programme_id": "ca-queen-s-university-economics-phd"
     },
     {
       "institution": "Queen's University Belfast",
@@ -3921,7 +4098,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v23"
+      "extractor_revision": "2026-11-29-admissions-v23",
+      "programme_id": "uk-queen-s-university-belfast-economics-phd"
     },
     {
       "institution": "Queensland University of Technology",
@@ -3941,7 +4119,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v19",
+      "programme_id": "au-queensland-university-of-technology-economics-phd"
     },
     {
       "institution": "Rhodes University",
@@ -3963,7 +4142,8 @@
       "investigated_urls": [
         "https://www.ru.ac.za/economics/courses/postgraduate/phdeconomics/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "za-rhodes-university-economics-phd"
     },
     {
       "institution": "Rice University",
@@ -3987,7 +4167,8 @@
         "https://economics.rice.edu/graduate-program/phd/admissions-faq",
         "https://economics.rice.edu/graduate-program/phd/online-application"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-rice-university-economics-phd"
     },
     {
       "institution": "Ritsumeikan University",
@@ -4010,7 +4191,8 @@
         "https://www.ritsumei.ac.jp/gsec/eng/admission/",
         "https://www.ritsumei.ac.jp/gsec/eng/expenses/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "jp-ritsumeikan-university-economics-phd"
     },
     {
       "institution": "RMIT University",
@@ -4034,7 +4216,8 @@
         "https://www.rmit.edu.au/study-with-us/levels-of-study/research-programs/phd/phd-accountancy-dr200/apply-now",
         "https://www.rmit.edu.au/study-with-us/levels-of-study/research-programs/phd/phd-aerospace-engineering-and-aviation-dr215/apply-now"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "au-rmit-university-economics-phd"
     },
     {
       "institution": "Roma Tre University",
@@ -4054,7 +4237,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v19",
+      "programme_id": "it-roma-tre-university-economics-phd"
     },
     {
       "institution": "Rutgers University-New Brunswick",
@@ -4076,7 +4260,8 @@
       "investigated_urls": [
         "https://grad.admissions.rutgers.edu/GraduateProgram/Detail.aspx?id=a501U0000004gNmQAI"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-rutgers-university-new-brunswick-economics-phd"
     },
     {
       "institution": "Saarland University",
@@ -4096,7 +4281,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v23"
+      "extractor_revision": "2026-11-29-admissions-v23",
+      "programme_id": "de-saarland-university-economics-phd"
     },
     {
       "institution": "Sabancı University",
@@ -4121,7 +4307,8 @@
         "https://www.sabanciuniv.edu/en/admission/external-transfer-and-vertical-transfer",
         "https://www.sabanciuniv.edu/en/graduate-school-of-social-sciences-application-announcements"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "tr-sabanc-university-economics-phd"
     },
     {
       "institution": "Sapienza University of Rome",
@@ -4141,7 +4328,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v23"
+      "extractor_revision": "2026-11-29-admissions-v23",
+      "programme_id": "it-sapienza-university-of-rome-economics-phd"
     },
     {
       "institution": "Sciences Po",
@@ -4165,7 +4353,8 @@
         "https://www.sciencespo.fr/ecole-recherche/en/admissions/phd/",
         "https://www.sciencespo.fr/ecole-recherche/en/admissions/phd/phd-tuition-fees-funding/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "fr-sciences-po-economics-phd"
     },
     {
       "institution": "Seoul National University",
@@ -4185,7 +4374,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v23"
+      "extractor_revision": "2026-11-29-admissions-v23",
+      "programme_id": "kr-seoul-national-university-economics-phd"
     },
     {
       "institution": "SGH Warsaw School of Economics",
@@ -4209,7 +4399,8 @@
         "https://www.sgh.waw.pl/en/doctoral-scholarship",
         "https://www.sgh.waw.pl/en/funding-scientific-activities-doctoral-students-sgh-doctoral-school"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "pl-sgh-warsaw-school-of-economics-economics-phd"
     },
     {
       "institution": "Shanghai University of Finance and Economics",
@@ -4233,7 +4424,8 @@
         "https://intlstu.sufe.edu.cn/12474/list.htm",
         "https://intlstu.sufe.edu.cn/db/50/c12488a252752/page.htm"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "cn-shanghai-university-of-finance-and-economics-economics-phd"
     },
     {
       "institution": "Simon Fraser University",
@@ -4253,7 +4445,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "ca-simon-fraser-university-economics-phd"
     },
     {
       "institution": "Singapore Management University",
@@ -4275,7 +4468,8 @@
         "https://economics.smu.edu.sg/phd-economics/admissions/faqs",
         "https://economics.smu.edu.sg/phd-economics/admissions/online-application"
       ],
-      "extractor_revision": "2026-11-28-admissions-v20"
+      "extractor_revision": "2026-11-28-admissions-v20",
+      "programme_id": "sg-singapore-management-university-economics-phd"
     },
     {
       "institution": "Singapore University of Technology and Design",
@@ -4299,7 +4493,8 @@
         "https://www.sutd.edu.sg/admissions/graduate/phd/",
         "https://www.sutd.edu.sg/programme-listing/sutd-phd-programme/application/#tabs"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "sg-singapore-university-of-technology-and-design-economics-phd"
     },
     {
       "institution": "Sogang University",
@@ -4319,7 +4514,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v23"
+      "extractor_revision": "2026-11-29-admissions-v23",
+      "programme_id": "kr-sogang-university-economics-phd"
     },
     {
       "institution": "Southern Methodist University",
@@ -4339,7 +4535,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "programme_id": "us-southern-methodist-university-economics-phd"
     },
     {
       "institution": "Stanford University",
@@ -4359,7 +4556,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-28-admissions-v20"
+      "extractor_revision": "2026-11-28-admissions-v20",
+      "programme_id": "us-stanford-university-economics-phd"
     },
     {
       "institution": "Stellenbosch University",
@@ -4382,7 +4580,8 @@
         "https://www.ekon.sun.ac.za/postgrad",
         "https://www.ekon.sun.ac.za/postgradfundingb"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "za-stellenbosch-university-economics-phd"
     },
     {
       "institution": "Stockholm School of Economics",
@@ -4406,7 +4605,8 @@
         "https://www.hhs.se/education/information/tuition-and-fees/",
         "https://www.hhs.se/education/phd/economics/economics-application/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "se-stockholm-school-of-economics-economics-phd"
     },
     {
       "institution": "Stockholm University",
@@ -4426,7 +4626,8 @@
       "investigated_urls": [
         "https://www.su.se/english/divisions/department-of-economics/education/courses-and-programmes/applying-to-the-phd-programme-in-economics"
       ],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v19",
+      "programme_id": "se-stockholm-university-economics-phd"
     },
     {
       "institution": "Sungkyunkwan University",
@@ -4446,7 +4647,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v19",
+      "programme_id": "kr-sungkyunkwan-university-economics-phd"
     },
     {
       "institution": "Swansea University",
@@ -4466,7 +4668,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-23-admissions-v10"
+      "extractor_revision": "2026-11-23-admissions-v10",
+      "programme_id": "uk-swansea-university-economics-phd"
     },
     {
       "institution": "Syracuse University",
@@ -4491,7 +4694,8 @@
         "https://www.maxwell.syr.edu/admissions-financial-aid/graduate-admission-financial-aid",
         "https://www.maxwell.syr.edu/admissions-financial-aid/graduate-admission-financial-aid/how-to-apply/application-fee-waiver-request"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-syracuse-university-economics-phd"
     },
     {
       "institution": "Tel Aviv University",
@@ -4513,7 +4717,8 @@
       "investigated_urls": [
         "https://en-econ.tau.ac.il/phd/handbook"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "il-tel-aviv-university-economics-phd"
     },
     {
       "institution": "Texas A&M University",
@@ -4538,7 +4743,8 @@
         "https://artsci.tamu.edu/economics/academics/graduate/phd-program/application-and-admissions.html",
         "https://artsci.tamu.edu/economics/academics/tuition-fees.html"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-texas-a-m-university-economics-phd"
     },
     {
       "institution": "Texas State University",
@@ -4563,7 +4769,8 @@
         "https://mycatalog.txstate.edu/graduate/admission-information/application-deadlines/",
         "https://mycatalog.txstate.edu/graduate/admission-information/masters-doctoral-degree-seeking-applicants/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-texas-state-university-economics-phd"
     },
     {
       "institution": "Texas Tech University",
@@ -4583,7 +4790,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v24"
+      "extractor_revision": "2026-11-29-admissions-v24",
+      "programme_id": "us-texas-tech-university-economics-phd"
     },
     {
       "institution": "Thammasat University",
@@ -4603,7 +4811,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v19",
+      "programme_id": "th-thammasat-university-economics-phd"
     },
     {
       "institution": "Tilburg University",
@@ -4623,7 +4832,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v22"
+      "extractor_revision": "2026-11-29-admissions-v22",
+      "programme_id": "nl-tilburg-university-economics-phd"
     },
     {
       "institution": "Tohoku University",
@@ -4643,7 +4853,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "programme_id": "jp-tohoku-university-economics-phd"
     },
     {
       "institution": "Tokai University",
@@ -4666,7 +4877,8 @@
         "https://www.tokai-seikei.jp/admission",
         "https://www.tokai-seikei.jp/admissioninformation"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "jp-tokai-university-economics-phd"
     },
     {
       "institution": "Tor Vergata University of Rome",
@@ -4689,7 +4901,8 @@
         "https://economia.uniroma2.it/phd/ef/",
         "https://economia.uniroma2.it/phd/ef/funding/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "it-tor-vergata-university-of-rome-economics-phd"
     },
     {
       "institution": "Toulouse School of Economics",
@@ -4714,7 +4927,8 @@
         "https://www.tse-fr.eu/doctoral-program",
         "https://www.tse-fr.eu/master-economic-theory-and-econometrics"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "fr-toulouse-school-of-economics-economics-phd"
     },
     {
       "institution": "Trinity College Dublin",
@@ -4736,7 +4950,8 @@
         "https://www.tcd.ie/economics/programmes/postgraduate/phd-in-economics-/admission-requirements/",
         "https://www.tcd.ie/economics/programmes/postgraduate/phd-in-economics-/funding-opportunities/"
       ],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v19",
+      "programme_id": "ie-trinity-college-dublin-economics-phd"
     },
     {
       "institution": "Tsinghua University",
@@ -4756,7 +4971,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v24"
+      "extractor_revision": "2026-11-29-admissions-v24",
+      "programme_id": "cn-tsinghua-university-economics-phd"
     },
     {
       "institution": "Tufts University",
@@ -4781,7 +4997,8 @@
         "https://asegrad.tufts.edu/applying/admissions-process",
         "https://asegrad.tufts.edu/applying/application-deadlines"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-tufts-university-economics-phd"
     },
     {
       "institution": "UC, Davis",
@@ -4801,7 +5018,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-23-admissions-v8"
+      "extractor_revision": "2026-11-23-admissions-v8",
+      "programme_id": "us-uc-davis-economics-phd"
     },
     {
       "institution": "UC, Irvine",
@@ -4821,7 +5039,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "programme_id": "us-uc-irvine-economics-phd"
     },
     {
       "institution": "UC, Los Angeles",
@@ -4841,7 +5060,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-uc-los-angeles-economics-phd"
     },
     {
       "institution": "UC, Merced",
@@ -4861,7 +5081,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v24"
+      "extractor_revision": "2026-11-29-admissions-v24",
+      "programme_id": "us-uc-merced-economics-phd"
     },
     {
       "institution": "UC, San Diego",
@@ -4881,7 +5102,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-28-admissions-v20"
+      "extractor_revision": "2026-11-28-admissions-v20",
+      "programme_id": "us-uc-san-diego-economics-phd"
     },
     {
       "institution": "UC, Santa Barbara",
@@ -4902,7 +5124,8 @@
         "https://econ.ucsb.edu/programs/graduate",
         "https://econ.ucsb.edu/programs/graduate/apply"
       ],
-      "extractor_revision": "2026-11-28-admissions-v20"
+      "extractor_revision": "2026-11-28-admissions-v20",
+      "programme_id": "us-uc-santa-barbara-economics-phd"
     },
     {
       "institution": "UMass Amherst",
@@ -4925,7 +5148,8 @@
         "https://www.umass.edu/economics/academics/graduate/conference-workshops",
         "https://www.umass.edu/economics/admissions"
       ],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "programme_id": "us-umass-amherst-economics-phd"
     },
     {
       "institution": "Umeå University",
@@ -4947,7 +5171,8 @@
       "investigated_urls": [
         "https://www.umu.se/en/usbe/education/doctoral-studies/economics/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "se-umea-university-economics-phd"
     },
     {
       "institution": "UNC-Chapel Hill",
@@ -4969,7 +5194,8 @@
       "investigated_urls": [
         "https://gradschool.unc.edu/degree-programs/#594"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-unc-chapel-hill-economics-phd"
     },
     {
       "institution": "Universidad de los Andes",
@@ -4991,7 +5217,8 @@
       "investigated_urls": [
         "https://economia.uniandes.edu.co/es/programas/doctorado-en-economia/proceso-de-admisiones-doctorado"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "co-universidad-de-los-andes-economics-phd"
     },
     {
       "institution": "Universidad de San Andrés",
@@ -5011,7 +5238,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v19",
+      "programme_id": "ar-universidad-de-san-andres-economics-phd"
     },
     {
       "institution": "Universidad del CEMA",
@@ -5035,7 +5263,8 @@
         "https://ftp.ucema.edu.ar/admision-de-posgrado",
         "https://ftp.ucema.edu.ar/posgrado/doctorado-en-economia"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "ar-universidad-del-cema-economics-phd"
     },
     {
       "institution": "Universidad del Rosario",
@@ -5057,7 +5286,8 @@
       "investigated_urls": [
         "https://urosario.edu.co/doctorado-en-economia"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "co-universidad-del-rosario-economics-phd"
     },
     {
       "institution": "Universidad Nacional Autónoma de México",
@@ -5080,7 +5310,8 @@
         "https://www.economicas.unam.mx/posgrados/economia/doctorado/convocatoria",
         "https://www.economicas.unam.mx/posgrados/economia/formatos"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "mx-universidad-nacional-autonoma-de-mexico-economics-phd"
     },
     {
       "institution": "Universidad Torcuato Di Tella",
@@ -5102,7 +5333,8 @@
       "investigated_urls": [
         "https://www.utdt.edu/posgrados"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "ar-universidad-torcuato-di-tella-economics-phd"
     },
     {
       "institution": "University at Albany",
@@ -5127,7 +5359,8 @@
         "https://www.albany.edu/admissions/admissions-partnership-programs",
         "https://www.albany.edu/economics/programs/phd-economics"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-university-at-albany-economics-phd"
     },
     {
       "institution": "University at Buffalo",
@@ -5152,7 +5385,8 @@
         "https://www.buffalo.edu/grad/explore/admissions/apply.html",
         "https://www.buffalo.edu/grad/programs/economics-phd.html"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-university-at-buffalo-economics-phd"
     },
     {
       "institution": "University College Cork",
@@ -5176,7 +5410,8 @@
         "https://www.ucc.ie/en/business-school/programmes/phdcommerceeconomics/",
         "https://www.ucc.ie/en/doctoral-institute/prospectivestudents/howtoapply/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "ie-university-college-cork-economics-phd"
     },
     {
       "institution": "University College Dublin",
@@ -5196,7 +5431,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v24"
+      "extractor_revision": "2026-11-29-admissions-v24",
+      "programme_id": "ie-university-college-dublin-economics-phd"
     },
     {
       "institution": "University College London",
@@ -5216,7 +5452,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v24"
+      "extractor_revision": "2026-11-29-admissions-v24",
+      "programme_id": "uk-university-college-london-economics-phd"
     },
     {
       "institution": "University of Adelaide",
@@ -5236,7 +5473,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "au-university-of-adelaide-economics-phd"
     },
     {
       "institution": "University of Alabama",
@@ -5258,7 +5496,8 @@
       "investigated_urls": [
         "https://manderson.culverhouse.ua.edu/ph-d-programs/economics-phd/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-university-of-alabama-economics-phd"
     },
     {
       "institution": "University of Alberta",
@@ -5278,7 +5517,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v24"
+      "extractor_revision": "2026-11-29-admissions-v24",
+      "programme_id": "ca-university-of-alberta-economics-phd"
     },
     {
       "institution": "University of Alicante",
@@ -5302,7 +5542,8 @@
         "https://sa.ua.es/en/preinscripcion-doctorado/how-to-apply-phd.html",
         "https://sa.ua.es/en/preinscripcion-doctorado/results-of-the-admission-process-phd.html"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "es-university-of-alicante-economics-phd"
     },
     {
       "institution": "University of Amsterdam",
@@ -5322,7 +5563,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v24"
+      "extractor_revision": "2026-11-29-admissions-v24",
+      "programme_id": "nl-university-of-amsterdam-economics-phd"
     },
     {
       "institution": "University of Antwerp",
@@ -5346,7 +5588,8 @@
         "https://www.uantwerpen.be/en/research/phd/admission-and-enrolment/",
         "https://www.uantwerpen.be/en/study/admission-and-enrolment/enrolment/how-and-when/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "be-university-of-antwerp-economics-phd"
     },
     {
       "institution": "University of Arizona",
@@ -5371,7 +5614,8 @@
         "https://eller.arizona.edu/contact",
         "https://eller.arizona.edu/programs/doctoral/economics/admissions"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-university-of-arizona-economics-phd"
     },
     {
       "institution": "University of Arkansas",
@@ -5395,7 +5639,8 @@
         "https://walton.uark.edu/graduate-programs/apply.php",
         "https://walton.uark.edu/graduate-programs/phd-programs/economics.php"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-university-of-arkansas-economics-phd"
     },
     {
       "institution": "University of Auckland",
@@ -5417,7 +5662,8 @@
       "investigated_urls": [
         "https://www.auckland.ac.nz/en/study/applications-and-admissions/how-to-apply/postgraduate-application-closing-dates.html"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "nz-university-of-auckland-economics-phd"
     },
     {
       "institution": "University of Barcelona",
@@ -5441,7 +5687,8 @@
         "https://www.ub.edu/school-economics/contact-form/",
         "https://www.ub.edu/school-economics/phd-in-economics/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "es-university-of-barcelona-economics-phd"
     },
     {
       "institution": "University of Basel",
@@ -5461,7 +5708,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "programme_id": "ch-university-of-basel-economics-phd"
     },
     {
       "institution": "University of Bath",
@@ -5485,7 +5733,8 @@
         "https://www.bath.ac.uk/courses/postgraduate-research/phd-economics-full-time/",
         "https://www.bath.ac.uk/guides/how-to-apply-for-doctoral-study/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "uk-university-of-bath-economics-phd"
     },
     {
       "institution": "University of Bayreuth",
@@ -5507,7 +5756,8 @@
       "investigated_urls": [
         "https://www.bayrew.uni-bayreuth.de/en/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "de-university-of-bayreuth-economics-phd"
     },
     {
       "institution": "University of Belgarde",
@@ -5527,7 +5777,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v24"
+      "extractor_revision": "2026-11-29-admissions-v24",
+      "programme_id": "rs-university-of-belgarde-economics-phd"
     },
     {
       "institution": "University of Bergamo",
@@ -5551,7 +5802,8 @@
         "https://www.unibg.it/ateneo/amministrazione/bandi-gara-e-contratti/atti-relativi-programmazione-lavori-opere-servizi-e",
         "https://www.unibg.it/bandi/terzo-bando-concorso-lammissione-corsi-dottorato-ricerca-xlii-ciclo"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "it-university-of-bergamo-economics-phd"
     },
     {
       "institution": "University of Bergen",
@@ -5574,7 +5826,8 @@
         "https://www.uib.no/en/faculty-of-social-sciences/department-of-economics",
         "https://www.uib.no/en/faculty-of-social-sciences/for-phd-candidates-at-the-faculty-of-social-sciences/admission-to-the-phd-programme-at-the-faculty-of-social-sciences"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "no-university-of-bergen-economics-phd"
     },
     {
       "institution": "University of Bern",
@@ -5598,7 +5851,8 @@
         "https://www.unibe.ch/studies/dates/semesterdates/index_eng.html",
         "https://www.unibe.ch/studies/programs/doctorate/application/index_eng.html"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "ch-university-of-bern-economics-phd"
     },
     {
       "institution": "University of Birmingham",
@@ -5618,7 +5872,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v24"
+      "extractor_revision": "2026-11-29-admissions-v24",
+      "programme_id": "uk-university-of-birmingham-economics-phd"
     },
     {
       "institution": "University of Bologna",
@@ -5642,7 +5897,8 @@
         "https://phd.unibo.it/economics/en/admission/selection-procedure",
         "https://phd.unibo.it/economics/en/admission/timeline-and-deadlines-overview"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "it-university-of-bologna-economics-phd"
     },
     {
       "institution": "University of Bonn",
@@ -5666,7 +5922,8 @@
         "https://www.econ.uni-bonn.de/bgse/en/apply-now",
         "https://www.econ.uni-bonn.de/bgse/en/doctoral-program/program-overview"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "de-university-of-bonn-economics-phd"
     },
     {
       "institution": "University of Bordeaux",
@@ -5689,7 +5946,8 @@
         "https://doctorat.u-bordeaux.fr/en/before-phd/apply-for-phd",
         "https://doctorat.u-bordeaux.fr/en/before-phd/apply-for-phd/apply-doctoral-school"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "fr-university-of-bordeaux-economics-phd"
     },
     {
       "institution": "University of Brasília",
@@ -5711,7 +5969,8 @@
       "investigated_urls": [
         "https://sigaa.unb.br/sigaa/public/programa/processo_seletivo.jsf?id=1198&lc=pt_BR"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "br-university-of-brasilia-economics-phd"
     },
     {
       "institution": "University of Bristol",
@@ -5735,7 +5994,8 @@
         "https://www.bristol.ac.uk/students/support/finances/student-loans/masters-loan/",
         "https://www.bristol.ac.uk/study/postgraduate/fees-and-funding/funding/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "uk-university-of-bristol-economics-phd"
     },
     {
       "institution": "University of British Columbia",
@@ -5757,7 +6017,8 @@
         "https://www.grad.ubc.ca/deadlines",
         "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/phd-economics"
       ],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "programme_id": "ca-university-of-british-columbia-economics-phd"
     },
     {
       "institution": "University of Buenos Aires",
@@ -5777,7 +6038,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "ar-university-of-buenos-aires-economics-phd"
     },
     {
       "institution": "University of Calgary",
@@ -5801,7 +6063,8 @@
         "https://grad.ucalgary.ca/future-students/admissions/future-contacts",
         "https://grad.ucalgary.ca/future-students/graduate/discover-opportunities/explore-programs/economics-phd"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "ca-university-of-calgary-economics-phd"
     },
     {
       "institution": "University of California, Berkeley",
@@ -5821,7 +6084,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-28-admissions-v20"
+      "extractor_revision": "2026-11-28-admissions-v20",
+      "programme_id": "us-university-of-california-berkeley-economics-phd"
     },
     {
       "institution": "University of Cambridge",
@@ -5843,7 +6107,8 @@
         "https://www.postgraduate.study.cam.ac.uk/courses/directory/ececpdpec",
         "https://www.postgraduate.study.cam.ac.uk/funding/doctoral-training-programmes"
       ],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "programme_id": "uk-university-of-cambridge-economics-phd"
     },
     {
       "institution": "University of Campinas",
@@ -5863,7 +6128,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v19",
+      "programme_id": "br-university-of-campinas-economics-phd"
     },
     {
       "institution": "University of Canterbury",
@@ -5883,7 +6149,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v19",
+      "programme_id": "nz-university-of-canterbury-economics-phd"
     },
     {
       "institution": "University of Cape Town",
@@ -5905,7 +6172,8 @@
       "investigated_urls": [
         "https://commerce.uct.ac.za/school-economics/programmes-postgraduate/phd-economics-coursework-and-dissertation"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "za-university-of-cape-town-economics-phd"
     },
     {
       "institution": "University of Carlos III of Madrid",
@@ -5927,7 +6195,8 @@
       "investigated_urls": [
         "https://economics.uc3m.es/home-phd/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "es-university-of-carlos-iii-of-madrid-economics-phd"
     },
     {
       "institution": "University of Chicago",
@@ -5947,7 +6216,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-28-admissions-v20"
+      "extractor_revision": "2026-11-28-admissions-v20",
+      "programme_id": "us-university-of-chicago-economics-phd"
     },
     {
       "institution": "University of Chile",
@@ -5970,7 +6240,8 @@
         "https://filosofia.uchile.cl/admision",
         "https://filosofia.uchile.cl/postgrados/42569/economia"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "cl-university-of-chile-economics-phd"
     },
     {
       "institution": "University of Coimbra / University of Minho",
@@ -5994,7 +6265,8 @@
         "https://www.eeg.uminho.pt/en/study/Doutoramentos/como-concorrer/Pages/Doutoramento-em-Economia-e-Financas.aspx",
         "https://www.eeg.uminho.pt/en/study/Pages/scholarships_academic_awards.aspx"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "pt-university-of-coimbra-university-of-minho-economics-phd"
     },
     {
       "institution": "University of Cologne",
@@ -6016,7 +6288,8 @@
         "https://cgs.uni-koeln.de/en/economics/phd-programme/application",
         "https://cgs.uni-koeln.de/en/general-information/interested-candidates/application-information"
       ],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v19",
+      "programme_id": "de-university-of-cologne-economics-phd"
     },
     {
       "institution": "University of Colorado Boulder",
@@ -6041,7 +6314,8 @@
         "https://www.colorado.edu/graduateschool/admissions",
         "https://www.colorado.edu/graduateschool/admissions/where-begin"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-university-of-colorado-boulder-economics-phd"
     },
     {
       "institution": "University of Connecticut",
@@ -6063,7 +6337,8 @@
       "investigated_urls": [
         "https://econ.uconn.edu/apply/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-university-of-connecticut-economics-phd"
     },
     {
       "institution": "University of Copenhagen",
@@ -6087,7 +6362,8 @@
         "https://www.economics.ku.dk/phd/enrolment/scholarships/",
         "https://www.economics.ku.dk/phd/til-ansoegere/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "dk-university-of-copenhagen-economics-phd"
     },
     {
       "institution": "University of Cyprus",
@@ -6107,7 +6383,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "programme_id": "cy-university-of-cyprus-economics-phd"
     },
     {
       "institution": "University of Delaware",
@@ -6127,7 +6404,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "programme_id": "us-university-of-delaware-economics-phd"
     },
     {
       "institution": "University of Duisburg-Essen",
@@ -6151,7 +6429,8 @@
         "https://www.wiwi.uni-due.de/en/studium/studierendenbetreuung/wiwi-plus/bewerbung-wiwi/",
         "https://www.wiwi.uni-due.de/en/teaching/find-out-more/scholarships/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "de-university-of-duisburg-essen-economics-phd"
     },
     {
       "institution": "University of Dundee",
@@ -6171,7 +6450,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "programme_id": "uk-university-of-dundee-economics-phd"
     },
     {
       "institution": "University of East Anglia",
@@ -6194,7 +6474,8 @@
         "https://research-portal.uea.ac.uk/en/organisations/school-of-economics/",
         "https://research-portal.uea.ac.uk/en/publications/an-application-of-the-panel-hurdle-model-to-experimental-data/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "uk-university-of-east-anglia-economics-phd"
     },
     {
       "institution": "University of Edinburgh",
@@ -6216,7 +6497,8 @@
         "https://study.ed.ac.uk/programmes/postgraduate-research-fees?programme_code=PRPHDECNMC2F&year=2027",
         "https://study.ed.ac.uk/programmes/postgraduate-research/278-economics"
       ],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v19",
+      "programme_id": "uk-university-of-edinburgh-economics-phd"
     },
     {
       "institution": "University of Essex",
@@ -6236,7 +6518,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "uk-university-of-essex-economics-phd"
     },
     {
       "institution": "University of Exeter",
@@ -6260,7 +6543,8 @@
         "https://www.exeter.ac.uk/masters-degrees/mres-economics/",
         "https://www.exeter.ac.uk/study/funding/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "uk-university-of-exeter-economics-phd"
     },
     {
       "institution": "University of Florence",
@@ -6284,7 +6568,8 @@
         "https://www.phd-delos.unifi.it/vp-142-selection-procedure-and-applications.html",
         "https://www.phd-delos.unifi.it/vp-222-scholarships.html"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "it-university-of-florence-economics-phd"
     },
     {
       "institution": "University of Florida",
@@ -6306,7 +6591,8 @@
       "investigated_urls": [
         "https://economics.clas.ufl.edu/academics/phd/application-information/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-university-of-florida-economics-phd"
     },
     {
       "institution": "University of Fort Hare",
@@ -6326,7 +6612,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v21"
+      "extractor_revision": "2026-11-29-admissions-v21",
+      "programme_id": "za-university-of-fort-hare-economics-phd"
     },
     {
       "institution": "University of Freiburg",
@@ -6348,7 +6635,8 @@
       "investigated_urls": [
         "https://uni-freiburg.de/wvf-en/doctorate-and-habilitation/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "de-university-of-freiburg-economics-phd"
     },
     {
       "institution": "University of Fribourg",
@@ -6368,7 +6656,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "programme_id": "ch-university-of-fribourg-economics-phd"
     },
     {
       "institution": "University of Galway",
@@ -6392,7 +6681,8 @@
         "https://www.universityofgalway.ie/business-public-policy-law/cairnes/subjectareas/economics/prospective/phd/funding/",
         "https://www.universityofgalway.ie/economics/prospective/phd/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "ie-university-of-galway-economics-phd"
     },
     {
       "institution": "University of Geneva",
@@ -6412,7 +6702,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "ch-university-of-geneva-economics-phd"
     },
     {
       "institution": "University of Genoa",
@@ -6436,7 +6727,8 @@
         "https://corsi.unige.it/en/info/studenti-scadenze",
         "https://corsi.unige.it/info/futuri-studenti-bando-di-ammissione"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "it-university-of-genoa-economics-phd"
     },
     {
       "institution": "University of Georgia",
@@ -6456,7 +6748,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-university-of-georgia-economics-phd"
     },
     {
       "institution": "University of Ghana",
@@ -6479,7 +6772,8 @@
         "https://www.ug.edu.gh/economics/academics/graduate-admission",
         "https://www.ug.edu.gh/economics/academics/undergraduate-admission"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "gh-university-of-ghana-economics-phd"
     },
     {
       "institution": "University of Glasgow",
@@ -6503,7 +6797,8 @@
         "https://www.gla.ac.uk/colleges/socialsciences/studentfundingopportunities/postgraduateresearch/sanctuaryphdscholarship/",
         "https://www.gla.ac.uk/postgraduate/research/economics/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "uk-university-of-glasgow-economics-phd"
     },
     {
       "institution": "University of Goettingen",
@@ -6526,7 +6821,8 @@
         "https://www2.uni-goettingen.de/en/594836.html",
         "https://www2.uni-goettingen.de/en/672079.html"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "de-university-of-goettingen-economics-phd"
     },
     {
       "institution": "University of Gothenburg",
@@ -6546,7 +6842,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v24"
+      "extractor_revision": "2026-11-29-admissions-v24",
+      "programme_id": "se-university-of-gothenburg-economics-phd"
     },
     {
       "institution": "University of Granada",
@@ -6568,7 +6865,8 @@
       "investigated_urls": [
         "https://www.ugr.es/en/study/masters-degree/doctoral-programme-economics-and-business-studies"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "es-university-of-granada-economics-phd"
     },
     {
       "institution": "University of Graz",
@@ -6591,7 +6889,8 @@
         "https://volkswirtschaftslehre.uni-graz.at/en/department-of-economics/student-services/doctoral-school-of-economics/",
         "https://volkswirtschaftslehre.uni-graz.at/en/studienservice/doktoratsschule-economics/recommendations/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "at-university-of-graz-economics-phd"
     },
     {
       "institution": "University of Groningen",
@@ -6614,7 +6913,8 @@
         "https://www.rug.nl/education/application-enrolment-tuition-fees/",
         "https://www.rug.nl/research/gradschool-economics-and-business/phd-programme/prospective-phd/admissions-vacancies/admissions"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "nl-university-of-groningen-economics-phd"
     },
     {
       "institution": "University of Guadalajara",
@@ -6634,7 +6934,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v19",
+      "programme_id": "mx-university-of-guadalajara-economics-phd"
     },
     {
       "institution": "University of Guelph",
@@ -6658,7 +6959,8 @@
         "https://www.uoguelph.ca/lang/scholarships-and-awards",
         "https://www.uoguelph.ca/programs/lang/phd-economics"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "ca-university-of-guelph-economics-phd"
     },
     {
       "institution": "University of Hamburg",
@@ -6682,7 +6984,8 @@
         "https://www.wiso.uni-hamburg.de/en/einrichtungen-service/einrichtungen/graduate-school/funding.html",
         "https://www.wiso.uni-hamburg.de/en/forschung/forschungsfoerderung.html"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "de-university-of-hamburg-economics-phd"
     },
     {
       "institution": "University of Hawaii at Manoa",
@@ -6702,7 +7005,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-23-admissions-v9"
+      "extractor_revision": "2026-11-23-admissions-v9",
+      "programme_id": "us-university-of-hawaii-at-manoa-economics-phd"
     },
     {
       "institution": "University of Helsinki",
@@ -6722,7 +7026,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "fi-university-of-helsinki-economics-phd"
     },
     {
       "institution": "University of Hohenheim",
@@ -6742,7 +7047,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "programme_id": "de-university-of-hohenheim-economics-phd"
     },
     {
       "institution": "University of Hong Kong",
@@ -6762,7 +7068,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v24"
+      "extractor_revision": "2026-11-29-admissions-v24",
+      "programme_id": "hk-university-of-hong-kong-economics-phd"
     },
     {
       "institution": "University of Houston",
@@ -6786,7 +7093,8 @@
         "https://www.uh.edu/class/economics/graduate/fellowships/",
         "https://www.uh.edu/graduate-school/admissions/fast-track-admissions/index.php"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-university-of-houston-economics-phd"
     },
     {
       "institution": "University of Illinois at Urbana-Champaign",
@@ -6811,7 +7119,8 @@
         "https://economics.illinois.edu/admissions/ms-economic-modeling-ai-data-science-emaids-admissions",
         "https://economics.illinois.edu/admissions/phd-admissions"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-university-of-illinois-at-urbana-champaign-economics-phd"
     },
     {
       "institution": "University of Illinois Chicago",
@@ -6834,7 +7143,8 @@
         "https://econ.uic.edu/graduate/admissions/application-deadlines/",
         "https://econ.uic.edu/graduate/phd-economics/funding/"
       ],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "programme_id": "us-university-of-illinois-chicago-economics-phd"
     },
     {
       "institution": "University of Innsbruck / JKU Linz",
@@ -6858,7 +7168,8 @@
         "https://www.uibk.ac.at/en/admission-department/application-and-admission-deadlines/",
         "https://www.uibk.ac.at/en/programmes/phd-program-in-economics-and-statistics/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "at-university-of-innsbruck-jku-linz-economics-phd"
     },
     {
       "institution": "University of International Business and Economics",
@@ -6878,7 +7189,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v19",
+      "programme_id": "cn-university-of-international-business-and-economics-economics-phd"
     },
     {
       "institution": "University of Johannesburg",
@@ -6898,7 +7210,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v19",
+      "programme_id": "za-university-of-johannesburg-economics-phd"
     },
     {
       "institution": "University of Kansas",
@@ -6921,7 +7234,8 @@
         "https://economics.ku.edu/graduate-admission",
         "https://economics.ku.edu/phd-program"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-university-of-kansas-economics-phd"
     },
     {
       "institution": "University of Kent",
@@ -6945,7 +7259,8 @@
         "https://www.kent.ac.uk/courses/postgraduate/208/economics",
         "https://www.kent.ac.uk/courses/postgraduate/apply"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "uk-university-of-kent-economics-phd"
     },
     {
       "institution": "University of Kentucky",
@@ -6968,7 +7283,8 @@
         "https://academics.uky.edu/apply",
         "https://academics.uky.edu/programs/doctoral/economics"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-university-of-kentucky-economics-phd"
     },
     {
       "institution": "University of Kiel",
@@ -6988,7 +7304,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "programme_id": "de-university-of-kiel-economics-phd"
     },
     {
       "institution": "University of Konstanz",
@@ -7008,7 +7325,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "de-university-of-konstanz-economics-phd"
     },
     {
       "institution": "University of Lancaster",
@@ -7032,7 +7350,8 @@
         "https://www.lancaster.ac.uk/lums/phd/funding/",
         "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/economics-phd-integrated/2027/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "uk-university-of-lancaster-economics-phd"
     },
     {
       "institution": "University of Lausanne",
@@ -7052,7 +7371,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "ch-university-of-lausanne-economics-phd"
     },
     {
       "institution": "University of Leeds",
@@ -7072,7 +7392,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "uk-university-of-leeds-economics-phd"
     },
     {
       "institution": "University of Leicester",
@@ -7092,7 +7413,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "programme_id": "uk-university-of-leicester-economics-phd"
     },
     {
       "institution": "University of Limerick",
@@ -7116,7 +7438,8 @@
         "https://www.ul.ie/study/postgraduate/economics-masters-or-phd",
         "https://www.ul.ie/study/postgraduate/economics-masters-or-phd/fees"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "ie-university-of-limerick-economics-phd"
     },
     {
       "institution": "University of Lisbon",
@@ -7140,7 +7463,8 @@
         "https://www.iseg.ulisboa.pt/secretaria/en/applications/crediting/re-entry/",
         "https://www.iseg.ulisboa.pt/secretaria/en/applications/doctoral-applications/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "pt-university-of-lisbon-economics-phd"
     },
     {
       "institution": "University of Liverpool",
@@ -7160,7 +7484,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "uk-university-of-liverpool-economics-phd"
     },
     {
       "institution": "University of Liège",
@@ -7180,7 +7505,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v23"
+      "extractor_revision": "2026-11-29-admissions-v23",
+      "programme_id": "be-university-of-liege-economics-phd"
     },
     {
       "institution": "University of Ljubljana",
@@ -7202,7 +7528,8 @@
       "investigated_urls": [
         "https://www.ef.uni-lj.si/en/study/doctoral-programme-in-economics-and-business"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "si-university-of-ljubljana-economics-phd"
     },
     {
       "institution": "University of Luxembourg",
@@ -7222,7 +7549,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "programme_id": "lu-university-of-luxembourg-economics-phd"
     },
     {
       "institution": "University of Lyon (ED SEG)",
@@ -7244,7 +7572,8 @@
       "investigated_urls": [
         "https://edseg.universite-lyon.fr/how-to-apply--100147.kjsp"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "fr-university-of-lyon-ed-seg-economics-phd"
     },
     {
       "institution": "University of Macau",
@@ -7264,7 +7593,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v19",
+      "programme_id": "mo-university-of-macau-economics-phd"
     },
     {
       "institution": "University of Malaga",
@@ -7288,7 +7618,8 @@
         "https://www.uma.es/doctorado/info/12412/premios-extraordinarios-tesis-doctorales/",
         "https://www.uma.es/doctorado/info/154593/admision-tramite-de-la-tesis-doctoral/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "es-university-of-malaga-economics-phd"
     },
     {
       "institution": "University of Malaya",
@@ -7308,7 +7639,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v24"
+      "extractor_revision": "2026-11-29-admissions-v24",
+      "programme_id": "my-university-of-malaya-economics-phd"
     },
     {
       "institution": "University of Manchester",
@@ -7330,7 +7662,8 @@
         "https://www.manchester.ac.uk/study/postgraduate-research/programmes/list/02976/phd-economics/",
         "https://www.manchester.ac.uk/study/postgraduate-research/programmes/list/02976/phd-economics/application-and-selection/"
       ],
-      "extractor_revision": "2026-11-28-admissions-v20"
+      "extractor_revision": "2026-11-28-admissions-v20",
+      "programme_id": "uk-university-of-manchester-economics-phd"
     },
     {
       "institution": "University of Manitoba",
@@ -7353,7 +7686,8 @@
         "https://www.umanitoba.ca/graduate-studies/admissions/programs-of-study/anthropology-phd",
         "https://www.umanitoba.ca/graduate-studies/admissions/programs-of-study/economics-phd"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "ca-university-of-manitoba-economics-phd"
     },
     {
       "institution": "University of Mannheim",
@@ -7375,7 +7709,8 @@
         "https://www.uni-mannheim.de/gess/apply/admission-requirements/for-cdsb/",
         "https://www.uni-mannheim.de/gess/apply/admission-requirements/for-cdse/"
       ],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "programme_id": "de-university-of-mannheim-economics-phd"
     },
     {
       "institution": "University of Maryland",
@@ -7395,7 +7730,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-28-admissions-v20"
+      "extractor_revision": "2026-11-28-admissions-v20",
+      "programme_id": "us-university-of-maryland-economics-phd"
     },
     {
       "institution": "University of Melbourne",
@@ -7415,7 +7751,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "au-university-of-melbourne-economics-phd"
     },
     {
       "institution": "University of Memphis",
@@ -7440,7 +7777,8 @@
         "https://www.memphis.edu/fcbegrad/phd/handbook/3-academic-requirements.php",
         "https://www.memphis.edu/fcbegrad/phd/phd-econ.php"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-university-of-memphis-economics-phd"
     },
     {
       "institution": "University of Michigan",
@@ -7460,7 +7798,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-university-of-michigan-economics-phd"
     },
     {
       "institution": "University of Milan",
@@ -7480,7 +7819,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-23-admissions-v8"
+      "extractor_revision": "2026-11-23-admissions-v8",
+      "programme_id": "it-university-of-milan-economics-phd"
     },
     {
       "institution": "University of Milano-Bicocca",
@@ -7502,7 +7842,8 @@
       "investigated_urls": [
         "https://dems.unimib.it/en/programmes/post-lauream/phd-economics-statistics-and-data-science"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "it-university-of-milano-bicocca-economics-phd"
     },
     {
       "institution": "University of Minnesota",
@@ -7524,7 +7865,8 @@
         "https://cla.umn.edu/economics/graduate/how-apply-phd-program",
         "https://cla.umn.edu/economics/graduate/how-apply/application-checklist"
       ],
-      "extractor_revision": "2026-11-28-admissions-v20"
+      "extractor_revision": "2026-11-28-admissions-v20",
+      "programme_id": "us-university-of-minnesota-economics-phd"
     },
     {
       "institution": "University of Mississippi",
@@ -7549,7 +7891,8 @@
         "https://olemiss.edu/economics/graduateprograms/",
         "https://olemiss.edu/programs/libarts/phd-in-economics/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-university-of-mississippi-economics-phd"
     },
     {
       "institution": "University of Missouri",
@@ -7572,7 +7915,8 @@
         "https://economics.missouri.edu/grad/apply",
         "https://economics.missouri.edu/grad/apply#phd"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-university-of-missouri-economics-phd"
     },
     {
       "institution": "University of Missouri-Kansas City",
@@ -7596,7 +7940,8 @@
         "https://shss.umkc.edu/affordability/",
         "https://shss.umkc.edu/areas-of-study/economics/economics-phd.php"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-university-of-missouri-kansas-city-economics-phd"
     },
     {
       "institution": "University of Montreal",
@@ -7618,7 +7963,8 @@
         "https://admission.umontreal.ca/admission/",
         "https://admission.umontreal.ca/programmes/doctorat-en-sciences-economiques/"
       ],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v19",
+      "programme_id": "ca-university-of-montreal-economics-phd"
     },
     {
       "institution": "University of Münster",
@@ -7640,7 +7986,8 @@
       "investigated_urls": [
         "https://www.wiwi.uni-muenster.de/fakultaet/en/research/doctorate"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "de-university-of-munster-economics-phd"
     },
     {
       "institution": "University of Nairobi",
@@ -7660,7 +8007,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v19",
+      "programme_id": "ke-university-of-nairobi-economics-phd"
     },
     {
       "institution": "University of Namur",
@@ -7682,7 +8030,8 @@
       "investigated_urls": [
         "https://www.unamur.be/en/emcp/economy"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "be-university-of-namur-economics-phd"
     },
     {
       "institution": "University of Naples Federico II",
@@ -7704,7 +8053,8 @@
       "investigated_urls": [
         "https://www.dises.unina.it/dottorati-di-ricerca/phd-in-economics"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "it-university-of-naples-federico-ii-economics-phd"
     },
     {
       "institution": "University of Navarra",
@@ -7727,7 +8077,8 @@
         "https://en.unav.edu/web/doctoral-program-in-economics-and-business",
         "https://en.unav.edu/web/doctoral-program-in-economics-and-business/admission"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "es-university-of-navarra-economics-phd"
     },
     {
       "institution": "University of Nebraska--Lincoln",
@@ -7750,7 +8101,8 @@
         "https://business.unl.edu/apply/",
         "https://business.unl.edu/graduate-programs/phd-programs/phd-economics/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-university-of-nebraska-lincoln-economics-phd"
     },
     {
       "institution": "University of Neuchatel",
@@ -7770,7 +8122,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v19",
+      "programme_id": "ch-university-of-neuchatel-economics-phd"
     },
     {
       "institution": "University of Nevada, Reno",
@@ -7790,7 +8143,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-university-of-nevada-reno-economics-phd"
     },
     {
       "institution": "University of New Hampshire",
@@ -7810,7 +8164,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v19",
+      "programme_id": "us-university-of-new-hampshire-economics-phd"
     },
     {
       "institution": "University of New Mexico",
@@ -7835,7 +8190,8 @@
         "https://econ.unm.edu/resources/funding-opportunities/gs-gives-internship-support.html",
         "https://econ.unm.edu/resources/funding-opportunities/mummert-research-fellowship.html"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-university-of-new-mexico-economics-phd"
     },
     {
       "institution": "University of North Carolina at Greensboro (Economics concentration)",
@@ -7858,7 +8214,8 @@
         "https://www.uncg.edu/costs-aid-scholarships/",
         "https://www.uncg.edu/degrees/business-administration-ph-d-economics-concentration/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-university-of-north-carolina-at-greensboro-economics-concentration-economics-phd"
     },
     {
       "institution": "University of Notre Dame",
@@ -7878,7 +8235,8 @@
       "investigated_urls": [
         "https://economics.nd.edu/graduate/admissions-and-funding/"
       ],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v19",
+      "programme_id": "us-university-of-notre-dame-economics-phd"
     },
     {
       "institution": "University of Nottingham",
@@ -7898,7 +8256,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "uk-university-of-nottingham-economics-phd"
     },
     {
       "institution": "University of Nottingham Malaysia",
@@ -7921,7 +8280,8 @@
         "https://www.nottingham.edu.my/Study/Make-an-enquiry/Enquire-now.aspx",
         "https://www.nottingham.edu.my/pgstudy/course/research/economics-phd"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "my-university-of-nottingham-malaysia-economics-phd"
     },
     {
       "institution": "University of Oklahoma",
@@ -7941,7 +8301,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-university-of-oklahoma-economics-phd"
     },
     {
       "institution": "University of Oregon",
@@ -7963,7 +8324,8 @@
         "https://socialsciences.uoregon.edu/economics/apply/declare-major-minor",
         "https://socialsciences.uoregon.edu/economics/apply/graduate-admissions"
       ],
-      "extractor_revision": "2026-11-28-admissions-v20"
+      "extractor_revision": "2026-11-28-admissions-v20",
+      "programme_id": "us-university-of-oregon-economics-phd"
     },
     {
       "institution": "University of Oslo",
@@ -7986,7 +8348,8 @@
         "https://www.sv.uio.no/english/research/phd/application/",
         "https://www.sv.uio.no/english/research/phd/application/phd-fellowship/admission-econ.html"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "no-university-of-oslo-economics-phd"
     },
     {
       "institution": "University of Otago",
@@ -8006,7 +8369,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "nz-university-of-otago-economics-phd"
     },
     {
       "institution": "University of Ottawa",
@@ -8030,7 +8394,8 @@
         "https://www.uottawa.ca/study/graduate-studies/how-to-apply",
         "https://www.uottawa.ca/study/graduate-studies/program-specific-requirements"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "ca-university-of-ottawa-economics-phd"
     },
     {
       "institution": "University of Oxford",
@@ -8050,7 +8415,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "uk-university-of-oxford-economics-phd"
     },
     {
       "institution": "University of Padua",
@@ -8074,7 +8440,8 @@
         "https://www.economia.unipd.it/en/courses/masters/master-business-and-management-mbm/admissions",
         "https://www.economia.unipd.it/en/master-mibs/admission"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "it-university-of-padua-economics-phd"
     },
     {
       "institution": "University of Passau",
@@ -8098,7 +8465,8 @@
         "https://www.wiwi.uni-passau.de/en/research/doctorates/admission/",
         "https://www.wiwi.uni-passau.de/forschung/promotion/zulassung"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "de-university-of-passau-economics-phd"
     },
     {
       "institution": "University of Pennsylvania",
@@ -8121,7 +8489,8 @@
         "https://economics.sas.upenn.edu/graduate/prospective-students/admissions-information-phd-program-economics",
         "https://economics.sas.upenn.edu/graduate/prospective-students/application-guidelines"
       ],
-      "extractor_revision": "2026-11-28-admissions-v20"
+      "extractor_revision": "2026-11-28-admissions-v20",
+      "programme_id": "us-university-of-pennsylvania-economics-phd"
     },
     {
       "institution": "University of Pennsylvania Wharton",
@@ -8144,7 +8513,8 @@
         "https://doctoral.wharton.upenn.edu/contact-us/",
         "https://doctoral.wharton.upenn.edu/overview/degree-requirements/"
       ],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "programme_id": "us-university-of-pennsylvania-wharton-economics-phd"
     },
     {
       "institution": "University of Pittsburgh",
@@ -8168,7 +8538,8 @@
         "https://www.econ.pitt.edu/doctoral/doctoral/admissions",
         "https://www.econ.pitt.edu/doctoral/phd-requirements"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-university-of-pittsburgh-economics-phd"
     },
     {
       "institution": "University of Pompeu Fabra",
@@ -8192,7 +8563,8 @@
         "https://www.upf.edu/web/econ/incoming-students1",
         "https://www.upf.edu/web/masters/1_requisits"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "es-university-of-pompeu-fabra-economics-phd"
     },
     {
       "institution": "University of Porto",
@@ -8214,7 +8586,8 @@
       "investigated_urls": [
         "https://programmes.fep.up.pt/phds/economics/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "pt-university-of-porto-economics-phd"
     },
     {
       "institution": "University of Portsmouth",
@@ -8238,7 +8611,8 @@
         "https://www.port.ac.uk/study/postgraduate-research/funding-your-research-degree/scdtp-bursary",
         "https://www.port.ac.uk/study/postgraduate-research/how-to-apply"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "uk-university-of-portsmouth-economics-phd"
     },
     {
       "institution": "University of Pretoria",
@@ -8258,7 +8632,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v19",
+      "programme_id": "za-university-of-pretoria-economics-phd"
     },
     {
       "institution": "University of Putra Malaysia",
@@ -8278,7 +8653,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "my-university-of-putra-malaysia-economics-phd"
     },
     {
       "institution": "University of Queensland",
@@ -8302,7 +8678,8 @@
         "https://study.uq.edu.au/admissions/phd-mphil-professional-doctorate/application-dates",
         "https://study.uq.edu.au/admissions/phd-mphil-professional-doctorate/before-you-apply"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "au-university-of-queensland-economics-phd"
     },
     {
       "institution": "University of Reading",
@@ -8326,7 +8703,8 @@
         "https://www.reading.ac.uk/economics/phd/fees-and-funding",
         "https://www.reading.ac.uk/economics/phd/how-to-apply-for-a-phd"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "uk-university-of-reading-economics-phd"
     },
     {
       "institution": "University of Rochester",
@@ -8346,7 +8724,8 @@
       "investigated_urls": [
         "https://www.sas.rochester.edu/eco/graduate/apply.html"
       ],
-      "extractor_revision": "2026-11-28-admissions-v20"
+      "extractor_revision": "2026-11-28-admissions-v20",
+      "programme_id": "us-university-of-rochester-economics-phd"
     },
     {
       "institution": "University of Salamanca / Valladolid / Burgos / León",
@@ -8370,7 +8749,8 @@
         "https://doctorado.usal.es/es/doctorado/econom%C3%ADa",
         "https://doctorado.usal.es/es/inscripcion"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "es-university-of-salamanca-valladolid-burgos-leon-economics-phd"
     },
     {
       "institution": "University of Saskatchewan",
@@ -8394,7 +8774,8 @@
         "https://grad.usask.ca/admissions/after-youve-applied.php",
         "https://grad.usask.ca/programs/applied-economics.php"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "ca-university-of-saskatchewan-economics-phd"
     },
     {
       "institution": "University of Sheffield",
@@ -8418,7 +8799,8 @@
         "https://sheffield.ac.uk/economics/postgraduate/phd/apply/research-proposal",
         "https://sheffield.ac.uk/postgraduate/phd/apply"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "uk-university-of-sheffield-economics-phd"
     },
     {
       "institution": "University of Siena",
@@ -8441,7 +8823,8 @@
         "https://phdeconomics.unisi.it/admission-procedure/",
         "https://phdeconomics.unisi.it/admission-procedures/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "it-university-of-siena-economics-phd"
     },
     {
       "institution": "University of South Africa",
@@ -8461,7 +8844,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v19",
+      "programme_id": "za-university-of-south-africa-economics-phd"
     },
     {
       "institution": "University of South Carolina",
@@ -8486,7 +8870,8 @@
         "https://sc.edu/study/colleges_schools/moore/study/phd_programs/admission_requirements/",
         "https://sc.edu/study/colleges_schools/moore/study/phd_programs/admission_requirements/index.php"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-university-of-south-carolina-economics-phd"
     },
     {
       "institution": "University of Southampton",
@@ -8506,7 +8891,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "uk-university-of-southampton-economics-phd"
     },
     {
       "institution": "University of Southern California",
@@ -8531,7 +8917,8 @@
         "https://dornsife.usc.edu/econ/doctoral/admissions/",
         "https://dornsife.usc.edu/econ/doctoral/financial-support/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-university-of-southern-california-economics-phd"
     },
     {
       "institution": "University of St Andrews",
@@ -8553,7 +8940,8 @@
       "investigated_urls": [
         "https://www.st-andrews.ac.uk/business-school/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "uk-university-of-st-andrews-economics-phd"
     },
     {
       "institution": "University of St Gallen",
@@ -8577,7 +8965,8 @@
         "https://www.unisg.ch/en/studying/admission/admission-phd/computer-science/",
         "https://www.unisg.ch/en/studying/admission/admission-phd/economics-and-econometrics/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "ch-university-of-st-gallen-economics-phd"
     },
     {
       "institution": "University of Stavanger",
@@ -8597,7 +8986,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "no-university-of-stavanger-economics-phd"
     },
     {
       "institution": "University of Stirling",
@@ -8621,7 +9011,8 @@
         "https://www.stir.ac.uk/research/research-degrees/how-to-apply-for-our-research-degrees/supporting-documents-for-your-phd-application/",
         "https://www.stir.ac.uk/scholarships/?page=1&nationality=&subject=!padrenullquery&level=Postgraduate%20Research"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "uk-university-of-stirling-economics-phd"
     },
     {
       "institution": "University of Strathclyde",
@@ -8645,7 +9036,8 @@
         "https://www.strath.ac.uk/professionalservices/studentexperience/admissions/feeassessments/",
         "https://www.strath.ac.uk/studywithus/feesfunding/fees/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "uk-university-of-strathclyde-economics-phd"
     },
     {
       "institution": "University of Surrey",
@@ -8665,7 +9057,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v23"
+      "extractor_revision": "2026-11-29-admissions-v23",
+      "programme_id": "uk-university-of-surrey-economics-phd"
     },
     {
       "institution": "University of Sussex",
@@ -8689,7 +9082,8 @@
         "https://www.sussex.ac.uk/study/phd/apply/international-qualifications/english-language-research",
         "https://www.sussex.ac.uk/study/phd/degrees/economics-integrated-phd"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "uk-university-of-sussex-economics-phd"
     },
     {
       "institution": "University of Sydney",
@@ -8711,7 +9105,8 @@
       "investigated_urls": [
         "https://www.sydney.edu.au/courses/courses/pr/doctor-of-philosophy-arts-and-social-sciences0.html"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "au-university-of-sydney-economics-phd"
     },
     {
       "institution": "University of São Paulo",
@@ -8735,7 +9130,8 @@
         "https://fea.usp.br/CIP/permanencia-e-oportunidades-academicas",
         "https://fea.usp.br/economia/pos-graduacao/processo-seletivo/candidato-aluno-regular"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "br-university-of-sao-paulo-economics-phd"
     },
     {
       "institution": "University of Technology Sydney",
@@ -8755,7 +9151,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "au-university-of-technology-sydney-economics-phd"
     },
     {
       "institution": "University of Tennessee, Knoxville",
@@ -8780,7 +9177,8 @@
         "https://haslam.utk.edu/apply/",
         "https://haslam.utk.edu/economics/phd/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-university-of-tennessee-knoxville-economics-phd"
     },
     {
       "institution": "University of Texas at Austin",
@@ -8802,7 +9200,8 @@
       "investigated_urls": [
         "https://liberalarts.utexas.edu/economics/ph-d-program/admissions/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-university-of-texas-at-austin-economics-phd"
     },
     {
       "institution": "University of the Basque Country (joint Quantitative Finance and Economics)",
@@ -8824,7 +9223,8 @@
       "investigated_urls": [
         "https://www.ehu.eus/en/web/doktoregoa/doctorate-quantitative-finance-economics"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "es-university-of-the-basque-country-joint-quantitative-finance-and-economics-economics-phd"
     },
     {
       "institution": "University of the Free State",
@@ -8846,7 +9246,8 @@
       "investigated_urls": [
         "https://www.ufs.ac.za/econ/faculty-of-economic-and-management-sciences-home/departments-and-divisions/economics-home/general/department-home-page/programmes"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "za-university-of-the-free-state-economics-phd"
     },
     {
       "institution": "University of the Western Cape",
@@ -8866,7 +9267,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v19",
+      "programme_id": "za-university-of-the-western-cape-economics-phd"
     },
     {
       "institution": "University of the Witwatersrand",
@@ -8886,7 +9288,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v19",
+      "programme_id": "za-university-of-the-witwatersrand-economics-phd"
     },
     {
       "institution": "University of Tokyo",
@@ -8910,7 +9313,8 @@
         "https://www.student.e.u-tokyo.ac.jp/is/ns-scholarship-e.html",
         "https://www.student.e.u-tokyo.ac.jp/is/ns-scholarship.html"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "jp-university-of-tokyo-economics-phd"
     },
     {
       "institution": "University of Toronto",
@@ -8932,7 +9336,8 @@
         "https://www.economics.utoronto.ca/index.php/index/graduate/ma",
         "https://www.economics.utoronto.ca/index.php/index/graduate/phd"
       ],
-      "extractor_revision": "2026-11-28-admissions-v20"
+      "extractor_revision": "2026-11-28-admissions-v20",
+      "programme_id": "ca-university-of-toronto-economics-phd"
     },
     {
       "institution": "University of Trento",
@@ -8956,7 +9361,8 @@
         "https://www.economia.unitn.it/en/dottorato/ecofin/admission-to-the-second-and-third-year-and-final-exam",
         "https://www.economia.unitn.it/en/dottorato/susteems/admission-to-the-phd-thesis-review-procedure-and-final-examination"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "it-university-of-trento-economics-phd"
     },
     {
       "institution": "University of Turin",
@@ -8980,7 +9386,8 @@
         "https://www.phdpareto.carloalberto.org/how-to-apply/",
         "https://www.phdpareto.carloalberto.org/timeline-and-deadlines/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "it-university-of-turin-economics-phd"
     },
     {
       "institution": "University of Tübingen",
@@ -9004,7 +9411,8 @@
         "https://uni-tuebingen.de/en/faculties/faculty-of-economics-and-social-sciences/studies/application/",
         "https://uni-tuebingen.de/en/study/application-and-enrollment/doctoral-studies-at-the-university-of-tuebingen/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "de-university-of-tubingen-economics-phd"
     },
     {
       "institution": "University of Utah",
@@ -9025,7 +9433,8 @@
         "https://econ.utah.edu/economics-scholarships.php",
         "https://econ.utah.edu/phd-program/phd-admissions.php"
       ],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "programme_id": "us-university-of-utah-economics-phd"
     },
     {
       "institution": "University of Valencia",
@@ -9048,7 +9457,8 @@
         "https://www.uv.es/uvweb/economic-analysis-department/en/doctoral-studies-/phd-programmes-related-department/doctoral-studies-programme-industrial-economy/doctoral-programme-industrial-economics-1285854461141/Titulacio.html?id=1285887589327&p2=2-1",
         "https://www.uv.es/uvweb/economic-analysis-department/en/doctoral-studies-/phd-programmes-related-department/doctoral-studies-programme-industrial-economy/doctoral-programme-industrial-economics-1285854461141/Titulacio.html?id=1285887589327&plantilla=010/Page/TPGDetaill&p2=5-1"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "es-university-of-valencia-economics-phd"
     },
     {
       "institution": "University of Verona",
@@ -9071,7 +9481,8 @@
         "https://www.corsi.univr.it/?ent=cs&id=1008&lang=en&menu=iscriversi&tab=comeiscriversi",
         "https://www.corsi.univr.it/?ent=cs&id=1008&menu=iscriversi&tab=comeiscriversi&lang=en"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "it-university-of-verona-economics-phd"
     },
     {
       "institution": "University of Victoria",
@@ -9095,7 +9506,8 @@
         "https://www.uvic.ca/graduate/admissions/admission-requirements/index.php",
         "https://www.uvic.ca/graduate/programs/graduate-programs/credential-pages/economics-cred/economics-phd.php"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "ca-university-of-victoria-economics-phd"
     },
     {
       "institution": "University of Vienna",
@@ -9115,7 +9527,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "at-university-of-vienna-economics-phd"
     },
     {
       "institution": "University of Virginia",
@@ -9139,7 +9552,8 @@
         "https://economics.virginia.edu/contact-us",
         "https://economics.virginia.edu/prerequisites-requirements"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-university-of-virginia-economics-phd"
     },
     {
       "institution": "University of Waikato",
@@ -9163,7 +9577,8 @@
         "https://www.waikato.ac.nz/study/papers/busan205/2027/",
         "https://www.waikato.ac.nz/study/subject-regulations/economics/2027/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "nz-university-of-waikato-economics-phd"
     },
     {
       "institution": "University of Warsaw",
@@ -9187,7 +9602,8 @@
         "https://en.uw.edu.pl/doctoral-schools-admissions/?print=1",
         "https://en.uw.edu.pl/tag/admissions/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "pl-university-of-warsaw-economics-phd"
     },
     {
       "institution": "University of Warwick",
@@ -9209,7 +9625,8 @@
         "https://warwick.ac.uk/study/postgraduate/apply/",
         "https://warwick.ac.uk/study/postgraduate/courses/mres-phd-economics/"
       ],
-      "extractor_revision": "2026-11-28-admissions-v20"
+      "extractor_revision": "2026-11-28-admissions-v20",
+      "programme_id": "uk-university-of-warwick-economics-phd"
     },
     {
       "institution": "University of Washington",
@@ -9231,7 +9648,8 @@
         "https://econ.washington.edu/phd-admissions",
         "https://econ.washington.edu/scholarships-and-financial-support"
       ],
-      "extractor_revision": "2026-11-28-admissions-v20"
+      "extractor_revision": "2026-11-28-admissions-v20",
+      "programme_id": "us-university-of-washington-economics-phd"
     },
     {
       "institution": "University of Waterloo",
@@ -9255,7 +9673,8 @@
         "https://uwaterloo.ca/future-graduate-students/programs/by-faculty/arts/economics-applied-economics-doctor-philosophy-phd",
         "https://uwaterloo.ca/future-graduate-students/programs/by-faculty/arts/economics-applied-economics-water-doctor-philosophy-phd"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "ca-university-of-waterloo-economics-phd"
     },
     {
       "institution": "University of Western Australia",
@@ -9279,7 +9698,8 @@
         "https://www.uwa.edu.au/study/how-to-apply",
         "https://www.uwa.edu.au/study/how-to-apply/accept-your-offer"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "au-university-of-western-australia-economics-phd"
     },
     {
       "institution": "University of Wisconsin-Madison",
@@ -9304,7 +9724,8 @@
         "https://econ.wisc.edu/doctoral/admissions/faqs/",
         "https://econ.wisc.edu/doctoral/admissions/funding/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-university-of-wisconsin-madison-economics-phd"
     },
     {
       "institution": "University of Wisconsin-Madison (Agricultural and Applied Economics)",
@@ -9329,7 +9750,8 @@
         "https://aae.wisc.edu/grad/apply-ms/",
         "https://aae.wisc.edu/grad/phd_apply/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-university-of-wisconsin-madison-agricultural-and-applied-economics-economics-phd"
     },
     {
       "institution": "University of Wisconsin-Milwaukee",
@@ -9354,7 +9776,8 @@
         "https://uwm.edu/economics/students/graduate/how-to-apply-to-the-graduate-program/",
         "https://uwm.edu/economics/students/graduate/phd-program/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-university-of-wisconsin-milwaukee-economics-phd"
     },
     {
       "institution": "University of Wyoming",
@@ -9374,7 +9797,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-university-of-wyoming-economics-phd"
     },
     {
       "institution": "University of York",
@@ -9398,7 +9822,8 @@
         "https://www.york.ac.uk/economics/study/postgraduate-research/phd-economics/",
         "https://www.york.ac.uk/study/postgraduate/courses/apply?course=DRPINTSECO4"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "uk-university-of-york-economics-phd"
     },
     {
       "institution": "University of Zagreb",
@@ -9418,7 +9843,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v19",
+      "programme_id": "hr-university-of-zagreb-economics-phd"
     },
     {
       "institution": "University of Zaragoza",
@@ -9438,7 +9864,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v19",
+      "programme_id": "es-university-of-zaragoza-economics-phd"
     },
     {
       "institution": "University of Zurich",
@@ -9460,7 +9887,8 @@
       "investigated_urls": [
         "https://www.econ.uzh.ch/en/study/phd/zurichgse/faq.html"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "ch-university-of-zurich-economics-phd"
     },
     {
       "institution": "Université de Sherbrooke",
@@ -9484,7 +9912,8 @@
         "https://www.usherbrooke.ca/ecole-gestion/programme/doctorat-economie-developpement",
         "https://www.usherbrooke.ca/ecole-gestion/programme/doctorat-economie-developpement/admission"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "ca-universite-de-sherbrooke-economics-phd"
     },
     {
       "institution": "Université du Québec à Montréal",
@@ -9508,7 +9937,8 @@
         "https://etudier.uqam.ca/admission-formulaires",
         "https://etudier.uqam.ca/programme?code=3747"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "ca-universite-du-quebec-a-montreal-economics-phd"
     },
     {
       "institution": "Université Laval",
@@ -9530,7 +9960,8 @@
       "investigated_urls": [
         "https://sse.ulaval.ca/etudes/programmes/doctorat-en-economique"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "ca-universite-laval-economics-phd"
     },
     {
       "institution": "UNSW Sydney",
@@ -9554,7 +9985,8 @@
         "https://www.unsw.edu.au/business/study-with-us/postgraduate-research/phd-degrees/doctor-philosophy-phd-economics",
         "https://www.unsw.edu.au/research/hdr/phd"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "au-unsw-sydney-economics-phd"
     },
     {
       "institution": "Uppsala University",
@@ -9574,7 +10006,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-23-admissions-v9"
+      "extractor_revision": "2026-11-23-admissions-v9",
+      "programme_id": "se-uppsala-university-economics-phd"
     },
     {
       "institution": "UT Dallas",
@@ -9599,7 +10032,8 @@
         "https://graduate-admissions.utdallas.edu/contact-us/",
         "https://graduate-admissions.utdallas.edu/steps-after-admission/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-ut-dallas-economics-phd"
     },
     {
       "institution": "Utah State University",
@@ -9622,7 +10056,8 @@
         "https://catalog.usu.edu/programs/ECON-ECON_AG_PHD-MAJOR",
         "https://catalog.usu.edu/programs/ECON-ECON_AG_PHD-MAJOR/program-requirements-3JzXU"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-utah-state-university-economics-phd"
     },
     {
       "institution": "Vanderbilt University",
@@ -9647,7 +10082,8 @@
         "https://as.vanderbilt.edu/economics/phd-admissions/",
         "https://as.vanderbilt.edu/economics/phd-degree-requirements/"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-vanderbilt-university-economics-phd"
     },
     {
       "institution": "Victoria University of Wellington",
@@ -9667,7 +10103,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "nz-victoria-university-of-wellington-economics-phd"
     },
     {
       "institution": "Vienna University of Economics and Business",
@@ -9687,7 +10124,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "at-vienna-university-of-economics-and-business-economics-phd"
     },
     {
       "institution": "Virginia Tech",
@@ -9707,7 +10145,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v19",
+      "programme_id": "us-virginia-tech-economics-phd"
     },
     {
       "institution": "Vrije Universiteit Amsterdam",
@@ -9731,7 +10170,8 @@
         "https://vu.nl/en/education/professionals/courses-programmes/part-time-phd-programme-in-business-studies/admissions",
         "https://vu.nl/en/research/more-about/funding-opportunities"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "nl-vrije-universiteit-amsterdam-economics-phd"
     },
     {
       "institution": "Waseda University",
@@ -9751,7 +10191,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "jp-waseda-university-economics-phd"
     },
     {
       "institution": "Washington State University",
@@ -9771,7 +10212,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-23-admissions-v10"
+      "extractor_revision": "2026-11-23-admissions-v10",
+      "programme_id": "us-washington-state-university-economics-phd"
     },
     {
       "institution": "Washington University in St. Louis",
@@ -9791,7 +10233,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "programme_id": "us-washington-university-in-st-louis-economics-phd"
     },
     {
       "institution": "West Virginia University",
@@ -9811,7 +10254,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "us-west-virginia-university-economics-phd"
     },
     {
       "institution": "Western University",
@@ -9831,7 +10275,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "ca-western-university-economics-phd"
     },
     {
       "institution": "Xiamen University",
@@ -9851,7 +10296,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v19",
+      "programme_id": "cn-xiamen-university-economics-phd"
     },
     {
       "institution": "Yale University",
@@ -9871,7 +10317,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "programme_id": "us-yale-university-economics-phd"
     },
     {
       "institution": "Yonsei University",
@@ -9895,7 +10342,8 @@
         "https://economics.yonsei.ac.kr/graduate_en/admission/forein_schedule.do",
         "https://economics.yonsei.ac.kr/graduate_en/department/commerce/economics.do"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-01-admissions-v25",
+      "programme_id": "kr-yonsei-university-economics-phd"
     },
     {
       "institution": "York University",
@@ -9915,7 +10363,8 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-11-24-admissions-v18",
+      "programme_id": "ca-york-university-economics-phd"
     },
     {
       "institution": "Örebro University",
@@ -9935,7 +10384,300 @@
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-11-28-admissions-v19",
+      "programme_id": "se-orebro-university-economics-phd"
+    },
+    {
+      "institution": "Halle Institute for Economic Research (IWH)",
+      "programme_id": "de-iwh-doctoral-economics",
+      "country_code": "DE",
+      "official_programme_url": "https://www.iwh-halle.de/en/doctoral-programme/admission/open-calls-for-phd-intake",
+      "status": "verified",
+      "current_deadline_confirmed": true,
+      "reason": "current_deadline",
+      "issues": [],
+      "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
+      "checked_at": "2026-12-03T17:06:13Z",
+      "next_scheduled_check_due_at": "2026-12-14T17:06:13Z",
+      "deadline_iso": "2027-01-15",
+      "evidence_url": "https://www.iwh-halle.de/en/doctoral-programme/admission/open-calls-for-phd-intake",
+      "evidence_excerpt": "The application deadline is 15 January 2027 (24:00 CET).",
+      "reviewed_source_count": 2,
+      "investigated_urls": [
+        "https://www.iwh-halle.de/en/doctoral-programme/admission/how-to-apply",
+        "https://www.iwh-halle.de/en/doctoral-programme/admission/open-calls-for-phd-intake"
+      ],
+      "extractor_revision": "2026-12-03-admissions-v26"
+    },
+    {
+      "institution": "Institute for Employment Research (IAB) / FAU",
+      "programme_id": "de-iab-fau-gradab",
+      "country_code": "DE",
+      "official_programme_url": "https://iab.de/en/gradab/application/",
+      "status": "verified",
+      "current_deadline_confirmed": true,
+      "reason": "current_deadline",
+      "issues": [],
+      "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
+      "checked_at": "2026-12-03T17:06:13Z",
+      "next_scheduled_check_due_at": "2026-12-14T17:06:13Z",
+      "deadline_iso": "2027-03-14",
+      "evidence_url": "https://iab.de/en/gradab/application/",
+      "evidence_excerpt": "Application deadline: 14 March 2027 (there is no deadline for applications of severely disabled candidates)",
+      "reviewed_source_count": 1,
+      "investigated_urls": [
+        "https://iab.de/en/gradab/application/"
+      ],
+      "extractor_revision": "2026-12-03-admissions-v26"
+    },
+    {
+      "institution": "Kiel Institute for the World Economy",
+      "programme_id": "de-kiel-asp-international-economics",
+      "country_code": "DE",
+      "official_programme_url": "https://www.kielinstitut.de/de/institut/advanced-studies-program/how-to-apply/",
+      "status": "verified",
+      "current_deadline_confirmed": true,
+      "reason": "current_deadline",
+      "issues": [],
+      "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
+      "checked_at": "2026-12-03T17:06:13Z",
+      "next_scheduled_check_due_at": "2026-12-14T17:06:13Z",
+      "deadline_iso": "2027-01-15",
+      "evidence_url": "https://www.kielinstitut.de/de/institut/advanced-studies-program/how-to-apply/",
+      "evidence_excerpt": "Application deadline: 15 January 2027",
+      "reviewed_source_count": 3,
+      "investigated_urls": [
+        "https://www.kielinstitut.de/de/institut/advanced-studies-program",
+        "https://www.kielinstitut.de/de/institut/advanced-studies-program/how-to-apply/",
+        "https://www.kielinstitut.de/de/institut/advanced-studies-program/why-choose-our-program/"
+      ],
+      "extractor_revision": "2026-12-03-admissions-v26"
+    },
+    {
+      "institution": "Ruhr Graduate School in Economics",
+      "programme_id": "de-rgs-econ",
+      "country_code": "DE",
+      "official_programme_url": "https://www.rgs-econ.org/",
+      "status": "verified",
+      "current_deadline_confirmed": true,
+      "reason": "current_deadline",
+      "issues": [],
+      "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
+      "checked_at": "2026-12-03T17:06:13Z",
+      "next_scheduled_check_due_at": "2026-12-14T17:06:13Z",
+      "deadline_iso": "2027-03-14",
+      "evidence_url": "https://www.rgs-econ.org/",
+      "evidence_excerpt": "Join the 2027 RGS Econ PhD Program. Application deadline: March 14, 2027",
+      "reviewed_source_count": 1,
+      "investigated_urls": [
+        "https://www.rgs-econ.org/"
+      ],
+      "extractor_revision": "2026-12-03-admissions-v26"
+    },
+    {
+      "institution": "RFBerlin",
+      "programme_id": "de-rfberlin-applied-labour-economics",
+      "country_code": "DE",
+      "official_programme_url": "https://www.rfberlin.com/job/phd-27/",
+      "status": "verified",
+      "current_deadline_confirmed": true,
+      "reason": "current_deadline",
+      "issues": [],
+      "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
+      "checked_at": "2026-12-03T17:06:13Z",
+      "next_scheduled_check_due_at": "2026-12-14T17:06:13Z",
+      "deadline_iso": "2027-01-15",
+      "evidence_url": "https://www.rfberlin.com/job/phd-27/",
+      "evidence_excerpt": "Doctoral Student in Applied/Labour Economics 2027. Deadline: 15 January 2027",
+      "reviewed_source_count": 1,
+      "investigated_urls": [
+        "https://www.rfberlin.com/job/phd-27/"
+      ],
+      "extractor_revision": "2026-12-03-admissions-v26"
+    },
+    {
+      "institution": "Max Planck Institute for the Study of Societies",
+      "programme_id": "de-imprs-spce",
+      "country_code": "DE",
+      "official_programme_url": "https://imprs.mpifg.de/12581/information-for-applicants",
+      "status": "no_explicit_deadline",
+      "current_deadline_confirmed": false,
+      "reason": "no_explicit_deadline",
+      "issues": [
+        "no_explicit_deadline"
+      ],
+      "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
+      "checked_at": "2026-12-03T17:06:13Z",
+      "next_scheduled_check_due_at": "2026-12-14T17:06:13Z",
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 3,
+      "investigated_urls": [
+        "https://imprs.mpifg.de/12581/information-for-applicants",
+        "https://imprs.mpifg.de/22293/how-to-apply",
+        "https://imprs.mpifg.de/22304/faq"
+      ],
+      "extractor_revision": "2026-12-03-admissions-v26"
+    },
+    {
+      "institution": "Max Planck Institute for Behavioral Economics",
+      "programme_id": "de-imprs-behavioral-economics",
+      "country_code": "DE",
+      "official_programme_url": "https://www.econ.mpg.de/419085/application",
+      "status": "verified",
+      "current_deadline_confirmed": true,
+      "reason": "current_deadline",
+      "issues": [],
+      "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
+      "checked_at": "2026-12-03T17:06:13Z",
+      "next_scheduled_check_due_at": "2026-12-14T17:06:13Z",
+      "deadline_iso": "2027-03-15",
+      "evidence_url": "https://www.econ.mpg.de/419085/application",
+      "evidence_excerpt": "until March 15th 2027",
+      "reviewed_source_count": 1,
+      "investigated_urls": [
+        "https://www.econ.mpg.de/419085/application"
+      ],
+      "extractor_revision": "2026-12-03-admissions-v26"
+    },
+    {
+      "institution": "Max Planck Institute for Demographic Research",
+      "programme_id": "de-imprs-population-health-data",
+      "country_code": "DE",
+      "official_programme_url": "https://www.imprs-phds.mpg.de/",
+      "status": "no_explicit_deadline",
+      "current_deadline_confirmed": false,
+      "reason": "no_explicit_deadline",
+      "issues": [
+        "no_explicit_deadline"
+      ],
+      "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
+      "checked_at": "2026-12-03T17:06:13Z",
+      "next_scheduled_check_due_at": "2026-12-14T17:06:13Z",
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 1,
+      "investigated_urls": [
+        "https://www.imprs-phds.mpg.de/"
+      ],
+      "extractor_revision": "2026-12-03-admissions-v26"
+    },
+    {
+      "institution": "Max Planck Institute for Innovation and Competition",
+      "programme_id": "de-mpi-innovation-economics",
+      "country_code": "DE",
+      "official_programme_url": "https://www.ip.mpg.de/en/research/innovation-and-entrepreneurship-research/doctoral-studies",
+      "status": "no_explicit_deadline",
+      "current_deadline_confirmed": false,
+      "reason": "no_explicit_deadline",
+      "issues": [
+        "no_explicit_deadline"
+      ],
+      "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
+      "checked_at": "2026-12-03T17:06:13Z",
+      "next_scheduled_check_due_at": "2026-12-14T17:06:13Z",
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 1,
+      "investigated_urls": [
+        "https://www.ip.mpg.de/en/research/innovation-and-entrepreneurship-research/doctoral-studies"
+      ],
+      "extractor_revision": "2026-12-03-admissions-v26"
+    },
+    {
+      "institution": "Max Planck Institute for Tax Law and Public Finance",
+      "programme_id": "de-mpi-tax-public-economics",
+      "country_code": "DE",
+      "official_programme_url": "https://www.tax.mpg.de/en/institute/phd/public_economics",
+      "status": "no_explicit_deadline",
+      "current_deadline_confirmed": false,
+      "reason": "no_explicit_deadline",
+      "issues": [
+        "no_explicit_deadline"
+      ],
+      "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
+      "checked_at": "2026-12-03T17:06:13Z",
+      "next_scheduled_check_due_at": "2026-12-14T17:06:13Z",
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 1,
+      "investigated_urls": [
+        "https://www.tax.mpg.de/en/institute/phd/public_economics"
+      ],
+      "extractor_revision": "2026-12-03-admissions-v26"
+    },
+    {
+      "institution": "ifo Institute",
+      "programme_id": "de-ifo-doctoral-economics",
+      "country_code": "DE",
+      "official_programme_url": "https://www.ifo.de/en/ifo-doctoral-program",
+      "status": "no_explicit_deadline",
+      "current_deadline_confirmed": false,
+      "reason": "no_explicit_deadline",
+      "issues": [
+        "no_explicit_deadline"
+      ],
+      "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
+      "checked_at": "2026-12-03T17:06:13Z",
+      "next_scheduled_check_due_at": "2026-12-14T17:06:13Z",
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 1,
+      "investigated_urls": [
+        "https://www.ifo.de/en/ifo-doctoral-program"
+      ],
+      "extractor_revision": "2026-12-03-admissions-v26"
+    },
+    {
+      "institution": "University of Hong Kong / Max Planck Institute for Demographic Research",
+      "programme_id": "hk-hku-mpidr-population-studies",
+      "country_code": "HK",
+      "official_programme_url": "https://web.socsc.hku.hk/hku-max-planck-joint-educational-placement-programme/",
+      "status": "no_explicit_deadline",
+      "current_deadline_confirmed": false,
+      "reason": "no_explicit_deadline",
+      "issues": [
+        "no_explicit_deadline"
+      ],
+      "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
+      "checked_at": "2026-12-03T17:06:13Z",
+      "next_scheduled_check_due_at": "2026-12-14T17:06:13Z",
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 1,
+      "investigated_urls": [
+        "https://web.socsc.hku.hk/hku-max-planck-joint-educational-placement-programme/"
+      ],
+      "extractor_revision": "2026-12-03-admissions-v26"
+    },
+    {
+      "institution": "Luxembourg Institute of Socio-Economic Research (LISER)",
+      "programme_id": "lu-liser-doctoral-training",
+      "country_code": "LU",
+      "official_programme_url": "https://liser.lu/en/doctoral-programme",
+      "status": "no_explicit_deadline",
+      "current_deadline_confirmed": false,
+      "reason": "no_explicit_deadline",
+      "issues": [
+        "no_explicit_deadline"
+      ],
+      "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
+      "checked_at": "2026-12-04T09:10:38Z",
+      "next_scheduled_check_due_at": "2026-12-15T09:10:38Z",
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 1,
+      "investigated_urls": [
+        "https://liser.lu/en/doctoral-programme"
+      ],
+      "extractor_revision": "2026-12-03-admissions-v26"
     }
   ]
 }

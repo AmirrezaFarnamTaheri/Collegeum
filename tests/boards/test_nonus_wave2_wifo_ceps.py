@@ -40,7 +40,7 @@ def collect(name, html):
     return rows
 
 
-def test_wifo_live_energy_economics_predoc_is_admitted_but_staff_is_not():
+def test_wifo_role_pattern_includes_doctoral_and_economist_candidates():
     source = config("wifo_austria_jobs")
     assert source.enabled and not source.field_implied
     assert source.country == "Austria"
@@ -53,7 +53,10 @@ def test_wifo_live_energy_economics_predoc_is_admitted_but_staff_is_not():
     )
     rows = collect(source.name, html)
     # JobPostSchema canonicalizes a trailing slash in vacancy identity.
-    assert [row.url for row in rows] == [WIFO_JOB.rstrip("/")]
+    assert len(rows) == 2
+    assert rows[0].url == WIFO_JOB.rstrip("/")
+    # The reviewed institute adapter now verifies the matching advert; a
+    # generic alert page cannot publish merely because its slug says economist.
     assert all(row.field_implied is False for row in rows)
 
 
@@ -91,5 +94,5 @@ def test_wave2_keeps_unverified_nonus_candidates_disabled():
         "ceps_brussels_research": True,
         "nus_policy_research": True,
         "hku_econ_social_jobs": False,
-        "liser_luxembourg_jobs": False,
+        "liser_luxembourg_jobs": True,
     }

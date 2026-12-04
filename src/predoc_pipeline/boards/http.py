@@ -90,7 +90,16 @@ class HttpClient:
         """Follow a bounded number of explicitly validated redirects."""
         current = url
         arguments = dict(kw)
+        allowed_hosts = arguments.pop("allowed_hosts", None)
+        url_policy = arguments.pop("url_policy", None)
         for hop in range(6):
+            if allowed_hosts is not None:
+                host = (urlsplit(current).hostname or "").lower()
+                if not any(host == domain or host.endswith("." + domain)
+                           for domain in allowed_hosts):
+                    raise FetchError("HTTP redirect leaves approved employer domains")
+            if url_policy is not None:
+                await url_policy(current)
             try:
                 validate_public_url(current, resolve_dns=not self._mock_transport)
             except UnsafeDestination as exc:
@@ -162,7 +171,9 @@ class HttpClient:
             "Referer": f"{parsed.scheme}://{parsed.netloc}/",
             **DEFAULT_BROWSER_HEADERS,
         }
-        headers = {**base_headers, **kw.pop("headers", {})}
+        supplied_headers = kw.pop("headers", {})
+        fixed_user_agent = any(name.lower() == "user-agent" for name in supplied_headers)
+        headers = {**base_headers, **supplied_headers}
         # A provider 429 is an access limit, not permission to rotate user
         # agents and retry. Default to stopping immediately for every board
         # request; keep the legacy explicit parameter for authorized callers.
@@ -195,7 +206,8 @@ class HttpClient:
             if attempt < self.max_retries:
                 delay = self.backoff_base ** (attempt + 1) + random.uniform(0, 1)
                 await asyncio.sleep(delay)
-                headers["User-Agent"] = random.choice(self.user_agents)
+                if not fixed_user_agent:
+                    headers["User-Agent"] = random.choice(self.user_agents)
         raise FetchError(str(last_exc) if last_exc else f"failed: {url}",
                          status=getattr(last_exc, "status", None))
 

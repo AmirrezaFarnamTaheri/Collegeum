@@ -120,12 +120,17 @@ def public_source_stats(stats: dict[str, Any]) -> dict[str, Any]:
                 "checkpointed_queries", "replay_candidates",
                 "pages_with_more_possible", "unprocessed_selected",
                 "coverage_gaps", "truncated_queries", "unverified_empty",
+                "advertised_response_limit", "advertised_window_days",
+                "feeds_expected", "feeds_received", "saturated_feeds",
             )
             safe_bools = (
                 "access_limited", "time_budget_reached", "backpressure",
-                "provider_cooldown_active",
+                "provider_cooldown_active", "cached_results_possible",
+                "identical_nonempty_results",
             )
             public["search_diagnostics"] = {
+                **({"coverage": "bounded_recent_feed"}
+                   if search.get("coverage") == "bounded_recent_feed" else {}),
                 **{
                     k: search[k] for k in safe_ints
                     if type(search.get(k)) is int and 0 <= search[k] <= 1000000

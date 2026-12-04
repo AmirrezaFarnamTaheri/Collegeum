@@ -1388,8 +1388,28 @@
       .modal-timeline-strip .timeline-arrow {
         display: none;
       }
-      nav { gap: 2px; }
-      nav a { padding: 4px 8px; font-size: 13px; }
+      /* Keep every navigation destination visible without widening the page. */
+      html { scroll-padding-top: calc(148px + env(safe-area-inset-top, 0px)); }
+      header .wrap {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        gap: 6px 12px;
+        height: auto;
+        padding-top: 10px;
+        padding-bottom: 8px;
+      }
+      header .brand { grid-column: 1; grid-row: 1; min-width: 0; width: fit-content; }
+      header #theme { grid-column: 2; grid-row: 1; margin-left: 0; justify-self: end; }
+      header nav {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        min-width: 0;
+        margin-left: 0;
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        gap: 2px;
+      }
+      header nav a { padding: 4px 8px; font-size: 13px; white-space: normal; overflow-wrap: anywhere; max-width: 100%; }
     }
     @media (max-width: 560px) {
       .dropdowns-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -1433,8 +1453,22 @@
     }
     .admissions-more { margin: 16px auto 6px; display: block; }
     .admissions-more[hidden] { display: none; }
+    .admissions-refine { margin: 0 0 16px; border-bottom: 1px solid var(--rule); padding-bottom: 12px; }
+    .admissions-refine > summary { cursor: pointer; font-size: 13px; width: fit-content; }
+    .admissions-refine > summary:focus-visible { outline: 2px solid var(--acc); outline-offset: 4px; }
+    .admissions-refine-count { color: var(--soft); margin-left: 5px; }
+    .admissions-refine fieldset { border: 0; min-width: 0; padding: 0; margin: 16px 0; }
+    .admissions-refine legend { font: 600 12px var(--sans); margin-bottom: 8px; }
+    .admissions-refine-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+    .admissions-refine label { display: grid; gap: 5px; font-size: 11.5px; color: var(--soft); }
+    .admissions-refine .filter-select { text-align: left; text-align-last: left; border-radius: 6px; min-height: 36px; }
+    .admissions-refine .note { margin: 12px 0 8px; max-width: 82ch; }
+    .admissions-reset { border: 0; padding: 5px 0; background: none; color: var(--acc); font: 12px var(--sans); cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
     .admissions-programme { align-items: start; gap: 8px 20px; }
     .admissions-programme h3 { overflow-wrap: anywhere; }
+    .admissions-programme-name { color: var(--ink) !important; }
+    .admissions-tags { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 7px; }
+    .admissions-tag { font-size: 10px; padding: 3px 6px; border: 1px solid var(--rule); border-radius: 4px; color: var(--soft); }
     .admissions-condition { grid-column: 1 / -1; max-width: 76ch; }
     .admissions-action { display: grid; justify-items: end; gap: 5px; }
     .admissions-action .status { font-family: var(--sans); font-size: 12px; }
@@ -1460,9 +1494,20 @@
     }
     .admissions-details-body p { margin: 7px 0; }
     .admissions-details-body a { white-space: normal; }
+    .admissions-details-body h4 { font: 600 12px var(--sans); color: var(--ink); margin: 16px 0 8px; }
+    .admissions-details-body h4:first-child { margin-top: 0; }
+    .admissions-fact { padding: 6px 0; }
+    .admissions-fact + .admissions-fact { border-top: 1px solid var(--rule); }
+    .admissions-fact .admissions-scope { display: block; margin-top: 3px; font-size: 11.5px; color: var(--soft); }
+    .admissions-fact .admissions-source { display: block; font-size: 11px; margin-top: 4px; }
+    .admissions-history { color: var(--soft); }
+    .admissions-community { border-top: 1px solid var(--rule); margin-top: 36px; padding-top: 28px; }
+    .admissions-community .sub { max-width: 70ch; }
+    .admissions-community .empty-state { padding: 16px 0; text-align: left; font-size: 13px; }
     @media (max-width: 780px) {
       .admissions-controls { grid-template-columns: minmax(0, 1fr) minmax(135px, 1fr); }
       .admissions-controls .search-input-wrap { grid-column: 1 / -1; }
+      .admissions-refine-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
     @media (max-width: 520px) {
       .admissions-entry { grid-template-columns: minmax(0, 1fr); gap: 9px; }
@@ -1471,6 +1516,12 @@
       .admissions-action .status { max-width: 13ch; text-align: right; }
       .admissions-controls { grid-template-columns: 1fr; }
       .admissions-controls .search-input-wrap { grid-column: auto; }
+    }
+    @media (max-width: 360px) {
+      .admissions-refine-grid { grid-template-columns: minmax(0, 1fr); }
+      .admissions-programme { grid-template-columns: minmax(0, 1fr); }
+      .admissions-action { justify-items: start; }
+      .admissions-action .status { max-width: none; text-align: left; }
     }
 
   </style>
@@ -1637,11 +1688,91 @@
           <option value="unverified">Date unconfirmed</option>
         </select>
       </div>
+      <details class="admissions-refine" id="phd-admissions-refine">
+        <summary>Refine requirements <span class="admissions-refine-count" id="phd-admissions-refine-count"></span></summary>
+        <fieldset>
+          <legend>Your application</legend>
+          <div class="admissions-refine-grid">
+            <label for="phd-admissions-intake">Intake
+              <select class="filter-select" id="phd-admissions-intake"><option value="">All intakes</option></select>
+            </label>
+            <label for="phd-admissions-round">Admission round
+              <select class="filter-select" id="phd-admissions-round"><option value="">All rounds</option></select>
+            </label>
+            <label for="phd-admissions-applicant-country">Citizenship
+              <select class="filter-select" id="phd-admissions-applicant-country"><option value="">Not specified</option></select>
+            </label>
+            <label for="phd-admissions-applicant-group">Applicant group
+              <select class="filter-select" id="phd-admissions-applicant-group"><option value="">Not specified</option></select>
+            </label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Requirements and support</legend>
+          <div class="admissions-refine-grid">
+            <label for="phd-admissions-gre">GRE
+              <select class="filter-select" id="phd-admissions-gre">
+                <option value="">Any GRE policy</option><option value="required">Required</option>
+                <option value="recommended">Recommended</option><option value="optional">Optional</option>
+                <option value="not_required">Not required</option>
+              </select>
+            </label>
+            <label for="phd-admissions-gmat">GMAT
+              <select class="filter-select" id="phd-admissions-gmat">
+                <option value="">Any GMAT policy</option><option value="required">Required</option>
+                <option value="recommended">Recommended</option><option value="optional">Optional</option>
+                <option value="not_required">Not required</option>
+              </select>
+            </label>
+            <label for="phd-admissions-english">English test
+              <select class="filter-select" id="phd-admissions-english">
+                <option value="">Any English policy</option><option value="required">Required</option>
+                <option value="recommended">Recommended</option><option value="optional">Optional</option>
+                <option value="not_required">Not required</option>
+              </select>
+            </label>
+            <label for="phd-admissions-exemption">Test exemptions
+              <select class="filter-select" id="phd-admissions-exemption">
+                <option value="">Any exemption policy</option>
+                <option value="published">Official exemption published</option>
+                <option value="applicable">Applies to my selection</option>
+              </select>
+            </label>
+            <label for="phd-admissions-funding">Funding arrangement
+              <select class="filter-select" id="phd-admissions-funding"><option value="">Any funding</option></select>
+            </label>
+            <label for="phd-admissions-degree">Entry qualification
+              <select class="filter-select" id="phd-admissions-degree"><option value="">Any qualification</option></select>
+            </label>
+            <label for="phd-admissions-programme-type">Programme route
+              <select class="filter-select" id="phd-admissions-programme-type">
+                <option value="">All programme routes</option><option value="phd">PhD</option>
+                <option value="joint_phd">Joint PhD</option><option value="doctoral_track">Doctoral track</option>
+                <option value="integrated_masters_phd">Integrated master's / PhD</option>
+                <option value="research_training">Research training</option>
+              </select>
+            </label>
+            <label for="phd-admissions-application-route">Application route
+              <select class="filter-select" id="phd-admissions-application-route"><option value="">All applications</option></select>
+            </label>
+          </div>
+        </fieldset>
+        <p class="note">Filters use checked official policies. Select the relevant intake, round and applicant details to apply a scoped exemption. Requirements without evidence do not match a requirement filter.</p>
+        <button class="admissions-reset" id="phd-admissions-reset" type="button">Reset refinements</button>
+      </details>
       <p class="note" id="phd-admissions-summary" aria-live="polite">Loading programmes…</p>
       <div class="rows-container admissions-list" id="phd-admissions-results" aria-live="polite"></div>
       <button class="export-btn admissions-more" id="phd-admissions-more" type="button" hidden>
         Show more programmes
       </button>
+    </section>
+
+    <section class="admissions-community" id="admissions-community" aria-labelledby="admissions-community-heading">
+      <h2 id="admissions-community-heading">Applicant experiences</h2>
+      <p class="sub">Reviewed reports shared with consent. Each describes an individual application; official programme requirements are listed above.</p>
+      <div id="admissions-community-results" aria-live="polite">
+        <p class="empty-state">No reviewed applicant experiences have been shared yet.</p>
+      </div>
     </section>
 
     <!-- Independent institutional PhD funding: NOT jobs and NOT generic admissions. -->
@@ -1683,6 +1814,7 @@
         <div class="modal-timeline-strip" id="modal-timeline"></div>
         <div class="modal-section-title">Appointment Specifications</div>
         <dl class="modal-grid" id="modal-grid"></dl>
+        <div class="modal-summary-box" id="modal-official-evidence" hidden></div>
         <div class="modal-section-title">Overview &amp; Scope</div>
         <div class="modal-summary-box" id="modal-summary"></div>
       </div>
@@ -1695,7 +1827,7 @@
           </label>
         </div>
         <div style="display:flex; gap:8px;">
-          <a class="btn alt" id="modal-src-link" target="_blank" rel="noopener">Official Advert</a>
+          <a class="btn alt" id="modal-src-link" target="_blank" rel="noopener noreferrer">Source page</a>
           <a class="btn primary-apply" id="modal-apply-link" target="_blank" rel="noopener">Apply Direct ↗</a>
         </div>
       </footer>
@@ -1931,6 +2063,29 @@
       if (code === 'masters') return "Master's degree";
       if (code === 'phd') return "Doctorate (PhD)";
       return code || 'Unstated';
+    }
+
+    function officialEmployerProof(item, now = Date.now()) {
+      const evidence = item?.official_evidence;
+      if (!evidence || evidence.schema_version !== 1 || evidence.status !== 'verified' ||
+          evidence.evidence_class !== 'official_employer' ||
+          !['linked_advert', 'reviewed_official_source'].includes(evidence.method) ||
+          typeof evidence.identity?.employer_domain !== 'string' ||
+          typeof evidence.verified_at !== 'string' ||
+          !/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?Z$/.test(evidence.verified_at)) return null;
+      const checked = Date.parse(evidence.verified_at);
+      const day = Date.parse(evidence.verified_at.slice(0, 10) + 'T00:00:00Z');
+      if (!Number.isFinite(checked) || !Number.isFinite(day) || checked > now ||
+          Number(evidence.verified_at.slice(11, 13)) > 23 ||
+          new Date(day).toISOString().slice(0, 10) !== evidence.verified_at.slice(0, 10)) return null;
+      try {
+        const source = new URL(evidence.source_url);
+        const domain = evidence.identity.employer_domain.toLowerCase();
+        if (source.protocol !== 'https:' || source.username || source.password ||
+            (source.port && source.port !== '443') || !domain ||
+            !(source.hostname === domain || source.hostname.endsWith('.' + domain))) return null;
+        return {url: source.href, checkedAt: evidence.verified_at};
+      } catch (_) { return null; }
     }
 
     function linkedInDiscovery(item) {
@@ -2199,7 +2354,7 @@
               <span class="tag">${esc(kindLabel)}</span>
               ${r.is_remote ? '<span class="tag-remote">Remote</span>' : ''}
               ${salBadge}
-              ${linkedInDiscovery(r) ? '<span class="tag">LinkedIn source · Availability unverified</span>' : ''}
+              ${linkedInDiscovery(r) ? `<span class="tag">${officialEmployerProof(r) ? 'LinkedIn discovery · Employer source checked' : 'LinkedIn source · Availability unverified'}</span>` : ''}
             </div>
             ${(r.tools_required && r.tools_required.length) ? `
               <div style="display:flex; gap:4px; flex-wrap:wrap; margin-bottom:8px;">
@@ -2429,6 +2584,7 @@
       const kindLabel = item.kind === 'postdoc' ? 'Postdoctoral Appointment' : (item.kind === 'phd' ? 'PhD Studentship' : (item.kind === 'research' ? 'Research Staff Position' : 'Predoctoral Research Associate'));
       const sectorLabel = item.sector === 'institutional' ? 'Central Bank / Multilateral' : (item.sector === 'private' ? 'Private Sector / Consultancy' : 'Academic Institution');
       const sal = formatSalary(item);
+      const employerProof = officialEmployerProof(item);
 
       $('#modal-badges').innerHTML = `
         <span id="modal-deadline-badge" class="dl ${b.cls}"><span class="pip">${b.pip}</span>${esc(b.label)}</span>
@@ -2436,7 +2592,7 @@
         <span class="tag">${esc(sectorLabel)}</span>
         ${item.is_remote ? '<span class="tag-remote">Remote</span>' : ''}
         ${sal ? `<span class="tag-salary">💰 ${esc(sal)}</span>` : ''}
-        ${linkedInDiscovery(item) ? '<span class="tag">LinkedIn source · Availability unverified</span>' : ''}
+        ${linkedInDiscovery(item) ? `<span class="tag">${employerProof ? 'LinkedIn discovery · Employer source checked' : 'LinkedIn source · Availability unverified'}</span>` : ''}
       `;
 
       const timelineEl = $('#modal-timeline');
@@ -2470,7 +2626,7 @@
         ['Location', place + (item.is_remote ? ' (Remote option)' : '')],
         ['Deadline', b.label + (item.deadline ? ` (${formatDate(item.deadline)})` : '')],
         ['Duration', item.duration_years ? `${item.duration_years} year(s)` : 'Unstated'],
-        ['Compensation', sal || 'Unstated'],
+        ['Compensation', item.salary_raw || sal || 'Unstated'],
         ['Degree Requirement', degreeStr],
         ['Start Date / Term', startStr],
         ['Technical Stack', toolsStr],
@@ -2487,10 +2643,16 @@
       `).join('');
 
       $('#modal-summary').textContent = item.summary || 'Full requirements, responsibilities, and application details are available directly on the official institution page.';
+      $('#modal-official-evidence').hidden = !employerProof;
+      $('#modal-official-evidence').innerHTML = employerProof
+        ? '<p>Employer source checked ' + esc(formatDate(employerProof.checkedAt)) +
+          '. <a href="' + esc(employerProof.url) +
+          '" target="_blank" rel="noopener noreferrer">Read the employer advert ↗</a></p>' : '';
 
       const applyUrl = item.apply_url || item.source_url;
       $('#modal-apply-link').href = applyUrl;
       $('#modal-src-link').href = item.source_url || applyUrl;
+      $('#modal-src-link').textContent = employerProof ? 'Discovery source' : 'Source page';
       if (item.source_url && item.source_url !== item.apply_url) {
         $('#modal-src-link').style.display = 'inline-flex';
       } else {
@@ -2756,11 +2918,287 @@
       return { value: fact.value.slice(0, 175), source: source.href };
     }
 
+    const admissionsRefinementIds = ['intake', 'round', 'applicant-country',
+      'applicant-group', 'gre', 'gmat', 'english', 'exemption', 'funding', 'degree',
+      'programme-type', 'application-route'];
+    const admissionsValueLabels = {
+      required: 'Required', recommended: 'Recommended', optional: 'Optional',
+      not_required: 'Not required', phd: 'PhD', joint_phd: 'Joint PhD',
+      doctoral_track: 'Doctoral track', integrated_masters_phd: "Integrated master's / PhD",
+      research_training: 'Research training', scholarship: 'Scholarship',
+      employment_contract: 'Employment contract', tuition_waiver: 'Tuition waiver',
+      self_funded: 'Self funded', mixed: 'Mixed funding', bachelor: "Bachelor's degree",
+      master: "Master's degree", equivalent: 'Equivalent qualification',
+      application: 'Application', priority: 'Priority', funding: 'Funding',
+      reference: 'Reference', documents: 'Documents', enrollment: 'Enrolment',
+      offer: 'Offer', after_application: 'After application', other: 'Other', degree_awarding: 'Degree awarding',
+      host: 'Research host', partner: 'Partner',
+    };
+    const admissionsFieldLabels = {
+      'tests.gre': 'GRE', 'tests.gmat': 'GMAT', 'tests.english': 'English test',
+      'tests.gre.exemption': 'GRE exemption', 'tests.gmat.exemption': 'GMAT exemption',
+      'tests.english.exemption': 'English test exemption',
+      'tests.english.minimum_score': 'English minimum', 'tests.english.accepted_tests': 'Accepted English tests',
+      'tests.submission_stage': 'Test submission stage', 'eligibility.degree': 'Entry qualification',
+      'eligibility.credits': 'Credits', 'eligibility.grades': 'Grades',
+      'eligibility.prerequisites': 'Prerequisites', 'funding.type': 'Funding arrangement',
+      'funding.amount': 'Amount', 'funding.currency': 'Currency', 'funding.duration': 'Funding duration',
+      'funding.gross_net': 'Payment basis', 'funding.guarantee': 'Funding conditions',
+      'references.count': 'References', 'references.submission_stage': 'Reference submission',
+      'fees.application': 'Application fee', 'fees.waiver': 'Fee waiver', tuition: 'Tuition',
+      'programme.duration': 'Programme duration', 'programme.structure': 'Programme structure',
+      'programme.locations': 'Study and research locations',
+    };
+    const admissionsLabel = value => admissionsValueLabels[value] || String(value || '').replace(/_/g, ' ');
+    const admissionsProfile = row => row.admissions_profile?.version === 1
+      ? row.admissions_profile : null;
+    function admissionsCheckedAt(raw, now = Date.now()) {
+      if (typeof raw !== 'string' ||
+          !/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?(?:Z|[+-]\d{2}:\d{2})$/i.test(raw)) return false;
+      const day = Date.parse(raw.slice(0, 10) + 'T00:00:00Z');
+      const checked = Date.parse(raw);
+      return Number.isFinite(now) && Number.isFinite(day) && Number.isFinite(checked) &&
+        new Date(day).toISOString().slice(0, 10) === raw.slice(0, 10) &&
+        Number(raw.slice(11, 13)) < 24 && checked <= now && now - checked <= 14 * 86400000;
+    }
+    function admissionsEvidence(row, evidence, now = Date.now()) {
+      if (!evidence || evidence.kind !== 'official_public' ||
+          typeof evidence.excerpt !== 'string' || !evidence.excerpt.trim() ||
+          evidence.excerpt.length > 2000 || !admissionsCheckedAt(evidence.checked_at, now)) return null;
+      const source = admissionsOfficialUrl(evidence.url);
+      if (!source) return null;
+      // Only seed-reviewed partner URLs can extend an institution's official hosts.
+      const official = [row.official_programme_url, ...(Array.isArray(row.official_partner_urls)
+        ? row.official_partner_urls : [])].map(admissionsOfficialUrl).filter(Boolean);
+      return official.some(url => admissionsHost(url) === admissionsHost(source)) ? source.href : null;
+    }
+    function admissionsValidScope(scope = {}) {
+      if (!scope || typeof scope !== 'object' || Array.isArray(scope)) return false;
+      return Object.entries(scope).every(([key, value]) => {
+        if (key === 'intake') return typeof value === 'string' && /^20\d{2}(?:\/20\d{2})?$/.test(value);
+        if (key === 'applicant_country_codes') return Array.isArray(value) && value.length > 0 &&
+          value.length <= 32 && new Set(value).size === value.length &&
+          value.every(code => typeof code === 'string' && /^[A-Z]{2}$/.test(code));
+        return ['round', 'applicant_group', 'application_route'].includes(key) &&
+          typeof value === 'string' && !!value.trim() && value.length <= 120;
+      });
+    }
+    function admissionsScopeMatches(scope = {}, context = {}, complete = false) {
+      if (!admissionsValidScope(scope)) return false;
+      return Object.entries(scope).every(([key, expected]) => {
+        const selected = context[key === 'applicant_country_codes' ? 'applicant_country' : key];
+        if (!selected) return !complete;
+        return Array.isArray(expected) ? expected.includes(selected) : expected === selected;
+      });
+    }
+    function admissionsClaims(row, now = Date.now()) {
+      const claims = admissionsProfile(row)?.claims;
+      return Array.isArray(claims) ? claims.filter(claim => claim &&
+        typeof claim.field === 'string' && typeof claim.value === 'string' &&
+        claim.value.trim() && claim.value.length <= 2000 && admissionsValidScope(claim.scope) &&
+        admissionsEvidence(row, claim.evidence, now)) : [];
+    }
+    function admissionsMatchingClaims(row, field, context = {}, now = Date.now()) {
+      return admissionsClaims(row, now).filter(claim => claim.field === field &&
+        admissionsScopeMatches(claim.scope, context));
+    }
+    function admissionsScopeIsNarrower(narrower, broader) {
+      // More conditions do not establish precedence over unrelated conditions.
+      let strict = Object.keys(narrower).length > Object.keys(broader).length;
+      for (const [key, expected] of Object.entries(broader)) {
+        if (!Object.prototype.hasOwnProperty.call(narrower, key)) return false;
+        if (key === 'applicant_country_codes') {
+          const actual = new Set(narrower[key]), countries = new Set(expected);
+          if (![...actual].every(country => countries.has(country))) return false;
+          strict ||= actual.size < countries.size;
+        } else if (narrower[key] !== expected) return false;
+      }
+      return strict;
+    }
+    function admissionsResolveTest(row, field, context = {}, now = Date.now()) {
+      const candidates = admissionsClaims(row, now).filter(claim =>
+        (claim.field === field || (claim.field === field + '.exemption' && claim.value === 'not_required')) &&
+        ['required', 'recommended', 'optional', 'not_required'].includes(claim.value) &&
+        admissionsScopeMatches(claim.scope, context, true));
+      if (!candidates.length) return null;
+      const values = new Set(candidates.filter(claim => !candidates.some(other =>
+        admissionsScopeIsNarrower(other.scope, claim.scope)))
+        .map(claim => claim.value));
+      return values.size === 1 ? [...values][0] : null;
+    }
+    function admissionsProfileEntries(row, key, now = Date.now()) {
+      const entries = admissionsProfile(row)?.[key];
+      return Array.isArray(entries) ? entries.filter(entry => entry &&
+        admissionsEvidence(row, entry.evidence, now)) : [];
+    }
+    function admissionsCountries(row, now = Date.now()) {
+      return [...new Set([row.country_code, ...admissionsProfileEntries(row, 'partners', now)
+        .map(partner => partner.country_code)].filter(code => typeof code === 'string' && /^[A-Z]{2}$/.test(code)))];
+    }
+    function admissionsDeadlines(row, context = {}, now = Date.now()) {
+      const today = new Date(now).toISOString().slice(0, 10);
+      const entries = admissionsProfileEntries(row, 'deadlines', now).filter(item => {
+        if (!['current', 'historical'].includes(item.status) ||
+            !['application', 'priority', 'funding', 'reference', 'documents', 'enrollment', 'other'].includes(item.kind) ||
+            typeof item.date !== 'string' || !/^20\d{2}-\d{2}-\d{2}$/.test(item.date) ||
+            !admissionsScopeMatches(item.scope, context)) return false;
+        const date = Date.parse(item.date + 'T00:00:00Z');
+        return Number.isFinite(date) && new Date(date).toISOString().slice(0, 10) === item.date &&
+          Number(item.date.slice(0, 4)) <= new Date(now).getUTCFullYear() + 2 &&
+          admissionsEvidenceHasDate(item.evidence.excerpt, item.date);
+      }).map(item => ({...item, current: item.status === 'current' && item.date >= today}));
+      // Structured dates retain their separate roles. A legacy date cannot fill a different intake.
+      if (!admissionsProfile(row)?.deadlines?.length && !context.intake && !context.round &&
+          admissionsDeadlineConfirmed(row, now)) entries.push({
+        kind: 'application', date: row.deadline_iso, label: 'Deadline', scope: {}, current: true,
+        legacy: true, evidence: {url: row.evidence_url, checked_at: row.checked_at, excerpt: row.evidence_excerpt},
+      });
+      return entries.sort((a, b) => a.date.localeCompare(b.date) || a.kind.localeCompare(b.kind));
+    }
+    function admissionsContext() {
+      return {
+        intake: $('#phd-admissions-intake').value,
+        round: $('#phd-admissions-round').value,
+        applicant_country: $('#phd-admissions-applicant-country').value,
+        applicant_group: $('#phd-admissions-applicant-group').value,
+        application_route: $('#phd-admissions-application-route').value,
+      };
+    }
+    function admissionsScopeLabel(scope = {}) {
+      const labels = [];
+      if (scope.intake) labels.push(scope.intake + ' intake');
+      if (scope.round) labels.push('Round ' + scope.round);
+      if (scope.applicant_country_codes) labels.push('Citizenship: ' + scope.applicant_country_codes.map(admissionsCountry).join(', '));
+      if (scope.applicant_group) labels.push('Applicant group: ' + admissionsLabel(scope.applicant_group));
+      if (scope.application_route) labels.push('Route: ' + admissionsLabel(scope.application_route));
+      return labels.join(' · ');
+    }
+    function admissionsMatchesRefinements(row, context, now = Date.now()) {
+      const claims = admissionsClaims(row, now);
+      const scopedEntries = [...claims, ...admissionsProfileEntries(row, 'deadlines', now)]
+        .filter(item => admissionsScopeMatches(item.scope, context));
+      if (['intake', 'round'].some(key => context[key] &&
+          !scopedEntries.some(item => item.scope?.[key] === context[key]))) return false;
+      if (context.application_route && !admissionsProfileEntries(row, 'application_routes', now)
+          .some(route => route.id === context.application_route) &&
+          !scopedEntries.some(item => item.scope?.application_route === context.application_route)) return false;
+      const programmeType = $('#phd-admissions-programme-type').value;
+      if (programmeType && admissionsProfile(row)?.programme_type !== programmeType) return false;
+      for (const test of ['gre', 'gmat', 'english']) {
+        const policy = $('#phd-admissions-' + test).value;
+        if (policy && admissionsResolveTest(row, 'tests.' + test, context, now) !== policy) return false;
+      }
+      for (const [control, field] of [['funding', 'funding.type'], ['degree', 'eligibility.degree']]) {
+        const value = $('#phd-admissions-' + control).value;
+        if (value && !admissionsMatchingClaims(row, field, context, now)
+            .some(claim => claim.value === value)) return false;
+      }
+      const exemption = $('#phd-admissions-exemption').value;
+      if (exemption && !claims.some(claim => /^tests\.(gre|gmat|english)\.exemption$/.test(claim.field) &&
+          claim.value === 'not_required' && admissionsScopeMatches(claim.scope, context, exemption === 'applicable') &&
+          (exemption !== 'applicable' || admissionsResolveTest(row,
+            claim.field.replace(/\.exemption$/, ''), context, now) === 'not_required'))) return false;
+      return true;
+    }
+    function admissionsSourceMarkup(evidence, source) {
+      return '<span class="admissions-source"><a href="' + esc(source) +
+        '" target="_blank" rel="noopener noreferrer">Official source ↗</a> · Checked ' +
+        esc(admissionsDate(evidence.checked_at.slice(0, 10))) + '</span>';
+    }
+    function admissionsProfileMarkup(row, context, now = Date.now()) {
+      const fieldLabels = admissionsFieldLabels;
+      const claims = admissionsClaims(row, now).filter(claim =>
+        admissionsScopeMatches(claim.scope, context) && fieldLabels[claim.field]);
+      let markup = '';
+      const dates = admissionsDeadlines(row, context, now).filter(item => !item.legacy);
+      if (dates.length) markup += '<h4>Application dates</h4>' + dates.map(item => {
+        const scope = admissionsScopeLabel(item.scope);
+        return '<p class="admissions-fact' + (item.current ? '' : ' admissions-history') + '">' +
+          '<strong>' + (item.current ? '' : 'Historical · ') + esc(item.label || admissionsLabel(item.kind)) +
+          '</strong>: <time datetime="' + esc(item.date) + '">' + esc(admissionsDate(item.date)) + '</time>' +
+          (scope ? '<span class="admissions-scope">' + esc(scope) + '</span>' : '') +
+          admissionsSourceMarkup(item.evidence, admissionsEvidence(row, item.evidence, now)) + '</p>';
+      }).join('');
+      for (const [title, fields] of [
+        ['Tests and exemptions', ['tests.']], ['Academic eligibility', ['eligibility.']],
+        ['Funding', ['funding.']], ['References and fees', ['references.', 'fees.', 'tuition']],
+        ['Programme structure', ['programme.']],
+      ]) {
+        const group = claims.filter(claim => fields.some(field => claim.field.startsWith(field)));
+        if (!group.length) continue;
+        markup += '<h4>' + title + '</h4>' + group.map(claim => {
+          const scope = admissionsScopeLabel(claim.scope);
+          const label = typeof claim.label === 'string' && claim.label !== claim.value ? claim.label : '';
+          return '<p class="admissions-fact"><strong>' + esc(fieldLabels[claim.field]) + '</strong>: ' +
+            esc(admissionsLabel(claim.value)) + (label ? ' — ' + esc(label) : '') +
+            (scope ? '<span class="admissions-scope">' + esc(scope) + '</span>' : '') +
+            admissionsSourceMarkup(claim.evidence, admissionsEvidence(row, claim.evidence, now)) + '</p>';
+        }).join('');
+      }
+      const partners = admissionsProfileEntries(row, 'partners', now).filter(item =>
+        typeof item.name === 'string' && ['host', 'degree_awarding', 'partner'].includes(item.role));
+      if (partners.length) markup += '<h4>Institutions and locations</h4>' + partners.map(partner =>
+        '<p class="admissions-fact"><strong>' + esc(admissionsLabel(partner.role)) + '</strong>: ' +
+        esc(partner.name) + (partner.country_code ? ' · ' + esc(admissionsCountry(partner.country_code)) : '') +
+        admissionsSourceMarkup(partner.evidence, admissionsEvidence(row, partner.evidence, now)) + '</p>').join('');
+      const routes = admissionsProfileEntries(row, 'application_routes', now).filter(route =>
+        typeof route.id === 'string' && typeof route.name === 'string' &&
+        admissionsEvidence(row, {...route.evidence, url: route.url}, now));
+      if (routes.length) markup += '<h4>Application routes</h4>' + routes.map(route => {
+        const dependencies = Array.isArray(route.dependencies) ? route.dependencies.map(id =>
+          routes.find(other => other.id === id)?.name || id).filter(name => typeof name === 'string') : [];
+        return '<p class="admissions-fact"><a href="' + esc(admissionsOfficialUrl(route.url).href) +
+          '" target="_blank" rel="noopener noreferrer">' + esc(route.name) + ' ↗</a>' +
+          (dependencies.length ? '<span class="admissions-scope">Requires: ' + esc(dependencies.join('; ')) + '</span>' : '') +
+          admissionsSourceMarkup(route.evidence, admissionsEvidence(row, route.evidence, now)) + '</p>';
+      }).join('');
+      return markup;
+    }
+    function populateAdmissionsFilters() {
+      const now = Date.now();
+      const claims = phdAdmissions.flatMap(row => admissionsClaims(row, now));
+      const scopes = phdAdmissions.flatMap(row => [...admissionsClaims(row, now),
+        ...admissionsProfileEntries(row, 'deadlines', now)]).map(item => item.scope || {});
+      const fill = (id, entries) => {
+        const select = $('#phd-admissions-' + id);
+        const selected = select.value;
+        const initial = select.options[0].cloneNode(true);
+        select.replaceChildren(initial);
+        const unique = new Map(entries.filter(([value]) => !!value));
+        [...unique.entries()].sort((a, b) => a[1].localeCompare(b[1], 'en', {numeric: true}))
+          .forEach(([value, label]) => {
+            const option = document.createElement('option');
+            option.value = value;
+            option.textContent = label;
+            select.appendChild(option);
+          });
+        if (unique.has(selected)) select.value = selected;
+      };
+      fill('country', phdAdmissions.flatMap(row => admissionsCountries(row, now)).map(code => [code, admissionsCountry(code)]));
+      const year = new Date(now).getUTCFullYear();
+      fill('intake', [...scopes.map(scope => scope.intake), String(year), String(year + 1), String(year + 2)]
+        .filter(Boolean).map(intake => [intake, intake]));
+      fill('round', scopes.filter(scope => scope.round).map(scope => [scope.round, 'Round ' + scope.round]));
+      // Citizenship is applicant context, independent of where a programme is based.
+      const countries = ('AD AE AF AG AI AL AM AO AQ AR AS AT AU AW AX AZ BA BB BD BE BF BG BH BI BJ BL BM BN BO BQ BR BS BT BV BW BY BZ CA CC CD CF CG CH CI CK CL CM CN CO CR CU CV CW CX CY CZ DE DJ DK DM DO DZ EC EE EG EH ER ES ET FI FJ FK FM FO FR GA GB GD GE GF GG GH GI GL GM GN GP GQ GR GS GT GU GW GY HK HM HN HR HT HU ID IE IL IM IN IO IQ IR IS IT JE JM JO JP KE KG KH KI KM KN KP KR KW KY KZ LA LB LC LI LK LR LS LT LU LV LY MA MC MD ME MF MG MH MK ML MM MN MO MP MQ MR MS MT MU MV MW MX MY MZ NA NC NE NF NG NI NL NO NP NR NU NZ OM PA PE PF PG PH PK PL PM PN PR PS PT PW PY QA RE RO RS RU RW SA SB SC SD SE SG SH SI SJ SK SL SM SN SO SR SS ST SV SX SY SZ TC TD TF TG TH TJ TK TL TM TN TO TR TT TV TW TZ UA UG UM US UY UZ VA VC VE VG VI VN VU WF WS YE YT ZA ZM ZW').split(' ');
+      fill('applicant-country', countries.map(code => [code, admissionsCountry(code)]));
+      fill('applicant-group', scopes.filter(scope => scope.applicant_group)
+        .map(scope => [scope.applicant_group, admissionsLabel(scope.applicant_group)]));
+      fill('application-route', phdAdmissions.flatMap(row => admissionsProfileEntries(row, 'application_routes', now))
+        .filter(route => typeof route.id === 'string' && typeof route.name === 'string').map(route => [route.id, route.name]));
+      for (const [control, field] of [['funding', 'funding.type'], ['degree', 'eligibility.degree']])
+        fill(control, claims.filter(claim => claim.field === field).map(claim => [claim.value, admissionsLabel(claim.value)]));
+    }
+
     function admissionsEvidenceState(now = Date.now()) {
       return phdAdmissions.map(row =>
         Number(admissionsDeadlineConfirmed(row, now)) + ':' +
         Object.keys(row.official_details || {}).map(key =>
-          Number(!!admissionsFact(row, key, now))).join('')
+          Number(!!admissionsFact(row, key, now))).join('') + ':' +
+        admissionsClaims(row, now).length + ':' +
+        admissionsDeadlines(row, {}, now).map(item => Number(item.current)).join('') + ':' +
+        admissionsProfileEntries(row, 'partners', now).length + ':' +
+        admissionsProfileEntries(row, 'application_routes', now).length
       ).join('|');
     }
     function refreshAdmissionsEvidence() {
@@ -2776,30 +3214,52 @@
       const country = $('#phd-admissions-country').value;
       const statusFilter = $('#phd-admissions-status').value;
       const now = Date.now();
-      const shown = phdAdmissions.map(row => ({
-        row, confirmed: admissionsDeadlineConfirmed(row, now)
-      })).filter(({row, confirmed}) => {
-        const matches = !query || (row.institution || '').toLowerCase().includes(query) ||
-          admissionsCountry(row.country_code || '').toLowerCase().includes(query);
-        return matches && (!country || row.country_code === country) &&
-          (!statusFilter || (statusFilter === 'verified' ? confirmed : !confirmed));
+      const context = admissionsContext();
+      const shown = phdAdmissions.map(row => {
+        const allDates = admissionsDeadlines(row, context, now);
+        const dates = allDates.filter(item => item.current);
+        const historical = allDates.filter(item => !item.current).at(-1);
+        const primary = dates.find(item => ['application', 'priority'].includes(item.kind)) || dates[0];
+        return {row, dates, primary, historical, confirmed: !!primary};
+      }).filter(({row, confirmed}) => {
+        const countries = admissionsCountries(row, now);
+        const searchable = [row.institution, row.programme_name, ...countries.map(admissionsCountry),
+          ...admissionsProfileEntries(row, 'partners', now).map(partner => partner.name)].join(' ').toLowerCase();
+        return (!query || searchable.includes(query)) && (!country || countries.includes(country)) &&
+          (!statusFilter || (statusFilter === 'verified' ? confirmed : !confirmed)) &&
+          admissionsMatchesRefinements(row, context, now);
       }).sort((a, b) => Number(b.confirmed) - Number(a.confirmed) ||
-        (a.confirmed ? a.row.deadline_iso.localeCompare(b.row.deadline_iso) : 0) ||
-        a.row.institution.localeCompare(b.row.institution));
-      const verified = shown.filter(item => item.confirmed).length;
+        (a.confirmed ? a.primary.date.localeCompare(b.primary.date) : 0) ||
+        a.row.institution.localeCompare(b.row.institution) ||
+        (a.row.programme_name || '').localeCompare(b.row.programme_name || ''));
+      const verified = shown.reduce((total, item) => total + item.dates.length, 0);
       $('#phd-admissions-summary').textContent =
         `${shown.length} ${shown.length === 1 ? 'programme' : 'programmes'} · ` +
         `${verified} verified ${verified === 1 ? 'deadline' : 'deadlines'}`;
-      $('#phd-admissions-results').innerHTML = shown.slice(0, phdAdmissionsLimit).map(({row, confirmed}) => {
-        const countryName = admissionsCountry(row.country_code || '');
+      const refinements = admissionsRefinementIds.filter(id => $('#phd-admissions-' + id).value).length;
+      $('#phd-admissions-refine-count').textContent = refinements ? '(' + refinements + ' selected)' : '';
+      $('#phd-admissions-results').innerHTML = shown.slice(0, phdAdmissionsLimit).map(({row, confirmed, primary, historical, dates}) => {
+        const countryName = admissionsCountries(row, now).map(admissionsCountry).join(' · ');
         const verdict = confirmed
-          ? `Deadline <time datetime="${esc(row.deadline_iso)}">${esc(admissionsDate(row.deadline_iso))}</time>`
-          : 'Date unconfirmed';
+          ? `${primary.legacy ? 'Deadline' : esc(admissionsLabel(primary.kind))} <time datetime="${esc(primary.date)}">${esc(admissionsDate(primary.date))}</time>`
+          : historical ? 'Previous call closed' : 'Date unconfirmed';
         const link = admissionsSafeUrl(row.official_programme_url);
         const evidence = confirmed ? admissionsSafeUrl(row.evidence_url) : null;
-        const programmeKey = (row.country_code || '') + '|' + row.institution;
-        const scopeMatters = confirmed && /\b(?:applicants?|international|non[- ]local|domestic|foreign|overseas|full[- ]time|part[- ]time|pre[- ]application|preliminary|registration|required)\b/i.test(row.evidence_excerpt);
-        const route = admissionsFact(row, 'admission_route', now);
+        const programmeKey = row.programme_id || (row.country_code || '') + '|' + row.institution;
+        const scopeMatters = confirmed && primary.legacy && /\b(?:applicants?|international|non[- ]local|domestic|foreign|overseas|full[- ]time|part[- ]time|pre[- ]application|preliminary|registration|required)\b/i.test(row.evidence_excerpt);
+        const hasApplicationContext = Object.values(context).some(Boolean);
+        const route = !hasApplicationContext ? admissionsFact(row, 'admission_route', now) : null;
+        const profileMarkup = admissionsProfileMarkup(row, context, now);
+        const primaryScope = primary ? admissionsScopeLabel(primary.scope) : '';
+        const earlierDates = primary ? dates.filter(item => item.date < primary.date).map(item =>
+          (item.label || admissionsLabel(item.kind)) + ': ' + admissionsDate(item.date) +
+          (admissionsScopeLabel(item.scope) ? ' (' + admissionsScopeLabel(item.scope) + ')' : '')).join('; ') : '';
+        const programmeType = admissionsProfile(row)?.programme_type;
+        const selectedTests = (hasApplicationContext || ['gre', 'gmat', 'english'].some(test =>
+          $('#phd-admissions-' + test).value)) ? ['gre', 'gmat', 'english'].map(test => {
+            const policy = admissionsResolveTest(row, 'tests.' + test, context, now);
+            return policy ? (test === 'english' ? 'English test' : test.toUpperCase()) + ': ' + admissionsLabel(policy) : '';
+          }).filter(Boolean).join(' · ') : '';
         const officialFacts = [
           ['Duration', 'duration'], ['Language', 'language'],
           ['Eligibility', 'entry_requirement'], ['Funding', 'funding_note'],
@@ -2807,6 +3267,7 @@
           ['Other fees', 'semester_fee'], ['Tests', 'tests'],
           ['References', 'references'],
         ].map(([label, key]) => {
+          if (hasApplicationContext) return '';
           const fact = admissionsFact(row, key, now);
           if (!fact) return '';
           return '<p>' + esc(label) + ': ' + esc(fact.value) +
@@ -2817,21 +3278,28 @@
           <article class="admissions-entry admissions-programme">
             <div>
               <h3>${esc(row.institution)}</h3>
+              ${row.programme_name && row.programme_name !== row.institution ? `<p class="admissions-programme-name">${esc(row.programme_name)}</p>` : ''}
               <p>${esc(countryName)}</p>
               ${route ? `<p>${esc(route.value)} <a href="${esc(route.source)}" target="_blank" rel="noopener noreferrer">Entry route ↗</a></p>` : ''}
+              ${programmeType && !['phd', 'unknown'].includes(programmeType) ? `<div class="admissions-tags"><span class="admissions-tag">${esc(admissionsLabel(programmeType))}</span></div>` : ''}
             </div>
             <div class="admissions-action">
               <p class="status ${confirmed ? 'verified' : ''}">${verdict}</p>
               ${link ? `<a href="${esc(link)}" target="_blank" rel="noopener noreferrer">Programme ↗</a>` : ''}
+              ${dates.length > 1 ? `<p>${dates.length} verified dates</p>` : ''}
             </div>
             ${scopeMatters ? `<p class="admissions-condition">${esc(row.evidence_excerpt)}</p>` : ''}
-            ${confirmed || officialFacts ? `<details class="admissions-details" data-programme="${esc(programmeKey)}"${openDetails.has(programmeKey) ? ' open' : ''}>
+            ${primaryScope ? `<p class="admissions-condition">${esc(primaryScope)}</p>` : ''}
+            ${earlierDates ? `<p class="admissions-condition">Earlier dates · ${esc(earlierDates)}</p>` : ''}
+            ${selectedTests ? `<p class="admissions-condition">For selected application: ${esc(selectedTests)}</p>` : ''}
+            ${confirmed || officialFacts || profileMarkup ? `<details class="admissions-details" data-programme="${esc(programmeKey)}"${openDetails.has(programmeKey) ? ' open' : ''}>
               <summary>Admission details</summary>
               <div class="admissions-details-body">
-                ${confirmed ? `${scopeMatters ? '' : `<p>${esc(row.evidence_excerpt)}</p>`}
+                ${confirmed && primary.legacy ? `${scopeMatters ? '' : `<p>${esc(row.evidence_excerpt)}</p>`}
                   <p><a href="${esc(evidence)}" target="_blank" rel="noopener noreferrer">Deadline source ↗</a>
                   · Checked ${esc(admissionsDate(row.checked_at.slice(0, 10)))}</p>` : ''}
                 ${officialFacts}
+                ${profileMarkup}
               </div>
             </details>` : ''}
           </article>`;
@@ -2841,15 +3309,60 @@
       more.textContent = `Show more programmes (${Math.max(0, shown.length - phdAdmissionsLimit)} remaining)`;
       admissionsRenderedState = admissionsEvidenceState(now);
     }
-    ['phd-admissions-search', 'phd-admissions-country', 'phd-admissions-status']
+    ['phd-admissions-search', 'phd-admissions-country', 'phd-admissions-status',
+      ...admissionsRefinementIds.map(id => 'phd-admissions-' + id)]
       .forEach(id => $('#' + id).addEventListener('input', () => {
         phdAdmissionsLimit = admissionsPageSize;
         renderAdmissions();
       }));
+    $('#phd-admissions-reset').onclick = () => {
+      admissionsRefinementIds.forEach(id => { $('#phd-admissions-' + id).value = ''; });
+      phdAdmissionsLimit = admissionsPageSize;
+      renderAdmissions();
+    };
     $('#phd-admissions-more').onclick = () => {
       phdAdmissionsLimit += admissionsPageSize;
       renderAdmissions();
     };
+
+    // Consented experiences never participate in official policies or filters.
+    let admissionsCommunityReports = [];
+    function admissionsReviewedReport(report, now = Date.now()) {
+      const fields = ['id', 'programme_id', 'field', 'value', 'summary', 'scope',
+        'report_kind', 'review_status', 'publication_consent', 'reviewed_at'];
+      if (!report || typeof report !== 'object' || Object.keys(report).some(key => !fields.includes(key)) ||
+          fields.some(key => !Object.prototype.hasOwnProperty.call(report, key)) ||
+          report.review_status !== 'approved' || report.publication_consent !== true ||
+          !['individual_decision', 'community_report'].includes(report.report_kind) ||
+          !admissionsValidScope(report.scope)) return false;
+      if (['id', 'programme_id'].some(key => typeof report[key] !== 'string' ||
+          !/^[a-z0-9][a-z0-9._-]{0,119}$/.test(report[key])) ||
+          !Object.prototype.hasOwnProperty.call(admissionsFieldLabels, report.field)) return false;
+      if ([['value', 250], ['summary', 300]].some(([key, limit]) =>
+          typeof report[key] !== 'string' || !report[key].trim() || report[key].length > limit)) return false;
+      const publicText = [report.value, report.summary,
+        ...Object.values(report.scope).filter(value => typeof value === 'string')];
+      if (publicText.some(value => /[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/i.test(value) ||
+          /https?:\/\/|\b(?:student|applicant|passport)\s*(?:id|number)\b/i.test(value) ||
+          /\p{Decimal_Number}[\p{Decimal_Number} ()+-]{8,}\p{Decimal_Number}/u.test(value))) return false;
+      const reviewed = Date.parse(report.reviewed_at);
+      return Number.isFinite(reviewed) && reviewed <= now &&
+        admissionsCheckedAt(report.reviewed_at, reviewed) &&
+        phdAdmissions.some(row => row.programme_id === report.programme_id);
+    }
+    function renderAdmissionsCommunity() {
+      const reports = admissionsCommunityReports.filter(report => admissionsReviewedReport(report));
+      $('#admissions-community-results').innerHTML = reports.map(report => {
+        const programme = phdAdmissions.find(row => row.programme_id === report.programme_id);
+        const scope = admissionsScopeLabel(report.scope);
+        return '<article class="admissions-entry"><div><h3>' + esc(programme.institution) + '</h3>' +
+          '<p>' + esc(programme.programme_name || '') + '</p>' +
+          '<p class="status">' + (report.report_kind === 'individual_decision' ? 'Individual decision' : 'Community report') +
+          ' · Reviewed ' + esc(admissionsDate(report.reviewed_at.slice(0, 10))) + '</p>' +
+          '<p>' + esc(report.summary) + '</p>' + (scope ? '<p>' + esc(scope) + '</p>' : '') +
+          '</div></article>';
+      }).join('') || '<p class="empty-state">No reviewed applicant experiences have been shared yet.</p>';
+    }
     fetch('data/phd_admissions.json', { cache: 'no-store' })
       .then(response => response.ok ? response.json() : Promise.reject())
       .then(payload => {
@@ -2857,45 +3370,51 @@
             payload.scope !== 'official_programme_sources_only' ||
             !Array.isArray(payload.programmes)) throw Error('Untrusted programme format');
         phdAdmissions = payload.programmes;
-        const country = $('#phd-admissions-country');
-        [...new Set(phdAdmissions.map(x => x.country_code).filter(Boolean))].sort(
-          (a, b) => admissionsCountry(a).localeCompare(admissionsCountry(b))
-        ).forEach(code => {
-          const option = document.createElement('option');
-          option.value = code;
-          option.textContent = admissionsCountry(code);
-          country.appendChild(option);
-        });
+        populateAdmissionsFilters();
         renderAdmissions();
+        renderAdmissionsCommunity();
       })
       .catch(() => {
         $('#phd-admissions-summary').textContent =
           'Programmes could not be loaded. Please try again later.';
       });
+    fetch('data/admissions_community_reports.json', { cache: 'no-store' })
+      .then(response => response.ok ? response.json() : Promise.reject())
+      .then(payload => {
+        if (payload.version !== 1 || payload.kind !== 'reviewed_admissions_community_reports' ||
+            !Array.isArray(payload.reports)) throw Error('Invalid applicant-report format');
+        admissionsCommunityReports = payload.reports;
+        renderAdmissionsCommunity();
+      })
+      .catch(() => {
+        $('#admissions-community-results').textContent = 'Applicant experiences could not be loaded.';
+      });
 
     // Official funding calls are not vacancies or ordinary admissions.
     // Never merge this data into listings, phdAdmissions, or publication receipts.
     let officialCallRows = [];
+    let officialCallsRenderedState = '';
 
     function verifiedOfficialCall(row) {
       if (!row || typeof row !== 'object' || row.status !== 'verified') return false;
       if (!(row.kind === 'phd_studentship' || row.kind === 'phd_fellowship' ||
             row.kind === 'phd_scholarship')) return false;
       if (!(row.deadline_kind === 'funding' || row.deadline_kind === 'scholarship')) return false;
-      const todayUtc = new Date().toISOString().slice(0, 10);
+      const todayUtc = new Date(Date.now()).toISOString().slice(0, 10);
       if (typeof row.deadline_iso !== 'string' ||
           !/^20\d{2}-\d{2}-\d{2}$/.test(row.deadline_iso) ||
           !(row.deadline_iso >= todayUtc) ||
           !Number.isFinite(Date.parse(row.deadline_iso + 'T00:00:00Z'))) return false;
+      if (new Date(row.deadline_iso + 'T00:00:00Z').toISOString().slice(0, 10) !== row.deadline_iso) return false;
       const checked = Date.parse(row.checked_at);
       if (!Number.isFinite(checked) || checked > Date.now() ||
-          Date.now() - checked > 14 * 86400000) return false;
+          Date.now() - checked > 14 * 86400000 || !admissionsCheckedAt(row.checked_at)) return false;
       if (row.evidence_url !== row.official_url ||
           row.location_evidence_url !== row.official_url ||
           typeof row.evidence_excerpt !== 'string' || !row.evidence_excerpt.trim() ||
           typeof row.location_evidence !== 'string' || !row.location_evidence.trim()) return false;
       const officialUrl = admissionsSafeUrl(row.official_url);
-      if (!officialUrl || new URL(officialUrl).protocol !== 'https:') return false;
+      if (!officialUrl || !admissionsOfficialUrl(officialUrl)) return false;
       if (!row.institution || !row.title || !row.country_code) return false;
       return true;
     }
@@ -2903,7 +3422,8 @@
     function renderOfficialCalls() {
       const query = $('#official-calls-search').value.trim().toLowerCase();
       const country = $('#official-calls-country').value;
-      const shown = officialCallRows.filter(row => {
+      const current = officialCallRows.filter(verifiedOfficialCall);
+      const shown = current.filter(row => {
         const text = (row.title + ' ' + row.institution + ' ' +
           admissionsCountry(row.country_code)).toLowerCase();
         return (!query || text.includes(query)) &&
@@ -2921,6 +3441,12 @@
           /^20\d{2}-\d{2}-\d{2}$/.test(row.recommended_admission_iso)
           ? '<p>Recommended programme application date (not funding deadline): ' +
               esc(row.recommended_admission_iso) + '</p>' : '';
+        const exception = row.deadline_exception;
+        const scopedException = exception?.eligibility_scope === 'severe_disability_certificate' &&
+          exception.deadline_kind === 'year_round' && exception.evidence_url === row.official_url &&
+          typeof exception.evidence_excerpt === 'string' && exception.evidence_excerpt.trim() &&
+          exception.evidence_excerpt.length <= 500
+          ? '<p><strong>Separate eligibility exception:</strong> ' + esc(exception.evidence_excerpt) + '</p>' : '';
         return '<article class="admissions-entry"><div>' +
           '<h3>' + esc(row.title) + '</h3>' +
           '<p>' + esc(row.institution) + ' · ' +
@@ -2928,12 +3454,18 @@
           '<p class="status verified">' + esc(deadline) + ': ' +
             esc(formatDate(row.deadline_iso)) + '</p>' +
           recommendation +
+          scopedException +
           '<p>Source checked: ' + esc(row.checked_at.slice(0, 10)) +
             ' UTC · Always recheck funding and eligibility.</p>' +
           '</div><div><a href="' + esc(link) +
             '" target="_blank" rel="noopener noreferrer">Official funding call ↗</a></div>' +
           '</article>';
       }).join('') || '<div class="empty-state">No verified funding calls match these filters.</div>';
+      officialCallsRenderedState = officialCallRows.map(row => Number(verifiedOfficialCall(row))).join('');
+    }
+    function refreshOfficialCalls() {
+      if (officialCallRows.length && officialCallsRenderedState !==
+          officialCallRows.map(row => Number(verifiedOfficialCall(row))).join('')) renderOfficialCalls();
     }
 
     ['official-calls-search', 'official-calls-country'].forEach(id =>
@@ -2998,6 +3530,7 @@
       if (deadlineRenderDay !== null) draw();
       else refreshDeadlineState();
       refreshAdmissionsEvidence();
+      if (typeof refreshOfficialCalls === 'function') refreshOfficialCalls();
       refreshHealthDisplay();
       if (currentModalListing) {
         const badge = deadlineBadge(currentModalListing);
@@ -3025,6 +3558,7 @@
       } else {
         refreshDeadlineState();
         refreshAdmissionsEvidence();
+        if (typeof refreshOfficialCalls === 'function') refreshOfficialCalls();
         refreshHealthDisplay();
       }
     }, 60000);

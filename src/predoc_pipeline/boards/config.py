@@ -78,6 +78,10 @@ class EnrichConfig(BaseModel):
     fetch_details: bool = True
     max_details_per_run: int = Field(500, ge=0)
     detail_concurrency: int = Field(6, gt=0)
+    official_employer_enrichment: bool = True
+    max_official_lookups_per_run: int = Field(40, ge=0, le=200)
+    max_official_candidates: int = Field(2, ge=1, le=4)
+    official_timeout_seconds: float = Field(20, gt=0, le=60, allow_inf_nan=False)
     recheck_open_jobs: bool = True
     recheck_every_days: float = Field(3, ge=0, allow_inf_nan=False)
     recheck_max_per_run: int = Field(40, ge=0)

@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-12-03T17:10:23Z",
+  "reviews": [
+    {
+      "listing_id": 366,
+      "url_hash": "76ee1e6a60be091a7e0ffc1eddee87ac7cb150174a71f53551490828d8fbb9f9",
+      "evidence": {
+        "schema_version": 1,
+        "status": "verified",
+        "evidence_class": "official_employer",
+        "method": "reviewed_official_source",
+        "verified_at": "2026-12-03T17:10:23Z",
+        "source_url": "https://www.verw.tu-dresden.de/stellaus/download.asp?file=12-2026%5CEichler_WIMI_us_w26-278.pdf",
+        "identity": {
+          "employer_domain": "tu-dresden.de",
+          "requisition_id": "w26-278",
+          "discovery_url": "https://www.linkedin.com/jobs/view/4487234384"
+        },
+        "content_sha256": "35cfa2baacd4b1ce4f2b68b8c1e6f4e12f5f5caabbdce6182ecf1149ae3c9d60",
+        "facts": {
+          "apply_url": "https://www.verw.tu-dresden.de/stellaus/download.asp?file=12-2026%5CEichler_WIMI_us_w26-278.pdf",
+          "deadline": "2026-12-16T22:59:59Z",
+          "deadline_note": "16 December 2026. Employer states a date, not a clock time; normalized to end of the local calendar day. Receipt by the university mail service or email server determines timeliness.",
+          "salary_raw": "65% of full-time E13 TV-L; pay step not specified.",
+          "duration_years": 3.0,
+          "start_date": "2027-03-01",
+          "start_term": "March 2027",
+          "min_degree": "masters",
+          "degree_note": "Above-average economics or related Diplom/Master degree; strong quantitative methods and statistical software skills; very good German and English.",
+          "principal_investigator": "Stefan Eichler",
+          "summary": "A three-year research appointment in international monetary economics, beginning 1 March 2027, with possible extension. Work covers financial stability, political risk, monetary policy and international financial markets, with research papers, doctoral qualification, teaching and thesis supervision. Very good German and English are required."
+        }
+      }
+    },
+    {
+      "listing_id": 395,
+      "url_hash": "822707717b9b764d35e0784d14c5c25102e3759dfe66e54581852d61c24ecd1a",
+      "evidence": {
+        "schema_version": 1,
+        "status": "verified",
+        "evidence_class": "official_employer",
+        "method": "reviewed_official_source",
+        "verified_at": "2026-12-03T17:10:23Z",
+        "source_url": "https://www.mpg.de/27057371/phd-researcher-m-f-d-economic-impacts-from-complex-climate-risks",
+        "identity": {
+          "employer_domain": "mpg.de",
+          "requisition_id": "27057371",
+          "discovery_url": "https://www.linkedin.com/jobs/view/4480697553"
+        },
+        "content_sha256": "9e34fa60be7b17c70cabc7f34e1eeeafb6a9957d6c446a1b2ef605742ea1776a",
+        "facts": {
+          "apply_url": "https://www.mpg.de/27057371/phd-researcher-m-f-d-economic-impacts-from-complex-climate-risks",
+          "institution": "Max Planck Institute of Geoanthropology",
+          "deadline": null,
+          "deadline_note": "Open until filled, as stated in the official vacancy advert.",
+          "min_degree": "masters",
+          "degree_note": "Master or equivalent in climate science, atmospheric science, physics, geosciences, mathematics, statistics or a related field; atmospheric dynamics and climate variability knowledge, programming skills, large climate dataset experience and good English are required. An economics degree alone is not stated as sufficient.",
+          "salary_raw": "65% of EG13 TVöD (Bund); exact amount and pay step not stated.",
+          "start_date": "2027-01-01",
+          "start_term": "January 2027; start date flexible",
+          "principal_investigator": "Kai Kornhuber",
+          "summary": "Doctoral research on the economic consequences of extreme and compound climate events at the Max Planck Institute of Geoanthropology. The role combines climate data, statistical methods and economic modelling. Applicants need climate or related scientific preparation, atmospheric-dynamics knowledge, programming and experience with large climate datasets; a general economics background does not establish eligibility."
+        }
+      }
+    },
+    {
+      "listing_id": 219,
+      "url_hash": "2c9c65d930f73fac1b858c6262c1d007f3b982c16f701c18e945daf1aaf25f28",
+      "evidence": {
+        "schema_version": 1,
+        "status": "verified",
+        "evidence_class": "official_employer",
+        "method": "reviewed_official_source",
+        "verified_at": "2026-12-03T17:10:23Z",
+        "source_url": "https://www.diw.de/en/diw_01.c.799242.en/application.html",
+        "identity": {
+          "employer_domain": "diw.de",
+          "requisition_id": "GC-1-26-Stip-e",
+          "discovery_url": "https://www.academics.com/jobs/doctoral-students-for-the-diw-graduate-center-phd-program-in-economics-diw-berlin-deutsches-institut-fuer-wirtschaftsforschung-e-v-berlin-1111897"
+        },
+        "content_sha256": "ea3b7996e54aae0d5ad0afe52c3e0b5728f64157b61f8c6a675094778c67619f",
+        "facts": {
+          "apply_url": "https://www.diw.de/en/diw_01.c.799242.en/application.html",
+          "deadline": "2027-01-15T22:59:00Z",
+          "deadline_note": "15 January 2027, 23:59 CET (22:59 UTC). Applications and both academic references must arrive by this cutoff.",
+          "duration_years": 5.0,
+          "language": "en",
+          "min_degree": "masters",
+          "salary_min": 1650.0,
+          "salary_max": 1650.0,
+          "salary_currency": "EUR",
+          "salary_period": "month",
+          "salary_raw": "EUR 1,650 per month scholarship in year 1; years 2–5 normally funded through 75% TVöD EG13 employment, conditional on performance criteria. No tuition; university semester fees apply.",
+          "degree_note": "Suitable economics or related quantitative master degree. GRE General is strongly recommended; GMAT is not a substitute. English proficiency and exemptions are assessed under the programme rules. Two academic references required.",
+          "summary": "The DIW Graduate Center offers five years of economics doctoral training. Year 1 provides a EUR 1,650 monthly scholarship; years 2–5 normally use a 75% TVöD EG13 employment contract, subject to performance criteria. The programme charges no tuition, while university semester fees apply. Applications and two academic references close on 15 January 2027 at 23:59 CET."
+        }
+      }
+    },
+    {
+      "listing_id": 527,
+      "url_hash": "249ecc865fccd6730f48150b9b78795ac23f3e012f35985fbb62f4991dea4781",
+      "evidence": {
+        "schema_version": 1,
+        "status": "verified",
+        "evidence_class": "official_employer",
+        "method": "reviewed_official_source",
+        "verified_at": "2026-12-03T17:10:41Z",
+        "source_url": "https://www.career.tu-darmstadt.de/tu-darmstadt/job/57908",
+        "identity": {
+          "employer_domain": "tu-darmstadt.de",
+          "requisition_id": "T472-2026",
+          "discovery_url": "https://www.academics.de/jobs/wissenschaftliche-r-mitarbeiter-in-doktorand-in-w-m-d-volkswirtschaftslehre-technische-universitaet-darmstadt-1112915"
+        },
+        "content_sha256": "d6d2e853ad77ff5597645637058fb161b8123eaa483215f72c873686a1fca0c3",
+        "facts": {
+          "apply_url": "https://www.career.tu-darmstadt.de/tu-darmstadt/job/57908",
+          "deadline": "2026-12-28T22:59:59Z",
+          "deadline_note": "28 December 2026. The public employer API records endDateUtc as 2026-12-28T22:59:59.",
+          "duration_years": 3.0,
+          "start_date": "2027-02-15",
+          "start_term": "15 February 2027",
+          "min_degree": "masters",
+          "degree_note": "Very good master or equivalent in economics or a related field, with sound economics foundations; very good English and good German. Agent-based or mathematical modelling experience is advantageous.",
+          "salary_raw": "100% position at pay group 13 TV TU Darmstadt (40 hours/week); part-time employment possible. Exact salary step not specified.",
+          "disciplines": [
+            "Public Policy",
+            "Macroeconomics",
+            "Applied Microeconomics"
+          ],
+          "department": "Public Economics and Economic Policy",
+          "summary": "A three-year economics research and doctoral appointment, reference T472-2026, starting 15 February 2027. Research covers public economics and economic policy using theoretical, simulation and empirical methods, alongside teaching and student supervision. A two-year extension may be possible to complete the academic qualification. Very good English and good German are required."
+        },
+        "sources": [
+          {
+            "url": "https://api.career.hidden-professionals.de/job/details?slug=tu-darmstadt&jobofferId=57908&isInternal=false",
+            "kind": "public_advert_api",
+            "content_sha256": "d6d2e853ad77ff5597645637058fb161b8123eaa483215f72c873686a1fca0c3"
+          },
+          {
+            "url": "https://api.career.hidden-professionals.de/company/listjobs/tu-darmstadt",
+            "kind": "public_employer_index",
+            "joboffer_id": 57908,
+            "content_sha256": "9ad37d50a93fd40feac51e4db2f92a48058caa3021ea3def22f88aec667b8b40"
+          }
+        ]
+      }
+    }
+  ]
+}

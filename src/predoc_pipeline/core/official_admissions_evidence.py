@@ -6,12 +6,12 @@ would wrongly erase verified admissions. No network IO or sends occur here.
 """
 from __future__ import annotations
 
-import hashlib
 import re
 from datetime import UTC, date, datetime, timedelta
 from typing import Any
 from urllib.parse import urlsplit
 
+from .admissions_intelligence import catalogue_within_budget, programme_delivery_key
 from .official_call_evidence import _checked_utc, explicit_official_deadline
 
 ISO_DAY = re.compile(r"20\d{2}-\d{2}-\d{2}\Z")
@@ -78,10 +78,8 @@ def _admission_deadline_supported(excerpt: Any, deadline: date) -> bool:
 
 
 def admission_delivery_key(row: dict[str, Any]) -> str:
-    """Original country/institution receipt hash, stable across URL revisions."""
-    country = row["country_code"]
-    institution = row["institution"].strip().casefold()
-    return hashlib.sha256(f"{country}|{institution}".encode()).hexdigest()[:32]
+    """Stable programme identity, with legacy catalogues remaining compatible."""
+    return programme_delivery_key(row)
 
 
 def eligible_official_admissions_rows(
@@ -95,7 +93,7 @@ def eligible_official_admissions_rows(
             or catalog["source"].get("deadline_values_reused") is not False):
         return []
     rows = catalog.get("programmes")
-    if not isinstance(rows, list) or len(rows) > 500:
+    if not isinstance(rows, list) or not catalogue_within_budget(rows):
         return []
     now = now.astimezone(UTC)
     qualified: dict[str, dict[str, Any]] = {}

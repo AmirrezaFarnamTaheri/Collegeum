@@ -10,7 +10,7 @@ from datetime import UTC, date, datetime, timedelta
 from typing import Any
 from urllib.parse import urlsplit
 
-from .official_call_rules import call_key
+from .official_call_rules import call_key, valid_deadline_exception
 
 _OFFICIAL_KINDS = frozenset({
     "phd_scholarship", "phd_studentship", "phd_fellowship", "phd_bursary",
@@ -38,7 +38,8 @@ _STABLE_OFFICIAL_FIELDS = (
     "deadline_iso", "deadline_kind", "kind", "institution", "country_code",
     "title", "recommended_admission_iso", "posting_group",
     "posting_group_expected", "subject_scope", "eligibility_scope",
-    "funding_scope", "location_evidence", "location_evidence_url", "evidence_url",
+    "funding_scope", "deadline_exception", "location_evidence",
+    "location_evidence_url", "evidence_url",
 )
 
 
@@ -265,6 +266,8 @@ def eligible_official_calls(catalog: Any, *, now: datetime) -> list[dict[str, An
             asserted.setdefault(key, claimed)
     for row in catalog["calls"]:
         if not isinstance(row, dict) or row.get("status") != "verified":
+            continue
+        if not valid_deadline_exception(row):
             continue
         kind = row.get("kind")
         year = row.get("intake_year")

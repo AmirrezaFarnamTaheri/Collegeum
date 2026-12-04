@@ -234,10 +234,12 @@ def to_raw_item(post: JobPostSchema, verdict: Verdict, *, detail: str = "",
         "enriched": enriched,
         "reject": reject,
         "closed_reason": post.extra.get("closed_reason"),
+        "official_evidence": post.extra.get("official_evidence"),
+        "official_enrichment_status": post.extra.get("official_enrichment_status"),
     }
     return RawItem(
         source=post.source,
-        source_url=post.url,
+        source_url=post.extra.get("euraxess_vacancy_url") or post.url,
         title=post.title,
         text=text[:12000],
         apply_url_hint=apply_hint,

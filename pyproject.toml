@@ -69,8 +69,10 @@ dev = [
     "mypy>=1.10",
     "types-requests",
 ]
+# Rendered dashboard regression tests; browser binaries are installed separately.
+browser = ["playwright>=1.49"]
 # Everything, for a full local checkout.
-all = ["predoc-pipeline[portals,boards,social,llm-instructor,dev]"]
+all = ["predoc-pipeline[portals,boards,social,llm-instructor,dev,browser]"]
 
 [project.scripts]
 predoc-pipeline = "predoc_pipeline.cli:main"

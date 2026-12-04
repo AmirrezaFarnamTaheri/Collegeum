@@ -98,6 +98,43 @@ jobs:
       - name: Enforce stdlib-only core (belt and suspenders)
         run: PYTHONPATH=src python3 -m pytest tests/core/test_no_third_party.py -v
 
+  dashboard-browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      PYTHONPATH: src
+      COLLEGEUM_BROWSER_REQUIRED: "1"
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+        with:
+          activate-environment: true
+          enable-cache: true
+      - name: Install exact locked browser test environment
+        run: |
+          uv lock --check
+          uv sync --locked --extra dev --extra browser
+      # Use the browser revision selected by the locked Playwright package.
+      # https://playwright.dev/python/docs/browsers#install-system-dependencies
+      - name: Install Chromium and its system dependencies
+        run: python3 -m playwright install --with-deps chromium
+      - name: Verify rendered dashboard layout and interactions
+        run: |
+          python3 -m pytest tests/integration/test_dashboard_ledger_layout.py \
+            --junitxml=build/dashboard-browser.xml -v
+      - name: Preserve browser test results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: dashboard-browser-results
+          path: |
+            build/dashboard-browser.xml
+            build/browser/
+          if-no-files-found: warn
+
   telegram-worker:
     runs-on: ubuntu-latest
     steps:

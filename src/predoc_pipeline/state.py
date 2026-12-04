@@ -230,6 +230,8 @@ def _public_application_url(
 
 
 def _public_record(row: Any) -> dict[str, Any]:
+    from .core.official_vacancy import load_official_evidence
+
     get = row.__getitem__ if hasattr(row, "keys") else row.get
     salary_raw = _row_value(row, "salary_raw")
     if salary_raw:
@@ -290,6 +292,8 @@ def _public_record(row: Any) -> dict[str, Any]:
         "degree_note": _row_value(row, "degree_note"),
         "start_term": _row_value(row, "start_term"),
         "start_date": _row_value(row, "start_date"),
+        **({"official_evidence": load_official_evidence(_row_value(row, "official_evidence"))}
+           if _row_value(row, "official_evidence") else {}),
     }
 
 
