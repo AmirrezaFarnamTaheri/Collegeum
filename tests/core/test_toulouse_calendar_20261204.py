@@ -14,14 +14,15 @@ SCOPE = """
 <p>Applications must be made online on the TSE eCandidatures platform to the
 M2 Economic Theory and Econometrics program. Any application submitted outside
 of the dates of the recruitment campaigns will not be reviewed.</p>
-<h3>First year</h3><p>The "Doctoral track" (Master 2 ETE) allows students to acquire
+<h3>First year</h3><p>The "Doctoral track" ( Master 2 ETE ) allows students to acquire
 a thorough and advanced general training in economic theory.</p>
 """
 DATES = """
 <h1>Master in Economic Theory and Econometrics</h1>
 <p>Application campaigns will take place:</p>
 <ul>
-<li>Fall campaign (Eiffel scholarship): October 22<sup>nd</sup> to November 11<sup>th</sup> 2026</li>
+<li>Fall campaign (Eiffel scholarship): October 22<sup>nd</sup>
+to November 11<sup>th</sup> 2026</li>
 <li>Winter campaign: January 11<sup>th</sup> to February 1<sup>st</sup> 2027</li>
 <li>Spring campaign (for students who obtained a French higher education degree):
 March 25<sup>th</sup> to April 13<sup>th</sup> 2027</li>
@@ -50,10 +51,12 @@ class ToulouseCalendarTests(unittest.TestCase):
         for scope, dates in (
             (SCOPE.replace("M2 Economic Theory and Econometrics", "M2 Finance"), DATES),
             (SCOPE.replace("Doctoral track", "Masters track"), DATES),
-            (SCOPE, DATES.replace("Master in Economic Theory and Econometrics", "Master in Finance")),
+            (SCOPE, DATES.replace("Master in Economic Theory and Econometrics",
+                                  "Master in Finance")),
             (SCOPE, DATES.replace("1<sup>st</sup> 2027", "1<sup>st</sup>")),
             (SCOPE, DATES.replace("Winter campaign:", "Winter campaign (French degrees only):")),
-            (SCOPE, DATES.replace("</ul>", "<li>Winter campaign: January 11 to February 2 2027</li></ul>")),
+            (SCOPE, DATES.replace("</ul>",
+                                  "<li>Winter campaign: January 11 to February 2 2027</li></ul>")),
         ):
             with self.subTest(scope=scope, dates=dates):
                 self.assertNotEqual(check(scope, dates)["status"], "verified")

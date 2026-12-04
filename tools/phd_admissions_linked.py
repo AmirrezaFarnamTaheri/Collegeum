@@ -218,7 +218,7 @@ def _tse(scope, calendar, now, date_pattern, parse_date):
                 r"Applications must be made online on the TSE eCandidatures platform "
                 r"to the M2 Economic Theory and Econometrics program(?:me)?", scope.text(), re.I,
             )
-            and re.search(r'Doctoral track["”]?\s*\(Master 2 ETE\)', scope.text(), re.I)
+            and re.search(r'Doctoral track["”]?\s*\(\s*Master 2 ETE\s*\)', scope.text(), re.I)
             and any(re.fullmatch(r"Master in Economic Theory and Econometrics", h, re.I)
                     for h in calendar.headings)
             and any(re.fullmatch(r"Application campaigns will take place\s*:", block, re.I)
