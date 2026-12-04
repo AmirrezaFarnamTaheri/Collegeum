@@ -140,3 +140,64 @@ def test_official_robot_identity_matches_every_request_including_retry():
     asyncio.run(work())
     assert len(observed) == 3
     assert all(agent.startswith("Collegeum/") for agent in observed)
+
+
+def test_employer_robots_redirect_must_stay_on_original_origin():
+    from predoc_pipeline.boards.official_employer import OfficialEmployerEnricher
+
+    calls = []
+
+    def respond(request):
+        calls.append(str(request.url))
+        if str(request.url) == "https://tu-dresden.de/robots.txt":
+            return httpx.Response(302, headers={
+                "Location": "https://jobs.tu-dresden.de/robots.txt",
+            })
+        if request.url.path == "/robots.txt":
+            return httpx.Response(200, text="User-agent: *\nAllow: /")
+        return httpx.Response(200, text=TEXT)
+
+    async def work():
+        post = JobPostSchema(title="Doctoral Position in Monetary Economics", url=DISCOVERY,
+                             source="academics_com", institution="TU Dresden",
+                             extra={"official_candidate_urls": [OFFICIAL]})
+        async with HttpClient(transport=httpx.MockTransport(respond), default_min_interval=0,
+                              max_retries=0) as client:
+            await OfficialEmployerEnricher(EnrichConfig()).enrich(client, post)
+        assert not post.extra.get("official_evidence")
+
+    asyncio.run(work())
+    assert calls == ["https://tu-dresden.de/robots.txt"]
+
+
+@pytest.mark.parametrize("status", [401, 403, 429])
+def test_employer_denial_stops_other_candidates_in_same_run(status):
+    from predoc_pipeline.boards.official_employer import OfficialEmployerEnricher
+
+    calls = []
+    second = "https://tu-dresden.de/jobs/w26-279"
+
+    def respond(request):
+        calls.append(str(request.url))
+        if request.url.path == "/robots.txt":
+            return httpx.Response(200, text="User-agent: *\nAllow: /")
+        if str(request.url) == OFFICIAL:
+            return httpx.Response(status)
+        return httpx.Response(200, text=TEXT)
+
+    async def work():
+        enricher = OfficialEmployerEnricher(EnrichConfig())
+        posts = [
+            JobPostSchema(title="Doctoral Position in Monetary Economics",
+                          url=DISCOVERY + str(i), source="academics_com",
+                          institution="TU Dresden", extra={"official_candidate_urls": [url]})
+            for i, url in enumerate([OFFICIAL, second])
+        ]
+        async with HttpClient(transport=httpx.MockTransport(respond), default_min_interval=0,
+                              max_retries=1, backoff_base=0) as client:
+            for post in posts:
+                await enricher.enrich(client, post)
+        assert all(not post.extra.get("official_evidence") for post in posts)
+
+    asyncio.run(work())
+    assert calls == ["https://tu-dresden.de/robots.txt", OFFICIAL]
