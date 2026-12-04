@@ -4,7 +4,6 @@ from __future__ import annotations
 from predoc_pipeline.boards.collector import SourceResult
 from predoc_pipeline.core.db import _source_failed
 from predoc_pipeline.core.health import public_source_stats, source_status
-
 from tests.boards.test_institute_sources_20261203 import listing
 
 
