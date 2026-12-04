@@ -1,13 +1,13 @@
 {
   "kind": "official_phd_call_observations",
   "version": 1,
-  "generated_at": "2026-12-04T08:23:40Z",
+  "generated_at": "2026-12-04T09:20:15Z",
   "sources": [
     {
       "id": "ieb-news",
       "institution": "Barcelona Institute of Economics (IEB)",
       "index_url": "https://ieb.ub.edu/en/news/",
-      "status": "fetch_failed",
+      "status": "ok",
       "failed_details": 0,
       "blocked_details": 0,
       "content_problem": null,
@@ -22,17 +22,17 @@
         "docx": 0
       },
       "mode": "index",
-      "html_index_empty": false,
+      "html_index_empty": true,
       "document_only_index": false,
-      "index_empty": false,
+      "index_empty": true,
       "unsupported_documents": 0,
-      "checked_at": "2026-12-04T08:23:40Z"
+      "checked_at": "2026-12-04T09:20:15Z"
     },
     {
       "id": "ieb-application-calls",
       "institution": "Barcelona Institute of Economics (IEB)",
       "index_url": "https://ieb.ub.edu/en/call-for-application/",
-      "status": "robots_unavailable",
+      "status": "ok",
       "failed_details": 0,
       "blocked_details": 0,
       "content_problem": null,
@@ -40,24 +40,30 @@
       "discovered_links": 0,
       "new_html_links": 0,
       "rechecked_links": 0,
-      "document_candidates": [],
+      "document_candidates": [
+        "https://ieb.ub.edu/wp-content/uploads/2026/11/IEB-PhD-Scholarship-2027-28.pdf",
+        "https://ieb.ub.edu/wp-content/uploads/2026/11/Call-expressions-interest_PhD_fellowship_energy_climate.pdf",
+        "https://ieb.ub.edu/wp-content/uploads/2026/07/Call-expressions-interest_PhD_fellowship_gender_migration.pdf",
+        "https://ieb.ub.edu/wp-content/uploads/2026/07/Call-expressions-interest_PhD_fellowship_urban.pdf",
+        "https://ieb.ub.edu/wp-content/uploads/2025/03/PhD-scholarship-2025-Energy-.pdf"
+      ],
       "document_links_by_format": {
-        "pdf": 0,
+        "pdf": 5,
         "doc": 0,
         "docx": 0
       },
       "mode": "index",
-      "html_index_empty": false,
-      "document_only_index": false,
+      "html_index_empty": true,
+      "document_only_index": true,
       "index_empty": false,
-      "unsupported_documents": 0,
-      "checked_at": "2026-12-04T08:23:40Z"
+      "unsupported_documents": 5,
+      "checked_at": "2026-12-04T09:20:15Z"
     },
     {
       "id": "ieb-document-index",
       "institution": "Barcelona Institute of Economics (IEB)",
       "index_url": "https://ieb.ub.edu/convocatorias/",
-      "status": "robots_unavailable",
+      "status": "ok",
       "failed_details": 0,
       "blocked_details": 0,
       "content_problem": null,
@@ -65,28 +71,36 @@
       "discovered_links": 0,
       "new_html_links": 0,
       "rechecked_links": 0,
-      "document_candidates": [],
+      "document_candidates": [
+        "https://ieb.ub.edu/wp-content/uploads/2026/11/IEB-PhD-Scholarship-2027-28.pdf",
+        "https://ieb.ub.edu/wp-content/uploads/2026/11/Call-expressions-interest_PhD_fellowship_energy_climate.pdf",
+        "https://ieb.ub.edu/wp-content/uploads/2026/07/Call-expressions-interest_PhD_fellowship_gender_migration.pdf",
+        "https://ieb.ub.edu/wp-content/uploads/2026/07/Call-expressions-interest_PhD_fellowship_urban.pdf",
+        "https://ieb.ub.edu/wp-content/uploads/2026/06/PhD-scholarship-2026-27.pdf",
+        "https://ieb.ub.edu/wp-content/uploads/2025/03/PhD-scholarship-2025-Energy-.pdf",
+        "https://ieb.ub.edu/wp-content/uploads/2025/02/PhD-scholarship-2025.pdf"
+      ],
       "document_links_by_format": {
-        "pdf": 0,
+        "pdf": 7,
         "doc": 0,
         "docx": 0
       },
       "mode": "index",
-      "html_index_empty": false,
-      "document_only_index": false,
+      "html_index_empty": true,
+      "document_only_index": true,
       "index_empty": false,
-      "unsupported_documents": 0,
-      "checked_at": "2026-12-04T08:23:40Z"
+      "unsupported_documents": 7,
+      "checked_at": "2026-12-04T09:20:15Z"
     },
     {
       "id": "ieb-economics-2027",
       "institution": "Barcelona Institute of Economics (IEB)",
       "index_url": "https://ieb.ub.edu/en/phd-scholarship-in-economics-2027/",
-      "status": "robots_unavailable",
+      "status": "ok",
       "failed_details": 0,
       "blocked_details": 0,
       "content_problem": null,
-      "candidate_count": 0,
+      "candidate_count": 1,
       "discovered_links": 0,
       "new_html_links": 0,
       "rechecked_links": 0,
@@ -101,17 +115,17 @@
       "document_only_index": false,
       "index_empty": false,
       "unsupported_documents": 0,
-      "checked_at": "2026-12-04T08:23:40Z"
+      "checked_at": "2026-12-04T09:20:15Z"
     },
     {
       "id": "ieb-energy-climate",
       "institution": "Barcelona Institute of Economics (IEB)",
       "index_url": "https://ieb.ub.edu/call-for-expressions-of-interest-phd-fellowship-in-energy-and-climate-economics/",
-      "status": "robots_unavailable",
+      "status": "ok",
       "failed_details": 0,
       "blocked_details": 0,
       "content_problem": null,
-      "candidate_count": 0,
+      "candidate_count": 1,
       "discovered_links": 0,
       "new_html_links": 0,
       "rechecked_links": 0,
@@ -126,7 +140,7 @@
       "document_only_index": false,
       "index_empty": false,
       "unsupported_documents": 0,
-      "checked_at": "2026-12-04T08:23:40Z"
+      "checked_at": "2026-12-04T09:20:15Z"
     },
     {
       "id": "henley-finance-accounting",
@@ -151,7 +165,7 @@
       "document_only_index": false,
       "index_empty": false,
       "unsupported_documents": 0,
-      "checked_at": "2026-12-04T08:23:40Z"
+      "checked_at": "2026-12-04T09:20:15Z"
     },
     {
       "id": "henley-international-business",
@@ -176,7 +190,7 @@
       "document_only_index": false,
       "index_empty": false,
       "unsupported_documents": 0,
-      "checked_at": "2026-12-04T08:23:40Z"
+      "checked_at": "2026-12-04T09:20:15Z"
     },
     {
       "id": "henley-informatics",
@@ -201,7 +215,7 @@
       "document_only_index": false,
       "index_empty": false,
       "unsupported_documents": 0,
-      "checked_at": "2026-12-04T08:23:40Z"
+      "checked_at": "2026-12-04T09:20:15Z"
     },
     {
       "id": "henley-entrepreneurship",
@@ -226,7 +240,7 @@
       "document_only_index": false,
       "index_empty": false,
       "unsupported_documents": 0,
-      "checked_at": "2026-12-04T08:23:40Z"
+      "checked_at": "2026-12-04T09:20:15Z"
     },
     {
       "id": "henley-leadership",
@@ -251,7 +265,7 @@
       "document_only_index": false,
       "index_empty": false,
       "unsupported_documents": 0,
-      "checked_at": "2026-12-04T08:23:40Z"
+      "checked_at": "2026-12-04T09:20:15Z"
     },
     {
       "id": "reading-international-studentships",
@@ -276,7 +290,7 @@
       "document_only_index": false,
       "index_empty": false,
       "unsupported_documents": 0,
-      "checked_at": "2026-12-04T08:23:40Z"
+      "checked_at": "2026-12-04T09:20:15Z"
     },
     {
       "id": "reading-home-phd-bursaries",
@@ -301,35 +315,66 @@
       "document_only_index": false,
       "index_empty": false,
       "unsupported_documents": 0,
-      "checked_at": "2026-12-04T08:23:40Z"
+      "checked_at": "2026-12-04T09:20:15Z"
     },
     {
-      "blocked_details": 0,
-      "candidate_count": 1,
-      "checked_at": "2026-12-03T17:11:13Z",
-      "content_problem": null,
-      "discovered_links": 0,
-      "document_candidates": [],
-      "document_links_by_format": {
-        "doc": 0,
-        "docx": 0,
-        "pdf": 0
-      },
-      "document_only_index": false,
-      "failed_details": 0,
-      "html_index_empty": false,
       "id": "iab-gradab-doctoral-scholarships",
-      "index_empty": false,
-      "index_url": "https://iab.de/en/gradab/application/",
       "institution": "Institute for Employment Research (IAB) and FAU Erlangen-Nuremberg",
-      "mode": "detail",
+      "index_url": "https://iab.de/en/gradab/application/",
+      "status": "ok",
+      "failed_details": 0,
+      "blocked_details": 0,
+      "content_problem": null,
+      "candidate_count": 1,
+      "discovered_links": 0,
       "new_html_links": 0,
       "rechecked_links": 0,
-      "status": "ok",
-      "unsupported_documents": 0
+      "document_candidates": [],
+      "document_links_by_format": {
+        "pdf": 0,
+        "doc": 0,
+        "docx": 0
+      },
+      "mode": "detail",
+      "html_index_empty": false,
+      "document_only_index": false,
+      "index_empty": false,
+      "unsupported_documents": 0,
+      "checked_at": "2026-12-04T09:20:15Z"
     }
   ],
   "calls": [
+    {
+      "source_id": "iab-gradab-doctoral-scholarships",
+      "posting_group": null,
+      "posting_group_expected": null,
+      "eligibility_scope": null,
+      "eligibility_evidence_excerpt": null,
+      "funding_scope": null,
+      "funding_evidence_excerpt": null,
+      "institution": "Institute for Employment Research (IAB) and FAU Erlangen-Nuremberg",
+      "country_code": "DE",
+      "official_url": "https://iab.de/en/gradab/application/",
+      "title": "GradAB Doctoral Scholarships in Labour Market Research",
+      "status": "verified",
+      "kind": "phd_scholarship",
+      "subject_scope": "multidisciplinary",
+      "intake_year": 2027,
+      "deadline_iso": "2027-03-14",
+      "deadline_kind": "scholarship",
+      "deadline_exception": {
+        "eligibility_scope": "severe_disability_certificate",
+        "deadline_kind": "year_round",
+        "evidence_url": "https://iab.de/en/gradab/application/",
+        "evidence_excerpt": "We provide an extra scholarship for applicants with a certificate of severe disability. We accept applications for this extra scholarship all year round."
+      },
+      "recommended_admission_iso": null,
+      "evidence_url": "https://iab.de/en/gradab/application/",
+      "evidence_excerpt": "Application deadline: 14 March 2027",
+      "location_evidence": "DE: official national institutional domain iab.de",
+      "location_evidence_url": "https://iab.de/en/gradab/application/",
+      "checked_at": "2026-12-04T09:20:15Z"
+    },
     {
       "source_id": "ieb-energy-climate",
       "posting_group": null,
@@ -342,18 +387,19 @@
       "country_code": "ES",
       "official_url": "https://ieb.ub.edu/call-for-expressions-of-interest-phd-fellowship-in-energy-and-climate-economics/",
       "title": "Call for expressions of interest – PhD Fellowship in Energy and Climate Economics",
-      "status": "not_seen",
+      "status": "verified",
       "kind": "phd_fellowship",
       "subject_scope": "economics",
       "intake_year": 2027,
-      "deadline_iso": null,
+      "deadline_iso": "2026-12-11",
       "deadline_kind": "scholarship",
+      "deadline_exception": null,
       "recommended_admission_iso": null,
       "evidence_url": "https://ieb.ub.edu/call-for-expressions-of-interest-phd-fellowship-in-energy-and-climate-economics/",
       "evidence_excerpt": "rk of the PhD programme. Submission instructions Interested candidates must complete both of the following steps before 11 December 2026 at 23:59 CET: 1. Letter of interest to",
       "location_evidence": "ES: official IEB and University of Barcelona institutional identifiers",
       "location_evidence_url": "https://ieb.ub.edu/call-for-expressions-of-interest-phd-fellowship-in-energy-and-climate-economics/",
-      "checked_at": "2026-12-04T04:20:14Z"
+      "checked_at": "2026-12-04T09:20:15Z"
     },
     {
       "source_id": "ieb-economics-2027",
@@ -367,18 +413,19 @@
       "country_code": "ES",
       "official_url": "https://ieb.ub.edu/en/phd-scholarship-in-economics-2027/",
       "title": "PhD Scholarship in Economics 2027",
-      "status": "not_seen",
+      "status": "verified",
       "kind": "phd_scholarship",
       "subject_scope": "economics",
       "intake_year": 2027,
-      "deadline_iso": null,
+      "deadline_iso": "2026-12-11",
       "deadline_kind": "scholarship",
+      "deadline_exception": null,
       "recommended_admission_iso": null,
       "evidence_url": "https://ieb.ub.edu/en/phd-scholarship-in-economics-2027/",
       "evidence_excerpt": "nding for conference travel. Submission instructions Interested candidates must complete both of the following steps by 11 December 2026 Complete the IEB application form and u",
       "location_evidence": "ES: official IEB and University of Barcelona institutional identifiers",
       "location_evidence_url": "https://ieb.ub.edu/en/phd-scholarship-in-economics-2027/",
-      "checked_at": "2026-12-04T04:20:14Z"
+      "checked_at": "2026-12-04T09:20:15Z"
     },
     {
       "source_id": "henley-finance-accounting",
@@ -398,12 +445,13 @@
       "intake_year": 2027,
       "deadline_iso": "2027-02-21",
       "deadline_kind": "funding",
+      "deadline_exception": null,
       "recommended_admission_iso": "2027-01-10",
       "evidence_url": "https://www.henley.ac.uk/study/phds/accounting-and-financial-management",
       "evidence_excerpt": "/27 academic year are now closed. Studentship applications for the 2027/28 academic year are now open and will close on 21 February 2027. Please note that scholarships are avai",
       "location_evidence": "UK: official national institutional domain henley.ac.uk",
       "location_evidence_url": "https://www.henley.ac.uk/study/phds/accounting-and-financial-management",
-      "checked_at": "2026-12-04T08:23:40Z"
+      "checked_at": "2026-12-04T09:20:15Z"
     },
     {
       "source_id": "henley-entrepreneurship",
@@ -423,12 +471,13 @@
       "intake_year": 2027,
       "deadline_iso": "2027-02-21",
       "deadline_kind": "funding",
+      "deadline_exception": null,
       "recommended_admission_iso": "2027-01-10",
       "evidence_url": "https://www.henley.ac.uk/study/phds/entrepreneurship-innovation-phd",
       "evidence_excerpt": "/27 academic year are now closed. Studentship applications for the 2027/28 academic year are now open and will close on 21 February 2027. Please note that scholarships are avai",
       "location_evidence": "UK: official national institutional domain henley.ac.uk",
       "location_evidence_url": "https://www.henley.ac.uk/study/phds/entrepreneurship-innovation-phd",
-      "checked_at": "2026-12-04T08:23:40Z"
+      "checked_at": "2026-12-04T09:20:15Z"
     },
     {
       "source_id": "henley-informatics",
@@ -448,12 +497,13 @@
       "intake_year": 2027,
       "deadline_iso": "2027-02-21",
       "deadline_kind": "funding",
+      "deadline_exception": null,
       "recommended_admission_iso": "2027-01-10",
       "evidence_url": "https://www.henley.ac.uk/study/phds/informatics-and-operations-phd-opportunities",
       "evidence_excerpt": "/27 academic year are now closed. Studentship applications for the 2027/28 academic year are now open and will close on 21 February 2027. Please note that scholarships are avai",
       "location_evidence": "UK: official national institutional domain henley.ac.uk",
       "location_evidence_url": "https://www.henley.ac.uk/study/phds/informatics-and-operations-phd-opportunities",
-      "checked_at": "2026-12-04T08:23:40Z"
+      "checked_at": "2026-12-04T09:20:15Z"
     },
     {
       "source_id": "henley-international-business",
@@ -473,12 +523,13 @@
       "intake_year": 2027,
       "deadline_iso": "2027-02-21",
       "deadline_kind": "funding",
+      "deadline_exception": null,
       "recommended_admission_iso": "2027-01-10",
       "evidence_url": "https://www.henley.ac.uk/study/phds/international-business-and-strategy",
       "evidence_excerpt": "/27 academic year are now closed. Studentship applications for the 2027/28 academic year are now open and will close on 21 February 2027. Please note that scholarships are avai",
       "location_evidence": "UK: official national institutional domain henley.ac.uk",
       "location_evidence_url": "https://www.henley.ac.uk/study/phds/international-business-and-strategy",
-      "checked_at": "2026-12-04T08:23:40Z"
+      "checked_at": "2026-12-04T09:20:15Z"
     },
     {
       "source_id": "henley-leadership",
@@ -498,12 +549,13 @@
       "intake_year": 2027,
       "deadline_iso": "2027-02-21",
       "deadline_kind": "funding",
+      "deadline_exception": null,
       "recommended_admission_iso": "2027-01-10",
       "evidence_url": "https://www.henley.ac.uk/study/phds/management-leadership-organisations-and-behaviour",
       "evidence_excerpt": "/27 academic year are now closed. Studentship applications for the 2027/28 academic year are now open and will close on 21 February 2027. Please note that scholarships are avai",
       "location_evidence": "UK: official national institutional domain henley.ac.uk",
       "location_evidence_url": "https://www.henley.ac.uk/study/phds/management-leadership-organisations-and-behaviour",
-      "checked_at": "2026-12-04T08:23:40Z"
+      "checked_at": "2026-12-04T09:20:15Z"
     },
     {
       "source_id": "reading-international-studentships",
@@ -523,12 +575,13 @@
       "intake_year": 2027,
       "deadline_iso": "2027-01-15",
       "deadline_kind": "funding",
+      "deadline_exception": null,
       "recommended_admission_iso": null,
       "evidence_url": "https://www.reading.ac.uk/doctoral-researcher-college/funding/phd-studentships/international-phd-studentships",
       "evidence_excerpt": "awards to off campus/by-distance applicants do not include a stipend. Deadline The deadline for applications is Friday 15th January 2027. The competition process is in two stag",
       "location_evidence": "UK: official national institutional domain reading.ac.uk",
       "location_evidence_url": "https://www.reading.ac.uk/doctoral-researcher-college/funding/phd-studentships/international-phd-studentships",
-      "checked_at": "2026-12-04T08:23:40Z"
+      "checked_at": "2026-12-04T09:20:15Z"
     },
     {
       "source_id": "reading-home-phd-bursaries",
@@ -548,43 +601,13 @@
       "intake_year": 2027,
       "deadline_iso": "2027-04-30",
       "deadline_kind": "funding",
+      "deadline_exception": null,
       "recommended_admission_iso": null,
       "evidence_url": "https://www.reading.ac.uk/doctoral-researcher-college/funding/phd-studentships/uor-phd-bursaries",
       "evidence_excerpt": "requires applicants to submit a 300-word case for support. Deadline for applications The deadline by which to apply is 30th April 2027 . Applicants for the bursary need to ha",
       "location_evidence": "UK: official national institutional domain reading.ac.uk",
       "location_evidence_url": "https://www.reading.ac.uk/doctoral-researcher-college/funding/phd-studentships/uor-phd-bursaries",
-      "checked_at": "2026-12-04T08:23:40Z"
-    },
-    {
-      "checked_at": "2026-12-03T17:11:13Z",
-      "country_code": "DE",
-      "deadline_exception": {
-        "deadline_kind": "year_round",
-        "eligibility_scope": "severe_disability_certificate",
-        "evidence_excerpt": "We provide an extra scholarship for applicants with a certificate of severe disability. We accept applications for this extra scholarship all year round.",
-        "evidence_url": "https://iab.de/en/gradab/application/"
-      },
-      "deadline_iso": "2027-03-14",
-      "deadline_kind": "scholarship",
-      "eligibility_evidence_excerpt": null,
-      "eligibility_scope": null,
-      "evidence_excerpt": "Application deadline: 14 March 2027",
-      "evidence_url": "https://iab.de/en/gradab/application/",
-      "funding_evidence_excerpt": null,
-      "funding_scope": null,
-      "institution": "Institute for Employment Research (IAB) and FAU Erlangen-Nuremberg",
-      "intake_year": 2027,
-      "kind": "phd_scholarship",
-      "location_evidence": "DE: official national institutional domain iab.de",
-      "location_evidence_url": "https://iab.de/en/gradab/application/",
-      "official_url": "https://iab.de/en/gradab/application/",
-      "posting_group": null,
-      "posting_group_expected": null,
-      "recommended_admission_iso": null,
-      "source_id": "iab-gradab-doctoral-scholarships",
-      "status": "verified",
-      "subject_scope": "multidisciplinary",
-      "title": "GradAB Doctoral Scholarships in Labour Market Research"
+      "checked_at": "2026-12-04T09:20:15Z"
     }
   ]
 }
