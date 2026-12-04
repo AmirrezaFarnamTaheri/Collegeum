@@ -315,4 +315,6 @@ def test_navigation_destinations_fit_viewport(dashboard_page, browser_api, width
     for link in nav.get_by_role("link").all():
         expect(link).to_be_visible()
     expect(page.get_by_role("button", name="Toggle theme")).to_be_visible()
-    assert_no_horizontal_overflow(page, "header .wrap, header nav, header nav a, header .brand, #theme")
+    assert_no_horizontal_overflow(
+        page, "header .wrap, header nav, header nav a, header .brand, #theme",
+    )
