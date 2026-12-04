@@ -92,6 +92,16 @@ def body_summary(data: bytes, url: str) -> dict:
                     end = next((j for j in range(i + 1, len(blocks))
                                 if blocks[j][0] == "h3"), len(blocks))
                     summary["economics_schedule"] = blocks[i:min(end, i + 120)]
+                    # Capture only the economics table's public labels, cell spans
+                    # and text, not the surrounding page or unrelated programmes.
+                    summary["economics_table_markup"] = [
+                        re.sub(r"<(?!/?(?:table|tr|th|td|br)\b)[^>]+>", "", table,
+                               flags=re.I)[:4500]
+                        for table in re.findall(r"<table\b[^>]*>.*?</table>", html,
+                                                flags=re.I | re.S)
+                        if "早期修了プログラム" in table and "一般選抜" in table
+                        and "出願期間" in table
+                    ][:2]
                     break
         summary["markers"] = [
             {"tag": tag, "text": value[:180]} for tag, value in parsed.tagged_blocks

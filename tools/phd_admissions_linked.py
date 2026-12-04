@@ -210,7 +210,13 @@ def _barcelona(scope, calendar, now, date_pattern, parse_date):
         return _EMPTY
     candidates = []
     labels = []
-    for block in calendar.blocks:
+    # The official page renders both formal periods within one paragraph
+    # separated by a line break. Preserve their order and distinct roles.
+    blocks = [
+        part for block in calendar.blocks
+        for part in re.split(r"(?<=\.)\s+(?=(?:First|Second) period:)", block, flags=re.I)
+    ]
+    for block in blocks:
         label = re.match(r"(First|Second) period:\s*From\s+"
                          r"[A-Za-z]+\s+\d{1,2}\s+to\s+", block, re.I)
         if not label:
@@ -242,8 +248,9 @@ def _bonn(scope, home_url, home, pages, now, date_pattern, parse_date):
     if route not in pages or intake is None:
         return _EMPTY, None
     dated_url, article = pages[route]
+    title = rf"Apply Now:\s*BGSE Application Portal Open for {intake} Intake"
     if not (any(re.fullmatch(
-                rf"Apply Now:\s*BGSE Application Portal Open for {intake} Intake", h, re.I,
+                rf"{title}(?:\s+{title})?", h, re.I,
             ) for h in article.headings)
             and re.search(r"PhD in Economics at the University of Bonn", article.text(), re.I)
             and re.search(
