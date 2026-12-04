@@ -80,6 +80,17 @@
       "sent_at": "2026-11-20T07:23:50Z",
       "state": "confirmed"
     },
+    "4da2469ca861e884fb2473efde998945": {
+      "attempted_at": "2026-12-04T20:49:50Z",
+      "country_code": "JP",
+      "deadline_iso": "2027-01-27",
+      "evidence_url": "https://www.nagoya-cu.ac.jp/admissions/graduate/schedule/",
+      "institution": "Nagoya City University",
+      "message_id": 206,
+      "programme_id": "jp-nagoya-city-university-economics-phd",
+      "sent_at": "2026-12-04T20:49:50Z",
+      "state": "confirmed"
+    },
     "4fef4074bba21daf08cf0d9d7d7fe865": {
       "attempted_at": "2026-11-26T00:07:04Z",
       "country_code": "UK",
@@ -261,6 +272,17 @@
       "institution": "European University Institute",
       "message_id": 132,
       "sent_at": "2026-11-19T21:14:57Z",
+      "state": "confirmed"
+    },
+    "b3df84c43b7520bcc53d9299bb3b0b61": {
+      "attempted_at": "2026-12-04T20:49:50Z",
+      "country_code": "DE",
+      "deadline_iso": "2027-01-31",
+      "evidence_url": "https://www.econ.lmu.de/en/faculty/mgse/program-application/",
+      "institution": "LMU Munich",
+      "message_id": 207,
+      "programme_id": "de-lmu-munich-economics-phd",
+      "sent_at": "2026-12-04T20:49:50Z",
       "state": "confirmed"
     },
     "b50abfc2885ce83aae5649b6f3435a4a": {
