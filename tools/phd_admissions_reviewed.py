@@ -66,7 +66,7 @@ def collect_deadline(parser, *, now, source_url, date_pattern, parse_date):
         incomplete = False
         for block in sections[0]:
             role = re.match(
-                r"Applications are only accepted through our online tool[.]\s*"
+                r"Applications are only accepted through our online tool\s*[.]\s*"
                 r"The tool will be open from\s+", block, re.I,
             )
             if not role:
@@ -78,7 +78,11 @@ def collect_deadline(parser, *, now, source_url, date_pattern, parse_date):
             start = parse_date(opening) if opening else None
             day = parse_date(closing) if closing else None
             if (start is None or day is None or start > day
-                    or not re.fullmatch(r"\s*\.?\s*", block[closing.end():])):
+                    or not re.fullmatch(
+                        r"\s*(?:[.]\s*(?:Our program is extremely competitive[.].*)?)?\s*",
+                        block[closing.end():], re.I,
+                    )
+                    or date_pattern.search(block[closing.end():])):
                 incomplete = True
                 continue
             candidates.append((day, f"MGSE doctoral application deadline: {closing.group()}"))

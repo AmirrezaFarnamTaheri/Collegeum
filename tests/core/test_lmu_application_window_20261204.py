@@ -41,6 +41,30 @@ class MunichApplicationWindowTests(unittest.TestCase):
                     "verified",
                 )
 
+    def test_markup_split_punctuation_keeps_the_application_role(self):
+        html = HTML.replace("online tool.", '<a href="/tool">online tool</a>.')
+        self.assertEqual(
+            collect_official_deadline(html, now=NOW, source_url=LMU)[:2],
+            ("verified", "2027-01-31"),
+        )
+
+    def test_live_flattened_application_facts_paragraph(self):
+        html = HTML.replace(
+            '<ul><li>', '<p>',
+        ).replace(
+            '</li></ul>', ' Our program is extremely competitive. Answers are in our FAQs.</p>',
+        ).replace("online tool.", '<a href="/tool">online tool</a>.')
+        self.assertEqual(
+            collect_official_deadline(html, now=NOW, source_url=LMU)[:2],
+            ("verified", "2027-01-31"),
+        )
+        self.assertNotEqual(
+            collect_official_deadline(
+                html.replace("FAQs.", "FAQs. New closing date: February 28, 2027."),
+                now=NOW, source_url=LMU,
+            )[0], "verified",
+        )
+
     def test_expired_window_is_not_current(self):
         self.assertNotEqual(
             collect_official_deadline(

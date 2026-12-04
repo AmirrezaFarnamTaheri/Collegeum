@@ -36,6 +36,7 @@ if __package__:
         discover_calendar_announcement,
         requires_linked_scope,
     )
+    from .phd_admissions_nagoya import collect_deadline as nagoya_deadline
     from .phd_admissions_profiles import (
         extract_profile,
         labelled_application_deadline,
@@ -57,6 +58,7 @@ else:
         discover_calendar_announcement,
         requires_linked_scope,
     )
+    from phd_admissions_nagoya import collect_deadline as nagoya_deadline
     from phd_admissions_profiles import (
         extract_profile,
         labelled_application_deadline,
@@ -85,7 +87,7 @@ USER_AGENT = "CollegeumAdmissionsMonitor/1.0 (+https://github.com/AmirrezaFarnam
 CHECK_INTERVAL = timedelta(days=11)
 # Bump only when official HTML interpretation changes. Readable negatives
 # checked with an older revision receive one safe early recheck.
-EXTRACTOR_REVISION = "2026-12-04-admissions-v28"
+EXTRACTOR_REVISION = "2026-12-04-admissions-v29"
 EXPIRY = timedelta(days=14)
 MAX_HTML_BYTES = 1024 * 1024
 MAX_ROBOTS_BYTES = 256 * 1024
@@ -1419,6 +1421,9 @@ def collect_official_deadline(
     """
     if requires_linked_scope(source_url):
         return "no_explicit_deadline", None, None
+    localized = nagoya_deadline(html[:MAX_HTML_BYTES], now=now, source_url=source_url)
+    if localized is not None:
+        return localized
     parser = PageText()
     parser.feed(html[:MAX_HTML_BYTES])
     text = parser.text()[:MAX_HTML_BYTES]

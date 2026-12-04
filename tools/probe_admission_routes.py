@@ -22,6 +22,7 @@ else:
 
 TARGETS = {
     "lmu": "https://www.econ.lmu.de/en/faculty/mgse/program-application/",
+    "lmu_home": "https://www.econ.lmu.de/en/faculty/mgse/index.html",
     "aarhus": (
         "https://studerende.au.dk/en/studies/subject-portals/business-administration/"
         "currently/events/event/artikel/information-meeting-about-the-phd-programme-in-economics-2"
@@ -68,6 +69,40 @@ def body_summary(data: bytes, url: str) -> dict:
         parsed = checker.PageText()
         parsed.feed(html[:checker.MAX_HTML_BYTES])
         summary["headings"] = parsed.headings[:8]
+        # Capture bounded local structure, including link-split punctuation and
+        # multi-line calendar rows, without persisting complete source pages.
+        route = urlsplit(url).path
+        if "/mgse/" in route or "apply-now-phd" in route or "/admissions/phd/" in route:
+            interesting = re.compile(
+                r"Application Fast Facts|application (?:tool|portal)|Formal applications|"
+                r"have two periods|First period|Second period|Admissions timeline|"
+                r"admissions? campaign|no later than|admission decision|"
+                r"Economics, Law and Political Science|Interview schedule", re.I,
+            )
+            blocks = parsed.tagged_blocks
+            indexes = {j for i, (_, value) in enumerate(blocks) if interesting.search(value)
+                       for j in range(max(0, i - 1), min(len(blocks), i + 4))}
+            summary["calendar_context"] = [
+                [blocks[i][0], blocks[i][1][:480]] for i in sorted(indexes)[:65]
+            ]
+        if "/admissions/graduate/schedule" in route:
+            blocks = parsed.tagged_blocks
+            for i, (tag, value) in enumerate(blocks):
+                if tag == "h3" and value == "経済学研究科":
+                    end = next((j for j in range(i + 1, len(blocks))
+                                if blocks[j][0] == "h3"), len(blocks))
+                    summary["economics_schedule"] = blocks[i:min(end, i + 120)]
+                    # Capture only the economics table's public labels, cell spans
+                    # and text, not the surrounding page or unrelated programmes.
+                    summary["economics_table_markup"] = [
+                        re.sub(r"<(?!/?(?:table|tr|th|td|br)\b)[^>]+>", "", table,
+                               flags=re.I)[:4500]
+                        for table in re.findall(r"<table\b[^>]*>.*?</table>", html,
+                                                flags=re.I | re.S)
+                        if "早期修了プログラム" in table and "一般選抜" in table
+                        and "出願期間" in table
+                    ][:2]
+                    break
         summary["markers"] = [
             {"tag": tag, "text": value[:180]} for tag, value in parsed.tagged_blocks
             if INTEREST.search(value)
