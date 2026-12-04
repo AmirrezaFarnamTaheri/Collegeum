@@ -139,6 +139,17 @@
       "sent_at": "2026-11-23T12:20:44Z",
       "state": "confirmed"
     },
+    "5c0e58a7ced7f55aecdaaa91a800aa7e": {
+      "attempted_at": "2026-12-04T10:24:38Z",
+      "country_code": "DE",
+      "deadline_iso": "2027-01-15",
+      "evidence_url": "https://www.rfberlin.com/job/phd-27/",
+      "institution": "RFBerlin",
+      "message_id": 200,
+      "programme_id": "de-rfberlin-applied-labour-economics",
+      "sent_at": "2026-12-04T10:24:38Z",
+      "state": "confirmed"
+    },
     "5c33826d18cc08c424f388213d733852": {
       "attempted_at": "2026-11-28T16:54:04Z",
       "country_code": "CZ",
@@ -308,6 +319,17 @@
       "institution": "Stockholm University",
       "message_id": 175,
       "sent_at": "2026-11-25T13:15:15Z",
+      "state": "confirmed"
+    },
+    "f219b50c72d0f2a3e1b9802c41e75887": {
+      "attempted_at": "2026-12-04T10:24:38Z",
+      "country_code": "DE",
+      "deadline_iso": "2027-03-14",
+      "evidence_url": "https://iab.de/en/gradab/application/",
+      "institution": "Institute for Employment Research (IAB) / FAU",
+      "message_id": 201,
+      "programme_id": "de-iab-fau-gradab",
+      "sent_at": "2026-12-04T10:24:38Z",
       "state": "confirmed"
     },
     "fcae72a71a68f383415b654d965bb767": {
