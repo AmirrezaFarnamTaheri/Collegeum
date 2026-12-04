@@ -21,15 +21,18 @@ _BARCELONA = ("ub.edu", "/school-economics/phd-in-economics")
 _BARCELONA_CAL = ("ub.edu", "/school-economics/apply-now-phd")
 _IP_PARIS = ("ip-paris.fr", "/en/education/phd-track/phd-track-economics")
 _IP_PARIS_CAL = ("ip-paris.fr", "/en/education/graduate-programs/phd-track")
+_TSE = ("tse-fr.eu", "/doctoral-program")
+_TSE_CAL = ("tse-fr.eu", "/master-economic-theory-and-econometrics")
 _COMPANIONS = {
     _HKU: "https://fbeo.fbe.hku.hk/phd/programmes/fields-of-study",
     _LINGNAN: "https://www.ln.edu.hk/rpg/admission/application-for-admission",
     _BARCELONA: "https://www.ub.edu/school-economics/apply-now-phd/",
     _IP_PARIS: "https://www.ip-paris.fr/en/education/graduate-programs/phd-track",
+    _TSE: "https://www.tse-fr.eu/master-economic-theory-and-econometrics",
 }
 _LINKED_ROUTES = {
     _HKU, _HKU_SCOPE, _LINGNAN, _LINGNAN_CAL, _BARCELONA, _BARCELONA_CAL,
-    _IP_PARIS, _IP_PARIS_CAL,
+    _IP_PARIS, _IP_PARIS_CAL, _TSE, _TSE_CAL,
 }
 
 
@@ -204,6 +207,40 @@ def _lingnan(scope, calendar, now, date_pattern, parse_date):
                 return _EMPTY
             candidates.append((day, f"Direct Admissions Main Round: {row[1]}"))
     return _choose(candidates, now)
+
+
+def _tse(scope, calendar, now, date_pattern, parse_date):
+    # This is the explicitly named first year of the doctoral track, not
+    # an unrelated Masters calendar. The winter campaign is general; the
+    # Eiffel and French-degree-only campaigns cannot supply a scalar date.
+    if not (any(re.fullmatch(r"Doctoral program(?:me)?", h, re.I) for h in scope.headings)
+            and re.search(
+                r"Applications must be made online on the TSE eCandidatures platform "
+                r"to the M2 Economic Theory and Econometrics program(?:me)?", scope.text(), re.I,
+            )
+            and re.search(r'Doctoral track["”]?\s*\(\s*Master 2 ETE\s*\)', scope.text(), re.I)
+            and any(re.fullmatch(r"Master in Economic Theory and Econometrics", h, re.I)
+                    for h in calendar.headings)
+            and any(re.fullmatch(r"Application campaigns will take place\s*:", block, re.I)
+                    for block in calendar.blocks)):
+        return _EMPTY
+    candidates = []
+    for tag, raw in calendar.tagged_blocks:
+        if tag != "li" or not re.match(r"Winter campaign\b", raw, re.I):
+            continue
+        block = re.sub(r"(?<=\d)\s+(st|nd|rd|th)\b", r"\1", raw, flags=re.I)
+        label = re.match(
+            r"Winter campaign:\s*(?:January|February|December)\s+"
+            r"\d{1,2}(?:st|nd|rd|th)?(?:\s+20\d{2})?\s+to\s+", block, re.I,
+        )
+        if not label:
+            return _EMPTY
+        match = date_pattern.match(block, label.end())
+        day = parse_date(match) if match else None
+        if not day or not re.fullmatch(r"\s*[.]?\s*", block[match.end():]):
+            return _EMPTY
+        candidates.append((day, f"TSE doctoral-track winter application deadline: {match.group()}"))
+    return _choose(candidates, now) if len(candidates) == 1 else _AMBIGUOUS
 
 
 def _ip_paris(scope, calendar, calendar_url, now, date_pattern, parse_date):
@@ -490,4 +527,6 @@ def collect_linked_deadline(root, pages, *, now, date_pattern, parse_date):
         return _barcelona(main, other, now, date_pattern, parse_date), other_url
     if key == _IP_PARIS:
         return _ip_paris(main, other, other_url, now, date_pattern, parse_date), other_url
+    if key == _TSE:
+        return _tse(main, other, now, date_pattern, parse_date), other_url
     return None
