@@ -2953,7 +2953,8 @@ def recovered_source_indices(rows, reviews, *, now: datetime) -> list[int]:
         url = item["official_programme_url"]
         observed = item["observed_url"]
         stamp = _timestamp(item["checked_at"])
-        if (not isinstance(identity, str) or not re.fullmatch(r"[a-z0-9][a-z0-9._-]{0,119}", identity)
+        if (not isinstance(identity, str)
+                or not re.fullmatch(r"[a-z0-9][a-z0-9._-]{0,119}", identity)
                 or identity in reviewed or stamp is None
                 or item["observed_status"] not in {
                     "verified", "no_explicit_deadline", "ambiguous_deadline",
