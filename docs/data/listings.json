@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T10:24:45Z",
+ "generated_at": "2026-12-04T11:36:21Z",
  "count": 220,
  "listings": [
   {
@@ -289,14 +289,15 @@
    "days_left": 1,
    "disciplines": [
     "Business and Management",
-    "Econometrics"
+    "Econometrics",
+    "Quantitative Social Sciences"
    ],
    "visa": "unknown",
-   "summary": "The University Assistant Postdoctoral position involves research, teaching and administration in Prof. Thomas Pfeiffer's Controlling research group at the University of Vienna. It is suited for candidates who have completed a PhD in business administration, economics or a related quantitative discipline.",
+   "summary": "The role is a six‑year fixed‑term University Assistant postdoctoral position in Business, Economics and Statistics at the University of Vienna, conducting research, teaching and administrative duties in Prof. Thomas Pfeiffer’s controlling research group. It is intended for candidates who hold a PhD in business administration, management, economics or a related quantitative field and can demonstrate strong research potential.",
    "language": "en",
    "apply_url": "https://www.timeshighereducation.com/unijobs/listing/418274/university-assistant-postdoctoral-business-economics-and-statistics?LinkSource=PremiumListing",
    "source_url": "https://www.timeshighereducation.com/unijobs/listing/418274/university-assistant-postdoctoral-business-economics-and-statistics?LinkSource=PremiumListing",
-   "confidence": 0.98,
+   "confidence": 0.958,
    "first_seen_at": "2026-12-03T11:44:26Z",
    "deadline_note": null,
    "visa_note": null,
@@ -365,17 +366,18 @@
    "city": "Hamburg",
    "is_remote": false,
    "duration_years": null,
-   "deadline": "2027-01-31T00:00:00Z",
+   "deadline": "2027-01-31T22:59:59Z",
    "days_left": 58,
    "disciplines": [
-    "Business and Management"
+    "Business and Management",
+    "Applied Microeconomics"
    ],
    "visa": "unknown",
-   "summary": "The advert is a full-time, fixed-term position for research associates / doctoral candidates at the Institute for Entrepreneurship at the Technical University of Hamburg (TUHH), reference number 29726WW11. It suits candidates pursuing a doctorate in entrepreneurship or management; application details are taken from the official job posting.",
+   "summary": "The position is a full-time, fixed-term research associate role at the Institute for Entrepreneurship at Hamburg University of Technology, combined with doctoral studies. The role involves conducting research in entrepreneurship and related fields, with a salary according to the German public sector scale TV-L E13.",
    "language": "de",
    "apply_url": "https://www.academics.de/jobs/wissenschaftliche-mitarbeiter-innen-doktorand-innen-am-institut-fuer-unternehmertum-technische-universitaet-hamburg-tuhh-1112951",
    "source_url": "https://www.academics.de/jobs/wissenschaftliche-mitarbeiter-innen-doktorand-innen-am-institut-fuer-unternehmertum-technische-universitaet-hamburg-tuhh-1112951",
-   "confidence": 0.924,
+   "confidence": 0.937,
    "first_seen_at": "2026-12-03T11:44:03Z",
    "deadline_note": null,
    "visa_note": null,

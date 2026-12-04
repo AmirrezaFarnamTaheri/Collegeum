@@ -171,6 +171,17 @@
       "sent_at": "2026-12-04T09:37:38Z",
       "state": "confirmed"
     },
+    "66a9866331aea5e87dae264f2f396e37": {
+      "attempted_at": "2026-12-04T11:36:15Z",
+      "country_code": "FR",
+      "deadline_iso": "2027-01-26",
+      "evidence_url": "https://www.sciencespo.fr/ecole-recherche/en/admissions/phd/",
+      "institution": "Sciences Po",
+      "message_id": 203,
+      "programme_id": "fr-sciences-po-economics-phd",
+      "sent_at": "2026-12-04T11:36:15Z",
+      "state": "confirmed"
+    },
     "6d312c5c3ca3fce1cf68812bbb63334e": {
       "attempted_at": "2026-11-19T20:07:47Z",
       "country_code": "FI",
@@ -228,6 +239,17 @@
       "institution": "European University Institute",
       "message_id": 132,
       "sent_at": "2026-11-19T21:14:57Z",
+      "state": "confirmed"
+    },
+    "b50abfc2885ce83aae5649b6f3435a4a": {
+      "attempted_at": "2026-12-04T11:36:15Z",
+      "country_code": "DE",
+      "deadline_iso": "2027-01-15",
+      "evidence_url": "https://www.econ.uni-bonn.de/en/news/apply-now-bgse-application-portal-open-for-2027-intake",
+      "institution": "University of Bonn",
+      "message_id": 202,
+      "programme_id": "de-university-of-bonn-economics-phd",
+      "sent_at": "2026-12-04T11:36:15Z",
       "state": "confirmed"
     },
     "bfcb3be2207512ced3ac872f3c4e0d7f": {
