@@ -21,26 +21,33 @@ else:
     import update_phd_admissions as checker
 
 TARGETS = {
-    "lmu": "https://www.econ.lmu.de/en/faculty/mgse/program-application/",
-    "lmu_home": "https://www.econ.lmu.de/en/faculty/mgse/index.html",
-    "aarhus": (
-        "https://studerende.au.dk/en/studies/subject-portals/business-administration/"
-        "currently/events/event/artikel/information-meeting-about-the-phd-programme-in-economics-2"
-    ),
-    "bonn": "https://www.econ.uni-bonn.de/bgse/en/doctoral-program/program-overview",
-    "barcelona": "https://www.ub.edu/school-economics/phd-in-economics/",
-    "sciences_po": "https://www.sciencespo.fr/ecole-recherche/en/admissions/phd/",
-    "kiel": (
-        "https://www.uni-kiel.de/en/wiso/faculty/doctorate-habilitation/"
-        "doctoral-programme-quantitative-economics/structure-and-sequence"
-    ),
-    "nagoya": "https://www.nagoya-cu.ac.jp/admissions/graduate/schedule/",
-    "jonkoping": (
-        "https://ju.se/en/about-us/jonkoping-international-business-school/"
-        "research/doctoral-programmes"
-    ),
-    "sse": "https://www.hhs.se/education/phd/economics/economics-application/",
-    "gsefm": "https://www.gsefm.eu/applicants/application-dossiers-and-deadlines",
+    "us-university-of-hawaii-at-manoa-economics-phd": "https://www.economics.hawaii.edu/grad/prospective.html",
+    "se-uppsala-university-economics-phd": "https://www.uu.se/en/department/economics/education/phd-programme-in-economics/applications-and-admissions",
+    "us-washington-state-university-economics-phd": "https://gradschool.wsu.edu/degrees/doctor-of-philosophy-economics/",
+    "se-lund-university-economics-phd": "https://www.lusem.lu.se/organisation/department-economics/doctoral-studies-department-economics/application-phd-programme-economics",
+    "us-colorado-state-university-economics-phd": "https://economics.colostate.edu/graduate/graduate-admissions-and-funding/",
+    "uk-aston-university-economics-phd": "https://www.aston.ac.uk/study/courses/phd-aston-business-school",
+    "jp-tohoku-university-economics-phd": "https://www.econ.tohoku.ac.jp/en/gpem/gpem-admission",
+    "in-christ-university-economics-phd": "https://brc.christuniversity.in/courses/ODYz",
+    "ca-concordia-university-economics-phd": "https://www.concordia.ca/academics/graduate/economics-phd.html?share=1",
+    "br-fgv-epge-brazilian-school-of-economics-and-finance-economics-phd": "https://www.epge.fgv.br/en/graduate/doctorate-and-masters-in-economics/admission",
+    "pt-nova-school-of-business-and-economics-economics-phd": "https://www.novasbe.unl.pt/en/programs/apply/phds/admission",
+    "us-southern-methodist-university-economics-phd": "https://www.smu.edu/dedman/academics/departments/economics/graduate/phd/apply",
+    "uk-swansea-university-economics-phd": "https://www.swansea.ac.uk/postgraduate/research/social-sciences/economics/phd-mphil-economics/#how-to-apply=is-expanded",
+    "us-washington-university-in-st-louis-economics-phd": "https://gradstudies.artsci.washu.edu/browse/economics",
+    "ca-york-university-economics-phd": "https://futurestudents.yorku.ca/graduate/programs/economics",
+    "de-university-of-hohenheim-economics-phd": "https://wiso.uni-hohenheim.de/en/doctoral-program",
+    "ca-carleton-university-economics-phd": "https://carleton.ca/economics/phd-requirements-for-international-applicants/",
+    "za-university-of-pretoria-economics-phd": "https://www.up.ac.za/economics/postgraduate-studies-0",
+    "cn-fudan-university-economics-phd": "https://econ.fudan.edu.cn/en/About/Introduction.htm",
+    "th-national-institute-of-development-administration-economics-phd": "https://nida.ac.th/en/phd/economics/",
+    "ip_paris": "https://www.ip-paris.fr/en/education/phd-track/phd-track-economics",
+    "ip_paris_calendar": "https://www.ip-paris.fr/en/education/graduate-programs/phd-track",
+    "qmul": "https://www.qmul.ac.uk/sef/postgraduate/phd/mres/",
+    "qmul_mres": "https://www.qmul.ac.uk/postgraduate/taught/coursefinder/courses/economics-2-years-mres/index.html",
+    "sse_scope": "https://www.hhs.se/education/phd/economics/",
+    "tse": "https://www.tse-fr.eu/doctoral-program",
+    "jonkoping": "https://ju.se/en/about-us/jonkoping-international-business-school/research/doctoral-programmes/phd-programme-in-economics"
 }
 INTEREST = re.compile(
     r"deadline|application (?:period|opens|closes|window)|join the programme|"
@@ -60,7 +67,13 @@ def public_url(value: str) -> str:
 
 def body_summary(data: bytes, url: str) -> dict:
     if urlsplit(url).path == "/robots.txt":
-        return {"bytes": len(data), "kind": "robots"}
+        policy = checker.urllib.robotparser.RobotFileParser()
+        try:
+            checker.parse_official_robots(data, policy)
+            valid = True
+        except ValueError:
+            valid = False
+        return {"bytes": len(data), "kind": "robots", "valid_policy": valid}
     html = data.decode("utf-8", errors="replace")
     problem = checker.official_html_response_problem(html, max_bytes=checker.MAX_HTML_BYTES)
     summary = {"bytes": len(data), "sha256": hashlib.sha256(data).hexdigest(),
@@ -72,11 +85,15 @@ def body_summary(data: bytes, url: str) -> dict:
         # Capture bounded local structure, including link-split punctuation and
         # multi-line calendar rows, without persisting complete source pages.
         route = urlsplit(url).path
-        if "/mgse/" in route or "apply-now-phd" in route or "/admissions/phd/" in route:
+        if any(marker in route for marker in (
+            "/mgse/", "apply-now-phd", "/admissions/phd/", "phd-track",
+            "/sef/postgraduate/phd/", "economics-2-years-mres", "doctoral-program",
+        )):
             interesting = re.compile(
                 r"Application Fast Facts|application (?:tool|portal)|Formal applications|"
                 r"have two periods|First period|Second period|Admissions timeline|"
                 r"admissions? campaign|no later than|admission decision|"
+                r"application period|academic year|application deadline|funding stream|"
                 r"Economics, Law and Political Science|Interview schedule", re.I,
             )
             blocks = parsed.tagged_blocks
