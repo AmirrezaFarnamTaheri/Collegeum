@@ -1,0 +1,45 @@
+name: verify-institute-sources
+
+# One recovery-branch acceptance run when the probe itself changes.
+# On main this is an explicitly requested, read-only diagnostic.
+on:
+  push:
+    branches: ['recovery/2026-12-03-integrated']
+    paths:
+      - tools/probe_institute_sources.py
+      - .github/workflows/verify-institute-sources.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: collegeum-institute-readonly
+  cancel-in-progress: false
+
+jobs:
+  probe:
+    if: github.repository == 'AmirrezaFarnamTaheri/Collegeum'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d
+        with:
+          activate-environment: true
+          enable-cache: true
+      - run: uv sync --locked --extra portals
+      - name: Review enabled official institute sources without publication
+        run: PYTHONPATH=src python3 tools/probe_institute_sources.py
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: institute-probe-${{ github.run_id }}
+          path: build/institute-probe.json
+          retention-days: 14
+          if-no-files-found: warn
