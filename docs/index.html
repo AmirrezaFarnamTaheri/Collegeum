@@ -1388,8 +1388,28 @@
       .modal-timeline-strip .timeline-arrow {
         display: none;
       }
-      nav { gap: 2px; }
-      nav a { padding: 4px 8px; font-size: 13px; }
+      /* Keep every navigation destination visible without widening the page. */
+      html { scroll-padding-top: calc(148px + env(safe-area-inset-top, 0px)); }
+      header .wrap {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        gap: 6px 12px;
+        height: auto;
+        padding-top: 10px;
+        padding-bottom: 8px;
+      }
+      header .brand { grid-column: 1; grid-row: 1; min-width: 0; width: fit-content; }
+      header #theme { grid-column: 2; grid-row: 1; margin-left: 0; justify-self: end; }
+      header nav {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        min-width: 0;
+        margin-left: 0;
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        gap: 2px;
+      }
+      header nav a { padding: 4px 8px; font-size: 13px; white-space: normal; overflow-wrap: anywhere; max-width: 100%; }
     }
     @media (max-width: 560px) {
       .dropdowns-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }

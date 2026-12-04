@@ -305,3 +305,14 @@ def test_employer_dossiers_keep_official_proof_and_discovery_links_distinct(
         capture(page, f"employer-{listing_id}", width)
         page.get_by_role("button", name="Close dialog").click()
         expect(modal).to_be_hidden()
+
+
+@pytest.mark.parametrize("width", [320, 390, 780, 1200])
+def test_navigation_destinations_fit_viewport(dashboard_page, browser_api, width):
+    page, expect = dashboard_page, browser_api.expect
+    nav = page.locator("header nav")
+    expect(nav.get_by_role("link")).to_have_count(5)
+    for link in nav.get_by_role("link").all():
+        expect(link).to_be_visible()
+    expect(page.get_by_role("button", name="Toggle theme")).to_be_visible()
+    assert_no_horizontal_overflow(page, "header .wrap, header nav, header nav a, header .brand, #theme")
