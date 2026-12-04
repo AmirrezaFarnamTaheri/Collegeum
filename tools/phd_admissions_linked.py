@@ -19,13 +19,17 @@ _LINGNAN = ("ln.edu.hk", "/rpg/admission/list-of-programmes")
 _LINGNAN_CAL = ("ln.edu.hk", "/rpg/admission/application-for-admission")
 _BARCELONA = ("ub.edu", "/school-economics/phd-in-economics")
 _BARCELONA_CAL = ("ub.edu", "/school-economics/apply-now-phd")
+_IP_PARIS = ("ip-paris.fr", "/en/education/phd-track/phd-track-economics")
+_IP_PARIS_CAL = ("ip-paris.fr", "/en/education/graduate-programs/phd-track")
 _COMPANIONS = {
     _HKU: "https://fbeo.fbe.hku.hk/phd/programmes/fields-of-study",
     _LINGNAN: "https://www.ln.edu.hk/rpg/admission/application-for-admission",
     _BARCELONA: "https://www.ub.edu/school-economics/apply-now-phd/",
+    _IP_PARIS: "https://www.ip-paris.fr/en/education/graduate-programs/phd-track",
 }
 _LINKED_ROUTES = {
     _HKU, _HKU_SCOPE, _LINGNAN, _LINGNAN_CAL, _BARCELONA, _BARCELONA_CAL,
+    _IP_PARIS, _IP_PARIS_CAL,
 }
 
 
@@ -199,6 +203,36 @@ def _lingnan(scope, calendar, now, date_pattern, parse_date):
                                 row[1][closing.end():], re.I):
                 return _EMPTY
             candidates.append((day, f"Direct Admissions Main Round: {row[1]}"))
+    return _choose(candidates, now)
+
+
+def _ip_paris(scope, calendar, calendar_url, now, date_pattern, parse_date):
+    if not (any(re.fullmatch(r"PhD track in Economics", h, re.I) for h in scope.headings)
+            and any(re.fullmatch(r"PhD Track", h, re.I) for h in calendar.headings)
+            and any(_route(urljoin(calendar_url, href)) == _IP_PARIS
+                    for href, _ in calendar.links)):
+        return _EMPTY
+    candidates = []
+    for block in calendar.blocks:
+        label = re.match(
+            r"For the (20\d{2})\s*[–-]\s*(20\d{2}) academic year,\s*"
+            r"the application period for the PhD Track Program runs from\s+", block, re.I,
+        )
+        if not label:
+            continue
+        cycle = int(label[1])
+        opening = date_pattern.match(block, label.end())
+        separator = re.match(r"\s+to\s+", block[opening.end():], re.I) if opening else None
+        closing = (date_pattern.match(block, opening.end() + separator.end())
+                   if separator else None)
+        start = parse_date(opening) if opening else None
+        end = parse_date(closing) if closing else None
+        if not (int(label[2]) == cycle + 1 and start and end and start <= end
+                and start.year in {cycle - 1, cycle} and end.year in {cycle - 1, cycle}
+                and re.fullmatch(r",\s*via the IP Paris online application platform\s*[.]?",
+                                 block[closing.end():], re.I)):
+            return _EMPTY
+        candidates.append((end, f"IP Paris PhD Track application deadline: {closing.group()}"))
     return _choose(candidates, now)
 
 
@@ -454,4 +488,6 @@ def collect_linked_deadline(root, pages, *, now, date_pattern, parse_date):
         return _lingnan(main, other, now, date_pattern, parse_date), other_url
     if key == _BARCELONA:
         return _barcelona(main, other, now, date_pattern, parse_date), other_url
+    if key == _IP_PARIS:
+        return _ip_paris(main, other, other_url, now, date_pattern, parse_date), other_url
     return None

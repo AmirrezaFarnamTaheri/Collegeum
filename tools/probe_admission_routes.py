@@ -21,37 +21,18 @@ else:
     import update_phd_admissions as checker
 
 TARGETS = {
-    "us-university-of-hawaii-at-manoa-economics-phd": "https://www.economics.hawaii.edu/grad/prospective.html",
-    "se-uppsala-university-economics-phd": "https://www.uu.se/en/department/economics/education/phd-programme-in-economics/applications-and-admissions",
-    "us-washington-state-university-economics-phd": "https://gradschool.wsu.edu/degrees/doctor-of-philosophy-economics/",
-    "se-lund-university-economics-phd": "https://www.lusem.lu.se/organisation/department-economics/doctoral-studies-department-economics/application-phd-programme-economics",
-    "us-colorado-state-university-economics-phd": "https://economics.colostate.edu/graduate/graduate-admissions-and-funding/",
-    "uk-aston-university-economics-phd": "https://www.aston.ac.uk/study/courses/phd-aston-business-school",
-    "jp-tohoku-university-economics-phd": "https://www.econ.tohoku.ac.jp/en/gpem/gpem-admission",
-    "in-christ-university-economics-phd": "https://brc.christuniversity.in/courses/ODYz",
-    "ca-concordia-university-economics-phd": "https://www.concordia.ca/academics/graduate/economics-phd.html?share=1",
-    "br-fgv-epge-brazilian-school-of-economics-and-finance-economics-phd": "https://www.epge.fgv.br/en/graduate/doctorate-and-masters-in-economics/admission",
-    "pt-nova-school-of-business-and-economics-economics-phd": "https://www.novasbe.unl.pt/en/programs/apply/phds/admission",
-    "us-southern-methodist-university-economics-phd": "https://www.smu.edu/dedman/academics/departments/economics/graduate/phd/apply",
-    "uk-swansea-university-economics-phd": "https://www.swansea.ac.uk/postgraduate/research/social-sciences/economics/phd-mphil-economics/#how-to-apply=is-expanded",
-    "us-washington-university-in-st-louis-economics-phd": "https://gradstudies.artsci.washu.edu/browse/economics",
-    "ca-york-university-economics-phd": "https://futurestudents.yorku.ca/graduate/programs/economics",
-    "de-university-of-hohenheim-economics-phd": "https://wiso.uni-hohenheim.de/en/doctoral-program",
-    "ca-carleton-university-economics-phd": "https://carleton.ca/economics/phd-requirements-for-international-applicants/",
-    "za-university-of-pretoria-economics-phd": "https://www.up.ac.za/economics/postgraduate-studies-0",
-    "cn-fudan-university-economics-phd": "https://econ.fudan.edu.cn/en/About/Introduction.htm",
-    "th-national-institute-of-development-administration-economics-phd": "https://nida.ac.th/en/phd/economics/",
     "ip_paris": "https://www.ip-paris.fr/en/education/phd-track/phd-track-economics",
-    "ip_paris_calendar": "https://www.ip-paris.fr/en/education/graduate-programs/phd-track",
-    "qmul": "https://www.qmul.ac.uk/sef/postgraduate/phd/mres/",
-    "qmul_mres": "https://www.qmul.ac.uk/postgraduate/taught/coursefinder/courses/economics-2-years-mres/index.html",
-    "sse_scope": "https://www.hhs.se/education/phd/economics/",
-    "tse": "https://www.tse-fr.eu/doctoral-program",
-    "jonkoping": "https://ju.se/en/about-us/jonkoping-international-business-school/research/doctoral-programmes/phd-programme-in-economics"
+    "uppsala": "https://www.uu.se/en/department/economics/education/phd-programme-in-economics/applications-and-admissions",
+    "hohenheim": "https://wiso.uni-hohenheim.de/en/doctoral-study-program",
+    "jonkoping_admission": "https://ju.se/en/research/doctoral-programmes/doctoral-programmes-at-jibs.html",
+    "ecares": "https://ecares.ulb.be/phd/apply/",
+    "sse": "https://www.hhs.se/education/phd/economics/economics-application/",
+    "gsefm": "https://www.gsefm.eu/applicants/application-dossiers-and-deadlines"
 }
 INTEREST = re.compile(
     r"deadline|application (?:period|opens|closes|window)|join the programme|"
     r"supervis|formal applications|admissions timeline|apply now|"
+    r"rolling basis|at any time|advertised|admitted without|three stages|"
     r"経済学研究科|博士後期課程|出願期間|一般選抜|冬季選抜", re.I,
 )
 
@@ -82,6 +63,11 @@ def body_summary(data: bytes, url: str) -> dict:
         parsed = checker.PageText()
         parsed.feed(html[:checker.MAX_HTML_BYTES])
         summary["headings"] = parsed.headings[:8]
+        if "phd-track" in urlsplit(url).path:
+            summary["economics_links"] = [
+                [public_url(checker.urllib.parse.urljoin(url, href)), label[:100]]
+                for href, label in parsed.links if "phd-track-economics" in href
+            ][:8]
         # Capture bounded local structure, including link-split punctuation and
         # multi-line calendar rows, without persisting complete source pages.
         route = urlsplit(url).path
