@@ -1,0 +1,53 @@
+name: verify-live-dashboard
+
+# Read the published site; never publish, dispatch other workflows, or access secrets.
+on:
+  push:
+    branches: ['fix/post-release-source-acceptance-20261204']
+    paths:
+      - tools/probe_live_dashboard.py
+      - .github/workflows/verify-live-dashboard.yml
+  workflow_run:
+    workflows: ['deploy-dashboard']
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: collegeum-live-dashboard-acceptance
+  cancel-in-progress: false
+
+jobs:
+  public-browser:
+    if: >-
+      github.repository == 'AmirrezaFarnamTaheri/Collegeum' &&
+      (github.event_name != 'workflow_run' ||
+        (github.event.workflow_run.conclusion == 'success' &&
+         github.event.workflow_run.head_branch == 'main' &&
+         github.event.workflow_run.head_repository.full_name == github.repository))
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d
+        with:
+          activate-environment: true
+          enable-cache: true
+      - run: uv sync --locked --extra browser
+      - run: python3 -m playwright install --with-deps chromium
+      - run: python3 tools/probe_live_dashboard.py
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: live-dashboard-${{ github.run_id }}
+          path: build/live-dashboard/
+          retention-days: 14
+          if-no-files-found: warn
