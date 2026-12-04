@@ -107,6 +107,22 @@ class ReviewedInventoryTests(unittest.TestCase):
         validate_community_reports(feed, set(self.rows))
         self.assertEqual(feed["reports"], [])
 
+    def test_iwh_application_route_and_liser_training_are_distinct(self):
+        iwh = self.rows["de-iwh-doctoral-economics"]
+        self.assertIn("jobs.iwh-halle.de", iwh["official_partner_urls"][0])
+        self.assertIn("de-iwh-dpe-2027-job-01", [
+            route["id"] for route in iwh["admissions_profile"]["application_routes"]
+        ])
+        liser = self.rows["lu-liser-doctoral-training"]
+        self.assertEqual(liser["admissions_profile"]["programme_type"], "research_training")
+        self.assertEqual(liser["status"], "no_explicit_deadline")
+        self.assertIsNone(liser["deadline_iso"])
+        self.assertNotIn(liser, eligible_official_admissions_rows(
+            self.catalogue, now=datetime(2026, 12, 4, 10, tzinfo=UTC),
+        ))
+        self.assertNotEqual(liser["application_route_id"],
+                            self.names["University of Luxembourg"]["application_route_id"])
+
     def test_byte_budget_prevents_unbounded_individual_records(self):
         self.assertFalse(catalogue_within_budget([{"description": "x" * MAX_PROGRAMME_BYTES}]))
         self.assertTrue(catalogue_within_budget(list(self.rows.values())))

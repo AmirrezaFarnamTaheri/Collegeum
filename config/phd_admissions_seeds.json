@@ -4521,7 +4521,10 @@
       "programme_structure_hint": "PhD only",
       "programme_id": "de-iwh-doctoral-economics",
       "programme_name": "IWH Doctoral Programme in Economics",
-      "application_route_id": "de-iwh-doctoral-economics"
+      "application_route_id": "de-iwh-doctoral-economics",
+      "official_partner_urls": [
+        "https://jobs.iwh-halle.de/jobposting/c4bbcf69acf2271f8b582f9f88c2f911ab6abbc20"
+      ]
     },
     {
       "institution": "Institute for Employment Research (IAB) / FAU",
@@ -4645,6 +4648,19 @@
         "https://gradsch.hku.hk/prospective_students/application/how_to_apply/online_application_system",
         "https://hku.au1.qualtrics.com/",
         "https://www.imprs-phds.mpg.de/"
+      ]
+    },
+    {
+      "institution": "Luxembourg Institute of Socio-Economic Research (LISER)",
+      "country_code": "LU",
+      "official_programme_url": "https://liser.lu/en/doctoral-programme",
+      "programme_structure_hint": null,
+      "programme_id": "lu-liser-doctoral-training",
+      "programme_name": "LISER Doctoral School and research training",
+      "application_route_id": "lu-liser-doctoral-training",
+      "official_partner_urls": [
+        "https://jobs.liser.lu/jobs",
+        "https://www.uni.lu/en/admissions/doctoral-candidates/"
       ]
     }
   ]

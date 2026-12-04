@@ -1,21 +1,21 @@
 {
   "kind": "economics_phd_admissions_coverage_audit",
-  "audited_at": "2026-12-04T08:23:40Z",
-  "catalogue_generated_at": "2026-12-04T08:23:40Z",
+  "audited_at": "2026-12-04T09:10:38Z",
+  "catalogue_generated_at": "2026-12-04T09:10:38Z",
   "scope": "stored_evidence_only_no_network",
   "metadata_issues": [],
   "unexpected_observations": [],
   "summary": {
-    "total_programmes": 462,
+    "total_programmes": 463,
     "current_confirmed_deadlines": 57,
-    "remaining_programmes": 405,
+    "remaining_programmes": 406,
     "all_programmes_have_current_deadlines": false,
-    "programmes_with_reviewed_sources": 292,
-    "reviewed_source_count": 742,
+    "programmes_with_reviewed_sources": 293,
+    "reviewed_source_count": 743,
     "status_counts": {
       "ambiguous_deadline": 1,
       "fetch_failed": 45,
-      "no_explicit_deadline": 234,
+      "no_explicit_deadline": 235,
       "robots_disallowed": 2,
       "robots_unavailable": 106,
       "stale": 12,
@@ -26,7 +26,7 @@
       "ambiguous_deadline": 1,
       "current_deadline": 57,
       "fetch_failed": 45,
-      "no_explicit_deadline": 234,
+      "no_explicit_deadline": 235,
       "robots_disallowed": 2,
       "robots_unavailable": 106,
       "stale": 12,
@@ -10653,6 +10653,29 @@
       "reviewed_source_count": 1,
       "investigated_urls": [
         "https://web.socsc.hku.hk/hku-max-planck-joint-educational-placement-programme/"
+      ],
+      "extractor_revision": "2026-12-03-admissions-v26"
+    },
+    {
+      "institution": "Luxembourg Institute of Socio-Economic Research (LISER)",
+      "programme_id": "lu-liser-doctoral-training",
+      "country_code": "LU",
+      "official_programme_url": "https://liser.lu/en/doctoral-programme",
+      "status": "no_explicit_deadline",
+      "current_deadline_confirmed": false,
+      "reason": "no_explicit_deadline",
+      "issues": [
+        "no_explicit_deadline"
+      ],
+      "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
+      "checked_at": "2026-12-04T09:10:38Z",
+      "next_scheduled_check_due_at": "2026-12-15T09:10:38Z",
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 1,
+      "investigated_urls": [
+        "https://liser.lu/en/doctoral-programme"
       ],
       "extractor_revision": "2026-12-03-admissions-v26"
     }

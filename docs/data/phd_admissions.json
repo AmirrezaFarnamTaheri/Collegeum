@@ -1,7 +1,7 @@
 {
   "kind": "economics_phd_admissions_observations",
   "scope": "official_programme_sources_only",
-  "generated_at": "2026-12-04T08:23:40Z",
+  "generated_at": "2026-12-04T09:10:38Z",
   "source": {
     "name": "Economics PhD App Deadlines",
     "author": "Paul L. Tran",
@@ -13654,6 +13654,20 @@
               "checked_at": "2026-12-03T17:06:13Z",
               "kind": "official_public"
             }
+          },
+          {
+            "field": "programme.structure",
+            "value": "Central German Doctoral Program in Economics (CGDE) member; doctoral degrees via CGDE and international partner universities",
+            "label": "Degree route and institutional partnership",
+            "scope": {
+              "intake": "2027"
+            },
+            "evidence": {
+              "url": "https://jobs.iwh-halle.de/jobposting/c4bbcf69acf2271f8b582f9f88c2f911ab6abbc20",
+              "excerpt": "Reviewed source summary: The IWH-DPE participates in CGDE and doctoral degrees are awarded through CGDE and international partner universities.",
+              "checked_at": "2026-12-04T09:10:38Z",
+              "kind": "official_public"
+            }
           }
         ],
         "deadlines": [
@@ -13686,9 +13700,24 @@
               "checked_at": "2026-12-03T17:06:13Z",
               "kind": "official_public"
             }
+          },
+          {
+            "id": "de-iwh-dpe-2027-job-01",
+            "name": "Fall 2027 official vacancy and online application",
+            "url": "https://jobs.iwh-halle.de/jobposting/c4bbcf69acf2271f8b582f9f88c2f911ab6abbc20",
+            "dependencies": [],
+            "evidence": {
+              "url": "https://jobs.iwh-halle.de/jobposting/c4bbcf69acf2271f8b582f9f88c2f911ab6abbc20",
+              "excerpt": "Reviewed source summary: IWH advert 2027/01 directs candidates to the online application site for the Fall 2027 intake.",
+              "checked_at": "2026-12-04T09:10:38Z",
+              "kind": "official_public"
+            }
           }
         ]
-      }
+      },
+      "official_partner_urls": [
+        "https://jobs.iwh-halle.de/jobposting/c4bbcf69acf2271f8b582f9f88c2f911ab6abbc20"
+      ]
     },
     {
       "institution": "Institute for Employment Research (IAB) / FAU",
@@ -15127,6 +15156,98 @@
               "url": "https://web.socsc.hku.hk/hku-max-planck-joint-educational-placement-programme/",
               "excerpt": "Form B: placement application quoting the Form A number",
               "checked_at": "2026-12-03T17:06:13Z",
+              "kind": "official_public"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "institution": "Luxembourg Institute of Socio-Economic Research (LISER)",
+      "country_code": "LU",
+      "official_programme_url": "https://liser.lu/en/doctoral-programme",
+      "programme_structure_hint": null,
+      "programme_id": "lu-liser-doctoral-training",
+      "programme_name": "LISER Doctoral School and research training",
+      "application_route_id": "lu-liser-doctoral-training",
+      "official_partner_urls": [
+        "https://jobs.liser.lu/jobs",
+        "https://www.uni.lu/en/admissions/doctoral-candidates/"
+      ],
+      "status": "no_explicit_deadline",
+      "checked_at": "2026-12-04T09:10:38Z",
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "official_details": {},
+      "investigated_urls": [
+        "https://liser.lu/en/doctoral-programme"
+      ],
+      "extractor_revision": "2026-12-03-admissions-v26",
+      "admissions_profile": {
+        "version": 1,
+        "programme_type": "research_training",
+        "claims": [
+          {
+            "field": "programme.structure",
+            "value": "Doctoral research training host; application through specific research opportunities",
+            "label": "Research training, not a confirmed open degree intake",
+            "scope": {},
+            "evidence": {
+              "url": "https://liser.lu/en/doctoral-programme",
+              "excerpt": "Reviewed source summary: LISER offers doctoral supervision and interdisciplinary research training, including units in migration, labour markets, ethics and data modelling.",
+              "checked_at": "2026-12-04T09:10:38Z",
+              "kind": "official_public"
+            }
+          }
+        ],
+        "deadlines": [],
+        "partners": [
+          {
+            "name": "Luxembourg Institute of Socio-Economic Research (LISER)",
+            "role": "host",
+            "country_code": "LU",
+            "evidence": {
+              "url": "https://liser.lu/en/doctoral-programme",
+              "excerpt": "Reviewed source summary: LISER hosts a doctoral research and training environment.",
+              "checked_at": "2026-12-04T09:10:38Z",
+              "kind": "official_public"
+            }
+          },
+          {
+            "name": "University of Luxembourg",
+            "role": "partner",
+            "country_code": "LU",
+            "evidence": {
+              "url": "https://www.uni.lu/en/admissions/doctoral-candidates/",
+              "excerpt": "Reviewed source summary: The University's doctoral admissions guide identifies research institute applications including LISER as a route to doctoral study.",
+              "checked_at": "2026-12-04T09:10:38Z",
+              "kind": "official_public"
+            }
+          }
+        ],
+        "application_routes": [
+          {
+            "id": "lu-liser-job-openings",
+            "name": "Official LISER careers and vacancy-specific applications",
+            "url": "https://jobs.liser.lu/jobs",
+            "dependencies": [],
+            "evidence": {
+              "url": "https://jobs.liser.lu/jobs",
+              "excerpt": "Reviewed source summary: LISER advertises doctoral researchers and research assistants on its official careers portal.",
+              "checked_at": "2026-12-04T09:10:38Z",
+              "kind": "official_public"
+            }
+          },
+          {
+            "id": "lu-liser-university-admission",
+            "name": "University of Luxembourg doctoral admission guidance",
+            "url": "https://www.uni.lu/en/admissions/doctoral-candidates/",
+            "dependencies": [],
+            "evidence": {
+              "url": "https://www.uni.lu/en/admissions/doctoral-candidates/",
+              "excerpt": "Reviewed source summary: The University's doctoral admissions guide lists LISER as a research institute application route.",
+              "checked_at": "2026-12-04T09:10:38Z",
               "kind": "official_public"
             }
           }
