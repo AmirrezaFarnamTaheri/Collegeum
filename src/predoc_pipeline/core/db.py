@@ -35,6 +35,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 from typing import Any, cast
 
+from .health import source_status
 from .timeparse import format_ts
 from .urls import canonicalize_url, is_linkedin_provider_url
 
@@ -1556,13 +1557,5 @@ class Database:
 
 
 def _source_failed(data: dict[str, Any]) -> bool:
-    if data.get("skipped"):
-        return False
-    if data.get("ok") is False:
-        return True
-    items = data.get("items", 0) or 0
-    if data.get("errors"):
-        return True
-    if items == 0 and data.get("fetched") and not data.get("unchanged"):
-        return not data.get("may_be_empty", False)
-    return False
+    """Use the same evidence-aware outcome as public source health."""
+    return source_status(data) in {"failed", "partial"}
