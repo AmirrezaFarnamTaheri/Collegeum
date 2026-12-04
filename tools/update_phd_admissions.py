@@ -85,7 +85,7 @@ USER_AGENT = "CollegeumAdmissionsMonitor/1.0 (+https://github.com/AmirrezaFarnam
 CHECK_INTERVAL = timedelta(days=11)
 # Bump only when official HTML interpretation changes. Readable negatives
 # checked with an older revision receive one safe early recheck.
-EXTRACTOR_REVISION = "2026-12-04-admissions-v27"
+EXTRACTOR_REVISION = "2026-12-04-admissions-v28"
 EXPIRY = timedelta(days=14)
 MAX_HTML_BYTES = 1024 * 1024
 MAX_ROBOTS_BYTES = 256 * 1024
@@ -2184,17 +2184,22 @@ _LOCAL_EXCLUDED = re.compile(
     r"admisión\s+de\s+grado|masterado|maestr[ií]a|mestrado)\b", re.I,
 )
 
-_LINK_SKIP = re.compile(
+# Document/action endpoints remain forbidden even for explicitly reviewed
+# HTML programme roots. Navigation heuristics apply only to discovered links.
+_NON_HTML_OR_ACTION = re.compile(
     r"\.(?:pdf|docx?|xlsx?|zip|png|jpe?g)(?:$|\?)|"
     r"/(?:login|log-in|signin|sign-in|signup|register|logout|"
-    r"account|captcha|search|api|job-market|about-us|"
-    r"alumni|faculty|events?|news|press)(?:/|$|\?)|"
+    r"account|captcha|search|api|job-market)(?:/|$|\?)|"
     r"\b(?:authenticity-of-documents|job-market-candidates)\b", re.I,
+)
+_NAVIGATION_LINK_SKIP = re.compile(
+    r"/(?:about-us|alumni|faculty|events?|news|press)(?:/|$|\?)", re.I,
 )
 
 
 def _institutional_url(
     raw: str, root_url: str, *, for_provenance: bool = False,
+    reviewed_route: bool = False,
 ) -> str | None:
     try:
         root = urllib.parse.urlsplit(root_url)
@@ -2208,12 +2213,27 @@ def _institutional_url(
         resolved.scheme != "https" or host != root_host
         or resolved.username is not None or resolved.password is not None
         or port not in (None, 443) or not resolved.path.startswith("/")
-        or (not for_provenance and _LINK_SKIP.search(resolved.path))
+        or (not for_provenance and _NON_HTML_OR_ACTION.search(resolved.path))
+        or (not for_provenance and not reviewed_route
+            and _NAVIGATION_LINK_SKIP.search(resolved.path))
         or len(resolved.query) > 128
     ):
         return None
     return urllib.parse.urlunsplit(
         (resolved.scheme, resolved.netloc, resolved.path, resolved.query, "")
+    )
+
+
+def _reviewed_route_key(url: str) -> tuple[str, str, str] | None:
+    """Match only the approved path/query, allowing www and trailing slash aliases."""
+    safe = _institutional_url(url, url, reviewed_route=True)
+    if safe is None:
+        return None
+    parts = urllib.parse.urlsplit(safe)
+    return (
+        (parts.hostname or "").lower().removeprefix("www."),
+        parts.path.rstrip("/") or "/",
+        parts.query,
     )
 
 
@@ -2330,8 +2350,11 @@ def investigate_official_pages(
     companions = companion_urls(official_url)
     queue.extend(
         url for url in companions[:max_pages - 1]
-        if _institutional_url(url, official_url)
+        if _institutional_url(url, official_url, reviewed_route=True)
     )
+    # Only the seed and explicit, reviewed companion contracts may bypass
+    # the navigation filter. Generic discovered links remain filtered.
+    reviewed_routes = {key for url in queue if (key := _reviewed_route_key(url))}
     linked_pages: dict[str, PageText] = {}
     seen: set[str] = set()
     investigated: list[str] = []
@@ -2347,7 +2370,9 @@ def investigate_official_pages(
         if url in seen:
             continue
         seen.add(url)
-        if _institutional_url(url, official_url) is None:
+        if _institutional_url(
+            url, official_url, reviewed_route=_reviewed_route_key(url) in reviewed_routes,
+        ) is None:
             first_error = first_error or "unsafe_redirect"
             continue
         if not robots_allowed(url):
@@ -2358,7 +2383,10 @@ def investigate_official_pages(
         except (OSError, TimeoutError, ValueError, UnicodeError):
             first_error = first_error or "fetch_failed"
             continue
-        if _institutional_url(final_url, official_url) is None:
+        if _institutional_url(
+            final_url, official_url,
+            reviewed_route=_reviewed_route_key(final_url) in reviewed_routes,
+        ) is None:
             first_error = first_error or "unsafe_redirect"
             continue
         # A nominal HTTP 200 can be a university login/CAPTCHA page
@@ -2442,7 +2470,9 @@ def investigate_official_pages(
                 official_url, final_url, page_parser, now=now,
             )
             if (announcement and announcement not in seen
-                    and _institutional_url(announcement, official_url)):
+                    and _institutional_url(announcement, official_url, reviewed_route=True)):
+                if key := _reviewed_route_key(announcement):
+                    reviewed_routes.add(key)
                 queue = [announcement] + [url for url in queue if url != announcement]
                 queue = queue[:max_pages - len(seen)]
         if len(seen) + len(queue) < max_pages:

@@ -161,10 +161,12 @@ def _hosts(row: dict[str, Any]) -> set[str]:
 
 
 def validate_evidence(evidence: object, *, row: dict[str, Any]) -> None:
-    if not isinstance(evidence, dict) or set(evidence) != {
-        "url", "excerpt", "checked_at", "kind",
-    }:
+    required = {"url", "excerpt", "checked_at", "kind"}
+    if (not isinstance(evidence, dict) or not required <= set(evidence)
+            or set(evidence) - required - {"review_method"}):
         raise ValueError("Missing field-level public evidence")
+    if "review_method" in evidence and evidence["review_method"] != "manual":
+        raise ValueError("Unknown public evidence review method")
     if evidence["kind"] != "official_public":
         raise ValueError("Private or community evidence is not public policy")
     if official_host(evidence["url"]) not in _hosts(row):

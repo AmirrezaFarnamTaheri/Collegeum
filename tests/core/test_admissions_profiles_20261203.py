@@ -121,6 +121,50 @@ class ProfileTests(unittest.TestCase):
         funding = [c for c in result["claims"] if c["field"] == "funding.amount"]
         self.assertEqual(funding, [old["claims"][1]])
 
+    def test_generic_recheck_preserves_manually_reviewed_structure_without_restamping(self):
+        old = row([claim("programme.locations", "Two host institutions")])["admissions_profile"]
+        old["claims"][0]["evidence"]["review_method"] = "manual"
+        old["partners"] = [{
+            "name": "Example University", "role": "degree_awarding", "country_code": "DE",
+            "evidence": {**evidence(), "review_method": "manual"},
+        }]
+        old["application_routes"] = [{
+            "id": "form-a", "name": "First application form", "url": URL,
+            "dependencies": [], "evidence": {**evidence(), "review_method": "manual"},
+        }, {
+            "id": "form-b", "name": "Dependent application form", "url": URL,
+            "dependencies": ["form-a"], "evidence": {**evidence(), "review_method": "manual"},
+        }]
+        original = copy.deepcopy(old)
+        result = refresh_profile(old, row()["admissions_profile"], checked_urls=[URL])
+        self.assertEqual(result, original)
+        self.assertEqual(old, original)
+        validate_profile({**row(), "admissions_profile": result})
+        self.assertIsNone(resolve_claim(
+            {**row(), "admissions_profile": result}, "programme.locations",
+            context={}, now=datetime(2026, 12, 19, tzinfo=UTC),
+        ))
+
+    def test_automatic_recheck_does_not_keep_withdrawn_manual_waiver_or_conflicting_fact(self):
+        old = row([
+            claim("tests.gre.exemption", "not_required", {"intake": "2027"}),
+            claim("funding.amount", "Old amount"),
+        ])["admissions_profile"]
+        for item in old["claims"]:
+            item["evidence"]["review_method"] = "manual"
+        current = row([claim("tests.gre", "required"),
+                       claim("funding.amount", "New amount")])["admissions_profile"]
+        result = refresh_profile(old, current, checked_urls=[URL])
+        self.assertEqual(result["claims"], current["claims"])
+
+    def test_evidence_method_is_explicit_and_bounded(self):
+        item = row([claim("programme.locations", "Two hosts")])
+        item["admissions_profile"]["claims"][0]["evidence"]["review_method"] = "manual"
+        validate_profile(item)
+        item["admissions_profile"]["claims"][0]["evidence"]["review_method"] = "unknown"
+        with self.assertRaises(ValueError):
+            validate_profile(item)
+
     def test_optional_gre_and_conditional_english_are_not_unconditional_exemptions(self):
         result = self.investigate("""<h1>Economics PhD</h1>
         <p>GRE scores are encouraged but not required.</p>
