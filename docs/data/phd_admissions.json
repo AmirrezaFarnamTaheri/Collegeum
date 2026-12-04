@@ -114,14 +114,14 @@
       "country_code": "DK",
       "official_programme_url": "https://studerende.au.dk/en/studies/subject-portals/business-administration/currently/events/event/artikel/information-meeting-about-the-phd-programme-in-economics-2",
       "programme_structure_hint": null,
-      "status": "unsafe_redirect",
-      "checked_at": "2026-12-04T09:53:46Z",
+      "status": "unverified",
+      "checked_at": null,
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "official_details": {},
       "investigated_urls": [],
-      "extractor_revision": "2026-12-04-admissions-v27",
+      "extractor_revision": null,
       "programme_id": "dk-aarhus-university-economics-phd",
       "programme_name": "Economics PhD",
       "application_route_id": "dk-aarhus-university-economics-phd",
@@ -806,7 +806,8 @@
               "url": "https://berlinschoolofeconomics.de/phd-program/application",
               "excerpt": "Reviewed source summary: GRE recommended; applications considered without it",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -818,7 +819,8 @@
               "url": "https://berlinschoolofeconomics.de/faqs",
               "excerpt": "Reviewed source summary: TOEFL or IELTS recommended, not mandatory",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -832,7 +834,8 @@
               "url": "https://berlinschoolofeconomics.de/phd-program/application",
               "excerpt": "Reviewed source summary: English-speaking degree or one year of study",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           }
         ],
@@ -1975,7 +1978,8 @@
               "url": "https://www.diw.de/en/diw_01.c.799242.en/application.html",
               "excerpt": "Reviewed source summary: GRE encouraged, not mandatory; GMAT is not a substitute",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -1989,7 +1993,8 @@
               "url": "https://www.diw.de/en/diw_01.c.799242.en/application.html",
               "excerpt": "Reviewed source summary: TOEFL or IELTS recommended, not mandatory",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -2003,7 +2008,8 @@
               "url": "https://www.diw.de/en/diw_01.c.799242.en/application.html",
               "excerpt": "Reviewed source summary: First-year scholarship followed by conditional employment",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -2017,7 +2023,8 @@
               "url": "https://www.diw.de/en/diw_01.c.799242.en/application.html",
               "excerpt": "Reviewed source summary: Funding amount: EUR 1,650/month in year 1; normally 75% TVöD EG13 in years 2–5. Later employment depends on performance",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           }
         ],
@@ -3106,7 +3113,8 @@
               "url": "https://www.hec.edu/en/phd-program/admissions",
               "excerpt": "Reviewed source summary: One of GRE or GMAT normally required",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -3124,7 +3132,8 @@
               "url": "https://www.hec.edu/en/phd-program/admissions",
               "excerpt": "Reviewed source summary: Iranian citizens: Round I exception",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -3136,7 +3145,8 @@
               "url": "https://www.hec.edu/en/phd-program/admissions",
               "excerpt": "Reviewed source summary: One of GRE or GMAT normally required",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -3154,7 +3164,8 @@
               "url": "https://www.hec.edu/en/phd-program/admissions",
               "excerpt": "Reviewed source summary: Iranian citizens: Round I exception",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -3166,7 +3177,8 @@
               "url": "https://www.hec.edu/en/phd-program/admissions",
               "excerpt": "Reviewed source summary: English proficiency evidence normally required",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -3184,7 +3196,8 @@
               "url": "https://www.hec.edu/en/phd-program/admissions",
               "excerpt": "Reviewed source summary: Iranian citizens: Round I language-test exception",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -3196,7 +3209,8 @@
               "url": "https://www.hec.edu/en/phd-program/admissions",
               "excerpt": "Reviewed source summary: References: 2. Two recommendations",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -3208,7 +3222,8 @@
               "url": "https://www.hec.edu/en/phd-program/admissions",
               "excerpt": "Reviewed source summary: Entry degree: bachelor_or_master. Bachelor’s or master’s accepted",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -3220,7 +3235,8 @@
               "url": "https://www.hec.edu/en/phd-program/admissions",
               "excerpt": "Reviewed source summary: Application fee: EUR 60. Non-refundable application fee",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           }
         ],
@@ -3238,7 +3254,8 @@
               "url": "https://www.hec.edu/en/phd-program/admissions",
               "excerpt": "Preferred deadline: December 18, 2026 midnight",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -3254,7 +3271,8 @@
               "url": "https://www.hec.edu/en/phd-program/admissions",
               "excerpt": "Final deadline: January 4, 2027 midnight",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -3270,7 +3288,8 @@
               "url": "https://www.hec.edu/en/phd-program/admissions",
               "excerpt": "Deadline: April 20, 2027 midnight",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           }
         ],
@@ -3722,12 +3741,12 @@
       "country_code": "SE",
       "official_programme_url": "https://ju.se/en/about-us/jonkoping-international-business-school/research/doctoral-programmes/phd-programme-in-economics",
       "programme_structure_hint": null,
-      "status": "unsafe_redirect",
-      "checked_at": "2026-11-28T17:27:26Z",
+      "status": "unverified",
+      "checked_at": null,
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-11-28-admissions-v19",
+      "extractor_revision": null,
       "official_details": {},
       "investigated_urls": [],
       "programme_id": "se-jonkoping-university-economics-phd",
@@ -4161,14 +4180,14 @@
       "country_code": "DE",
       "official_programme_url": "https://www.econ.lmu.de/en/faculty/mgse/program-application/",
       "programme_structure_hint": "PhD only",
-      "status": "unsafe_redirect",
-      "checked_at": "2026-12-04T09:53:46Z",
+      "status": "unverified",
+      "checked_at": null,
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "official_details": {},
       "investigated_urls": [],
-      "extractor_revision": "2026-12-04-admissions-v27",
+      "extractor_revision": null,
       "programme_id": "de-lmu-munich-economics-phd",
       "programme_name": "Economics PhD",
       "application_route_id": "de-lmu-munich-economics-phd",
@@ -4714,12 +4733,12 @@
       "country_code": "JP",
       "official_programme_url": "https://www.nagoya-cu.ac.jp/english/faculty/admissions/econ/",
       "programme_structure_hint": "PhD only",
-      "status": "unsafe_redirect",
-      "checked_at": "2026-11-28T17:27:26Z",
+      "status": "unverified",
+      "checked_at": null,
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-11-28-admissions-v19",
+      "extractor_revision": null,
       "official_details": {},
       "investigated_urls": [],
       "programme_id": "jp-nagoya-city-university-economics-phd",
@@ -5832,7 +5851,8 @@
               "url": "https://www.qmul.ac.uk/doctoralcollege/applying-for-a-phd/",
               "excerpt": "English requirements need not be met when applying; evidence may be supplied later.",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           }
         ],
@@ -10224,12 +10244,12 @@
       "country_code": "DE",
       "official_programme_url": "https://www.uni-kiel.de/en/wiso/faculty/doctorate-habilitation/doctoral-programme-quantitative-economics",
       "programme_structure_hint": null,
-      "status": "unsafe_redirect",
-      "checked_at": "2026-11-28T16:21:40Z",
+      "status": "unverified",
+      "checked_at": null,
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-11-24-admissions-v18",
+      "extractor_revision": null,
       "official_details": {},
       "investigated_urls": [],
       "programme_id": "de-university-of-kiel-economics-phd",
@@ -14436,7 +14456,8 @@
               "url": "https://www.iwh-halle.de/en/doctoral-programme/admission/open-calls-for-phd-intake",
               "excerpt": "Reviewed source summary: Duration: 5 years. Five-year structured doctorate",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -14450,7 +14471,8 @@
               "url": "https://www.iwh-halle.de/en/doctoral-programme/admission/open-calls-for-phd-intake",
               "excerpt": "Reviewed source summary: Initial employment, conditional extension",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -14464,7 +14486,8 @@
               "url": "https://www.iwh-halle.de/en/doctoral-programme/admission/open-calls-for-phd-intake",
               "excerpt": "Reviewed source summary: Funding duration: 3 years + conditional 2-year extension. Extension requires proposal milestone and institutional approval",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -14478,7 +14501,8 @@
               "url": "https://www.iwh-halle.de/en/doctoral-programme/admission/open-calls-for-phd-intake",
               "excerpt": "Reviewed source summary: Entry degree: master. Master’s degree expected",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -14490,7 +14514,8 @@
               "url": "https://www.iwh-halle.de/en/doctoral-programme/admission/how-to-apply",
               "excerpt": "Reviewed source summary: GRE encouraged; optional submission",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -14502,7 +14527,8 @@
               "url": "https://www.iwh-halle.de/en/doctoral-programme/admission/how-to-apply",
               "excerpt": "Reviewed source summary: References: 2. Two faculty recommendations",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -14516,7 +14542,8 @@
               "url": "https://jobs.iwh-halle.de/jobposting/c4bbcf69acf2271f8b582f9f88c2f911ab6abbc20",
               "excerpt": "Reviewed source summary: The IWH-DPE participates in CGDE and doctoral degrees are awarded through CGDE and international partner universities.",
               "checked_at": "2026-12-04T09:10:38Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           }
         ],
@@ -14533,7 +14560,8 @@
               "url": "https://www.iwh-halle.de/en/doctoral-programme/admission/open-calls-for-phd-intake",
               "excerpt": "The application deadline is 15 January 2027 (24:00 CET).",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           }
         ],
@@ -14548,7 +14576,8 @@
               "url": "https://www.iwh-halle.de/en/doctoral-programme/admission/how-to-apply",
               "excerpt": "IWH online application instructions",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -14560,7 +14589,8 @@
               "url": "https://jobs.iwh-halle.de/jobposting/c4bbcf69acf2271f8b582f9f88c2f911ab6abbc20",
               "excerpt": "Reviewed source summary: IWH advert 2027/01 directs candidates to the online application site for the Fall 2027 intake.",
               "checked_at": "2026-12-04T09:10:38Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           }
         ]
@@ -14602,7 +14632,8 @@
               "url": "https://iab.de/en/gradab/application/",
               "excerpt": "Reviewed source summary: Scholarship; employment is separately contingent",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -14616,7 +14647,8 @@
               "url": "https://iab.de/en/gradab/application/",
               "excerpt": "Reviewed source summary: Funding amount: EUR 1,650/month + EUR 130/month research allowance. 2027 scholarship and research allowance",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -14630,7 +14662,8 @@
               "url": "https://iab.de/en/gradab/application/",
               "excerpt": "Reviewed source summary: Euro-denominated support",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -14644,7 +14677,8 @@
               "url": "https://iab.de/en/gradab/application/",
               "excerpt": "Reviewed source summary: Available research jobs cannot be guaranteed",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -14658,7 +14692,8 @@
               "url": "https://iab.de/en/gradab/application/",
               "excerpt": "Reviewed source summary: Duration: Up to 4 years. Maximum programme duration",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -14672,7 +14707,8 @@
               "url": "https://iab.de/en/gradab/application/",
               "excerpt": "Reviewed source summary: Entry degree: master. Master’s degree in a relevant field",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -14686,7 +14722,8 @@
               "url": "https://iab.de/en/gradab/application/",
               "excerpt": "Reviewed source summary: References: 1. One professor’s recommendation",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -14700,7 +14737,8 @@
               "url": "https://iab.de/en/gradab/application/",
               "excerpt": "Reviewed source summary: Disability-specific additional scholarship",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           }
         ],
@@ -14717,7 +14755,8 @@
               "url": "https://iab.de/en/gradab/application/",
               "excerpt": "Application deadline: 14 March 2027 (there is no deadline for applications of severely disabled candidates)",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           }
         ],
@@ -14730,7 +14769,8 @@
               "url": "https://iab.de/en/gradab/application/",
               "excerpt": "IAB and FAU jointly run GradAB.",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -14741,7 +14781,8 @@
               "url": "https://iab.de/en/gradab/application/",
               "excerpt": "IAB and FAU jointly run GradAB.",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -14752,7 +14793,8 @@
               "url": "https://iab.de/en/gradab/application/",
               "excerpt": "TU Dortmund cooperates in GradAB.",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           }
         ],
@@ -14794,7 +14836,8 @@
               "url": "https://www.kielinstitut.de/de/institut/advanced-studies-program/how-to-apply/",
               "excerpt": "Reviewed source summary: GRE strongly recommended",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -14808,7 +14851,8 @@
               "url": "https://www.kielinstitut.de/de/institut/advanced-studies-program/how-to-apply/",
               "excerpt": "Reviewed source summary: TOEFL or IELTS for applicable non-native speakers",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -14823,7 +14867,8 @@
               "url": "https://www.kielinstitut.de/de/institut/advanced-studies-program/how-to-apply/",
               "excerpt": "Reviewed source summary: At least one year of English-speaking university study",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -14838,7 +14883,8 @@
               "url": "https://www.kielinstitut.de/de/institut/advanced-studies-program/how-to-apply/",
               "excerpt": "Reviewed source summary: Native English speakers exempt",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -14852,7 +14898,8 @@
               "url": "https://www.kielinstitut.de/de/institut/advanced-studies-program/how-to-apply/",
               "excerpt": "Reviewed source summary: References: 2. Two academic recommendations",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -14866,7 +14913,8 @@
               "url": "https://www.kielinstitut.de/de/institut/advanced-studies-program/how-to-apply/",
               "excerpt": "Reviewed source summary: Entry degree: master. Economics master’s completed before entry",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -14878,7 +14926,8 @@
               "url": "https://www.kielinstitut.de/de/institut/advanced-studies-program",
               "excerpt": "Reviewed source summary: ASP has replaced its former short postgraduate model",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -14890,7 +14939,8 @@
               "url": "https://www.kielinstitut.de/de/institut/advanced-studies-program",
               "excerpt": "Reviewed source summary: Duration: 5 years. Five-year doctoral training",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -14902,7 +14952,8 @@
               "url": "https://www.kielinstitut.de/de/institut/advanced-studies-program/why-choose-our-program/",
               "excerpt": "Reviewed source summary: Scholarship followed by conditional employment",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -14914,7 +14965,8 @@
               "url": "https://www.kielinstitut.de/de/institut/advanced-studies-program/why-choose-our-program/",
               "excerpt": "Reviewed source summary: Funding amount: EUR 1,750/month for 16 months; then approximately EUR 2,200 net/month. Qualification stipend; later 75% TV-L E13 position",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -14926,7 +14978,8 @@
               "url": "https://www.kielinstitut.de/de/institut/advanced-studies-program/why-choose-our-program/",
               "excerpt": "Reviewed source summary: Funding duration: 16-month scholarship + 42-month employment. Employment phase depends on successful examinations",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -14938,7 +14991,8 @@
               "url": "https://www.kielinstitut.de/de/institut/advanced-studies-program/why-choose-our-program/",
               "excerpt": "Reviewed source summary: Tuition: No tuition fees. ASP tuition is waived for all students",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           }
         ],
@@ -14955,7 +15009,8 @@
               "url": "https://www.kielinstitut.de/de/institut/advanced-studies-program/how-to-apply/",
               "excerpt": "Application deadline: 15 January 2027",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           }
         ],
@@ -15005,7 +15060,8 @@
               "url": "https://www.rgs-econ.org/",
               "excerpt": "Join the 2027 RGS Econ PhD Program. Application deadline: March 14, 2027",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           }
         ],
@@ -15018,7 +15074,8 @@
               "url": "https://www.rgs-econ.org/",
               "excerpt": "RGS combines these Ruhr-area institutions.",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -15029,7 +15086,8 @@
               "url": "https://www.rgs-econ.org/",
               "excerpt": "RGS combines these Ruhr-area institutions.",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -15040,7 +15098,8 @@
               "url": "https://www.rgs-econ.org/",
               "excerpt": "RGS combines these Ruhr-area institutions.",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -15051,7 +15110,8 @@
               "url": "https://www.rgs-econ.org/",
               "excerpt": "RGS combines these Ruhr-area institutions.",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           }
         ],
@@ -15102,7 +15162,8 @@
               "url": "https://www.rfberlin.com/job/phd-27/",
               "excerpt": "Reviewed source summary: GRE strongly encouraged, not compulsory",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -15116,7 +15177,8 @@
               "url": "https://www.rfberlin.com/job/phd-27/",
               "excerpt": "Reviewed source summary: Non-native speakers provide TOEFL or IELTS",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -15131,7 +15193,8 @@
               "url": "https://www.rfberlin.com/job/phd-27/",
               "excerpt": "Reviewed source summary: English-speaking degree or at least one year of study",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -15145,7 +15208,8 @@
               "url": "https://www.rfberlin.com/job/phd-27/",
               "excerpt": "Reviewed source summary: Entry degree: master. Relevant master’s with strong grades",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -15159,7 +15223,8 @@
               "url": "https://www.rfberlin.com/job/phd-27/",
               "excerpt": "Reviewed source summary: BSE stipend, followed by RFBerlin support",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -15173,7 +15238,8 @@
               "url": "https://www.rfberlin.com/job/phd-27/",
               "excerpt": "Reviewed source summary: Funding duration: BSE semesters 1–3; RFBerlin semesters 4–10. Funding provider changes after qualification",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           }
         ],
@@ -15190,7 +15256,8 @@
               "url": "https://www.rfberlin.com/job/phd-27/",
               "excerpt": "Doctoral Student in Applied/Labour Economics 2027. Deadline: 15 January 2027",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           }
         ],
@@ -15203,7 +15270,8 @@
               "url": "https://www.rfberlin.com/job/phd-27/",
               "excerpt": "Research conducted at RFBerlin.",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -15214,7 +15282,8 @@
               "url": "https://www.rfberlin.com/job/phd-27/",
               "excerpt": "Doctoral enrollment at Humboldt.",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -15225,7 +15294,8 @@
               "url": "https://www.rfberlin.com/job/phd-27/",
               "excerpt": "BSE coordinates coursework and application.",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           }
         ],
@@ -15239,7 +15309,8 @@
               "url": "https://www.rfberlin.com/job/phd-27/",
               "excerpt": "BSE application; select RFBerlin preference",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           }
         ]
@@ -15276,7 +15347,8 @@
               "url": "https://imprs.mpifg.de/12581/information-for-applicants",
               "excerpt": "Reviewed source summary: 2027 application period announced; exact dates still to be confirmed",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -15288,7 +15360,8 @@
               "url": "https://imprs.mpifg.de/22304/faq",
               "excerpt": "Application documents establish proficiency; standardized certificates add no advantage.",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -15300,7 +15373,8 @@
               "url": "https://imprs.mpifg.de/22304/faq",
               "excerpt": "Application documents establish proficiency; standardized certificates add no advantage.",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -15312,7 +15386,8 @@
               "url": "https://imprs.mpifg.de/22304/faq",
               "excerpt": "Application documents establish proficiency; standardized certificates add no advantage.",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -15324,7 +15399,8 @@
               "url": "https://imprs.mpifg.de/22293/how-to-apply",
               "excerpt": "Reviewed source summary: References: 2. Nominate two referees; letters requested before interview",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           }
         ],
@@ -15338,7 +15414,8 @@
               "url": "https://imprs.mpifg.de/12581/information-for-applicants",
               "excerpt": "Doctoral theses normally go to Cologne or Duisburg-Essen.",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -15349,7 +15426,8 @@
               "url": "https://imprs.mpifg.de/12581/information-for-applicants",
               "excerpt": "Doctoral theses normally go to Cologne or Duisburg-Essen.",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           }
         ],
@@ -15392,7 +15470,8 @@
               "url": "https://www.econ.mpg.de/419085/application",
               "excerpt": "Reviewed source summary: Institute links to Cologne’s economics doctorate",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           }
         ],
@@ -15409,7 +15488,8 @@
               "url": "https://www.econ.mpg.de/419085/application",
               "excerpt": "The next application round for the academic year starting October 2027 will start December 15th 2026 until March 15th 2027.",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           }
         ],
@@ -15424,7 +15504,8 @@
               "url": "https://www.econ.mpg.de/419085/application",
               "excerpt": "Cologne PhD application requirements",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           }
         ]
@@ -15459,7 +15540,8 @@
               "url": "https://www.imprs-phds.mpg.de/",
               "excerpt": "Reviewed source summary: Positions may be posted in coming months; no application cutoff announced",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           }
         ],
@@ -15473,7 +15555,8 @@
               "url": "https://www.imprs-phds.mpg.de/",
               "excerpt": "The school is hosted by MPIDR in Rostock.",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           }
         ],
@@ -15505,7 +15588,21 @@
       "admissions_profile": {
         "version": 1,
         "programme_type": "doctoral_track",
-        "claims": [],
+        "claims": [
+          {
+            "field": "funding.duration",
+            "value": "Up to 4 years",
+            "label": "Support depends on exams and first-year progress",
+            "scope": {},
+            "evidence": {
+              "url": "https://www.ip.mpg.de/en/research/innovation-and-entrepreneurship-research/doctoral-studies",
+              "excerpt": "Reviewed source summary: Funding duration: Up to 4 years. Support depends on exams and first-year progress",
+              "checked_at": "2026-12-03T17:06:13Z",
+              "kind": "official_public",
+              "review_method": "manual"
+            }
+          }
+        ],
         "deadlines": [
           {
             "kind": "application",
@@ -15520,7 +15617,8 @@
               "url": "https://www.econ.lmu.de/en/latest-news/news/call-for-applications-doctoral-program-in-economics-at-mgse-lmu-bba7106b.html",
               "excerpt": "The application deadline is January 31, 2027 (11:59 p.m. (CET))",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -15535,12 +15633,52 @@
               "url": "https://www.ip.mpg.de/en/research/innovation-and-entrepreneurship-research/doctoral-studies",
               "excerpt": "The application deadline is 31 January 2024.",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           }
         ],
-        "partners": [],
-        "application_routes": []
+        "partners": [
+          {
+            "name": "Max Planck Institute for Innovation and Competition",
+            "role": "host",
+            "country_code": "DE",
+            "evidence": {
+              "url": "https://www.ip.mpg.de/en/research/innovation-and-entrepreneurship-research/doctoral-studies",
+              "excerpt": "Institute doctoral training is linked to LMU MGSE.",
+              "checked_at": "2026-12-03T17:06:13Z",
+              "kind": "official_public",
+              "review_method": "manual"
+            }
+          },
+          {
+            "name": "LMU Munich",
+            "role": "degree_awarding",
+            "country_code": "DE",
+            "evidence": {
+              "url": "https://www.ip.mpg.de/en/research/innovation-and-entrepreneurship-research/doctoral-studies",
+              "excerpt": "Institute doctoral training is linked to LMU MGSE.",
+              "checked_at": "2026-12-03T17:06:13Z",
+              "kind": "official_public",
+              "review_method": "manual"
+            }
+          }
+        ],
+        "application_routes": [
+          {
+            "id": "de-lmu-munich-economics-phd",
+            "name": "Shared MGSE application route; indicate institute interest",
+            "url": "https://www.portal.graduatecenter.lmu.de/gc-application/en",
+            "dependencies": [],
+            "evidence": {
+              "url": "https://www.ip.mpg.de/en/research/innovation-and-entrepreneurship-research/doctoral-studies",
+              "excerpt": "Shared MGSE application route; indicate institute interest",
+              "checked_at": "2026-12-03T17:06:13Z",
+              "kind": "official_public",
+              "review_method": "manual"
+            }
+          }
+        ]
       }
     },
     {
@@ -15583,12 +15721,52 @@
               "url": "https://www.econ.lmu.de/en/latest-news/news/call-for-applications-doctoral-program-in-economics-at-mgse-lmu-bba7106b.html",
               "excerpt": "The application deadline is January 31, 2027 (11:59 p.m. (CET))",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           }
         ],
-        "partners": [],
-        "application_routes": []
+        "partners": [
+          {
+            "name": "Max Planck Institute for Tax Law and Public Finance",
+            "role": "host",
+            "country_code": "DE",
+            "evidence": {
+              "url": "https://www.tax.mpg.de/en/institute/phd/public_economics",
+              "excerpt": "Institute doctoral training is linked to LMU MGSE.",
+              "checked_at": "2026-12-03T17:06:13Z",
+              "kind": "official_public",
+              "review_method": "manual"
+            }
+          },
+          {
+            "name": "LMU Munich",
+            "role": "degree_awarding",
+            "country_code": "DE",
+            "evidence": {
+              "url": "https://www.tax.mpg.de/en/institute/phd/public_economics",
+              "excerpt": "Institute doctoral training is linked to LMU MGSE.",
+              "checked_at": "2026-12-03T17:06:13Z",
+              "kind": "official_public",
+              "review_method": "manual"
+            }
+          }
+        ],
+        "application_routes": [
+          {
+            "id": "de-lmu-munich-economics-phd",
+            "name": "Shared MGSE application route; indicate institute interest",
+            "url": "https://www.portal.graduatecenter.lmu.de/gc-application/en",
+            "dependencies": [],
+            "evidence": {
+              "url": "https://www.tax.mpg.de/en/institute/phd/public_economics",
+              "excerpt": "Shared MGSE application route; indicate institute interest",
+              "checked_at": "2026-12-03T17:06:13Z",
+              "kind": "official_public",
+              "review_method": "manual"
+            }
+          }
+        ]
       }
     },
     {
@@ -15624,7 +15802,8 @@
               "url": "https://www.ifo.de/en/ifo-doctoral-program",
               "excerpt": "Reviewed source summary: 75% E13 employment contract",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -15636,7 +15815,8 @@
               "url": "https://www.ifo.de/en/ifo-doctoral-program",
               "excerpt": "Reviewed source summary: Funding duration: Initially 3 years; extension conditional. Extension depends on dissertation progress",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -15648,7 +15828,8 @@
               "url": "https://www.ifo.de/en/ifo-doctoral-program",
               "excerpt": "Reviewed source summary: Additional knowledge depends on research field",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           }
         ],
@@ -15666,7 +15847,8 @@
               "url": "https://www.econ.lmu.de/en/latest-news/news/call-for-applications-doctoral-program-in-economics-at-mgse-lmu-bba7106b.html",
               "excerpt": "The application deadline is January 31, 2027 (11:59 p.m. (CET))",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           }
         ],
@@ -15679,7 +15861,8 @@
               "url": "https://www.ifo.de/en/ifo-doctoral-program",
               "excerpt": "Institute doctoral training is linked to LMU MGSE.",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -15690,7 +15873,8 @@
               "url": "https://www.ifo.de/en/ifo-doctoral-program",
               "excerpt": "Institute doctoral training is linked to LMU MGSE.",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           }
         ],
@@ -15704,7 +15888,8 @@
               "url": "https://www.ifo.de/en/ifo-doctoral-program",
               "excerpt": "Shared MGSE application route; indicate institute interest",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           }
         ]
@@ -15749,7 +15934,8 @@
               "url": "https://www.mpg.de/27030733/hku-mpidr-phd-stundentship",
               "excerpt": "Reviewed source summary: HKU scholarship and MPIDR salary",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -15763,7 +15949,8 @@
               "url": "https://www.mpg.de/27030733/hku-mpidr-phd-stundentship",
               "excerpt": "Reviewed source summary: Funding amount: HKD 19,135/month at HKU; EUR 40,617 gross/year at MPIDR. Funding changes with host institution",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -15777,7 +15964,8 @@
               "url": "https://www.mpg.de/27030733/hku-mpidr-phd-stundentship",
               "excerpt": "Reviewed source summary: Tax basis: MPIDR salary is gross; HKU tax treatment not specified. No net salary conversion inferred",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -15791,7 +15979,53 @@
               "url": "https://www.mpg.de/27030733/hku-mpidr-phd-stundentship",
               "excerpt": "Reviewed source summary: Tuition: HKD 49,500/year in 2027/28; HKU fees payable throughout all four years. Annual HKU fee may change; MPIDR charges no fee",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
+            }
+          },
+          {
+            "field": "programme.duration",
+            "value": "4 years",
+            "label": "Four-year educational placement",
+            "scope": {
+              "intake": "2027/2028"
+            },
+            "evidence": {
+              "url": "https://web.socsc.hku.hk/hku-max-planck-joint-educational-placement-programme/",
+              "excerpt": "Reviewed source summary: Duration: 4 years. Four-year educational placement",
+              "checked_at": "2026-12-03T17:06:13Z",
+              "kind": "official_public",
+              "review_method": "manual"
+            }
+          },
+          {
+            "field": "programme.locations",
+            "value": "HKU: first 24 months; MPIDR: final 24 months",
+            "label": "Two years in Hong Kong and two in Germany",
+            "scope": {
+              "intake": "2027/2028"
+            },
+            "evidence": {
+              "url": "https://web.socsc.hku.hk/hku-max-planck-joint-educational-placement-programme/",
+              "excerpt": "Reviewed source summary: Residency: HKU: first 24 months; MPIDR: final 24 months. Two years in Hong Kong and two in Germany",
+              "checked_at": "2026-12-03T17:06:13Z",
+              "kind": "official_public",
+              "review_method": "manual"
+            }
+          },
+          {
+            "field": "references.count",
+            "value": "2",
+            "label": "Two referees nominated in Form A",
+            "scope": {
+              "intake": "2027/2028"
+            },
+            "evidence": {
+              "url": "https://web.socsc.hku.hk/hku-max-planck-joint-educational-placement-programme/",
+              "excerpt": "Reviewed source summary: References: 2. Two referees nominated in Form A",
+              "checked_at": "2026-12-03T17:06:13Z",
+              "kind": "official_public",
+              "review_method": "manual"
             }
           }
         ],
@@ -15808,12 +16042,79 @@
               "url": "https://web.socsc.hku.hk/hku-max-planck-joint-educational-placement-programme/",
               "excerpt": "Application Deadline: December 1, 2026 at 23:59 [HK Time (GMT+8)]",
               "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           }
         ],
-        "partners": [],
-        "application_routes": []
+        "partners": [
+          {
+            "name": "The University of Hong Kong",
+            "role": "degree_awarding",
+            "country_code": "HK",
+            "evidence": {
+              "url": "https://web.socsc.hku.hk/hku-max-planck-joint-educational-placement-programme/",
+              "excerpt": "A single HKU doctorate is awarded.",
+              "checked_at": "2026-12-03T17:06:13Z",
+              "kind": "official_public",
+              "review_method": "manual"
+            }
+          },
+          {
+            "name": "The University of Hong Kong",
+            "role": "host",
+            "country_code": "HK",
+            "evidence": {
+              "url": "https://web.socsc.hku.hk/hku-max-planck-joint-educational-placement-programme/",
+              "excerpt": "HKU hosts the first two years.",
+              "checked_at": "2026-12-03T17:06:13Z",
+              "kind": "official_public",
+              "review_method": "manual"
+            }
+          },
+          {
+            "name": "Max Planck Institute for Demographic Research",
+            "role": "host",
+            "country_code": "DE",
+            "evidence": {
+              "url": "https://web.socsc.hku.hk/hku-max-planck-joint-educational-placement-programme/",
+              "excerpt": "MPIDR hosts the last two years.",
+              "checked_at": "2026-12-03T17:06:13Z",
+              "kind": "official_public",
+              "review_method": "manual"
+            }
+          }
+        ],
+        "application_routes": [
+          {
+            "id": "hku-form-a",
+            "name": "Form A: HKU doctoral admission; obtain application number",
+            "url": "https://gradsch.hku.hk/prospective_students/application/how_to_apply/online_application_system",
+            "dependencies": [],
+            "evidence": {
+              "url": "https://web.socsc.hku.hk/hku-max-planck-joint-educational-placement-programme/",
+              "excerpt": "Form A: HKU doctoral admission; obtain application number",
+              "checked_at": "2026-12-03T17:06:13Z",
+              "kind": "official_public",
+              "review_method": "manual"
+            }
+          },
+          {
+            "id": "hku-mpidr-form-b",
+            "name": "Form B: placement application quoting the Form A number",
+            "url": "https://hku.au1.qualtrics.com/jfe/form/SV_abB3vQ2qyxA8lVA",
+            "dependencies": [
+              "hku-form-a"
+            ],
+            "evidence": {
+              "url": "https://web.socsc.hku.hk/hku-max-planck-joint-educational-placement-programme/",
+              "excerpt": "Form B: placement application quoting the Form A number",
+              "checked_at": "2026-12-03T17:06:13Z",
+              "kind": "official_public",
+              "review_method": "manual"
+            }
+          }
+        ]
       }
     },
     {
@@ -15841,7 +16142,21 @@
       "admissions_profile": {
         "version": 1,
         "programme_type": "research_training",
-        "claims": [],
+        "claims": [
+          {
+            "field": "programme.structure",
+            "value": "Doctoral research training host; application through specific research opportunities",
+            "label": "Research training, not a confirmed open degree intake",
+            "scope": {},
+            "evidence": {
+              "url": "https://liser.lu/en/doctoral-programme",
+              "excerpt": "Reviewed source summary: LISER offers doctoral supervision and interdisciplinary research training, including units in migration, labour markets, ethics and data modelling.",
+              "checked_at": "2026-12-04T09:10:38Z",
+              "kind": "official_public",
+              "review_method": "manual"
+            }
+          }
+        ],
         "deadlines": [],
         "partners": [
           {
@@ -15852,7 +16167,20 @@
               "url": "https://www.uni.lu/en/admissions/doctoral-candidates/",
               "excerpt": "Reviewed source summary: The University's doctoral admissions guide identifies research institute applications including LISER as a route to doctoral study.",
               "checked_at": "2026-12-04T09:10:38Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
+            }
+          },
+          {
+            "name": "Luxembourg Institute of Socio-Economic Research (LISER)",
+            "role": "host",
+            "country_code": "LU",
+            "evidence": {
+              "url": "https://liser.lu/en/doctoral-programme",
+              "excerpt": "Reviewed source summary: LISER hosts a doctoral research and training environment.",
+              "checked_at": "2026-12-04T09:10:38Z",
+              "kind": "official_public",
+              "review_method": "manual"
             }
           }
         ],
@@ -15866,7 +16194,8 @@
               "url": "https://jobs.liser.lu/jobs",
               "excerpt": "Reviewed source summary: LISER advertises doctoral researchers and research assistants on its official careers portal.",
               "checked_at": "2026-12-04T09:10:38Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           },
           {
@@ -15878,7 +16207,8 @@
               "url": "https://www.uni.lu/en/admissions/doctoral-candidates/",
               "excerpt": "Reviewed source summary: The University's doctoral admissions guide lists LISER as a research institute application route.",
               "checked_at": "2026-12-04T09:10:38Z",
-              "kind": "official_public"
+              "kind": "official_public",
+              "review_method": "manual"
             }
           }
         ]

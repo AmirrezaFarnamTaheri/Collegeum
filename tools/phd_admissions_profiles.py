@@ -234,9 +234,10 @@ def refresh_profile(
 ):
     """Keep independently checked partner facts without restamping their age.
 
-    A successful recheck replaces that URL's previous policy, including removed
-    exemptions. Unvisited partner facts retain their original timestamp and
-    expire in consumers; a failed check must never make old evidence fresh.
+    A successful recheck replaces that URL's automatically extracted policies,
+    including removed exemptions. Explicitly reviewed structural evidence that
+    the generic extractor cannot replace retains its original review timestamp.
+    A failed or partial check must never make old evidence fresh.
     """
     previous = previous or empty_profile()
     current = current or empty_profile()
@@ -244,11 +245,42 @@ def refresh_profile(
     replaced = set(checked_urls or []) | {
         item["evidence"]["url"] for field in fields for item in current.get(field, [])
     }
+    def item_identity(field, item):
+        if field == "claims":
+            return item["field"], json.dumps(item["scope"], sort_keys=True)
+        if field == "partners":
+            return item["name"], item["role"], item["country_code"]
+        if field == "application_routes":
+            return (item["id"],)
+        return item["kind"], item["date"], json.dumps(item["scope"], sort_keys=True)
+
+    def retain(field, item):
+        if field == "deadlines" and item.get("status") == "historical":
+            return True
+        if field == "application_routes" and any(
+            fresh["id"] == item["id"] for fresh in current.get(field, [])
+        ):
+            return False
+        if item["evidence"]["url"] not in replaced:
+            return True
+        # A generic page fetch is not a new expert review of structure,
+        # partner identity or multi-form routes. Keep independently reviewed
+        # evidence at its original age unless replaced by a comparable fact.
+        # Test policies and current dates must still be re-established after
+        # a source recheck; a withdrawn exemption must never be revived.
+        if (item["evidence"].get("review_method") != "manual"
+                or field == "deadlines"
+                or (field == "claims" and item["field"].startswith("tests."))):
+            return False
+        return not any(
+            fresh["evidence"]["url"] == item["evidence"]["url"]
+            and item_identity(field, fresh) == item_identity(field, item)
+            for fresh in current.get(field, [])
+        )
+
     retained = dict(previous)
     for field in fields:
-        retained[field] = [item for item in previous.get(field, [])
-                           if item["evidence"]["url"] not in replaced
-                           or (field == "deadlines" and item.get("status") == "historical")]
+        retained[field] = [item for item in previous.get(field, []) if retain(field, item)]
     result = merge_profiles([current, retained])
     # A withdrawn form must not leave a dangling or misleading dependent route.
     routes = result["application_routes"]
