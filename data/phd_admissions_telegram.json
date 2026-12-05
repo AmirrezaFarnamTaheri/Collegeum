@@ -232,6 +232,17 @@
       "sent_at": "2026-11-22T21:41:52Z",
       "state": "confirmed"
     },
+    "7d61cc9a71e196670f9c8a35e7dced15": {
+      "attempted_at": "2026-12-05T07:42:14Z",
+      "country_code": "DK",
+      "deadline_iso": "2027-02-01",
+      "evidence_url": "https://studerende.au.dk/en/studies/subject-portals/business-administration/currently/events/event/artikel/information-meeting-about-the-phd-programme-in-economics-2",
+      "institution": "Aarhus University",
+      "message_id": 208,
+      "programme_id": "dk-aarhus-university-economics-phd",
+      "sent_at": "2026-12-05T07:42:14Z",
+      "state": "confirmed"
+    },
     "80a61c0eee09142d2f42dd3e2bdd88fd": {
       "attempted_at": "2026-11-28T22:18:46Z",
       "country_code": "HK",
@@ -272,6 +283,17 @@
       "institution": "European University Institute",
       "message_id": 132,
       "sent_at": "2026-11-19T21:14:57Z",
+      "state": "confirmed"
+    },
+    "a6771b43984b7b52cf4158ee635ac973": {
+      "attempted_at": "2026-12-05T07:42:14Z",
+      "country_code": "DE",
+      "deadline_iso": "2027-03-14",
+      "evidence_url": "https://www.rgs-econ.org/",
+      "institution": "Ruhr Graduate School in Economics",
+      "message_id": 209,
+      "programme_id": "de-rgs-econ",
+      "sent_at": "2026-12-05T07:42:14Z",
       "state": "confirmed"
     },
     "b3df84c43b7520bcc53d9299bb3b0b61": {
