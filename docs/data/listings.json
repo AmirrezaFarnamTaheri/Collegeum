@@ -1,7 +1,45 @@
 {
- "generated_at": "2026-12-05T07:42:28Z",
- "count": 219,
+ "generated_at": "2026-12-05T16:45:23Z",
+ "count": 220,
  "listings": [
+  {
+   "id": 550,
+   "title": "Full-Time Research Assistant",
+   "institution": "National Bureau of Economic Research",
+   "principal_investigator": "Zarek Brot and Joshua Gottlieb",
+   "country": "United States",
+   "city": null,
+   "is_remote": false,
+   "duration_years": null,
+   "deadline": "2026-12-31T00:00:00Z",
+   "days_left": 26,
+   "disciplines": [
+    "Health Economics"
+   ],
+   "visa": "unknown",
+   "summary": "This is a full-time predoctoral research assistant position at the National Bureau of Economic Research focused on health care. The role is intended for early-career scholars before completing their PhD and is supervised by Zarek Brot and Joshua Gottlieb.",
+   "language": "en",
+   "apply_url": "https://bit.ly/4ypqwpM",
+   "source_url": "https://bit.ly/4ypqwpM",
+   "confidence": 0.931,
+   "first_seen_at": "2026-12-05T16:41:02Z",
+   "deadline_note": null,
+   "visa_note": null,
+   "alternate_sources": [],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "salary_raw": null,
+   "tools_required": [],
+   "tools_preferred": [],
+   "min_degree": "unstated",
+   "degree_note": null,
+   "start_term": null,
+   "start_date": null,
+   "kind": "predoc",
+   "sector": "academic"
+  },
   {
    "id": 549,
    "title": "Doctoral students in Political Science",
@@ -3295,14 +3333,15 @@
    "days_left": null,
    "disciplines": [
     "Labor Economics",
-    "Applied Microeconomics"
+    "Applied Microeconomics",
+    "Public Policy"
    ],
    "visa": "unknown",
-   "summary": "Full-time predoctoral research role at the Workforce Futures Lab at the Wharton School, University of Pennsylvania, working with Corinne Low. The research focus is labor economics, microeconomics, and gender economics, with a rolling application deadline.",
+   "summary": "This is a full-time predoctoral research position at Workforce Futures Lab, Wharton School, University of Pennsylvania, focusing on labor, microeconomics, and gender economics. It is supervised by Corinne Low and accepts applications on a rolling basis.",
    "language": "en",
    "apply_url": "https://bit.ly/4C04ywH",
    "source_url": "https://bit.ly/4C04ywH",
-   "confidence": 0.931,
+   "confidence": 0.91,
    "first_seen_at": "2026-11-10T02:44:57Z",
    "deadline_note": null,
    "visa_note": null,
@@ -7414,7 +7453,7 @@
     "Behavioral/Experimental Economics"
    ],
    "visa": "unknown",
-   "summary": "This is a full-time predoctoral research coordinator role at the Behavior Change for Good Initiative at the University of Pennsylvania, working with Katy Milkman and Angela Duckworth on behavioral science research. The position is based in the United States with a rolling application deadline.",
+   "summary": "Full-time predoctoral research coordinator position at the Behavior Change for Good Initiative, University of Pennsylvania, supervised by Professors Katy Milkman and Angela Duckworth. The role focuses on behavioral science research with a rolling application deadline.",
    "language": "en",
    "apply_url": "https://wd1.myworkdaysite.com/en-US/recruiting/upenn/careers-at-penn/job/Pre-Doctoral-Research-Specialist--Behavior-Change-for-Good_JR00127291-1",
    "source_url": "https://bit.ly/4yvcsMl",
@@ -7892,7 +7931,9 @@
    "first_seen_at": "2026-10-11T09:52:24Z",
    "deadline_note": "Rolling",
    "visa_note": null,
-   "alternate_sources": [],
+   "alternate_sources": [
+    "https://bit.ly/4spOVsD"
+   ],
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
