@@ -1,7 +1,7 @@
 {
   "kind": "economics_phd_admissions_coverage_audit",
-  "audited_at": "2026-12-05T07:43:20Z",
-  "catalogue_generated_at": "2026-12-05T07:43:20Z",
+  "audited_at": "2026-12-05T11:59:55Z",
+  "catalogue_generated_at": "2026-12-05T11:59:54Z",
   "scope": "stored_evidence_only_no_network",
   "metadata_issues": [],
   "unexpected_observations": [],
@@ -14,20 +14,20 @@
     "reviewed_source_count": 749,
     "status_counts": {
       "ambiguous_deadline": 2,
-      "fetch_failed": 45,
+      "fetch_failed": 46,
       "no_explicit_deadline": 228,
       "robots_disallowed": 3,
-      "robots_unavailable": 106,
+      "robots_unavailable": 105,
       "stale": 12,
       "verified": 67
     },
     "reason_counts": {
       "ambiguous_deadline": 2,
       "current_deadline": 67,
-      "fetch_failed": 45,
+      "fetch_failed": 46,
       "no_explicit_deadline": 228,
       "robots_disallowed": 3,
-      "robots_unavailable": 106,
+      "robots_unavailable": 105,
       "stale": 12
     }
   },
@@ -146,21 +146,21 @@
       "programme_id": "uk-aston-university-economics-phd",
       "country_code": "UK",
       "official_programme_url": "https://www.aston.ac.uk/study/courses/phd-aston-business-school",
-      "status": "robots_unavailable",
+      "status": "fetch_failed",
       "current_deadline_confirmed": false,
-      "reason": "robots_unavailable",
+      "reason": "fetch_failed",
       "issues": [
-        "robots_unavailable"
+        "fetch_failed"
       ],
-      "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-24T09:04:23Z",
-      "next_scheduled_check_due_at": "2026-12-05T09:04:23Z",
+      "next_action": "Check whether the official URL moved or needs an alternative readable university page.",
+      "checked_at": "2026-12-05T11:59:54Z",
+      "next_scheduled_check_due_at": "2026-12-16T11:59:54Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-24-admissions-v17"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "Ateneo de Manila University",
