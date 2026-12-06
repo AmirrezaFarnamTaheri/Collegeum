@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T01:48:29Z",
+ "generated_at": "2026-12-06T12:14:59Z",
  "count": 216,
  "listings": [
   {
@@ -2283,18 +2283,19 @@
    "city": "Benguerir",
    "is_remote": false,
    "duration_years": 1.0,
-   "deadline": "2026-12-16T00:00:00Z",
-   "days_left": 10,
+   "deadline": "2026-12-10T23:59:59Z",
+   "days_left": 4,
    "disciplines": [
     "Applied Microeconomics",
-    "Econometrics"
+    "Development Economics",
+    "Labor Economics"
    ],
    "visa": "unknown",
-   "summary": "The position is a one-year postdoctoral research fellowship in applied economics at Mohammed VI Polytechnic University, working with Professor Aziz AJBILOU on a project about youth, gender and socio-demographic transitions. It is suited for candidates holding a PhD in economics obtained within the last three years with strong skills in applied econometrics and data analysis.",
+   "summary": "The position is a one-year postdoctoral fellowship at the Africa Institute for Research in Economics and Social Sciences (AIRESS) focusing on youth, gender, and socio-demographic transitions in Morocco. It suits recent PhD graduates in economics with strong applied econometrics skills, proficiency in Stata or R, and the ability to work in both French and English.",
    "language": "fr",
    "apply_url": "https://recruitment.fgses-um6p.ma/logi",
    "source_url": "https://www.timeshighereducation.com/unijobs/listing/417679/fgses-airess-postdoctoral-researcher-in-applied-economics?LinkSource=PremiumListing",
-   "confidence": 0.993,
+   "confidence": 0.962,
    "first_seen_at": "2026-11-16T06:20:14Z",
    "deadline_note": null,
    "visa_note": null,
