@@ -1,7 +1,7 @@
 {
   "kind": "economics_phd_admissions_coverage_audit",
-  "audited_at": "2026-12-09T11:59:42Z",
-  "catalogue_generated_at": "2026-12-09T11:59:42Z",
+  "audited_at": "2026-12-09T16:48:49Z",
+  "catalogue_generated_at": "2026-12-09T16:48:36Z",
   "scope": "stored_evidence_only_no_network",
   "metadata_issues": [],
   "unexpected_observations": [],
@@ -933,14 +933,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-28T16:14:22Z",
-      "next_scheduled_check_due_at": "2026-12-09T16:14:22Z",
+      "checked_at": "2026-12-09T16:48:36Z",
+      "next_scheduled_check_due_at": "2026-12-20T16:48:36Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "Chulalongkorn University",
@@ -1132,14 +1132,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-28T16:14:22Z",
-      "next_scheduled_check_due_at": "2026-12-09T16:14:22Z",
+      "checked_at": "2026-12-09T16:48:36Z",
+      "next_scheduled_check_due_at": "2026-12-20T16:48:36Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "Copenhagen Business School",
@@ -1617,14 +1617,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-28T16:14:22Z",
-      "next_scheduled_check_due_at": "2026-12-09T16:14:22Z",
+      "checked_at": "2026-12-09T16:48:36Z",
+      "next_scheduled_check_due_at": "2026-12-20T16:48:36Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "FGV São Paulo School of Economics (EESP)",
@@ -2399,14 +2399,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-28T16:21:40Z",
-      "next_scheduled_check_due_at": "2026-12-09T16:21:40Z",
+      "checked_at": "2026-12-09T16:48:36Z",
+      "next_scheduled_check_due_at": "2026-12-20T16:48:36Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "Iowa State University",
@@ -3112,8 +3112,8 @@
       "reason": "current_deadline",
       "issues": [],
       "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-11-28T16:28:58Z",
-      "next_scheduled_check_due_at": "2026-12-09T16:28:58Z",
+      "checked_at": "2026-12-09T16:48:36Z",
+      "next_scheduled_check_due_at": "2026-12-20T16:48:36Z",
       "deadline_iso": "2027-01-31",
       "evidence_url": "https://applygrad.mcmaster.ca/portal/start_your_app?cmd=get_results&selectedterm=sept",
       "evidence_excerpt": "Economics PhD — Domestic Close Date: 01/31/2027; International Close Date: 01/31/2027 [official application table]",
@@ -3121,7 +3121,7 @@
       "investigated_urls": [
         "https://applygrad.mcmaster.ca/portal/start_your_app?cmd=get_results&selectedterm=sept"
       ],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "Michigan State University",
@@ -3456,8 +3456,8 @@
       "reason": "current_deadline",
       "issues": [],
       "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-11-28T16:28:58Z",
-      "next_scheduled_check_due_at": "2026-12-09T16:28:58Z",
+      "checked_at": "2026-12-09T16:48:36Z",
+      "next_scheduled_check_due_at": "2026-12-20T16:48:36Z",
       "deadline_iso": "2027-01-15",
       "evidence_url": "https://www.nhh.no/en/study-programmes/phd-programme-at-nhh/vacant-phd-positions/",
       "evidence_excerpt": "NHH Economics PhD application: our next deadline is 15 January 2027",
@@ -3467,7 +3467,7 @@
         "https://www.nhh.no/en/study-programmes/phd-programme-at-nhh/admission/",
         "https://www.nhh.no/en/study-programmes/phd-programme-at-nhh/vacant-phd-positions/"
       ],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "North Carolina State University",
@@ -3530,14 +3530,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-28T16:21:40Z",
-      "next_scheduled_check_due_at": "2026-12-09T16:21:40Z",
+      "checked_at": "2026-12-09T16:48:36Z",
+      "next_scheduled_check_due_at": "2026-12-20T16:48:36Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "Northwestern University",
@@ -3624,14 +3624,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-28T16:14:22Z",
-      "next_scheduled_check_due_at": "2026-12-09T16:14:22Z",
+      "checked_at": "2026-12-09T16:48:36Z",
+      "next_scheduled_check_due_at": "2026-12-20T16:48:36Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "NYU Stern School of Business",
@@ -4527,14 +4527,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-28T16:14:22Z",
-      "next_scheduled_check_due_at": "2026-12-09T16:14:22Z",
+      "checked_at": "2026-12-09T16:48:36Z",
+      "next_scheduled_check_due_at": "2026-12-20T16:48:36Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "Stanford University",
@@ -4616,16 +4616,16 @@
       "reason": "current_deadline",
       "issues": [],
       "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-11-28T16:28:58Z",
-      "next_scheduled_check_due_at": "2026-12-09T16:28:58Z",
+      "checked_at": "2026-12-09T16:48:36Z",
+      "next_scheduled_check_due_at": "2026-12-20T16:48:36Z",
       "deadline_iso": "2027-01-31",
       "evidence_url": "https://www.su.se/english/divisions/department-of-economics/education/courses-and-programmes/applying-to-the-phd-programme-in-economics",
-      "evidence_excerpt": "cs Start / Education / Courses and programmes Application for entry in 2027 opens on 1 December 2026 and closes on 31 January 2027. Find out more here",
+      "evidence_excerpt": "ics Start / Education / Courses and programmes Applications for entry in 2027 open on 1 December 2026 and close on 31 January 2027. Find out more here",
       "reviewed_source_count": 1,
       "investigated_urls": [
         "https://www.su.se/english/divisions/department-of-economics/education/courses-and-programmes/applying-to-the-phd-programme-in-economics"
       ],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "Sungkyunkwan University",
@@ -4940,8 +4940,8 @@
       "reason": "current_deadline",
       "issues": [],
       "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-11-28T16:28:58Z",
-      "next_scheduled_check_due_at": "2026-12-09T16:28:58Z",
+      "checked_at": "2026-12-09T16:48:36Z",
+      "next_scheduled_check_due_at": "2026-12-20T16:48:36Z",
       "deadline_iso": "2027-03-31",
       "evidence_url": "https://www.tcd.ie/economics/programmes/postgraduate/phd-in-economics-/admission-requirements/",
       "evidence_excerpt": "Economics: Deadline for PhD applications : 31 March 2027",
@@ -4951,7 +4951,7 @@
         "https://www.tcd.ie/economics/programmes/postgraduate/phd-in-economics-/admission-requirements/",
         "https://www.tcd.ie/economics/programmes/postgraduate/phd-in-economics-/funding-opportunities/"
       ],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "Tsinghua University",
@@ -5700,14 +5700,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-28T16:14:22Z",
-      "next_scheduled_check_due_at": "2026-12-09T16:14:22Z",
+      "checked_at": "2026-12-09T16:48:36Z",
+      "next_scheduled_check_due_at": "2026-12-20T16:48:36Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "University of Bath",
@@ -6270,8 +6270,8 @@
       "reason": "current_deadline",
       "issues": [],
       "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-11-28T16:28:58Z",
-      "next_scheduled_check_due_at": "2026-12-09T16:28:58Z",
+      "checked_at": "2026-12-09T16:48:36Z",
+      "next_scheduled_check_due_at": "2026-12-20T16:48:36Z",
       "deadline_iso": "2027-03-15",
       "evidence_url": "https://cgs.uni-koeln.de/en/economics/phd-programme/application",
       "evidence_excerpt": "Economics PhD-stage application cutoff: until March 15th, 2027",
@@ -6281,7 +6281,7 @@
         "https://cgs.uni-koeln.de/en/economics/phd-programme/application",
         "https://cgs.uni-koeln.de/en/general-information/interested-candidates/application-information"
       ],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "University of Colorado Boulder",
@@ -6369,14 +6369,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-28T16:21:40Z",
-      "next_scheduled_check_due_at": "2026-12-09T16:21:40Z",
+      "checked_at": "2026-12-09T16:48:36Z",
+      "next_scheduled_check_due_at": "2026-12-20T16:48:36Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "University of Delaware",
@@ -6390,14 +6390,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-28T16:14:22Z",
-      "next_scheduled_check_due_at": "2026-12-09T16:14:22Z",
+      "checked_at": "2026-12-09T16:48:36Z",
+      "next_scheduled_check_due_at": "2026-12-20T16:48:36Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "University of Duisburg-Essen",
@@ -6436,14 +6436,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-28T16:21:40Z",
-      "next_scheduled_check_due_at": "2026-12-09T16:21:40Z",
+      "checked_at": "2026-12-09T16:48:36Z",
+      "next_scheduled_check_due_at": "2026-12-20T16:48:36Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "University of East Anglia",
@@ -6479,8 +6479,8 @@
       "reason": "current_deadline",
       "issues": [],
       "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-11-28T16:28:58Z",
-      "next_scheduled_check_due_at": "2026-12-09T16:28:58Z",
+      "checked_at": "2026-12-09T16:48:36Z",
+      "next_scheduled_check_due_at": "2026-12-20T16:48:36Z",
       "deadline_iso": "2027-08-01",
       "evidence_url": "https://study.ed.ac.uk/programmes/postgraduate-research/278-economics",
       "evidence_excerpt": "Economics PhD application deadline (table): 1 August 2027",
@@ -6490,7 +6490,7 @@
         "https://study.ed.ac.uk/programmes/postgraduate-research-fees?programme_code=PRPHDECNMC2F&year=2027",
         "https://study.ed.ac.uk/programmes/postgraduate-research/278-economics"
       ],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "University of Essex",
@@ -6642,14 +6642,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-28T16:14:22Z",
-      "next_scheduled_check_due_at": "2026-12-09T16:14:22Z",
+      "checked_at": "2026-12-09T16:48:36Z",
+      "next_scheduled_check_due_at": "2026-12-20T16:48:36Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "University of Galway",
@@ -7035,14 +7035,14 @@
         "fetch_failed"
       ],
       "next_action": "Check whether the official URL moved or needs an alternative readable university page.",
-      "checked_at": "2026-11-28T16:14:22Z",
-      "next_scheduled_check_due_at": "2026-12-09T16:14:22Z",
+      "checked_at": "2026-12-09T16:48:36Z",
+      "next_scheduled_check_due_at": "2026-12-20T16:48:36Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "University of Hong Kong",
@@ -7401,14 +7401,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-28T16:21:40Z",
-      "next_scheduled_check_due_at": "2026-12-09T16:21:40Z",
+      "checked_at": "2026-12-09T16:48:36Z",
+      "next_scheduled_check_due_at": "2026-12-20T16:48:36Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "University of Limerick",
@@ -7537,14 +7537,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-28T16:14:22Z",
-      "next_scheduled_check_due_at": "2026-12-09T16:14:22Z",
+      "checked_at": "2026-12-09T16:48:36Z",
+      "next_scheduled_check_due_at": "2026-12-20T16:48:36Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-24-admissions-v18"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "University of Lyon (ED SEG)",
@@ -7949,8 +7949,8 @@
       "reason": "current_deadline",
       "issues": [],
       "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-11-28T16:28:58Z",
-      "next_scheduled_check_due_at": "2026-12-09T16:28:58Z",
+      "checked_at": "2026-12-09T16:48:36Z",
+      "next_scheduled_check_due_at": "2026-12-20T16:48:36Z",
       "deadline_iso": "2027-02-01",
       "evidence_url": "https://admission.umontreal.ca/programmes/doctorat-en-sciences-economiques/",
       "evidence_excerpt": "Dates limites Déposer la demande d'admission Du 1 er août 2026 au 1 er février 2027",
@@ -7960,7 +7960,7 @@
         "https://admission.umontreal.ca/admission/",
         "https://admission.umontreal.ca/programmes/doctorat-en-sciences-economiques/"
       ],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "University of Münster",
@@ -8112,14 +8112,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-28T16:28:58Z",
-      "next_scheduled_check_due_at": "2026-12-09T16:28:58Z",
+      "checked_at": "2026-12-09T16:48:36Z",
+      "next_scheduled_check_due_at": "2026-12-20T16:48:36Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "University of Nevada, Reno",
@@ -8220,8 +8220,8 @@
       "reason": "current_deadline",
       "issues": [],
       "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-11-28T16:28:58Z",
-      "next_scheduled_check_due_at": "2026-12-09T16:28:58Z",
+      "checked_at": "2026-12-09T16:48:36Z",
+      "next_scheduled_check_due_at": "2026-12-20T16:48:36Z",
       "deadline_iso": "2027-01-15",
       "evidence_url": "https://economics.nd.edu/graduate/admissions-and-funding/",
       "evidence_excerpt": "Economics Ph.D. application: Deadline: January 15th, 2027",
@@ -8229,7 +8229,7 @@
       "investigated_urls": [
         "https://economics.nd.edu/graduate/admissions-and-funding/"
       ],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "University of Nottingham",
@@ -8612,14 +8612,14 @@
         "fetch_failed"
       ],
       "next_action": "Check whether the official URL moved or needs an alternative readable university page.",
-      "checked_at": "2026-11-28T16:28:58Z",
-      "next_scheduled_check_due_at": "2026-12-09T16:28:58Z",
+      "checked_at": "2026-12-09T16:48:36Z",
+      "next_scheduled_check_due_at": "2026-12-20T16:48:36Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-28-admissions-v19"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "University of Putra Malaysia",
