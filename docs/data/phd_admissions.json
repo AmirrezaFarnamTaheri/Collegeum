@@ -1,7 +1,7 @@
 {
   "kind": "economics_phd_admissions_observations",
   "scope": "official_programme_sources_only",
-  "generated_at": "2026-12-08T21:23:03Z",
+  "generated_at": "2026-12-09T00:42:56Z",
   "source": {
     "name": "Economics PhD App Deadlines",
     "author": "Paul L. Tran",
@@ -12003,18 +12003,13 @@
       "country_code": "US",
       "official_programme_url": "https://economics.sas.upenn.edu/graduate/prospective-students/application-guidelines",
       "programme_structure_hint": null,
-      "status": "verified",
+      "status": "stale",
       "checked_at": "2026-11-28T17:42:22Z",
-      "deadline_iso": "2026-12-08",
-      "evidence_url": "https://economics.sas.upenn.edu/graduate/prospective-students/application-guidelines",
-      "evidence_excerpt": "Economics Ph.D.: The deadline to submit your application is December 8, 2026.",
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
       "official_details": {},
-      "investigated_urls": [
-        "https://economics.sas.upenn.edu/graduate/prospective-students/application-guidelines",
-        "https://economics.sas.upenn.edu/graduate/prospective-students/admissions-information-phd-program-economics",
-        "https://economics.sas.upenn.edu/graduate/phd-requirements",
-        "https://economics.sas.upenn.edu/graduate/course-information/courses-fulfill-empirical-economics-requirement"
-      ],
+      "investigated_urls": [],
       "extractor_revision": "2026-11-28-admissions-v20",
       "programme_id": "us-university-of-pennsylvania-economics-phd",
       "programme_name": "Economics PhD",

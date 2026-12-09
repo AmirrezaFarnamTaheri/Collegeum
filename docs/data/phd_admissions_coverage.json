@@ -1,34 +1,34 @@
 {
   "kind": "economics_phd_admissions_coverage_audit",
-  "audited_at": "2026-12-08T21:23:03Z",
-  "catalogue_generated_at": "2026-12-08T21:23:03Z",
+  "audited_at": "2026-12-09T00:42:57Z",
+  "catalogue_generated_at": "2026-12-09T00:42:56Z",
   "scope": "stored_evidence_only_no_network",
   "metadata_issues": [],
   "unexpected_observations": [],
   "summary": {
     "total_programmes": 463,
-    "current_confirmed_deadlines": 66,
-    "remaining_programmes": 397,
+    "current_confirmed_deadlines": 65,
+    "remaining_programmes": 398,
     "all_programmes_have_current_deadlines": false,
-    "programmes_with_reviewed_sources": 300,
-    "reviewed_source_count": 756,
+    "programmes_with_reviewed_sources": 299,
+    "reviewed_source_count": 752,
     "status_counts": {
       "ambiguous_deadline": 2,
       "fetch_failed": 46,
       "no_explicit_deadline": 232,
       "robots_disallowed": 3,
       "robots_unavailable": 106,
-      "stale": 8,
-      "verified": 66
+      "stale": 9,
+      "verified": 65
     },
     "reason_counts": {
       "ambiguous_deadline": 2,
-      "current_deadline": 66,
+      "current_deadline": 65,
       "fetch_failed": 46,
       "no_explicit_deadline": 232,
       "robots_disallowed": 3,
       "robots_unavailable": 106,
-      "stale": 8
+      "stale": 9
     }
   },
   "programmes": [
@@ -8466,23 +8466,20 @@
       "programme_id": "us-university-of-pennsylvania-economics-phd",
       "country_code": "US",
       "official_programme_url": "https://economics.sas.upenn.edu/graduate/prospective-students/application-guidelines",
-      "status": "verified",
-      "current_deadline_confirmed": true,
-      "reason": "current_deadline",
-      "issues": [],
-      "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
+      "status": "stale",
+      "current_deadline_confirmed": false,
+      "reason": "stale",
+      "issues": [
+        "stale"
+      ],
+      "next_action": "Refresh the official source before displaying a confirmed date.",
       "checked_at": "2026-11-28T17:42:22Z",
       "next_scheduled_check_due_at": "2026-12-09T17:42:22Z",
-      "deadline_iso": "2026-12-08",
-      "evidence_url": "https://economics.sas.upenn.edu/graduate/prospective-students/application-guidelines",
-      "evidence_excerpt": "Economics Ph.D.: The deadline to submit your application is December 8, 2026.",
-      "reviewed_source_count": 4,
-      "investigated_urls": [
-        "https://economics.sas.upenn.edu/graduate/course-information/courses-fulfill-empirical-economics-requirement",
-        "https://economics.sas.upenn.edu/graduate/phd-requirements",
-        "https://economics.sas.upenn.edu/graduate/prospective-students/admissions-information-phd-program-economics",
-        "https://economics.sas.upenn.edu/graduate/prospective-students/application-guidelines"
-      ],
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
       "extractor_revision": "2026-11-28-admissions-v20"
     },
     {
