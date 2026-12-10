@@ -1,7 +1,7 @@
 {
   "kind": "economics_phd_admissions_observations",
   "scope": "official_programme_sources_only",
-  "generated_at": "2026-12-10T05:47:25Z",
+  "generated_at": "2026-12-10T09:34:45Z",
   "source": {
     "name": "Economics PhD App Deadlines",
     "author": "Paul L. Tran",
@@ -1302,7 +1302,7 @@
       "official_programme_url": "https://www.cmu.edu/tepper/programs/phd/admissions/index.html",
       "programme_structure_hint": null,
       "status": "verified",
-      "checked_at": "2026-11-29T08:28:27Z",
+      "checked_at": "2026-12-10T09:34:45Z",
       "deadline_iso": "2026-12-15",
       "evidence_url": "https://www.cmu.edu/tepper/programs/phd/admissions",
       "evidence_excerpt": "Tepper Economics Ph.D. application: The application site will remain open until December 15, 2026.",
@@ -1313,7 +1313,7 @@
         "https://www.cmu.edu/graduate/prospective/",
         "https://www.cmu.edu/sfs/"
       ],
-      "extractor_revision": "2026-11-28-admissions-v20",
+      "extractor_revision": "2026-12-04-admissions-v31",
       "programme_id": "us-carnegie-mellon-university-economics-phd",
       "programme_name": "Economics PhD",
       "application_route_id": "us-carnegie-mellon-university-economics-phd",
@@ -1388,14 +1388,26 @@
       "country_code": "AT",
       "official_programme_url": "https://www.ceu.edu/admissions/doctoral#doctoral-degree-deadlines",
       "programme_structure_hint": "PhD only",
-      "status": "robots_unavailable",
-      "checked_at": "2026-11-29T08:28:27Z",
-      "deadline_iso": null,
-      "evidence_url": null,
-      "evidence_excerpt": null,
-      "official_details": {},
-      "investigated_urls": [],
-      "extractor_revision": "2026-11-28-admissions-v20",
+      "status": "verified",
+      "checked_at": "2026-12-10T09:34:45Z",
+      "deadline_iso": "2027-01-15",
+      "evidence_url": "https://www.ceu.edu/admissions/doctoral#doctoral-degree-deadlines",
+      "evidence_excerpt": "CEU doctoral applications (Economics included): Deadline: January 15, 2027",
+      "official_details": {
+        "institution_country": {
+          "value": "Austria",
+          "evidence_url": "https://www.ceu.edu/contact",
+          "evidence_excerpt": "Central European University Quellenstraße 51 1100 Wien Austria",
+          "checked_at": "2026-12-10T09:34:45Z"
+        }
+      },
+      "investigated_urls": [
+        "https://www.ceu.edu/admissions/doctoral#doctoral-degree-deadlines",
+        "https://www.ceu.edu/contact",
+        "https://www.ceu.edu/admissions/doctoral",
+        "https://www.ceu.edu/admissions/financial-aid"
+      ],
+      "extractor_revision": "2026-12-04-admissions-v31",
       "programme_id": "at-central-european-university-economics-phd",
       "programme_name": "Economics PhD",
       "application_route_id": "at-central-european-university-economics-phd",
@@ -1415,11 +1427,11 @@
       "official_programme_url": "https://ies.fsv.cuni.cz/en/admissions/admissions/doctoral-degree-economics-and-finance",
       "programme_structure_hint": "PhD only",
       "status": "verified",
-      "checked_at": "2026-11-29T08:28:27Z",
+      "checked_at": "2026-12-10T09:34:45Z",
       "deadline_iso": "2027-04-30",
       "evidence_url": "https://ies.fsv.cuni.cz/en/admissions/admissions/doctoral-degree-economics-and-finance",
       "evidence_excerpt": "admission proces will open as of this day and will last to 30 April 2027",
-      "extractor_revision": "2026-11-28-admissions-v20",
+      "extractor_revision": "2026-12-04-admissions-v31",
       "official_details": {},
       "investigated_urls": [
         "https://ies.fsv.cuni.cz/en/admissions/admissions/doctoral-degree-economics-and-finance",
@@ -1948,7 +1960,7 @@
       "official_programme_url": "https://www.diw.de/de/diw_01.c.799242.de/application.html",
       "programme_structure_hint": "PhD only",
       "status": "verified",
-      "checked_at": "2026-11-29T08:28:27Z",
+      "checked_at": "2026-12-10T09:34:45Z",
       "deadline_iso": "2027-01-15",
       "evidence_url": "https://www.diw.de/de/diw_01.c.799242.de/application.html",
       "evidence_excerpt": "DIW economics doctoral programme: Deadline for applications: 15 January 2027",
@@ -1957,7 +1969,7 @@
         "https://www.diw.de/de/diw_01.c.799242.de/application.html",
         "https://www.diw.de/en/diw_01.c.799242.en/application.html"
       ],
-      "extractor_revision": "2026-11-28-admissions-v20",
+      "extractor_revision": "2026-12-04-admissions-v31",
       "programme_id": "de-diw-berlin-economics-phd",
       "programme_name": "Economics PhD",
       "application_route_id": "de-diw-berlin-economics-phd",
@@ -1966,36 +1978,6 @@
         "version": 1,
         "programme_type": "unknown",
         "claims": [
-          {
-            "field": "tests.gre",
-            "value": "recommended",
-            "label": "GRE encouraged, not mandatory; GMAT is not a substitute",
-            "scope": {
-              "intake": "2027"
-            },
-            "evidence": {
-              "url": "https://www.diw.de/en/diw_01.c.799242.en/application.html",
-              "excerpt": "Reviewed source summary: GRE encouraged, not mandatory; GMAT is not a substitute",
-              "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public",
-              "review_method": "manual"
-            }
-          },
-          {
-            "field": "tests.english",
-            "value": "recommended",
-            "label": "TOEFL or IELTS recommended, not mandatory",
-            "scope": {
-              "intake": "2027"
-            },
-            "evidence": {
-              "url": "https://www.diw.de/en/diw_01.c.799242.en/application.html",
-              "excerpt": "Reviewed source summary: TOEFL or IELTS recommended, not mandatory",
-              "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public",
-              "review_method": "manual"
-            }
-          },
           {
             "field": "funding.type",
             "value": "mixed",
@@ -2038,7 +2020,7 @@
       "official_programme_url": "https://www.lebow.drexel.edu/admissions/doctorate/admission-standards",
       "programme_structure_hint": null,
       "status": "verified",
-      "checked_at": "2026-11-29T08:28:27Z",
+      "checked_at": "2026-12-10T09:34:45Z",
       "deadline_iso": "2026-12-15",
       "evidence_url": "https://www.lebow.drexel.edu/admissions/doctorate/admission-standards",
       "evidence_excerpt": "Dec. 15, 2026 — Application deadline for Fall 2027",
@@ -2049,7 +2031,7 @@
         "https://www.lebow.drexel.edu/admissions/doctorate/phd-admissions/assistantships-and-financial-aid",
         "https://www.lebow.drexel.edu/admissions/doctorate/information-request"
       ],
-      "extractor_revision": "2026-11-28-admissions-v20",
+      "extractor_revision": "2026-12-04-admissions-v31",
       "programme_id": "us-drexel-university-economics-phd",
       "programme_name": "Economics PhD",
       "application_route_id": "us-drexel-university-economics-phd",
@@ -2551,7 +2533,7 @@
       "official_programme_url": "https://www.fordham.edu/graduate-school-of-arts-and-sciences/admissions/how-to-apply/application-deadlines/",
       "programme_structure_hint": null,
       "status": "verified",
-      "checked_at": "2026-11-29T08:28:27Z",
+      "checked_at": "2026-12-10T09:34:45Z",
       "deadline_iso": "2027-01-08",
       "evidence_url": "https://www.fordham.edu/graduate-school-of-arts-and-sciences/admissions/how-to-apply/application-deadlines/",
       "evidence_excerpt": "Economics * English History Philosophy Theology January 8, 2027",
@@ -2562,7 +2544,7 @@
         "https://www.fordham.edu/graduate-school-of-arts-and-sciences/admissions/",
         "https://www.fordham.edu/graduate-school-of-arts-and-sciences/admissions/admissions-events/"
       ],
-      "extractor_revision": "2026-11-28-admissions-v20",
+      "extractor_revision": "2026-12-04-admissions-v31",
       "programme_id": "us-fordham-university-economics-phd",
       "programme_name": "Economics PhD",
       "application_route_id": "us-fordham-university-economics-phd",
@@ -3110,18 +3092,16 @@
       "official_programme_url": "https://www.hec.edu/en/phd-program/admissions",
       "programme_structure_hint": "Master's + PhD",
       "status": "verified",
-      "checked_at": "2026-11-29T08:36:37Z",
+      "checked_at": "2026-12-10T09:34:45Z",
       "deadline_iso": "2027-01-04",
       "evidence_url": "https://www.hec.edu/en/phd-program/admissions",
       "evidence_excerpt": "Round I: Final deadline: January 4, 2027 midnight",
       "official_details": {},
       "investigated_urls": [
         "https://www.hec.edu/en/phd-program/admissions",
-        "https://www.hec.edu/fr/grande-ecole-masters/doubles-diplomes/master-management-business-law-hec-paris-1/admission",
-        "https://www.hec.edu/en/masters-programs/msc-international-finance/admissions",
-        "https://www.hec.edu/fr/grande-ecole-masters/doubles-diplomes-en-admission-directe"
+        "https://www.hec.edu/fr/grande-ecole-masters/doubles-diplomes/master-management-business-law-hec-paris-1/admission"
       ],
-      "extractor_revision": "2026-11-29-admissions-v21",
+      "extractor_revision": "2026-12-04-admissions-v31",
       "programme_id": "fr-hec-paris-economics-phd",
       "programme_name": "Economics PhD",
       "application_route_id": "fr-hec-paris-economics-phd",
@@ -3130,102 +3110,6 @@
         "version": 1,
         "programme_type": "unknown",
         "claims": [
-          {
-            "field": "tests.gre",
-            "value": "required",
-            "label": "One of GRE or GMAT normally required",
-            "scope": {},
-            "evidence": {
-              "url": "https://www.hec.edu/en/phd-program/admissions",
-              "excerpt": "Reviewed source summary: One of GRE or GMAT normally required",
-              "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public",
-              "review_method": "manual"
-            }
-          },
-          {
-            "field": "tests.gre.exemption",
-            "value": "not_required",
-            "label": "Iranian citizens: Round I exception",
-            "scope": {
-              "intake": "2027",
-              "round": "1",
-              "applicant_country_codes": [
-                "IR"
-              ]
-            },
-            "evidence": {
-              "url": "https://www.hec.edu/en/phd-program/admissions",
-              "excerpt": "Reviewed source summary: Iranian citizens: Round I exception",
-              "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public",
-              "review_method": "manual"
-            }
-          },
-          {
-            "field": "tests.gmat",
-            "value": "required",
-            "label": "One of GRE or GMAT normally required",
-            "scope": {},
-            "evidence": {
-              "url": "https://www.hec.edu/en/phd-program/admissions",
-              "excerpt": "Reviewed source summary: One of GRE or GMAT normally required",
-              "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public",
-              "review_method": "manual"
-            }
-          },
-          {
-            "field": "tests.gmat.exemption",
-            "value": "not_required",
-            "label": "Iranian citizens: Round I exception",
-            "scope": {
-              "intake": "2027",
-              "round": "1",
-              "applicant_country_codes": [
-                "IR"
-              ]
-            },
-            "evidence": {
-              "url": "https://www.hec.edu/en/phd-program/admissions",
-              "excerpt": "Reviewed source summary: Iranian citizens: Round I exception",
-              "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public",
-              "review_method": "manual"
-            }
-          },
-          {
-            "field": "tests.english",
-            "value": "required",
-            "label": "English proficiency evidence normally required",
-            "scope": {},
-            "evidence": {
-              "url": "https://www.hec.edu/en/phd-program/admissions",
-              "excerpt": "Reviewed source summary: English proficiency evidence normally required",
-              "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public",
-              "review_method": "manual"
-            }
-          },
-          {
-            "field": "tests.english.exemption",
-            "value": "not_required",
-            "label": "Iranian citizens: Round I language-test exception",
-            "scope": {
-              "intake": "2027",
-              "round": "1",
-              "applicant_country_codes": [
-                "IR"
-              ]
-            },
-            "evidence": {
-              "url": "https://www.hec.edu/en/phd-program/admissions",
-              "excerpt": "Reviewed source summary: Iranian citizens: Round I language-test exception",
-              "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public",
-              "review_method": "manual"
-            }
-          },
           {
             "field": "references.count",
             "value": "2",
@@ -3266,59 +3150,7 @@
             }
           }
         ],
-        "deadlines": [
-          {
-            "kind": "priority",
-            "date": "2026-12-18",
-            "label": "Round I preferred date",
-            "scope": {
-              "intake": "2027",
-              "round": "1"
-            },
-            "status": "current",
-            "evidence": {
-              "url": "https://www.hec.edu/en/phd-program/admissions",
-              "excerpt": "Preferred deadline: December 18, 2026 midnight",
-              "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public",
-              "review_method": "manual"
-            }
-          },
-          {
-            "kind": "application",
-            "date": "2027-01-04",
-            "label": "Round I final date",
-            "scope": {
-              "intake": "2027",
-              "round": "1"
-            },
-            "status": "current",
-            "evidence": {
-              "url": "https://www.hec.edu/en/phd-program/admissions",
-              "excerpt": "Final deadline: January 4, 2027 midnight",
-              "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public",
-              "review_method": "manual"
-            }
-          },
-          {
-            "kind": "application",
-            "date": "2027-04-20",
-            "label": "Round II final date",
-            "scope": {
-              "intake": "2027",
-              "round": "2"
-            },
-            "status": "current",
-            "evidence": {
-              "url": "https://www.hec.edu/en/phd-program/admissions",
-              "excerpt": "Deadline: April 20, 2027 midnight",
-              "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public",
-              "review_method": "manual"
-            }
-          }
-        ],
+        "deadlines": [],
         "partners": [],
         "application_routes": []
       }
@@ -9425,14 +9257,18 @@
       "country_code": "ZA",
       "official_programme_url": "https://www.ufh.ac.za/course/doctor-of-philosophy-in-economics",
       "programme_structure_hint": "PhD only",
-      "status": "robots_unavailable",
-      "checked_at": "2026-11-29T08:36:37Z",
+      "status": "no_explicit_deadline",
+      "checked_at": "2026-12-10T09:34:45Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-11-29-admissions-v21",
+      "extractor_revision": "2026-12-04-admissions-v31",
       "official_details": {},
-      "investigated_urls": [],
+      "investigated_urls": [
+        "https://www.ufh.ac.za/course/doctor-of-philosophy-in-economics",
+        "https://www.ufh.ac.za/admission",
+        "https://www.ufh.ac.za/admission-contact"
+      ],
       "programme_id": "za-university-of-fort-hare-economics-phd",
       "programme_name": "Economics PhD",
       "application_route_id": "za-university-of-fort-hare-economics-phd",

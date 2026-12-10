@@ -1,33 +1,33 @@
 {
   "kind": "economics_phd_admissions_coverage_audit",
-  "audited_at": "2026-12-10T05:47:43Z",
-  "catalogue_generated_at": "2026-12-10T05:47:25Z",
+  "audited_at": "2026-12-10T09:34:59Z",
+  "catalogue_generated_at": "2026-12-10T09:34:45Z",
   "scope": "stored_evidence_only_no_network",
   "metadata_issues": [],
   "unexpected_observations": [],
   "summary": {
     "total_programmes": 463,
-    "current_confirmed_deadlines": 64,
-    "remaining_programmes": 399,
+    "current_confirmed_deadlines": 65,
+    "remaining_programmes": 398,
     "all_programmes_have_current_deadlines": false,
-    "programmes_with_reviewed_sources": 313,
-    "reviewed_source_count": 789,
+    "programmes_with_reviewed_sources": 315,
+    "reviewed_source_count": 794,
     "status_counts": {
       "ambiguous_deadline": 3,
       "fetch_failed": 46,
-      "no_explicit_deadline": 246,
+      "no_explicit_deadline": 247,
       "robots_disallowed": 3,
-      "robots_unavailable": 100,
+      "robots_unavailable": 98,
       "stale": 1,
-      "verified": 64
+      "verified": 65
     },
     "reason_counts": {
       "ambiguous_deadline": 3,
-      "current_deadline": 64,
+      "current_deadline": 65,
       "fetch_failed": 46,
-      "no_explicit_deadline": 246,
+      "no_explicit_deadline": 247,
       "robots_disallowed": 3,
-      "robots_unavailable": 100,
+      "robots_unavailable": 98,
       "stale": 1
     }
   },
@@ -775,8 +775,8 @@
       "reason": "current_deadline",
       "issues": [],
       "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-11-29T08:28:27Z",
-      "next_scheduled_check_due_at": "2026-12-10T08:28:27Z",
+      "checked_at": "2026-12-10T09:34:45Z",
+      "next_scheduled_check_due_at": "2026-12-21T09:34:45Z",
       "deadline_iso": "2026-12-15",
       "evidence_url": "https://www.cmu.edu/tepper/programs/phd/admissions",
       "evidence_excerpt": "Tepper Economics Ph.D. application: The application site will remain open until December 15, 2026.",
@@ -787,7 +787,7 @@
         "https://www.cmu.edu/sfs/",
         "https://www.cmu.edu/tepper/programs/phd/admissions"
       ],
-      "extractor_revision": "2026-11-28-admissions-v20"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "Catholic University of Louvain",
@@ -840,21 +840,24 @@
       "programme_id": "at-central-european-university-economics-phd",
       "country_code": "AT",
       "official_programme_url": "https://www.ceu.edu/admissions/doctoral#doctoral-degree-deadlines",
-      "status": "robots_unavailable",
-      "current_deadline_confirmed": false,
-      "reason": "robots_unavailable",
-      "issues": [
-        "robots_unavailable"
+      "status": "verified",
+      "current_deadline_confirmed": true,
+      "reason": "current_deadline",
+      "issues": [],
+      "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
+      "checked_at": "2026-12-10T09:34:45Z",
+      "next_scheduled_check_due_at": "2026-12-21T09:34:45Z",
+      "deadline_iso": "2027-01-15",
+      "evidence_url": "https://www.ceu.edu/admissions/doctoral#doctoral-degree-deadlines",
+      "evidence_excerpt": "CEU doctoral applications (Economics included): Deadline: January 15, 2027",
+      "reviewed_source_count": 4,
+      "investigated_urls": [
+        "https://www.ceu.edu/admissions/doctoral",
+        "https://www.ceu.edu/admissions/doctoral#doctoral-degree-deadlines",
+        "https://www.ceu.edu/admissions/financial-aid",
+        "https://www.ceu.edu/contact"
       ],
-      "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-29T08:28:27Z",
-      "next_scheduled_check_due_at": "2026-12-10T08:28:27Z",
-      "deadline_iso": null,
-      "evidence_url": null,
-      "evidence_excerpt": null,
-      "reviewed_source_count": 0,
-      "investigated_urls": [],
-      "extractor_revision": "2026-11-28-admissions-v20"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "Charles University",
@@ -866,8 +869,8 @@
       "reason": "current_deadline",
       "issues": [],
       "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-11-29T08:28:27Z",
-      "next_scheduled_check_due_at": "2026-12-10T08:28:27Z",
+      "checked_at": "2026-12-10T09:34:45Z",
+      "next_scheduled_check_due_at": "2026-12-21T09:34:45Z",
       "deadline_iso": "2027-04-30",
       "evidence_url": "https://ies.fsv.cuni.cz/en/admissions/admissions/doctoral-degree-economics-and-finance",
       "evidence_excerpt": "admission proces will open as of this day and will last to 30 April 2027",
@@ -877,7 +880,7 @@
         "https://ies.fsv.cuni.cz/en/admissions/doctoral-programs",
         "https://ies.fsv.cuni.cz/en/admissions/doctoral-programs/open-phd-positions"
       ],
-      "extractor_revision": "2026-11-28-admissions-v20"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "Chinese University of Hong Kong",
@@ -1295,8 +1298,8 @@
       "reason": "current_deadline",
       "issues": [],
       "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-11-29T08:28:27Z",
-      "next_scheduled_check_due_at": "2026-12-10T08:28:27Z",
+      "checked_at": "2026-12-10T09:34:45Z",
+      "next_scheduled_check_due_at": "2026-12-21T09:34:45Z",
       "deadline_iso": "2027-01-15",
       "evidence_url": "https://www.diw.de/de/diw_01.c.799242.de/application.html",
       "evidence_excerpt": "DIW economics doctoral programme: Deadline for applications: 15 January 2027",
@@ -1305,7 +1308,7 @@
         "https://www.diw.de/de/diw_01.c.799242.de/application.html",
         "https://www.diw.de/en/diw_01.c.799242.en/application.html"
       ],
-      "extractor_revision": "2026-11-28-admissions-v20"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "Drexel University",
@@ -1317,8 +1320,8 @@
       "reason": "current_deadline",
       "issues": [],
       "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-11-29T08:28:27Z",
-      "next_scheduled_check_due_at": "2026-12-10T08:28:27Z",
+      "checked_at": "2026-12-10T09:34:45Z",
+      "next_scheduled_check_due_at": "2026-12-21T09:34:45Z",
       "deadline_iso": "2026-12-15",
       "evidence_url": "https://www.lebow.drexel.edu/admissions/doctorate/admission-standards",
       "evidence_excerpt": "Dec. 15, 2026 — Application deadline for Fall 2027",
@@ -1329,7 +1332,7 @@
         "https://www.lebow.drexel.edu/admissions/doctorate/online-application",
         "https://www.lebow.drexel.edu/admissions/doctorate/phd-admissions/assistantships-and-financial-aid"
       ],
-      "extractor_revision": "2026-11-28-admissions-v20"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "Duke University",
@@ -1703,8 +1706,8 @@
       "reason": "current_deadline",
       "issues": [],
       "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-11-29T08:28:27Z",
-      "next_scheduled_check_due_at": "2026-12-10T08:28:27Z",
+      "checked_at": "2026-12-10T09:34:45Z",
+      "next_scheduled_check_due_at": "2026-12-21T09:34:45Z",
       "deadline_iso": "2027-01-08",
       "evidence_url": "https://www.fordham.edu/graduate-school-of-arts-and-sciences/admissions/how-to-apply/application-deadlines/",
       "evidence_excerpt": "Economics * English History Philosophy Theology January 8, 2027",
@@ -1715,7 +1718,7 @@
         "https://www.fordham.edu/graduate-school-of-arts-and-sciences/admissions/how-to-apply/application-deadlines/",
         "https://www.fordham.edu/graduate-school-of-arts-and-sciences/admissions/tuition-and-fees/"
       ],
-      "extractor_revision": "2026-11-28-admissions-v20"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "Free University of Brussels",
@@ -2099,19 +2102,17 @@
       "reason": "current_deadline",
       "issues": [],
       "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-11-29T08:36:37Z",
-      "next_scheduled_check_due_at": "2026-12-10T08:36:37Z",
+      "checked_at": "2026-12-10T09:34:45Z",
+      "next_scheduled_check_due_at": "2026-12-21T09:34:45Z",
       "deadline_iso": "2027-01-04",
       "evidence_url": "https://www.hec.edu/en/phd-program/admissions",
       "evidence_excerpt": "Round I: Final deadline: January 4, 2027 midnight",
-      "reviewed_source_count": 4,
+      "reviewed_source_count": 2,
       "investigated_urls": [
-        "https://www.hec.edu/en/masters-programs/msc-international-finance/admissions",
         "https://www.hec.edu/en/phd-program/admissions",
-        "https://www.hec.edu/fr/grande-ecole-masters/doubles-diplomes-en-admission-directe",
         "https://www.hec.edu/fr/grande-ecole-masters/doubles-diplomes/master-management-business-law-hec-paris-1/admission"
       ],
-      "extractor_revision": "2026-11-29-admissions-v21"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "Heinrich Heine University Düsseldorf",
@@ -6637,21 +6638,25 @@
       "programme_id": "za-university-of-fort-hare-economics-phd",
       "country_code": "ZA",
       "official_programme_url": "https://www.ufh.ac.za/course/doctor-of-philosophy-in-economics",
-      "status": "robots_unavailable",
+      "status": "no_explicit_deadline",
       "current_deadline_confirmed": false,
-      "reason": "robots_unavailable",
+      "reason": "no_explicit_deadline",
       "issues": [
-        "robots_unavailable"
+        "no_explicit_deadline"
       ],
-      "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-29T08:36:37Z",
-      "next_scheduled_check_due_at": "2026-12-10T08:36:37Z",
+      "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
+      "checked_at": "2026-12-10T09:34:45Z",
+      "next_scheduled_check_due_at": "2026-12-21T09:34:45Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "reviewed_source_count": 0,
-      "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v21"
+      "reviewed_source_count": 3,
+      "investigated_urls": [
+        "https://www.ufh.ac.za/admission",
+        "https://www.ufh.ac.za/admission-contact",
+        "https://www.ufh.ac.za/course/doctor-of-philosophy-in-economics"
+      ],
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "University of Freiburg",
