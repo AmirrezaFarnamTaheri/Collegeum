@@ -1,7 +1,7 @@
 {
   "kind": "economics_phd_admissions_coverage_audit",
-  "audited_at": "2026-12-10T09:34:59Z",
-  "catalogue_generated_at": "2026-12-10T09:34:45Z",
+  "audited_at": "2026-12-10T18:00:20Z",
+  "catalogue_generated_at": "2026-12-10T18:00:07Z",
   "scope": "stored_evidence_only_no_network",
   "metadata_issues": [],
   "unexpected_observations": [],
@@ -10,24 +10,24 @@
     "current_confirmed_deadlines": 65,
     "remaining_programmes": 398,
     "all_programmes_have_current_deadlines": false,
-    "programmes_with_reviewed_sources": 315,
-    "reviewed_source_count": 794,
+    "programmes_with_reviewed_sources": 320,
+    "reviewed_source_count": 803,
     "status_counts": {
       "ambiguous_deadline": 3,
-      "fetch_failed": 46,
-      "no_explicit_deadline": 247,
+      "fetch_failed": 45,
+      "no_explicit_deadline": 252,
       "robots_disallowed": 3,
-      "robots_unavailable": 98,
+      "robots_unavailable": 94,
       "stale": 1,
       "verified": 65
     },
     "reason_counts": {
       "ambiguous_deadline": 3,
       "current_deadline": 65,
-      "fetch_failed": 46,
-      "no_explicit_deadline": 247,
+      "fetch_failed": 45,
+      "no_explicit_deadline": 252,
       "robots_disallowed": 3,
-      "robots_unavailable": 98,
+      "robots_unavailable": 94,
       "stale": 1
     }
   },
@@ -2978,21 +2978,23 @@
       "programme_id": "au-macquarie-university-economics-phd",
       "country_code": "AU",
       "official_programme_url": "https://www.mq.edu.au/research/our-research/areas-of-research/economics",
-      "status": "robots_unavailable",
+      "status": "no_explicit_deadline",
       "current_deadline_confirmed": false,
-      "reason": "robots_unavailable",
+      "reason": "no_explicit_deadline",
       "issues": [
-        "robots_unavailable"
+        "no_explicit_deadline"
       ],
-      "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-29T09:38:54Z",
-      "next_scheduled_check_due_at": "2026-12-10T09:38:54Z",
+      "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
+      "checked_at": "2026-12-10T18:00:07Z",
+      "next_scheduled_check_due_at": "2026-12-21T18:00:07Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "reviewed_source_count": 0,
-      "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v22"
+      "reviewed_source_count": 1,
+      "investigated_urls": [
+        "https://www.mq.edu.au/research/our-research/areas-of-research/economics"
+      ],
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "Makerere University",
@@ -3564,8 +3566,8 @@
       "reason": "current_deadline",
       "issues": [],
       "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-11-29T09:38:54Z",
-      "next_scheduled_check_due_at": "2026-12-10T09:38:54Z",
+      "checked_at": "2026-12-10T18:00:07Z",
+      "next_scheduled_check_due_at": "2026-12-21T18:00:07Z",
       "deadline_iso": "2026-12-15",
       "evidence_url": "https://economics.northwestern.edu/graduate/prospective/admissions.html",
       "evidence_excerpt": "h any individual requests or concerns. The application will be available in September. The application deadline is December 15, 2026, 11:59pm CST Expand",
@@ -3576,7 +3578,7 @@
         "https://economics.northwestern.edu/graduate/goals-requirements/second-third-year-goals/economics-501-seminar.html",
         "https://economics.northwestern.edu/graduate/prospective/admissions.html"
       ],
-      "extractor_revision": "2026-11-29-admissions-v22"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "Norwegian University of Life Sciences",
@@ -4294,21 +4296,25 @@
       "programme_id": "de-saarland-university-economics-phd",
       "country_code": "DE",
       "official_programme_url": "https://www.uni-saarland.de/en/department/economics/study/phd.html",
-      "status": "robots_unavailable",
+      "status": "no_explicit_deadline",
       "current_deadline_confirmed": false,
-      "reason": "robots_unavailable",
+      "reason": "no_explicit_deadline",
       "issues": [
-        "robots_unavailable"
+        "no_explicit_deadline"
       ],
-      "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-29T15:45:27Z",
-      "next_scheduled_check_due_at": "2026-12-10T15:45:27Z",
+      "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
+      "checked_at": "2026-12-10T18:00:07Z",
+      "next_scheduled_check_due_at": "2026-12-21T18:00:07Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "reviewed_source_count": 0,
-      "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v23"
+      "reviewed_source_count": 3,
+      "investigated_urls": [
+        "https://www.uni-saarland.de/en/department/economics/study/phd.html",
+        "https://www.uni-saarland.de/en/fakultaet/hw/promotion-und-habilitation/unterlagen.html",
+        "https://www.uni-saarland.de/en/study/application.html"
+      ],
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "Sabancı University",
@@ -4856,21 +4862,23 @@
       "programme_id": "nl-tilburg-university-economics-phd",
       "country_code": "NL",
       "official_programme_url": "https://www.tilburguniversity.edu/research/economics-and-management/graduate-school/phd-economics/admission",
-      "status": "fetch_failed",
+      "status": "no_explicit_deadline",
       "current_deadline_confirmed": false,
-      "reason": "fetch_failed",
+      "reason": "no_explicit_deadline",
       "issues": [
-        "fetch_failed"
+        "no_explicit_deadline"
       ],
-      "next_action": "Check whether the official URL moved or needs an alternative readable university page.",
-      "checked_at": "2026-11-29T09:38:54Z",
-      "next_scheduled_check_due_at": "2026-12-10T09:38:54Z",
+      "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
+      "checked_at": "2026-12-10T18:00:07Z",
+      "next_scheduled_check_due_at": "2026-12-21T18:00:07Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "reviewed_source_count": 0,
-      "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v22"
+      "reviewed_source_count": 1,
+      "investigated_urls": [
+        "https://www.tilburguniversity.edu/research/economics-and-management/graduate-school/phd-economics/admission"
+      ],
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "Tohoku University",
@@ -7537,21 +7545,23 @@
       "programme_id": "be-university-of-liege-economics-phd",
       "country_code": "BE",
       "official_programme_url": "https://www.hec.uliege.be/cms/c_8483902/en/hec-phd-in-economics-and-management",
-      "status": "robots_unavailable",
+      "status": "no_explicit_deadline",
       "current_deadline_confirmed": false,
-      "reason": "robots_unavailable",
+      "reason": "no_explicit_deadline",
       "issues": [
-        "robots_unavailable"
+        "no_explicit_deadline"
       ],
-      "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-29T15:45:27Z",
-      "next_scheduled_check_due_at": "2026-12-10T15:45:27Z",
+      "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
+      "checked_at": "2026-12-10T18:00:07Z",
+      "next_scheduled_check_due_at": "2026-12-21T18:00:07Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "reviewed_source_count": 0,
-      "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v23"
+      "reviewed_source_count": 1,
+      "investigated_urls": [
+        "https://www.hec.uliege.be/cms/c_8483902/en/hec-phd-in-economics-and-management"
+      ],
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "University of Ljubljana",
@@ -9088,21 +9098,25 @@
       "programme_id": "uk-university-of-surrey-economics-phd",
       "country_code": "UK",
       "official_programme_url": "https://www.surrey.ac.uk/postgraduate/economics-phd",
-      "status": "robots_unavailable",
+      "status": "no_explicit_deadline",
       "current_deadline_confirmed": false,
-      "reason": "robots_unavailable",
+      "reason": "no_explicit_deadline",
       "issues": [
-        "robots_unavailable"
+        "no_explicit_deadline"
       ],
-      "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-29T15:45:27Z",
-      "next_scheduled_check_due_at": "2026-12-10T15:45:27Z",
+      "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
+      "checked_at": "2026-12-10T18:00:07Z",
+      "next_scheduled_check_due_at": "2026-12-21T18:00:07Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "reviewed_source_count": 0,
-      "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v23"
+      "reviewed_source_count": 3,
+      "investigated_urls": [
+        "https://www.surrey.ac.uk/doctoral-college/prospective-postgraduate-researchers/application-guidance",
+        "https://www.surrey.ac.uk/postgraduate/economics-phd",
+        "https://www.surrey.ac.uk/student-life/what-our-students-say/stefano-cellini"
+      ],
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "University of Sussex",

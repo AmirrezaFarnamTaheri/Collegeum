@@ -1,7 +1,7 @@
 {
   "kind": "economics_phd_admissions_observations",
   "scope": "official_programme_sources_only",
-  "generated_at": "2026-12-10T09:34:45Z",
+  "generated_at": "2026-12-10T18:00:07Z",
   "source": {
     "name": "Economics PhD App Deadlines",
     "author": "Paul L. Tran",
@@ -4293,14 +4293,16 @@
       "country_code": "AU",
       "official_programme_url": "https://www.mq.edu.au/research/our-research/areas-of-research/economics",
       "programme_structure_hint": "PhD only",
-      "status": "robots_unavailable",
-      "checked_at": "2026-11-29T09:38:54Z",
+      "status": "no_explicit_deadline",
+      "checked_at": "2026-12-10T18:00:07Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-11-29-admissions-v22",
+      "extractor_revision": "2026-12-04-admissions-v31",
       "official_details": {},
-      "investigated_urls": [],
+      "investigated_urls": [
+        "https://www.mq.edu.au/research/our-research/areas-of-research/economics"
+      ],
       "programme_id": "au-macquarie-university-economics-phd",
       "programme_name": "Economics PhD",
       "application_route_id": "au-macquarie-university-economics-phd",
@@ -5024,7 +5026,7 @@
       "official_programme_url": "https://economics.northwestern.edu/graduate/prospective/admissions.html",
       "programme_structure_hint": null,
       "status": "verified",
-      "checked_at": "2026-11-29T09:38:54Z",
+      "checked_at": "2026-12-10T18:00:07Z",
       "deadline_iso": "2026-12-15",
       "evidence_url": "https://economics.northwestern.edu/graduate/prospective/admissions.html",
       "evidence_excerpt": "h any individual requests or concerns. The application will be available in September. The application deadline is December 15, 2026, 11:59pm CST Expand",
@@ -5035,7 +5037,7 @@
         "https://economics.northwestern.edu/graduate/goals-requirements/jdphd-combined-degree/",
         "https://economics.northwestern.edu/graduate/goals-requirements/second-third-year-goals/economics-501-seminar.html"
       ],
-      "extractor_revision": "2026-11-29-admissions-v22",
+      "extractor_revision": "2026-12-04-admissions-v31",
       "programme_id": "us-northwestern-university-economics-phd",
       "programme_name": "Economics PhD",
       "application_route_id": "us-northwestern-university-economics-phd",
@@ -5975,14 +5977,18 @@
       "country_code": "DE",
       "official_programme_url": "https://www.uni-saarland.de/en/department/economics/study/phd.html",
       "programme_structure_hint": "PhD only",
-      "status": "robots_unavailable",
-      "checked_at": "2026-11-29T15:45:27Z",
+      "status": "no_explicit_deadline",
+      "checked_at": "2026-12-10T18:00:07Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-11-29-admissions-v23",
+      "extractor_revision": "2026-12-04-admissions-v31",
       "official_details": {},
-      "investigated_urls": [],
+      "investigated_urls": [
+        "https://www.uni-saarland.de/en/department/economics/study/phd.html",
+        "https://www.uni-saarland.de/en/fakultaet/hw/promotion-und-habilitation/unterlagen.html",
+        "https://www.uni-saarland.de/en/study/application.html"
+      ],
       "programme_id": "de-saarland-university-economics-phd",
       "programme_name": "Economics PhD",
       "application_route_id": "de-saarland-university-economics-phd",
@@ -6758,14 +6764,16 @@
       "country_code": "NL",
       "official_programme_url": "https://www.tilburguniversity.edu/research/economics-and-management/graduate-school/phd-economics/admission",
       "programme_structure_hint": "PhD; vacancy-based admissions",
-      "status": "fetch_failed",
-      "checked_at": "2026-11-29T09:38:54Z",
+      "status": "no_explicit_deadline",
+      "checked_at": "2026-12-10T18:00:07Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "official_details": {},
-      "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v22",
+      "investigated_urls": [
+        "https://www.tilburguniversity.edu/research/economics-and-management/graduate-school/phd-economics/admission"
+      ],
+      "extractor_revision": "2026-12-04-admissions-v31",
       "programme_id": "nl-tilburg-university-economics-phd",
       "programme_name": "Economics PhD",
       "application_route_id": "nl-tilburg-university-economics-phd",
@@ -10489,14 +10497,16 @@
       "country_code": "BE",
       "official_programme_url": "https://www.hec.uliege.be/cms/c_8483902/en/hec-phd-in-economics-and-management",
       "programme_structure_hint": null,
-      "status": "robots_unavailable",
-      "checked_at": "2026-11-29T15:45:27Z",
+      "status": "no_explicit_deadline",
+      "checked_at": "2026-12-10T18:00:07Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-11-29-admissions-v23",
+      "extractor_revision": "2026-12-04-admissions-v31",
       "official_details": {},
-      "investigated_urls": [],
+      "investigated_urls": [
+        "https://www.hec.uliege.be/cms/c_8483902/en/hec-phd-in-economics-and-management"
+      ],
       "programme_id": "be-university-of-liege-economics-phd",
       "programme_name": "Economics PhD",
       "application_route_id": "be-university-of-liege-economics-phd",
@@ -10504,7 +10514,20 @@
       "admissions_profile": {
         "version": 1,
         "programme_type": "unknown",
-        "claims": [],
+        "claims": [
+          {
+            "field": "eligibility.credits",
+            "value": "60 ECTS",
+            "label": "The PhD candidate must complete the doctoral training successfully (60 ECTS)",
+            "scope": {},
+            "evidence": {
+              "url": "https://www.hec.uliege.be/cms/c_8483902/en/hec-phd-in-economics-and-management",
+              "excerpt": "The PhD candidate must complete the doctoral training successfully (60 ECTS)",
+              "checked_at": "2026-12-10T18:00:07Z",
+              "kind": "official_public"
+            }
+          }
+        ],
         "deadlines": [],
         "partners": [],
         "application_routes": []
@@ -12753,14 +12776,25 @@
       "country_code": "UK",
       "official_programme_url": "https://www.surrey.ac.uk/postgraduate/economics-phd",
       "programme_structure_hint": "PhD only",
-      "status": "robots_unavailable",
-      "checked_at": "2026-11-29T15:45:27Z",
+      "status": "no_explicit_deadline",
+      "checked_at": "2026-12-10T18:00:07Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "official_details": {},
-      "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v23",
+      "official_details": {
+        "duration": {
+          "value": "4 years",
+          "evidence_url": "https://www.surrey.ac.uk/postgraduate/economics-phd",
+          "evidence_excerpt": "Duration 4 years",
+          "checked_at": "2026-12-10T18:00:07Z"
+        }
+      },
+      "investigated_urls": [
+        "https://www.surrey.ac.uk/postgraduate/economics-phd",
+        "https://www.surrey.ac.uk/doctoral-college/prospective-postgraduate-researchers/application-guidance",
+        "https://www.surrey.ac.uk/student-life/what-our-students-say/stefano-cellini"
+      ],
+      "extractor_revision": "2026-12-04-admissions-v31",
       "programme_id": "uk-university-of-surrey-economics-phd",
       "programme_name": "Economics PhD",
       "application_route_id": "uk-university-of-surrey-economics-phd",
@@ -12768,7 +12802,48 @@
       "admissions_profile": {
         "version": 1,
         "programme_type": "unknown",
-        "claims": [],
+        "claims": [
+          {
+            "field": "funding.type",
+            "value": "scholarship",
+            "label": "Awards cover UK tuition fees and provide a stipend at the UKRI home rate on a full-time and part-time basis.",
+            "scope": {
+              "intake": "2026"
+            },
+            "evidence": {
+              "url": "https://www.surrey.ac.uk/postgraduate/economics-phd",
+              "excerpt": "Awards cover UK tuition fees and provide a stipend at the UKRI home rate on a full-time and part-time basis.",
+              "checked_at": "2026-12-10T18:00:07Z",
+              "kind": "official_public"
+            }
+          },
+          {
+            "field": "funding.type",
+            "value": "scholarship",
+            "label": "These PhDs are open to UK and international students and include a full UK or International fee waiver and stipend at UKRI rates.",
+            "scope": {
+              "intake": "2026"
+            },
+            "evidence": {
+              "url": "https://www.surrey.ac.uk/postgraduate/economics-phd",
+              "excerpt": "These PhDs are open to UK and international students and include a full UK or International fee waiver and stipend at UKRI rates.",
+              "checked_at": "2026-12-10T18:00:07Z",
+              "kind": "official_public"
+            }
+          },
+          {
+            "field": "references.count",
+            "value": "2",
+            "label": "A minimum of two referees should be provided with your application.",
+            "scope": {},
+            "evidence": {
+              "url": "https://www.surrey.ac.uk/postgraduate/economics-phd",
+              "excerpt": "A minimum of two referees should be provided with your application.",
+              "checked_at": "2026-12-10T18:00:07Z",
+              "kind": "official_public"
+            }
+          }
+        ],
         "deadlines": [],
         "partners": [],
         "application_routes": []
