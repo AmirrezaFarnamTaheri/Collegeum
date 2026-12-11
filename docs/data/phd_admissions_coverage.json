@@ -1,7 +1,7 @@
 {
   "kind": "economics_phd_admissions_coverage_audit",
-  "audited_at": "2026-12-11T10:54:46Z",
-  "catalogue_generated_at": "2026-12-11T10:54:46Z",
+  "audited_at": "2026-12-11T19:38:41Z",
+  "catalogue_generated_at": "2026-12-11T19:38:40Z",
   "scope": "stored_evidence_only_no_network",
   "metadata_issues": [],
   "unexpected_observations": [],
@@ -1370,14 +1370,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-30T13:44:51Z",
-      "next_scheduled_check_due_at": "2026-12-11T13:44:51Z",
+      "checked_at": "2026-12-11T19:38:40Z",
+      "next_scheduled_check_due_at": "2026-12-22T19:38:40Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v23"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "El Colegio de México",
@@ -1436,14 +1436,14 @@
         "fetch_failed"
       ],
       "next_action": "Check whether the official URL moved or needs an alternative readable university page.",
-      "checked_at": "2026-11-30T13:44:51Z",
-      "next_scheduled_check_due_at": "2026-12-11T13:44:51Z",
+      "checked_at": "2026-12-11T19:38:40Z",
+      "next_scheduled_check_due_at": "2026-12-22T19:38:40Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v23"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "ESSEC Business School",
@@ -1687,14 +1687,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-30T13:44:51Z",
-      "next_scheduled_check_due_at": "2026-12-11T13:44:51Z",
+      "checked_at": "2026-12-11T19:38:40Z",
+      "next_scheduled_check_due_at": "2026-12-22T19:38:40Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v23"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "Fordham University",
@@ -2147,14 +2147,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-30T13:44:51Z",
-      "next_scheduled_check_due_at": "2026-12-11T13:44:51Z",
+      "checked_at": "2026-12-11T19:38:40Z",
+      "next_scheduled_check_due_at": "2026-12-22T19:38:40Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v23"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "Hiroshima University",
@@ -2193,14 +2193,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-30T13:44:51Z",
-      "next_scheduled_check_due_at": "2026-12-11T13:44:51Z",
+      "checked_at": "2026-12-11T19:38:40Z",
+      "next_scheduled_check_due_at": "2026-12-22T19:38:40Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v23"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "HKUST",
