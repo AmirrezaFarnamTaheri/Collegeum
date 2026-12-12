@@ -1,7 +1,7 @@
 {
   "kind": "economics_phd_admissions_coverage_audit",
-  "audited_at": "2026-12-12T02:29:41Z",
-  "catalogue_generated_at": "2026-12-12T02:29:41Z",
+  "audited_at": "2026-12-12T07:45:59Z",
+  "catalogue_generated_at": "2026-12-12T07:45:42Z",
   "scope": "stored_evidence_only_no_network",
   "metadata_issues": [],
   "unexpected_observations": [],
@@ -10,25 +10,23 @@
     "current_confirmed_deadlines": 65,
     "remaining_programmes": 398,
     "all_programmes_have_current_deadlines": false,
-    "programmes_with_reviewed_sources": 320,
-    "reviewed_source_count": 803,
+    "programmes_with_reviewed_sources": 324,
+    "reviewed_source_count": 811,
     "status_counts": {
       "ambiguous_deadline": 3,
-      "fetch_failed": 45,
-      "no_explicit_deadline": 252,
+      "fetch_failed": 43,
+      "no_explicit_deadline": 256,
       "robots_disallowed": 3,
-      "robots_unavailable": 94,
-      "stale": 1,
+      "robots_unavailable": 93,
       "verified": 65
     },
     "reason_counts": {
       "ambiguous_deadline": 3,
       "current_deadline": 65,
-      "fetch_failed": 45,
-      "no_explicit_deadline": 252,
+      "fetch_failed": 43,
+      "no_explicit_deadline": 256,
       "robots_disallowed": 3,
-      "robots_unavailable": 94,
-      "stale": 1
+      "robots_unavailable": 93
     }
   },
   "programmes": [
@@ -1989,8 +1987,8 @@
       "reason": "current_deadline",
       "issues": [],
       "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-12-01T05:36:11Z",
-      "next_scheduled_check_due_at": "2026-12-12T05:36:11Z",
+      "checked_at": "2026-12-12T07:45:42Z",
+      "next_scheduled_check_due_at": "2026-12-23T07:45:42Z",
       "deadline_iso": "2027-01-08",
       "evidence_url": "https://www.hanken.fi/en/apply/application/phd-programme/application-step-step",
       "evidence_excerpt": "Application closes – 8 January 2027 at 23:59 (UTC+2)",
@@ -2000,7 +1998,7 @@
         "https://www.hanken.fi/en/apply/application/phd-programme/application-step-step",
         "https://www.hanken.fi/en/apply/programmes/phd-programme"
       ],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "Hanyang University (Sustainable Development and Economics)",
@@ -2750,8 +2748,8 @@
       "reason": "current_deadline",
       "issues": [],
       "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-12-01T05:22:26Z",
-      "next_scheduled_check_due_at": "2026-12-12T05:22:26Z",
+      "checked_at": "2026-12-12T07:45:42Z",
+      "next_scheduled_check_due_at": "2026-12-23T07:45:42Z",
       "deadline_iso": "2027-01-15",
       "evidence_url": "https://www.ln.edu.hk/rpg/admission/application-for-admission",
       "evidence_excerpt": "Direct Admissions Main Round: 1 September 2026 to 15 January 2027 (Hong Kong Time 11:59 p.m.)",
@@ -2761,7 +2759,7 @@
         "https://www.ln.edu.hk/rpg/admission/list-of-programmes",
         "https://www.ln.edu.hk/rpg/admission/list-of-programmes/collaborative-programmes/Double-PhD-Degree-Programme-in-Economics-with-Shandong-University"
       ],
-      "extractor_revision": "2026-11-29-admissions-v24"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "Linnaeus University",
@@ -4823,14 +4821,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-12-01T05:22:26Z",
-      "next_scheduled_check_due_at": "2026-12-12T05:22:26Z",
+      "checked_at": "2026-12-12T07:45:42Z",
+      "next_scheduled_check_due_at": "2026-12-23T07:45:42Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v24"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "Thammasat University",
@@ -5008,14 +5006,14 @@
         "fetch_failed"
       ],
       "next_action": "Check whether the official URL moved or needs an alternative readable university page.",
-      "checked_at": "2026-12-01T05:22:26Z",
-      "next_scheduled_check_due_at": "2026-12-12T05:22:26Z",
+      "checked_at": "2026-12-12T07:45:42Z",
+      "next_scheduled_check_due_at": "2026-12-23T07:45:42Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v24"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "Tufts University",
@@ -5123,14 +5121,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-12-01T05:22:26Z",
-      "next_scheduled_check_due_at": "2026-12-12T05:22:26Z",
+      "checked_at": "2026-12-12T07:45:42Z",
+      "next_scheduled_check_due_at": "2026-12-23T07:45:42Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v24"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "UC, San Diego",
@@ -5473,14 +5471,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-12-01T05:22:26Z",
-      "next_scheduled_check_due_at": "2026-12-12T05:22:26Z",
+      "checked_at": "2026-12-12T07:45:42Z",
+      "next_scheduled_check_due_at": "2026-12-23T07:45:42Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v24"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "University College London",
@@ -5494,14 +5492,14 @@
         "fetch_failed"
       ],
       "next_action": "Check whether the official URL moved or needs an alternative readable university page.",
-      "checked_at": "2026-12-01T05:22:26Z",
-      "next_scheduled_check_due_at": "2026-12-12T05:22:26Z",
+      "checked_at": "2026-12-12T07:45:42Z",
+      "next_scheduled_check_due_at": "2026-12-23T07:45:42Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v24"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "University of Adelaide",
@@ -5559,14 +5557,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-12-01T05:22:26Z",
-      "next_scheduled_check_due_at": "2026-12-12T05:22:26Z",
+      "checked_at": "2026-12-12T07:45:42Z",
+      "next_scheduled_check_due_at": "2026-12-23T07:45:42Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v24"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "University of Alicante",
@@ -5605,14 +5603,14 @@
         "fetch_failed"
       ],
       "next_action": "Check whether the official URL moved or needs an alternative readable university page.",
-      "checked_at": "2026-12-01T05:22:26Z",
-      "next_scheduled_check_due_at": "2026-12-12T05:22:26Z",
+      "checked_at": "2026-12-12T07:45:42Z",
+      "next_scheduled_check_due_at": "2026-12-23T07:45:42Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v24"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "University of Antwerp",
@@ -5817,14 +5815,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-12-01T05:22:26Z",
-      "next_scheduled_check_due_at": "2026-12-12T05:22:26Z",
+      "checked_at": "2026-12-12T07:45:42Z",
+      "next_scheduled_check_due_at": "2026-12-23T07:45:42Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v24"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "University of Bergamo",
@@ -5912,14 +5910,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-12-01T05:22:26Z",
-      "next_scheduled_check_due_at": "2026-12-12T05:22:26Z",
+      "checked_at": "2026-12-12T07:45:42Z",
+      "next_scheduled_check_due_at": "2026-12-23T07:45:42Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v24"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "University of Bologna",
@@ -6067,21 +6065,24 @@
       "programme_id": "ar-university-of-buenos-aires-economics-phd",
       "country_code": "AR",
       "official_programme_url": "https://www.economicas.uba.ar/doctorado/",
-      "status": "fetch_failed",
+      "status": "no_explicit_deadline",
       "current_deadline_confirmed": false,
-      "reason": "fetch_failed",
+      "reason": "no_explicit_deadline",
       "issues": [
-        "fetch_failed"
+        "no_explicit_deadline"
       ],
-      "next_action": "Check whether the official URL moved or needs an alternative readable university page.",
-      "checked_at": "2026-12-01T05:36:11Z",
-      "next_scheduled_check_due_at": "2026-12-12T05:36:11Z",
+      "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
+      "checked_at": "2026-12-12T07:45:42Z",
+      "next_scheduled_check_due_at": "2026-12-23T07:45:42Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "reviewed_source_count": 0,
-      "investigated_urls": [],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "reviewed_source_count": 2,
+      "investigated_urls": [
+        "https://economicas.uba.ar/alumnos/inscripciones/",
+        "https://www.economicas.uba.ar/doctorado/"
+      ],
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "University of Calgary",
@@ -6880,21 +6881,23 @@
       "programme_id": "se-university-of-gothenburg-economics-phd",
       "country_code": "SE",
       "official_programme_url": "https://www.gu.se/en/school-business-economics-law/economics/doctoral-studies/admission-and-general-information",
-      "status": "robots_unavailable",
+      "status": "no_explicit_deadline",
       "current_deadline_confirmed": false,
-      "reason": "robots_unavailable",
+      "reason": "no_explicit_deadline",
       "issues": [
-        "robots_unavailable"
+        "no_explicit_deadline"
       ],
-      "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-12-01T05:22:26Z",
-      "next_scheduled_check_due_at": "2026-12-12T05:22:26Z",
+      "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
+      "checked_at": "2026-12-12T07:45:42Z",
+      "next_scheduled_check_due_at": "2026-12-23T07:45:42Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "reviewed_source_count": 0,
-      "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v24"
+      "reviewed_source_count": 1,
+      "investigated_urls": [
+        "https://www.gu.se/en/economics/doctoral-studies/application-and-admission"
+      ],
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "University of Granada",
@@ -7108,21 +7111,25 @@
       "programme_id": "hk-university-of-hong-kong-economics-phd",
       "country_code": "HK",
       "official_programme_url": "https://fbeo.fbe.hku.hk/phd/admissions/admission-application-and-tuition-fee",
-      "status": "stale",
+      "status": "no_explicit_deadline",
       "current_deadline_confirmed": false,
-      "reason": "stale",
+      "reason": "no_explicit_deadline",
       "issues": [
-        "stale"
+        "no_explicit_deadline"
       ],
-      "next_action": "Refresh the official source before displaying a confirmed date.",
-      "checked_at": "2026-12-01T05:22:26Z",
-      "next_scheduled_check_due_at": "2026-12-12T05:22:26Z",
+      "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
+      "checked_at": "2026-12-12T07:45:42Z",
+      "next_scheduled_check_due_at": "2026-12-23T07:45:42Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "reviewed_source_count": 0,
-      "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v24"
+      "reviewed_source_count": 3,
+      "investigated_urls": [
+        "https://fbeo.fbe.hku.hk/phd/",
+        "https://fbeo.fbe.hku.hk/phd/admissions/admission-application-and-tuition-fee",
+        "https://fbeo.fbe.hku.hk/phd/programmes/fields-of-study"
+      ],
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "University of Houston",
@@ -7681,21 +7688,24 @@
       "programme_id": "my-university-of-malaya-economics-phd",
       "country_code": "MY",
       "official_programme_url": "https://fpe.um.edu.my/doctor-of-philosophy-by-research",
-      "status": "fetch_failed",
+      "status": "no_explicit_deadline",
       "current_deadline_confirmed": false,
-      "reason": "fetch_failed",
+      "reason": "no_explicit_deadline",
       "issues": [
-        "fetch_failed"
+        "no_explicit_deadline"
       ],
-      "next_action": "Check whether the official URL moved or needs an alternative readable university page.",
-      "checked_at": "2026-12-01T05:22:26Z",
-      "next_scheduled_check_due_at": "2026-12-12T05:22:26Z",
+      "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
+      "checked_at": "2026-12-12T07:45:42Z",
+      "next_scheduled_check_due_at": "2026-12-23T07:45:42Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "reviewed_source_count": 0,
-      "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v24"
+      "reviewed_source_count": 2,
+      "investigated_urls": [
+        "https://fpe.um.edu.my/doctor-of-philosophy-by-research",
+        "https://fpe.um.edu.my/research-funding-amp-ethics"
+      ],
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "University of Manchester",
