@@ -1,7 +1,7 @@
 {
   "kind": "economics_phd_admissions_coverage_audit",
-  "audited_at": "2026-12-11T19:38:41Z",
-  "catalogue_generated_at": "2026-12-11T19:38:40Z",
+  "audited_at": "2026-12-12T02:24:38Z",
+  "catalogue_generated_at": "2026-12-12T02:24:34Z",
   "scope": "stored_evidence_only_no_network",
   "metadata_issues": [],
   "unexpected_observations": [],
@@ -218,14 +218,14 @@
         "fetch_failed"
       ],
       "next_action": "Check whether the official URL moved or needs an alternative readable university page.",
-      "checked_at": "2026-11-30T22:36:25Z",
-      "next_scheduled_check_due_at": "2026-12-11T22:36:25Z",
+      "checked_at": "2026-12-12T02:24:34Z",
+      "next_scheduled_check_due_at": "2026-12-23T02:24:34Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v23"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "Auckland University of Technology",
@@ -2453,14 +2453,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-30T22:36:25Z",
-      "next_scheduled_check_due_at": "2026-12-11T22:36:25Z",
+      "checked_at": "2026-12-12T02:24:34Z",
+      "next_scheduled_check_due_at": "2026-12-23T02:24:34Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v23"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "Jönköping University",
@@ -2546,14 +2546,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-30T22:36:25Z",
-      "next_scheduled_check_due_at": "2026-12-11T22:36:25Z",
+      "checked_at": "2026-12-12T02:24:34Z",
+      "next_scheduled_check_due_at": "2026-12-23T02:24:34Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v23"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "Kobe University",
@@ -2731,14 +2731,14 @@
         "fetch_failed"
       ],
       "next_action": "Check whether the official URL moved or needs an alternative readable university page.",
-      "checked_at": "2026-11-30T22:36:25Z",
-      "next_scheduled_check_due_at": "2026-12-11T22:36:25Z",
+      "checked_at": "2026-12-12T02:24:34Z",
+      "next_scheduled_check_due_at": "2026-12-23T02:24:34Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v23"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "Lingnan University",
@@ -2842,14 +2842,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-30T22:36:25Z",
-      "next_scheduled_check_due_at": "2026-12-11T22:36:25Z",
+      "checked_at": "2026-12-12T02:24:34Z",
+      "next_scheduled_check_due_at": "2026-12-23T02:24:34Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v23"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "Loughborough University",
@@ -3194,14 +3194,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-30T22:36:25Z",
-      "next_scheduled_check_due_at": "2026-12-11T22:36:25Z",
+      "checked_at": "2026-12-12T02:24:34Z",
+      "next_scheduled_check_due_at": "2026-12-23T02:24:34Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v23"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "Nagoya City University",
@@ -3429,14 +3429,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-30T22:36:25Z",
-      "next_scheduled_check_due_at": "2026-12-11T22:36:25Z",
+      "checked_at": "2026-12-12T02:24:34Z",
+      "next_scheduled_check_due_at": "2026-12-23T02:24:34Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v23"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "Newcastle University",
@@ -3823,14 +3823,14 @@
         "fetch_failed"
       ],
       "next_action": "Check whether the official URL moved or needs an alternative readable university page.",
-      "checked_at": "2026-11-30T23:22:27Z",
-      "next_scheduled_check_due_at": "2026-12-11T23:22:27Z",
+      "checked_at": "2026-12-12T02:24:34Z",
+      "next_scheduled_check_due_at": "2026-12-23T02:24:34Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v23"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "Pennsylvania State University",
@@ -3844,14 +3844,14 @@
         "fetch_failed"
       ],
       "next_action": "Check whether the official URL moved or needs an alternative readable university page.",
-      "checked_at": "2026-11-30T23:22:27Z",
-      "next_scheduled_check_due_at": "2026-12-11T23:22:27Z",
+      "checked_at": "2026-12-12T02:24:34Z",
+      "next_scheduled_check_due_at": "2026-12-23T02:24:34Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v23"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "Philipps University Marburg",
@@ -4099,14 +4099,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-30T23:22:27Z",
-      "next_scheduled_check_due_at": "2026-12-11T23:22:27Z",
+      "checked_at": "2026-12-12T02:24:34Z",
+      "next_scheduled_check_due_at": "2026-12-23T02:24:34Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v23"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "Queen's University Belfast",
@@ -4120,14 +4120,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-30T23:22:27Z",
-      "next_scheduled_check_due_at": "2026-12-11T23:22:27Z",
+      "checked_at": "2026-12-12T02:24:34Z",
+      "next_scheduled_check_due_at": "2026-12-23T02:24:34Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v23"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "Queensland University of Technology",
@@ -4354,14 +4354,14 @@
         "fetch_failed"
       ],
       "next_action": "Check whether the official URL moved or needs an alternative readable university page.",
-      "checked_at": "2026-11-30T23:22:27Z",
-      "next_scheduled_check_due_at": "2026-12-11T23:22:27Z",
+      "checked_at": "2026-12-12T02:24:34Z",
+      "next_scheduled_check_due_at": "2026-12-23T02:24:34Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v23"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "Sciences Po",
@@ -4398,14 +4398,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-30T23:22:27Z",
-      "next_scheduled_check_due_at": "2026-12-11T23:22:27Z",
+      "checked_at": "2026-12-12T02:24:34Z",
+      "next_scheduled_check_due_at": "2026-12-23T02:24:34Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v23"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "SGH Warsaw School of Economics",
@@ -4537,14 +4537,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-11-30T23:22:27Z",
-      "next_scheduled_check_due_at": "2026-12-11T23:22:27Z",
+      "checked_at": "2026-12-12T02:24:34Z",
+      "next_scheduled_check_due_at": "2026-12-23T02:24:34Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-11-29-admissions-v23"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "Southern Methodist University",
