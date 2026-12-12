@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-11T19:54:49Z",
- "count": 231,
+ "generated_at": "2026-12-12T06:04:36Z",
+ "count": 230,
  "listings": [
   {
    "id": 576,
@@ -12,7 +12,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-01-04T23:59:00Z",
-   "days_left": 24,
+   "days_left": 23,
    "disciplines": [
     "Health Economics",
     "Environmental and Energy Economics",
@@ -52,7 +52,7 @@
    "is_remote": false,
    "duration_years": 4.0,
    "deadline": "2027-02-06T00:00:00Z",
-   "days_left": 57,
+   "days_left": 56,
    "disciplines": [
     "Other"
    ],
@@ -90,7 +90,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-01-15T00:00:00Z",
-   "days_left": 35,
+   "days_left": 34,
    "disciplines": [
     "Other"
    ],
@@ -130,7 +130,7 @@
    "is_remote": false,
    "duration_years": 2.5,
    "deadline": "2027-01-11T00:00:00Z",
-   "days_left": 31,
+   "days_left": 30,
    "disciplines": [
     "Public Policy",
     "Quantitative Social Sciences",
@@ -209,7 +209,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-06-10T23:59:59Z",
-   "days_left": 181,
+   "days_left": 180,
    "disciplines": [
     "Applied Microeconomics",
     "Industrial Organization"
@@ -287,7 +287,7 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": "2026-12-19T04:59:00Z",
-   "days_left": 8,
+   "days_left": 7,
    "disciplines": [
     "Political Economy",
     "Public Policy",
@@ -330,7 +330,7 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": "2026-12-28T00:00:00Z",
-   "days_left": 17,
+   "days_left": 16,
    "disciplines": [
     "Other"
    ],
@@ -369,13 +369,13 @@
    "city": "Tilburg",
    "is_remote": false,
    "duration_years": null,
-   "deadline": "2027-01-14T00:00:00Z",
-   "days_left": 34,
+   "deadline": "2027-01-14T23:59:59Z",
+   "days_left": 33,
    "disciplines": [
     "Business and Management"
    ],
    "visa": "unknown",
-   "summary": "The position is a full-time PhD candidate in Accounting at Tilburg University, involving enrollment in the CentER Graduate School PhD program and research in accounting. It is suited for candidates with an academic Master's or Research master's in business/economics who have strong quantitative skills and interest in accounting research.",
+   "summary": "The position is a full-time PhD candidate in Accounting at Tilburg University, involving research and coursework in a doctoral program. It is suited for candidates with an academic Master's or Research master's degree in business or economics who have a strong quantitative background and interest in accounting research.",
    "language": "en",
    "apply_url": "https://www.academictransfer.com/en/jobs/366277/phd-candidate-in-accounting",
    "source_url": "https://www.academictransfer.com/en/jobs/366277/phd-candidate-in-accounting",
@@ -454,7 +454,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-01-05T00:00:00Z",
-   "days_left": 25,
+   "days_left": 24,
    "disciplines": [
     "Quantitative Social Sciences"
    ],
@@ -494,18 +494,18 @@
    "is_remote": false,
    "duration_years": 3.0,
    "deadline": "2027-01-07T00:00:00Z",
-   "days_left": 27,
+   "days_left": 26,
    "disciplines": [
     "Behavioral/Experimental Economics",
-    "Labor Economics",
-    "Industrial Organization"
+    "Public Policy",
+    "Quantitative Social Sciences"
    ],
    "visa": "unknown",
-   "summary": "The role is a postdoctoral associate position in the Division of Social Science at NYU Abu Dhabi, focused on behavioral and experimental research in economics and social science. It is open to candidates with a PhD in economics, management or organizational behavior, sociology, public policy, data science, or a closely related discipline, and with expertise in experimental or behavioral research methods and quantitative analysis.",
+   "summary": "The role is a full-time, fixed-term postdoctoral associate position at New York University Abu Dhabi, beginning September 1, 2027, for up to three years. The holder will divide time between independent research and collaborative behavioral and experimental social science projects with Professors Berkay Özcan and Ernesto Reuben, suiting candidates with a recent PhD in economics, public policy, data science, or a related field and expertise in experimental methods and quantitative analysis.",
    "language": "en",
    "apply_url": "https://www.timeshighereducation.com/unijobs/listing/418492/postdoctoral-associate-in-behavioral-and-experimental-social-science?LinkSource=PremiumListing",
    "source_url": "https://www.timeshighereducation.com/unijobs/listing/418492/postdoctoral-associate-in-behavioral-and-experimental-social-science?LinkSource=PremiumListing",
-   "confidence": 0.962,
+   "confidence": 0.985,
    "first_seen_at": "2026-12-08T23:34:39Z",
    "deadline_note": null,
    "visa_note": null,
@@ -536,7 +536,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2026-12-15T00:00:00Z",
-   "days_left": 4,
+   "days_left": 3,
    "disciplines": [
     "Other"
    ],
@@ -578,13 +578,14 @@
    "is_remote": false,
    "duration_years": 3.0,
    "deadline": "2026-12-18T00:00:00Z",
-   "days_left": 7,
+   "days_left": 6,
    "disciplines": [
-    "Econometrics",
-    "Applied Microeconomics"
+    "Quantitative Social Sciences",
+    "Environmental and Energy Economics",
+    "Labor Economics"
    ],
    "visa": "unknown",
-   "summary": "The position is a 36-month postdoctoral research role at Erasmus School of Economics focusing on quantitative spatial models and inclusive prosperity. It seeks candidates with PhD-level expertise in relevant methodologies.",
+   "summary": "The position is a 36‑month postdoctoral research role at Erasmus School of Economics focusing on quantitative spatial models of urban economies, housing, labor markets, infrastructure and ecological outcomes. It seeks candidates with PhD‑level expertise in quantitative spatial modelling or related fields who wish to contribute to policy‑relevant research on inclusive prosperity.",
    "language": "en",
    "apply_url": "https://www.academictransfer.com/en/jobs/366248/postdoc-position-inclusive-prosperity-initiative",
    "source_url": "https://www.academictransfer.com/en/jobs/366248/postdoc-position-inclusive-prosperity-initiative",
@@ -604,7 +605,7 @@
    "tools_preferred": [],
    "min_degree": "phd",
    "degree_note": null,
-   "start_term": "February 2027",
+   "start_term": "February 2027 – May 2027",
    "start_date": "2027-02-01",
    "kind": "postdoc",
    "sector": "academic"
@@ -619,7 +620,7 @@
    "is_remote": false,
    "duration_years": 1.0,
    "deadline": "2027-01-03T22:59:00Z",
-   "days_left": 23,
+   "days_left": 22,
    "disciplines": [
     "Public Policy"
    ],
@@ -657,7 +658,7 @@
    "is_remote": false,
    "duration_years": 1.0,
    "deadline": "2027-01-03T22:59:00Z",
-   "days_left": 23,
+   "days_left": 22,
    "disciplines": [
     "Public Policy"
    ],
@@ -695,7 +696,7 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": "2027-01-18T23:59:59Z",
-   "days_left": 38,
+   "days_left": 37,
    "disciplines": [
     "Law and Economics",
     "Political Economy",
@@ -735,7 +736,7 @@
    "is_remote": false,
    "duration_years": 4.0,
    "deadline": "2027-02-07T23:59:59Z",
-   "days_left": 58,
+   "days_left": 57,
    "disciplines": [
     "Political Economy",
     "Quantitative Social Sciences",
@@ -777,7 +778,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-06-07T23:59:59Z",
-   "days_left": 178,
+   "days_left": 177,
    "disciplines": [
     "Law and Economics",
     "Econometrics",
@@ -823,7 +824,7 @@
    "is_remote": false,
    "duration_years": 4.0,
    "deadline": "2027-02-07T23:59:59Z",
-   "days_left": 58,
+   "days_left": 57,
    "disciplines": [
     "Quantitative Social Sciences"
    ],
@@ -863,7 +864,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2026-12-31T23:59:59Z",
-   "days_left": 20,
+   "days_left": 19,
    "disciplines": [
     "Macroeconomics",
     "Econometrics",
@@ -908,7 +909,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2026-12-31T00:00:00Z",
-   "days_left": 20,
+   "days_left": 19,
    "disciplines": [
     "Health Economics"
    ],
@@ -948,7 +949,7 @@
    "is_remote": false,
    "duration_years": 4.0,
    "deadline": "2027-01-22T23:59:59Z",
-   "days_left": 42,
+   "days_left": 41,
    "disciplines": [
     "Political Economy"
    ],
@@ -986,7 +987,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2026-12-16T23:59:59Z",
-   "days_left": 5,
+   "days_left": 4,
    "disciplines": [
     "Business and Management"
    ],
@@ -1024,7 +1025,7 @@
    "is_remote": false,
    "duration_years": 4.0,
    "deadline": "2027-01-15T00:00:00Z",
-   "days_left": 35,
+   "days_left": 34,
    "disciplines": [
     "Other"
    ],
@@ -1103,7 +1104,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2026-12-25T23:59:59Z",
-   "days_left": 14,
+   "days_left": 13,
    "disciplines": [
     "Environmental and Energy Economics",
     "Public Policy",
@@ -1262,7 +1263,7 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": "2026-12-17T00:00:00Z",
-   "days_left": 6,
+   "days_left": 5,
    "disciplines": [
     "Quantitative Social Sciences"
    ],
@@ -1300,7 +1301,7 @@
    "is_remote": false,
    "duration_years": 0.3,
    "deadline": "2026-12-20T23:59:59Z",
-   "days_left": 9,
+   "days_left": 8,
    "disciplines": [
     "Quantitative Social Sciences",
     "Other"
@@ -1339,7 +1340,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-01-31T00:00:00Z",
-   "days_left": 51,
+   "days_left": 50,
    "disciplines": [
     "Business and Management"
    ],
@@ -1424,7 +1425,7 @@
    "is_remote": false,
    "duration_years": 3.5,
    "deadline": "2027-01-31T23:59:00Z",
-   "days_left": 51,
+   "days_left": 50,
    "disciplines": [
     "Public Policy"
    ],
@@ -1462,7 +1463,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2026-12-23T23:59:59Z",
-   "days_left": 12,
+   "days_left": 11,
    "disciplines": [
     "Labor Economics",
     "Environmental and Energy Economics",
@@ -1504,18 +1505,18 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": "2026-12-31T23:59:59Z",
-   "days_left": 20,
+   "days_left": 19,
    "disciplines": [
-    "Applied Microeconomics",
-    "Law and Economics",
-    "Public Policy"
+    "Econometrics",
+    "Public Policy",
+    "Political Economy"
    ],
    "visa": "unknown",
-   "summary": "The Pre-Doctoral Fellow position at Northwestern University's Pritzker School of Law offers a full-time research appointment under Professor Chika O. Okafor, focusing on economics, law, and policy for individuals preparing for doctoral study. Suitable candidates hold an undergraduate degree in economics, mathematics, computer science, or a related field with strong quantitative skills and interest in pursuing a PhD.",
+   "summary": "The position is a full-time pre-doctoral research fellowship (Pre-Doctoral Fellow) in economics, public policy, or related fields, with up to 2 years duration and on-site research in Chicago. It suits people preparing for doctoral study in economics, public policy, or related fields.",
    "language": "en",
    "apply_url": "https://drchikaokafor.com/predoc",
    "source_url": "https://bit.ly/4Apqgck",
-   "confidence": 0.993,
+   "confidence": 0.985,
    "first_seen_at": "2026-12-02T07:03:03Z",
    "deadline_note": null,
    "visa_note": null,
@@ -1526,7 +1527,7 @@
    "salary_max": null,
    "salary_currency": null,
    "salary_period": null,
-   "salary_raw": null,
+   "salary_raw": "Competitive",
    "tools_required": [
     "R",
     "Stata",
@@ -1550,7 +1551,7 @@
    "is_remote": false,
    "duration_years": 4.0,
    "deadline": "2027-02-28T23:59:59Z",
-   "days_left": 79,
+   "days_left": 78,
    "disciplines": [
     "Public Policy",
     "Quantitative Social Sciences"
@@ -1589,7 +1590,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-01-04T00:00:00Z",
-   "days_left": 24,
+   "days_left": 23,
    "disciplines": [
     "Quantitative Social Sciences",
     "Behavioral/Experimental Economics"
@@ -1630,7 +1631,7 @@
    "is_remote": false,
    "duration_years": 3.0,
    "deadline": "2026-12-28T22:59:59Z",
-   "days_left": 17,
+   "days_left": 16,
    "disciplines": [
     "Public Policy",
     "Macroeconomics",
@@ -1759,7 +1760,7 @@
    "is_remote": false,
    "duration_years": 3.0,
    "deadline": "2027-01-05T00:00:00Z",
-   "days_left": 25,
+   "days_left": 24,
    "disciplines": [
     "Business and Management",
     "Quantitative Social Sciences"
@@ -1804,7 +1805,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-01-03T23:59:59Z",
-   "days_left": 23,
+   "days_left": 22,
    "disciplines": [
     "Public Policy",
     "Environmental and Energy Economics",
@@ -1844,7 +1845,7 @@
    "is_remote": false,
    "duration_years": 1.0,
    "deadline": "2026-12-31T23:59:59Z",
-   "days_left": 20,
+   "days_left": 19,
    "disciplines": [
     "Labor Economics",
     "Quantitative Social Sciences"
@@ -1931,7 +1932,7 @@
    "is_remote": false,
    "duration_years": 4.0,
    "deadline": "2027-01-15T00:00:00Z",
-   "days_left": 35,
+   "days_left": 34,
    "disciplines": [
     "Labor Economics",
     "Macroeconomics",
@@ -1971,7 +1972,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2026-12-18T00:00:00Z",
-   "days_left": 7,
+   "days_left": 6,
    "disciplines": [
     "Other"
    ],
@@ -2009,7 +2010,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-01-03T23:59:59Z",
-   "days_left": 23,
+   "days_left": 22,
    "disciplines": [
     "Business and Management"
    ],
@@ -2124,24 +2125,24 @@
    "id": 509,
    "title": "Post-Doctoral Associate in the Center for Behavioral Institutional Design (C-BID)",
    "institution": "New York University Abu Dhabi",
-   "principal_investigator": "Olivier Bochet, Nikos Nikiforakis, John Wooders",
+   "principal_investigator": "Olivier Bochet, Nikos Nikiforakis, and John Wooders",
    "country": "United Arab Emirates",
    "city": "Abu Dhabi",
    "is_remote": false,
    "duration_years": 2.0,
-   "deadline": "2026-12-30T23:59:59Z",
-   "days_left": 19,
+   "deadline": "2026-12-30T00:00:00Z",
+   "days_left": 18,
    "disciplines": [
     "Behavioral/Experimental Economics",
-    "Quantitative Social Sciences",
+    "Applied Microeconomics",
     "Public Policy"
    ],
    "visa": "unknown",
-   "summary": "The position is a two‑year fixed‑term post‑doctoral associate role at New York University Abu Dhabi, focusing on research into human behavioral diversity and related policy design. It is suited for recent PhD graduates in economics or related fields who have completed their doctorate within the past five years and possess expertise in experimental, empirical, or theoretical methods.",
+   "summary": "The Center for Behavioral Institutional Design at New York University Abu Dhabi seeks several postdoctoral researchers to explore the origins of human behavioral diversity, develop empirically-informed models of human behavior, and design institutions and policies for promoting social welfare. Applicants should hold a PhD in economics or a related field, be within their first five years since receiving the PhD, and have expertise in experimental, empirical, or theoretical methods.",
    "language": "en",
    "apply_url": "https://www.timeshighereducation.com/unijobs/listing/418152/post-doctoral-associate-in-the-center-for-behavioral-institutional-design-c-bid-?LinkSource=PremiumListing",
    "source_url": "https://www.timeshighereducation.com/unijobs/listing/418152/post-doctoral-associate-in-the-center-for-behavioral-institutional-design-c-bid-?LinkSource=PremiumListing",
-   "confidence": 0.98,
+   "confidence": 0.95,
    "first_seen_at": "2026-11-30T21:19:32Z",
    "deadline_note": null,
    "visa_note": null,
@@ -2172,7 +2173,7 @@
    "is_remote": false,
    "duration_years": 4.0,
    "deadline": "2027-01-11T00:00:00Z",
-   "days_left": 31,
+   "days_left": 30,
    "disciplines": [
     "Law and Economics"
    ],
@@ -2210,7 +2211,7 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": "2027-01-31T00:00:00Z",
-   "days_left": 51,
+   "days_left": 50,
    "disciplines": [
     "Public Policy",
     "Quantitative Social Sciences",
@@ -2250,7 +2251,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-01-15T23:59:59Z",
-   "days_left": 35,
+   "days_left": 34,
    "disciplines": [
     "Environmental and Energy Economics",
     "Public Policy",
@@ -2290,7 +2291,7 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": "2026-12-22T23:00:00Z",
-   "days_left": 11,
+   "days_left": 10,
    "disciplines": [
     "Business and Management"
    ],
@@ -2330,7 +2331,7 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": "2027-01-10T23:59:59Z",
-   "days_left": 30,
+   "days_left": 29,
    "disciplines": [
     "Finance",
     "Behavioral/Experimental Economics"
@@ -2371,7 +2372,7 @@
    "is_remote": false,
    "duration_years": 3.0,
    "deadline": "2027-01-31T23:59:59Z",
-   "days_left": 51,
+   "days_left": 50,
    "disciplines": [
     "Macroeconomics",
     "Finance"
@@ -2406,24 +2407,22 @@
    "id": 477,
    "title": "Post-Doctoral Associate in the Division of Social Science (Economics)",
    "institution": "New York University Abu Dhabi",
-   "principal_investigator": "Herve Cres and Maximilian Mihm",
+   "principal_investigator": "Professors Herve Cres and Maximilian Mihm",
    "country": "United Arab Emirates",
    "city": "Abu Dhabi",
    "is_remote": false,
    "duration_years": 3.0,
-   "deadline": "2027-03-01T23:59:59Z",
-   "days_left": 80,
+   "deadline": "2027-03-01T00:00:00Z",
+   "days_left": 79,
    "disciplines": [
-    "Political Economy",
-    "Applied Microeconomics",
     "Other"
    ],
    "visa": "unknown",
-   "summary": "The role is a full-time, fixed-term postdoctoral associate position at NYU Abu Dhabi's Division of Social Science, starting September 2027 for up to three years. The associate will split time between independent research and collaborative work with Professors Cres and Mihm on collective decision-making, involving formal modeling, theorem proving, and applications to institutional design, public policy, and AI governance. The position suits candidates who have or will soon receive a PhD in economics or a related discipline (within five years of completion) with expertise in microeconomic…",
+   "summary": "The position is a post-doctoral associate in the Division of Social Science (Economics) at New York University Abu Dhabi, starting September 1, 2027, for up to three years. It is suited for candidates with a recent PhD in economics or a related discipline who have expertise in microeconomic theory, decision theory, social choice, welfare economics, political economy, or related areas.",
    "language": "en",
    "apply_url": "https://www.timeshighereducation.com/unijobs/listing/417981/post-doctoral-associate-in-the-division-of-social-science-economics-?LinkSource=PremiumListing",
    "source_url": "https://www.timeshighereducation.com/unijobs/listing/417981/post-doctoral-associate-in-the-division-of-social-science-economics-?LinkSource=PremiumListing",
-   "confidence": 0.95,
+   "confidence": 0.98,
    "first_seen_at": "2026-11-24T09:20:28Z",
    "deadline_note": null,
    "visa_note": null,
@@ -2439,7 +2438,7 @@
    "tools_preferred": [],
    "min_degree": "phd",
    "degree_note": null,
-   "start_term": "September 1, 2027",
+   "start_term": "September 1st 2027",
    "start_date": "2027-09-01",
    "kind": "postdoc",
    "sector": "academic"
@@ -2454,7 +2453,7 @@
    "is_remote": false,
    "duration_years": 1.0,
    "deadline": "2027-01-04T23:59:59Z",
-   "days_left": 24,
+   "days_left": 23,
    "disciplines": [
     "Environmental and Energy Economics",
     "Business and Management"
@@ -2498,7 +2497,7 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": "2027-01-11T23:59:59Z",
-   "days_left": 31,
+   "days_left": 30,
    "disciplines": [
     "Business and Management"
    ],
@@ -2576,7 +2575,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-01-11T23:59:59Z",
-   "days_left": 31,
+   "days_left": 30,
    "disciplines": [
     "Business and Management"
    ],
@@ -2614,7 +2613,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-01-03T23:59:00Z",
-   "days_left": 23,
+   "days_left": 22,
    "disciplines": [
     "Finance"
    ],
@@ -2654,7 +2653,7 @@
    "is_remote": false,
    "duration_years": 3.0,
    "deadline": "2027-01-15T00:00:00Z",
-   "days_left": 35,
+   "days_left": 34,
    "disciplines": [
     "Finance",
     "Environmental and Energy Economics"
@@ -2693,7 +2692,7 @@
    "is_remote": false,
    "duration_years": 3.0,
    "deadline": "2027-02-01T22:59:00Z",
-   "days_left": 52,
+   "days_left": 51,
    "disciplines": [
     "Political Economy",
     "Quantitative Social Sciences"
@@ -2725,24 +2724,25 @@
   {
    "id": 468,
    "title": "Postdoctoral Researcher in Urban Economics",
-   "institution": "Aalto University",
+   "institution": "AALTO UNIVERSITY",
    "principal_investigator": "Tuukka Saarimaa",
    "country": "Finland",
    "city": "Espoo",
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": "2027-02-15T00:00:00Z",
-   "days_left": 66,
+   "days_left": 65,
    "disciplines": [
-    "Applied Microeconomics",
-    "Econometrics"
+    "Econometrics",
+    "Labor Economics",
+    "Environmental and Energy Economics"
    ],
    "visa": "not_offered",
-   "summary": "The position is a two-year fixed-term postdoctoral research role at Aalto University, investigating how homeownership shapes local politics, neighbourhoods and housing supply using Finnish administrative register data. It suits applicants with a doctoral degree in economics or a related field (or near completion of the doctorate) and experience in applied microeconomics, with strengths in urban, housing or spatial economics preferred.",
+   "summary": "Finland (FI) 4 600 EUR/month AALTO UNIVERSITY We are now looking for a Postdoctoral Researcher in Urban Economics (2 years). View details 23 days ago Save You need to sign in or create an account to save",
    "language": "en",
    "apply_url": "https://www.timeshighereducation.com/unijobs/listing/417827/postdoctoral-researcher-in-urban-economics?LinkSource=PremiumListing",
    "source_url": "https://www.timeshighereducation.com/unijobs/listing/417827/postdoctoral-researcher-in-urban-economics?LinkSource=PremiumListing",
-   "confidence": 0.95,
+   "confidence": 0.912,
    "first_seen_at": "2026-11-19T08:59:33Z",
    "deadline_note": "Closing date 15 Feb 2027 View more categories View less categories Academic Discipline Economics & Econometrics , Business & Economics Job Type Academic Posts , Postdocs Contract Type Fixed Term Hours Full Time Apply on website Save job Click to add the job to your shortlist You need to sign in or create an account to save a job. Send job Job Details Aalto University is where science and art meet technology and business. We shape a sustainable future by making research breakthroughs in and across our disciplines, sparking the game changers of tomorrow and creating novel solutions to major global challenges. Our community is made up of 16 000 students and 5 200 employees, including 446 professors. Our campus is in Espoo, Greater Helsinki, Finland. Diversity is part of who we are, and we actively work to ensure our community’s diversity and inclusiveness. This is why we warmly encourage qualified candidates from all backgrounds to join our community. The Department of Economics at Aalto University School of Business is the leading research-oriented economics unit in Finland and focuses on theoretical and empirical microeconomics broadly defined. For more information about the Department, please visit: http://economics.aalto.fi/en/ We are now looking for a Postdoctoral Researcher in Urban Economics (2 years) Do you want to study how homeownership shapes local politics, neighbourhoods and housing supply, using exceptionally rich register data? We are now looking for a postdoctoral researcher to join the Research Council of Finland project “Societal Impacts of Homeownership” at the Department of Economics, Aalto University. The position is for two years, starting no later than September 2027. In this position you will have a chance to make an impact by producing research on how homeownership shapes local political behaviour and decision-making, and what this means for neighbourhood amenities and housing supply. We welcome applicants with experience in applied microeconomics broadly defined and prefer candidates with strengths in urban, housing or spatial economics. The project uses Finnish administrative registers that link residents, local politicians and elections to neighbourhoods and detailed housing outcomes. It is a collaboration between Aalto University and the VATT Institute for Economic Research within the Helsinki GSE urban economics community, which offers an active seminar environment, excellent data infrastructure and travel support. Alongside the project, you will have time and mentorship to develop your own research agenda. Your role and goals Carry out empirical research for the project using Finnish administrative register data on residents, local politicians, elections, neighbourhoods and housing outcomes Contribute to modelling work that informs policy-relevant counterfactuals Write papers with the project team and present them at seminars and conferences Pursue your own independent research projects, with dedicated time and support from the project team Teach one six-week course per academic year on quantitative methods in spatial economics or a related field Take part in graduate student supervision Your network and team The project is led by Tuukka Saarimaa (Aalto University), who will be your supervisor. The project team includes researchers at Aalto University and the VATT Institute for Economic Research. You will be an active member of the Helsinki GSE urban economics research group ( https://www.helsinkigse.fi/groups/urban-economics ). More broadly, you will join the Helsinki Graduate School of Economics ( https://www.helsinkigse.fi ), which brings together economists from Aalto University, the University of Helsinki and Hanken School of Economics, and collaborates close collaboration with economists across Finnish universities and research institutes. Teaching and supervision experience with a light teaching load of one six-week course per year. Culture that inspires and includes everyone. All our work is guided by the values of the university: responsibility, courage, and collaboration. We want to be an open community where equality and inclusion enable curiosity, innovation, collaboration and wellbeing. At the start of the postdoctoral career stage, the gross monthly salary is approximately 4 600 EUR/month. We value work-life balance and well-being in all aspects of life. The primary workplace is the Otaniemi campus in Espoo, next to Helsinki. Please note that Aalto expects employees to reside and work in Finland. Life on the revitalised campus is vibrant, featuring stunning architecture, tranquil nature, and a variety of cafes, restaurants and services, with excellent connections via the metro and the new fast tram line. Join us! To apply, please submit the following through our recruitment site (“Apply now!”) by 23:59 (EET) on 15 February 2027: Cover letter CV with a list of publications and working papers Job market paper Optionally, up to two additional papers Names and contact information of three referees* Please note : Immediately after submitting your application, you will receive a separate task in the system to provide referee details . In that task, please enter the names and contact information of three (3) referees. Once submitted, the system will automatically send each referee a request for a reference letter. Please submit all application materials in English. Aalto University’s employees should apply for the position via our internal HR system Workday (Internal Jobs) by using their existing Workday user account (not via the external webpage for open positions). If you are a student or visitor at Aalto University, please apply with your personal email address (not aalto.fi) via Aalto University open positions ( https://www.aalto.fi/en/careers-at-aalto ). For more information about the position, please contact Tuukka Saarimaa ( tuukka.saarimaa@aalto.fi ). For questions related to the recruitment process, please contact HR Partner Hanna Multisilta-Gagua ( hanna.multisilta-gagua@aalto.fi ). Applications will be reviewed on a rolling basis, so we encourage you to apply early.",
    "visa_note": null,
@@ -2768,22 +2768,23 @@
    "id": 467,
    "title": "Postdoctoral Researcher in Biodiversity Economics",
    "institution": "Aalto University",
-   "principal_investigator": "Professor Lassi Ahlvik",
+   "principal_investigator": "Lassi Ahlvik",
    "country": "Finland",
    "city": "Espoo",
    "is_remote": false,
    "duration_years": 3.0,
    "deadline": "2027-01-31T21:59:00Z",
-   "days_left": 51,
+   "days_left": 50,
    "disciplines": [
-    "Environmental and Energy Economics"
+    "Environmental and Energy Economics",
+    "Applied Microeconomics"
    ],
    "visa": "unknown",
-   "summary": "Aalto University seeks a postdoctoral researcher for a three-year position in biodiversity economics, funded by the Jane and Aatos Erkko Foundation. The role involves empirical research on economic drivers of biodiversity change, land use, and conservation policies, based at the Otaniemi campus in Espoo, Finland.",
+   "summary": "Aalto University is advertising a 3-year fixed-term postdoctoral researcher position in biodiversity economics at its Department of Economics in Espoo, Finland. The role requires a completed or nearly completed doctorate in economics or a related field and offers a gross monthly salary of approximately 4,600 EUR.",
    "language": "en",
    "apply_url": "https://www.timeshighereducation.com/unijobs/listing/417825/postdoctoral-researcher-in-biodiversity-economics?LinkSource=PremiumListing",
    "source_url": "https://www.timeshighereducation.com/unijobs/listing/417825/postdoctoral-researcher-in-biodiversity-economics?LinkSource=PremiumListing",
-   "confidence": 0.95,
+   "confidence": 0.98,
    "first_seen_at": "2026-11-19T08:59:03Z",
    "deadline_note": null,
    "visa_note": null,
@@ -2799,7 +2800,7 @@
    "tools_preferred": [],
    "min_degree": "phd",
    "degree_note": "doctorate",
-   "start_term": "Fall 2027",
+   "start_term": "fall 2027",
    "start_date": null,
    "kind": "postdoc",
    "sector": "academic"
@@ -2814,7 +2815,7 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": "2026-12-29T23:59:59Z",
-   "days_left": 18,
+   "days_left": 17,
    "disciplines": [
     "Quantitative Social Sciences",
     "Law and Economics"
@@ -2896,7 +2897,7 @@
    "is_remote": false,
    "duration_years": 1.0,
    "deadline": "2027-01-31T23:59:59Z",
-   "days_left": 51,
+   "days_left": 50,
    "disciplines": [
     "Other"
    ],
@@ -2936,7 +2937,7 @@
    "is_remote": false,
    "duration_years": 1.0,
    "deadline": "2027-01-31T23:59:59Z",
-   "days_left": 51,
+   "days_left": 50,
    "disciplines": [
     "Industrial Organization",
     "International Trade",
@@ -2978,7 +2979,7 @@
    "is_remote": false,
    "duration_years": 1.0,
    "deadline": "2027-01-31T23:59:59Z",
-   "days_left": 51,
+   "days_left": 50,
    "disciplines": [
     "Macroeconomics",
     "Development Economics"
@@ -3061,7 +3062,7 @@
    "is_remote": false,
    "duration_years": 1.5,
    "deadline": "2027-01-08T23:59:00Z",
-   "days_left": 28,
+   "days_left": 27,
    "disciplines": [
     "Health Economics",
     "Development Economics",
@@ -3103,7 +3104,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2026-12-14T23:59:00Z",
-   "days_left": 3,
+   "days_left": 2,
    "disciplines": [
     "Finance",
     "Business and Management",
@@ -3145,7 +3146,7 @@
    "is_remote": false,
    "duration_years": 1.0,
    "deadline": "2026-12-16T00:00:00Z",
-   "days_left": 5,
+   "days_left": 4,
    "disciplines": [
     "Econometrics",
     "Business and Management"
@@ -3232,7 +3233,7 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": "2026-12-15T00:00:00Z",
-   "days_left": 4,
+   "days_left": 3,
    "disciplines": [
     "Quantitative Social Sciences"
    ],
@@ -3395,7 +3396,7 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": "2027-01-11T00:00:00Z",
-   "days_left": 31,
+   "days_left": 30,
    "disciplines": [
     "Public Policy",
     "Political Economy"
@@ -3520,7 +3521,7 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": "2026-12-13T00:00:00Z",
-   "days_left": 2,
+   "days_left": 1,
    "disciplines": [
     "Econometrics",
     "Business and Management"
@@ -3913,13 +3914,13 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": "2026-12-16T00:00:00Z",
-   "days_left": 5,
+   "days_left": 4,
    "disciplines": [
     "Health Economics",
     "Public Policy"
    ],
    "visa": "unknown",
-   "summary": "This is a 2-year postdoctoral research position at the University of Twente on the I-CARE project, developing methods to incorporate informal caregiver impacts into health technology assessment and healthcare decision-making. It suits candidates holding a PhD in HTA, health sciences, health economics, public health, outcomes research, implementation science, or a related discipline, with experience in HTA, health economics, or methodological research.",
+   "summary": "The role is a 2-year postdoctoral position at the University of Twente within the I-CARE project, focused on developing methods to incorporate informal caregiver impacts into health technology assessment and healthcare decision-making. It suits a PhD holder in health technology assessment, health economics, public health, or a related discipline with experience in HTA or health economic modeling and proficiency in English and Dutch.",
    "language": "en",
    "apply_url": "https://www.academictransfer.com/en/jobs/365505/postdoctoral-researcher-in-health-technology-assessment-informal-caregiver-impacts-in-hta-i-care",
    "source_url": "https://www.academictransfer.com/en/jobs/365505/postdoctoral-researcher-in-health-technology-assessment-informal-caregiver-impacts-in-hta-i-care",
@@ -3934,7 +3935,7 @@
    "salary_max": 4599.0,
    "salary_currency": "EUR",
    "salary_period": "month",
-   "salary_raw": "€ 3,706 to € 4,599 per month",
+   "salary_raw": "€3706—€4599 per month",
    "tools_required": [],
    "tools_preferred": [],
    "min_degree": "phd",
@@ -3992,7 +3993,7 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": "2027-01-04T23:59:59Z",
-   "days_left": 24,
+   "days_left": 23,
    "disciplines": [
     "Political Economy",
     "Behavioral/Experimental Economics"
@@ -4263,7 +4264,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-05-06T23:59:59Z",
-   "days_left": 146,
+   "days_left": 145,
    "disciplines": [
     "Business and Management",
     "Quantitative Social Sciences"
@@ -4347,7 +4348,7 @@
    "is_remote": false,
    "duration_years": 1.0,
    "deadline": "2026-12-17T23:59:59Z",
-   "days_left": 6,
+   "days_left": 5,
    "disciplines": [
     "Econometrics"
    ],
@@ -4516,7 +4517,7 @@
    "is_remote": false,
    "duration_years": 3.0,
    "deadline": "2026-12-19T23:59:59Z",
-   "days_left": 8,
+   "days_left": 7,
    "disciplines": [
     "Finance",
     "Public Policy",
@@ -4843,7 +4844,7 @@
    "is_remote": false,
    "duration_years": 3.0,
    "deadline": "2026-12-15T21:59:00Z",
-   "days_left": 4,
+   "days_left": 3,
    "disciplines": [
     "Political Economy",
     "Public Policy"
@@ -4960,7 +4961,7 @@
    "is_remote": false,
    "duration_years": 3.0,
    "deadline": "2026-12-16T22:59:59Z",
-   "days_left": 5,
+   "days_left": 4,
    "disciplines": [
     "Macroeconomics",
     "Finance"
@@ -5029,7 +5030,7 @@
    "is_remote": false,
    "duration_years": 5.0,
    "deadline": "2026-12-13T21:59:00Z",
-   "days_left": 2,
+   "days_left": 1,
    "disciplines": [
     "Quantitative Social Sciences"
    ],
@@ -5057,50 +5058,6 @@
    "start_term": "September 1, 2027",
    "start_date": "2027-09-01",
    "kind": "postdoc",
-   "sector": "academic"
-  },
-  {
-   "id": 361,
-   "title": "PhD Candidate - Hydrogen and Industrial Decarbonization Pathways",
-   "institution": "NTNU - Norwegian University of Science and Technology",
-   "principal_investigator": null,
-   "country": "Norway",
-   "city": "Trondheim",
-   "is_remote": false,
-   "duration_years": 3.0,
-   "deadline": "2026-12-11T22:59:00Z",
-   "days_left": 0,
-   "disciplines": [
-    "Environmental and Energy Economics",
-    "Industrial Organization",
-    "Quantitative Social Sciences"
-   ],
-   "visa": "unknown",
-   "summary": "This is a 3-year PhD candidate position focused on investigating how alternative pathways toward a zero-emission industrial sector affect the future demand for hydrogen and the development of hydrogen value chains. The candidate will develop and analyze scenarios for industrial transformation, electrification, hydrogen, and CCS in collaboration with the FME HYDROGENi research centre.",
-   "language": "en",
-   "apply_url": "https://arbeidsplassen.nav.no/stillinger/stilling/de25de27-9fb4-48ce-a7f9-1381ca61cc9f",
-   "source_url": "https://www.linkedin.com/jobs/view/4486516486",
-   "confidence": 0.924,
-   "first_seen_at": "2026-11-05T12:20:51Z",
-   "deadline_note": "Employer's EURAXESS advert 478444: 11 December 2026 at 23:59 Europe/Oslo (22:59 UTC); NAV links Jobbnorge 311174.",
-   "visa_note": null,
-   "alternate_sources": [],
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_period": null,
-   "salary_raw": null,
-   "tools_required": [
-    "Python",
-    "Julia",
-    "R"
-   ],
-   "tools_preferred": [],
-   "min_degree": "masters",
-   "degree_note": null,
-   "start_term": null,
-   "start_date": null,
-   "kind": "phd",
    "sector": "academic"
   },
   {
@@ -5152,7 +5109,7 @@
    "is_remote": false,
    "duration_years": 3.0,
    "deadline": "2026-12-15T21:59:00Z",
-   "days_left": 4,
+   "days_left": 3,
    "disciplines": [
     "Public Policy",
     "Political Economy"
@@ -6115,7 +6072,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-01-04T00:00:00Z",
-   "days_left": 24,
+   "days_left": 23,
    "disciplines": [
     "Public Policy"
    ],
@@ -6155,7 +6112,7 @@
    "is_remote": false,
    "duration_years": 4.0,
    "deadline": "2027-01-28T23:59:59Z",
-   "days_left": 48,
+   "days_left": 47,
    "disciplines": [
     "Quantitative Social Sciences",
     "Public Policy"
@@ -6525,7 +6482,7 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": "2027-01-10T22:59:00Z",
-   "days_left": 30,
+   "days_left": 29,
    "disciplines": [
     "Environmental and Energy Economics"
    ],
@@ -6563,7 +6520,7 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": "2026-12-15T23:59:59Z",
-   "days_left": 4,
+   "days_left": 3,
    "disciplines": [
     "Finance",
     "Quantitative Social Sciences"
@@ -6644,7 +6601,7 @@
    "is_remote": false,
    "duration_years": 3.0,
    "deadline": "2027-01-04T23:59:00Z",
-   "days_left": 24,
+   "days_left": 23,
    "disciplines": [
     "Public Policy",
     "Law and Economics"
@@ -6683,7 +6640,7 @@
    "is_remote": false,
    "duration_years": 1.0,
    "deadline": "2027-04-20T23:59:59Z",
-   "days_left": 130,
+   "days_left": 129,
    "disciplines": [
     "Public Policy",
     "Behavioral/Experimental Economics",
@@ -6886,7 +6843,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-02-25T23:59:59Z",
-   "days_left": 76,
+   "days_left": 75,
    "disciplines": [
     "Behavioral/Experimental Economics",
     "Public Policy"
@@ -7004,7 +6961,7 @@
    "is_remote": false,
    "duration_years": 5.0,
    "deadline": "2027-01-15T22:59:00Z",
-   "days_left": 35,
+   "days_left": 34,
    "disciplines": [
     "Other"
    ],
@@ -7074,7 +7031,7 @@
    "is_remote": false,
    "duration_years": 3.0,
    "deadline": "2027-01-15T00:00:00Z",
-   "days_left": 35,
+   "days_left": 34,
    "disciplines": [
     "Labor Economics",
     "International Trade",
@@ -7159,7 +7116,7 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": "2026-12-31T00:00:00Z",
-   "days_left": 20,
+   "days_left": 19,
    "disciplines": [
     "Applied Microeconomics"
    ],
@@ -7578,7 +7535,7 @@
    "is_remote": false,
    "duration_years": 3.0,
    "deadline": "2027-01-15T23:59:59Z",
-   "days_left": 35,
+   "days_left": 34,
    "disciplines": [
     "Econometrics",
     "Labor Economics",
@@ -7668,7 +7625,7 @@
    "is_remote": false,
    "duration_years": 3.0,
    "deadline": "2027-01-15T00:00:00Z",
-   "days_left": 35,
+   "days_left": 34,
    "disciplines": [
     "Development Economics",
     "Labor Economics",
@@ -7714,7 +7671,7 @@
    "is_remote": false,
    "duration_years": 1.0,
    "deadline": "2027-02-08T23:59:59Z",
-   "days_left": 59,
+   "days_left": 58,
    "disciplines": [
     "Quantitative Social Sciences"
    ],
@@ -7760,7 +7717,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-02-25T23:59:59Z",
-   "days_left": 76,
+   "days_left": 75,
    "disciplines": [
     "Finance",
     "Environmental and Energy Economics",
@@ -7807,7 +7764,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-01-10T23:59:59Z",
-   "days_left": 30,
+   "days_left": 29,
    "disciplines": [
     "Environmental and Energy Economics",
     "Public Policy"
@@ -7852,7 +7809,7 @@
    "is_remote": false,
    "duration_years": 1.0,
    "deadline": "2027-03-14T23:59:59Z",
-   "days_left": 93,
+   "days_left": 92,
    "disciplines": [
     "Other"
    ],
@@ -7894,7 +7851,7 @@
    "is_remote": false,
    "duration_years": 1.0,
    "deadline": "2027-03-14T23:59:59Z",
-   "days_left": 93,
+   "days_left": 92,
    "disciplines": [
     "Econometrics",
     "Political Economy"
@@ -8703,7 +8660,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-05-23T23:59:59Z",
-   "days_left": 163,
+   "days_left": 162,
    "disciplines": [
     "Labor Economics",
     "Development Economics"
@@ -8744,7 +8701,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-04-30T00:00:00Z",
-   "days_left": 140,
+   "days_left": 139,
    "disciplines": [
     "Macroeconomics"
    ],
@@ -8865,7 +8822,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-01-29T23:59:59Z",
-   "days_left": 49,
+   "days_left": 48,
    "disciplines": [
     "Other"
    ],
@@ -8907,7 +8864,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-02-26T00:00:00Z",
-   "days_left": 77,
+   "days_left": 76,
    "disciplines": [
     "Business and Management",
     "Econometrics"
@@ -9116,7 +9073,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2026-12-30T23:59:59Z",
-   "days_left": 19,
+   "days_left": 18,
    "disciplines": [
     "Econometrics",
     "Quantitative Social Sciences",
@@ -9655,7 +9612,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-06-30T23:59:59Z",
-   "days_left": 201,
+   "days_left": 200,
    "disciplines": [
     "Labor Economics",
     "Development Economics",
