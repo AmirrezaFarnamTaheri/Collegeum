@@ -1,7 +1,7 @@
 {
   "kind": "economics_phd_admissions_coverage_audit",
-  "audited_at": "2026-12-13T09:06:22Z",
-  "catalogue_generated_at": "2026-12-13T09:06:21Z",
+  "audited_at": "2026-12-13T17:47:55Z",
+  "catalogue_generated_at": "2026-12-13T17:47:54Z",
   "scope": "stored_evidence_only_no_network",
   "metadata_issues": [],
   "unexpected_observations": [],
@@ -6750,14 +6750,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-12-02T16:48:26Z",
-      "next_scheduled_check_due_at": "2026-12-13T16:48:26Z",
+      "checked_at": "2026-12-13T17:47:54Z",
+      "next_scheduled_check_due_at": "2026-12-24T17:47:54Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "University of Genoa",
@@ -7448,14 +7448,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-12-02T16:48:26Z",
-      "next_scheduled_check_due_at": "2026-12-13T16:48:26Z",
+      "checked_at": "2026-12-13T17:47:54Z",
+      "next_scheduled_check_due_at": "2026-12-24T17:47:54Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "University of Leicester",
