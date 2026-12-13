@@ -1,7 +1,50 @@
 {
- "generated_at": "2026-12-13T13:20:35Z",
+ "generated_at": "2026-12-13T23:00:34Z",
  "count": 229,
  "listings": [
+  {
+   "id": 580,
+   "title": "Economist/Post-Doctoral Researcher with Expertise in Trade Policy",
+   "institution": "Bruegel",
+   "principal_investigator": null,
+   "country": "Belgium",
+   "city": "Brussels",
+   "is_remote": false,
+   "duration_years": 1.0,
+   "deadline": "2027-01-03T22:59:00Z",
+   "days_left": 21,
+   "disciplines": [
+    "International Trade",
+    "Public Policy",
+    "Applied Microeconomics"
+   ],
+   "visa": "unknown",
+   "summary": "Bruegel is seeking a post-doctoral researcher with expertise in trade policy for a hybrid position in Brussels, Belgium. The role requires a completed PhD in Economics and offers a one-year full-time contract, or part-time for up to two years, with a gross salary of €65,000–€95,000.",
+   "language": "en",
+   "apply_url": "https://inomics.com/job/economistpost-doctoral-researcher-with-expertise-in-trade-policy-1556203",
+   "source_url": "https://inomics.com/job/economistpost-doctoral-researcher-with-expertise-in-trade-policy-1556203",
+   "confidence": 0.946,
+   "first_seen_at": "2026-12-13T22:56:38Z",
+   "deadline_note": null,
+   "visa_note": null,
+   "alternate_sources": [],
+   "salary_min": 65000.0,
+   "salary_max": 95000.0,
+   "salary_currency": "EUR",
+   "salary_period": null,
+   "salary_raw": "€65,000 - €95,000",
+   "tools_required": [
+    "SQL",
+    "Python"
+   ],
+   "tools_preferred": [],
+   "min_degree": "phd",
+   "degree_note": null,
+   "start_term": "September 2027",
+   "start_date": "2027-09-01",
+   "kind": "postdoc",
+   "sector": "academic"
+  },
   {
    "id": 579,
    "title": "Postdoctoral position in the ROUNDS research project",
@@ -527,7 +570,7 @@
   {
    "id": 562,
    "title": "Postdoctoral Associate in Behavioral and Experimental Social Science",
-   "institution": "NEW YORK UNIVERSITY ABU DHABI",
+   "institution": "New York University Abu Dhabi",
    "principal_investigator": "Berkay Özcan and Ernesto Reuben",
    "country": "United Arab Emirates",
    "city": "Abu Dhabi",
@@ -537,15 +580,14 @@
    "days_left": 25,
    "disciplines": [
     "Behavioral/Experimental Economics",
-    "Quantitative Social Sciences",
-    "Public Policy"
+    "Quantitative Social Sciences"
    ],
    "visa": "unknown",
-   "summary": "The role is a postdoctoral associate position in the Division of Social Science at NYU Abu Dhabi, requiring a PhD in economics, management, organizational behavior, sociology, public policy, or a closely related discipline. The appointment begins on September 1, 2027 and offers up to three years of full-time research, combining independent and collaborative projects with Professors Berkay Özcan and Ernesto Reuben.",
+   "summary": "A Postdoctoral Associate position in the Division of Social Science at NYU Abu Dhabi, beginning September 1, 2027 for up to three years, involving independent and collaborative research with Professors Berkay Özcan and Ernesto Reuben on behavioral and experimental economics and related social science topics. Applicants should have or expect to receive a PhD in economics, management or organizational behavior, sociology, public policy, data science, or a closely related discipline within the past five years, with expertise in experimental or behavioral research methods and quantitative…",
    "language": "en",
    "apply_url": "https://www.timeshighereducation.com/unijobs/listing/418492/postdoctoral-associate-in-behavioral-and-experimental-social-science?LinkSource=PremiumListing",
    "source_url": "https://www.timeshighereducation.com/unijobs/listing/418492/postdoctoral-associate-in-behavioral-and-experimental-social-science?LinkSource=PremiumListing",
-   "confidence": 0.962,
+   "confidence": 0.946,
    "first_seen_at": "2026-12-08T23:34:39Z",
    "deadline_note": null,
    "visa_note": null,
@@ -561,7 +603,7 @@
    "tools_preferred": [],
    "min_degree": "phd",
    "degree_note": null,
-   "start_term": "2027-09-01",
+   "start_term": "September 1, 2027",
    "start_date": "2027-09-01",
    "kind": "postdoc",
    "sector": "academic"
@@ -4972,46 +5014,6 @@
     "verified_at": "2026-12-03T17:10:23Z"
    },
    "kind": "phd",
-   "sector": "academic"
-  },
-  {
-   "id": 364,
-   "title": "Postdoctoral Research Fellow in Economics",
-   "institution": "Tampere University",
-   "principal_investigator": "Kaisa Kotakorpi",
-   "country": "Finland",
-   "city": "Tampere",
-   "is_remote": false,
-   "duration_years": 5.0,
-   "deadline": "2026-12-13T21:59:00Z",
-   "days_left": 0,
-   "disciplines": [
-    "Quantitative Social Sciences"
-   ],
-   "visa": "unknown",
-   "summary": "Postdoctoral research position in Economics at Tampere University. Position is suited for recent PhD holders seeking research employment in quantitative social science.",
-   "language": "en",
-   "apply_url": "https://tuni.rekrytointi.com/paikat/?jid=3215&o=A_A&rspvt=54uwfc4cuh4444ow8w0cww4g8kcssw0",
-   "source_url": "https://www.linkedin.com/jobs/view/4486517144",
-   "confidence": 0.891,
-   "first_seen_at": "2026-11-05T12:21:11Z",
-   "deadline_note": null,
-   "visa_note": null,
-   "alternate_sources": [
-    "https://www.linkedin.com/jobs/view/4486517144"
-   ],
-   "salary_min": 3900.0,
-   "salary_max": 4200.0,
-   "salary_currency": "EUR",
-   "salary_period": "month",
-   "salary_raw": "3,900 to 4,200 EUR/month",
-   "tools_required": [],
-   "tools_preferred": [],
-   "min_degree": "phd",
-   "degree_note": "unstated",
-   "start_term": "September 1, 2027",
-   "start_date": "2027-09-01",
-   "kind": "postdoc",
    "sector": "academic"
   },
   {
