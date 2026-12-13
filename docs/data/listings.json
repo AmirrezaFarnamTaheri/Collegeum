@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T09:15:23Z",
+ "generated_at": "2026-12-13T13:20:35Z",
  "count": 229,
  "listings": [
   {
@@ -537,14 +537,15 @@
    "days_left": 25,
    "disciplines": [
     "Behavioral/Experimental Economics",
+    "Quantitative Social Sciences",
     "Public Policy"
    ],
    "visa": "unknown",
-   "summary": "The position is a postdoctoral associate at NYU Abu Dhabi focusing on behavioral and experimental social science research, including decision‑making, social norms, inequality, and labor‑market outcomes. The role is suited for candidates with a PhD in economics, management, organizational behavior, sociology, public policy, or data science, and experience with experimental or behavioral methods.",
+   "summary": "The role is a postdoctoral associate position in the Division of Social Science at NYU Abu Dhabi, requiring a PhD in economics, management, organizational behavior, sociology, public policy, or a closely related discipline. The appointment begins on September 1, 2027 and offers up to three years of full-time research, combining independent and collaborative projects with Professors Berkay Özcan and Ernesto Reuben.",
    "language": "en",
    "apply_url": "https://www.timeshighereducation.com/unijobs/listing/418492/postdoctoral-associate-in-behavioral-and-experimental-social-science?LinkSource=PremiumListing",
    "source_url": "https://www.timeshighereducation.com/unijobs/listing/418492/postdoctoral-associate-in-behavioral-and-experimental-social-science?LinkSource=PremiumListing",
-   "confidence": 0.993,
+   "confidence": 0.962,
    "first_seen_at": "2026-12-08T23:34:39Z",
    "deadline_note": null,
    "visa_note": null,
@@ -560,7 +561,7 @@
    "tools_preferred": [],
    "min_degree": "phd",
    "degree_note": null,
-   "start_term": "September 1, 2027",
+   "start_term": "2027-09-01",
    "start_date": "2027-09-01",
    "kind": "postdoc",
    "sector": "academic"
