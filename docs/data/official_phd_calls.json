@@ -1,7 +1,7 @@
 {
   "kind": "official_phd_call_observations",
   "version": 1,
-  "generated_at": "2026-12-14T09:31:17Z",
+  "generated_at": "2026-12-14T10:40:44Z",
   "sources": [
     {
       "id": "ieb-news",
@@ -26,13 +26,13 @@
       "document_only_index": false,
       "index_empty": true,
       "unsupported_documents": 0,
-      "checked_at": "2026-12-14T09:31:17Z"
+      "checked_at": "2026-12-14T10:40:44Z"
     },
     {
       "id": "ieb-application-calls",
       "institution": "Barcelona Institute of Economics (IEB)",
       "index_url": "https://ieb.ub.edu/en/call-for-application/",
-      "status": "fetch_failed",
+      "status": "ok",
       "failed_details": 0,
       "blocked_details": 0,
       "content_problem": null,
@@ -40,18 +40,24 @@
       "discovered_links": 0,
       "new_html_links": 0,
       "rechecked_links": 0,
-      "document_candidates": [],
+      "document_candidates": [
+        "https://ieb.ub.edu/wp-content/uploads/2026/11/IEB-PhD-Scholarship-2027-28.pdf",
+        "https://ieb.ub.edu/wp-content/uploads/2026/11/Call-expressions-interest_PhD_fellowship_energy_climate.pdf",
+        "https://ieb.ub.edu/wp-content/uploads/2026/07/Call-expressions-interest_PhD_fellowship_gender_migration.pdf",
+        "https://ieb.ub.edu/wp-content/uploads/2026/07/Call-expressions-interest_PhD_fellowship_urban.pdf",
+        "https://ieb.ub.edu/wp-content/uploads/2025/03/PhD-scholarship-2025-Energy-.pdf"
+      ],
       "document_links_by_format": {
-        "pdf": 0,
+        "pdf": 5,
         "doc": 0,
         "docx": 0
       },
       "mode": "index",
-      "html_index_empty": false,
-      "document_only_index": false,
+      "html_index_empty": true,
+      "document_only_index": true,
       "index_empty": false,
-      "unsupported_documents": 0,
-      "checked_at": "2026-12-14T09:31:17Z"
+      "unsupported_documents": 5,
+      "checked_at": "2026-12-14T10:40:44Z"
     },
     {
       "id": "ieb-document-index",
@@ -84,7 +90,7 @@
       "document_only_index": true,
       "index_empty": false,
       "unsupported_documents": 7,
-      "checked_at": "2026-12-14T09:31:17Z"
+      "checked_at": "2026-12-14T10:40:44Z"
     },
     {
       "id": "ieb-economics-2027",
@@ -109,7 +115,7 @@
       "document_only_index": false,
       "index_empty": false,
       "unsupported_documents": 0,
-      "checked_at": "2026-12-14T09:31:17Z"
+      "checked_at": "2026-12-14T10:40:44Z"
     },
     {
       "id": "ieb-energy-climate",
@@ -134,7 +140,7 @@
       "document_only_index": false,
       "index_empty": false,
       "unsupported_documents": 0,
-      "checked_at": "2026-12-14T09:31:17Z"
+      "checked_at": "2026-12-14T10:40:44Z"
     },
     {
       "id": "henley-finance-accounting",
@@ -159,7 +165,7 @@
       "document_only_index": false,
       "index_empty": false,
       "unsupported_documents": 0,
-      "checked_at": "2026-12-14T09:31:17Z"
+      "checked_at": "2026-12-14T10:40:44Z"
     },
     {
       "id": "henley-international-business",
@@ -184,7 +190,7 @@
       "document_only_index": false,
       "index_empty": false,
       "unsupported_documents": 0,
-      "checked_at": "2026-12-14T09:31:17Z"
+      "checked_at": "2026-12-14T10:40:44Z"
     },
     {
       "id": "henley-informatics",
@@ -209,7 +215,7 @@
       "document_only_index": false,
       "index_empty": false,
       "unsupported_documents": 0,
-      "checked_at": "2026-12-14T09:31:17Z"
+      "checked_at": "2026-12-14T10:40:44Z"
     },
     {
       "id": "henley-entrepreneurship",
@@ -234,17 +240,17 @@
       "document_only_index": false,
       "index_empty": false,
       "unsupported_documents": 0,
-      "checked_at": "2026-12-14T09:31:17Z"
+      "checked_at": "2026-12-14T10:40:44Z"
     },
     {
       "id": "henley-leadership",
       "institution": "Henley Business School",
       "index_url": "https://www.henley.ac.uk/study/phds/management-leadership-organisations-and-behaviour",
-      "status": "fetch_failed",
+      "status": "ok",
       "failed_details": 0,
       "blocked_details": 0,
       "content_problem": null,
-      "candidate_count": 0,
+      "candidate_count": 1,
       "discovered_links": 0,
       "new_html_links": 0,
       "rechecked_links": 0,
@@ -259,7 +265,7 @@
       "document_only_index": false,
       "index_empty": false,
       "unsupported_documents": 0,
-      "checked_at": "2026-12-14T09:31:17Z"
+      "checked_at": "2026-12-14T10:40:44Z"
     },
     {
       "id": "reading-international-studentships",
@@ -284,7 +290,7 @@
       "document_only_index": false,
       "index_empty": false,
       "unsupported_documents": 0,
-      "checked_at": "2026-12-14T09:31:17Z"
+      "checked_at": "2026-12-14T10:40:44Z"
     },
     {
       "id": "reading-home-phd-bursaries",
@@ -309,7 +315,7 @@
       "document_only_index": false,
       "index_empty": false,
       "unsupported_documents": 0,
-      "checked_at": "2026-12-14T09:31:17Z"
+      "checked_at": "2026-12-14T10:40:44Z"
     },
     {
       "id": "iab-gradab-doctoral-scholarships",
@@ -334,7 +340,7 @@
       "document_only_index": false,
       "index_empty": false,
       "unsupported_documents": 0,
-      "checked_at": "2026-12-14T09:31:17Z"
+      "checked_at": "2026-12-14T10:40:44Z"
     }
   ],
   "calls": [
@@ -362,7 +368,7 @@
       "evidence_excerpt": "Application deadline: 14 March 2027",
       "location_evidence": "DE: official national institutional domain iab.de",
       "location_evidence_url": "https://iab.de/en/gradab/application/",
-      "checked_at": "2026-12-14T09:31:17Z"
+      "checked_at": "2026-12-14T10:40:44Z"
     },
     {
       "source_id": "ieb-energy-climate",
@@ -388,7 +394,7 @@
       "evidence_excerpt": null,
       "location_evidence": "ES: official IEB and University of Barcelona institutional identifiers",
       "location_evidence_url": "https://ieb.ub.edu/call-for-expressions-of-interest-phd-fellowship-in-energy-and-climate-economics/",
-      "checked_at": "2026-12-14T09:31:17Z"
+      "checked_at": "2026-12-14T10:40:44Z"
     },
     {
       "source_id": "ieb-economics-2027",
@@ -414,7 +420,7 @@
       "evidence_excerpt": null,
       "location_evidence": "ES: official IEB and University of Barcelona institutional identifiers",
       "location_evidence_url": "https://ieb.ub.edu/en/phd-scholarship-in-economics-2027/",
-      "checked_at": "2026-12-14T09:31:17Z"
+      "checked_at": "2026-12-14T10:40:44Z"
     },
     {
       "source_id": "henley-finance-accounting",
@@ -440,7 +446,7 @@
       "evidence_excerpt": "/27 academic year are now closed. Studentship applications for the 2027/28 academic year are now open and will close on 21 February 2027. Please note that scholarships are avai",
       "location_evidence": "UK: official national institutional domain henley.ac.uk",
       "location_evidence_url": "https://www.henley.ac.uk/study/phds/accounting-and-financial-management",
-      "checked_at": "2026-12-14T09:31:17Z"
+      "checked_at": "2026-12-14T10:40:44Z"
     },
     {
       "source_id": "henley-entrepreneurship",
@@ -466,7 +472,7 @@
       "evidence_excerpt": "/27 academic year are now closed. Studentship applications for the 2027/28 academic year are now open and will close on 21 February 2027. Please note that scholarships are avai",
       "location_evidence": "UK: official national institutional domain henley.ac.uk",
       "location_evidence_url": "https://www.henley.ac.uk/study/phds/entrepreneurship-innovation-phd",
-      "checked_at": "2026-12-14T09:31:17Z"
+      "checked_at": "2026-12-14T10:40:44Z"
     },
     {
       "source_id": "henley-informatics",
@@ -492,7 +498,7 @@
       "evidence_excerpt": "/27 academic year are now closed. Studentship applications for the 2027/28 academic year are now open and will close on 21 February 2027. Please note that scholarships are avai",
       "location_evidence": "UK: official national institutional domain henley.ac.uk",
       "location_evidence_url": "https://www.henley.ac.uk/study/phds/informatics-and-operations-phd-opportunities",
-      "checked_at": "2026-12-14T09:31:17Z"
+      "checked_at": "2026-12-14T10:40:44Z"
     },
     {
       "source_id": "henley-international-business",
@@ -518,7 +524,7 @@
       "evidence_excerpt": "/27 academic year are now closed. Studentship applications for the 2027/28 academic year are now open and will close on 21 February 2027. Please note that scholarships are avai",
       "location_evidence": "UK: official national institutional domain henley.ac.uk",
       "location_evidence_url": "https://www.henley.ac.uk/study/phds/international-business-and-strategy",
-      "checked_at": "2026-12-14T09:31:17Z"
+      "checked_at": "2026-12-14T10:40:44Z"
     },
     {
       "source_id": "henley-leadership",
@@ -532,11 +538,11 @@
       "country_code": "UK",
       "official_url": "https://www.henley.ac.uk/study/phds/management-leadership-organisations-and-behaviour",
       "title": "PhD in Leadership, Organisations and Behaviour",
-      "status": "not_seen",
+      "status": "verified",
       "kind": "phd_studentship",
       "subject_scope": "multidisciplinary",
       "intake_year": 2027,
-      "deadline_iso": null,
+      "deadline_iso": "2027-02-21",
       "deadline_kind": "funding",
       "deadline_exception": null,
       "recommended_admission_iso": "2027-01-10",
@@ -544,7 +550,7 @@
       "evidence_excerpt": "/27 academic year are now closed. Studentship applications for the 2027/28 academic year are now open and will close on 21 February 2027. Please note that scholarships are avai",
       "location_evidence": "UK: official national institutional domain henley.ac.uk",
       "location_evidence_url": "https://www.henley.ac.uk/study/phds/management-leadership-organisations-and-behaviour",
-      "checked_at": "2026-12-14T05:43:34Z"
+      "checked_at": "2026-12-14T10:40:44Z"
     },
     {
       "source_id": "reading-international-studentships",
@@ -570,7 +576,7 @@
       "evidence_excerpt": "awards to off campus/by-distance applicants do not include a stipend. Deadline The deadline for applications is Friday 15th January 2027. The competition process is in two stag",
       "location_evidence": "UK: official national institutional domain reading.ac.uk",
       "location_evidence_url": "https://www.reading.ac.uk/doctoral-researcher-college/funding/phd-studentships/international-phd-studentships",
-      "checked_at": "2026-12-14T09:31:17Z"
+      "checked_at": "2026-12-14T10:40:44Z"
     },
     {
       "source_id": "reading-home-phd-bursaries",
@@ -596,7 +602,7 @@
       "evidence_excerpt": "requires applicants to submit a 300-word case for support. Deadline for applications The deadline by which to apply is 30th April 2027 . Applicants for the bursary need to ha",
       "location_evidence": "UK: official national institutional domain reading.ac.uk",
       "location_evidence_url": "https://www.reading.ac.uk/doctoral-researcher-college/funding/phd-studentships/uor-phd-bursaries",
-      "checked_at": "2026-12-14T09:31:17Z"
+      "checked_at": "2026-12-14T10:40:44Z"
     }
   ]
 }
