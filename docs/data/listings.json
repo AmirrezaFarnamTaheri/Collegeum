@@ -1,7 +1,45 @@
 {
- "generated_at": "2026-12-14T06:36:21Z",
+ "generated_at": "2026-12-14T19:32:39Z",
  "count": 231,
  "listings": [
+  {
+   "id": 584,
+   "title": "University Assistant postdoctoral 1",
+   "institution": "University of Vienna",
+   "principal_investigator": "Univ.-Prof. Dr. Caroline Heber",
+   "country": "Austria",
+   "city": "Vienna",
+   "is_remote": false,
+   "duration_years": 4.0,
+   "deadline": "2026-12-24T00:00:00Z",
+   "days_left": 10,
+   "disciplines": [
+    "Law and Economics"
+   ],
+   "visa": "unknown",
+   "summary": "The University of Vienna is advertising a fixed-term, four-year postdoctoral research position (University Assistant postdoctoral 1) in the team of Univ.-Prof. Dr. Caroline Heber at the Faculty of Law, focused on tax law. The role combines independent research, teaching, student supervision, and administration and requires a completed PhD in law with a focus on tax law.",
+   "language": "en",
+   "apply_url": "https://jobs.univie.ac.at/job/University-Assistant-postdoctoral-1/1465899233",
+   "source_url": "https://jobs.univie.ac.at/job/University-Assistant-postdoctoral-1/1465899233",
+   "confidence": 0.924,
+   "first_seen_at": "2026-12-14T19:30:14Z",
+   "deadline_note": null,
+   "visa_note": null,
+   "alternate_sources": [],
+   "salary_min": 5079.5,
+   "salary_max": 5079.5,
+   "salary_currency": "EUR",
+   "salary_period": "year",
+   "salary_raw": "EUR 5.079,50 (full-time basis) (14 times a year)",
+   "tools_required": [],
+   "tools_preferred": [],
+   "min_degree": "phd",
+   "degree_note": null,
+   "start_term": "March 2027",
+   "start_date": "2027-03-01",
+   "kind": "postdoc",
+   "sector": "academic"
+  },
   {
    "id": 582,
    "title": "Postdoctoral Researcher in Natural Capital Economics",
@@ -649,7 +687,7 @@
   {
    "id": 562,
    "title": "Postdoctoral Associate in Behavioral and Experimental Social Science",
-   "institution": "New York University Abu Dhabi",
+   "institution": "NEW YORK UNIVERSITY ABU DHABI",
    "principal_investigator": "Berkay Özcan and Ernesto Reuben",
    "country": "United Arab Emirates",
    "city": "Abu Dhabi",
@@ -660,14 +698,14 @@
    "disciplines": [
     "Behavioral/Experimental Economics",
     "Quantitative Social Sciences",
-    "Econometrics"
+    "Business and Management"
    ],
    "visa": "unknown",
-   "summary": "The role is a fixed-term Postdoctoral Associate position in the Division of Social Science at New York University Abu Dhabi, involving half-time independent research and half-time collaborative research with Professors Berkay Özcan and Ernesto Reuben. It suits applicants with a PhD or expected PhD, expertise in experimental or behavioral research methods, and quantitative analysis experience.",
+   "summary": "The position is a Postdoctoral Associate in Behavioral and Experimental Social Science at NYU Abu Dhabi, focusing on independent and collaborative research with Professors Berkay Özcan and Ernesto Reuben. The role suits candidates with a PhD in economics, management, organizational behavior, sociology, public policy, data science, or a closely related discipline, and experience in experimental or behavioral research methods.",
    "language": "en",
    "apply_url": "https://www.timeshighereducation.com/unijobs/listing/418492/postdoctoral-associate-in-behavioral-and-experimental-social-science?LinkSource=PremiumListing",
    "source_url": "https://www.timeshighereducation.com/unijobs/listing/418492/postdoctoral-associate-in-behavioral-and-experimental-social-science?LinkSource=PremiumListing",
-   "confidence": 0.962,
+   "confidence": 0.993,
    "first_seen_at": "2026-12-08T23:34:39Z",
    "deadline_note": null,
    "visa_note": null,
@@ -1622,8 +1660,8 @@
    "city": null,
    "is_remote": false,
    "duration_years": null,
-   "deadline": "2026-12-23T23:59:59Z",
-   "days_left": 9,
+   "deadline": "2027-01-06T23:59:59Z",
+   "days_left": 23,
    "disciplines": [
     "Labor Economics",
     "Environmental and Energy Economics",
@@ -1638,7 +1676,9 @@
    "first_seen_at": "2026-12-02T13:55:10Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [],
+   "alternate_sources": [
+    "https://jobs.wu.ac.at/Research-and-Teaching-Associate-eng-j2977.html"
+   ],
    "salary_min": 2877.08,
    "salary_max": 2877.08,
    "salary_currency": "EUR",
@@ -9495,47 +9535,6 @@
    "visa_note": null,
    "alternate_sources": [
     "https://theeconomicmisfit.com/2026/09/23/pre-doctoral-research-associate-program-at-the-rodney-l-white-center-for-financial-research-wharton-school-the-university-of-pennsylvania"
-   ],
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_period": null,
-   "salary_raw": null,
-   "tools_required": [],
-   "tools_preferred": [],
-   "min_degree": "unstated",
-   "degree_note": null,
-   "start_term": null,
-   "start_date": null,
-   "kind": "predoc",
-   "sector": "academic"
-  },
-  {
-   "id": 12,
-   "title": "Predoctoral Research Associate",
-   "institution": "New York University-Shanghai, Business Division",
-   "principal_investigator": "Sterling Huang and Chen Li",
-   "country": "United States",
-   "city": null,
-   "is_remote": false,
-   "duration_years": null,
-   "deadline": null,
-   "days_left": null,
-   "disciplines": [
-    "Finance",
-    "Business and Management"
-   ],
-   "visa": "unknown",
-   "summary": "Full-time predoctoral research role at New York University-Shanghai, Business Division, working with Sterling Huang and Chen Li. Research focus: Accounting and Corporate Finance. Application deadline: Rolling.",
-   "language": "en",
-   "apply_url": "https://shanghai-nyu.icims.com/jobs/15898/pre-doctoral-research-associate-in-accounting/job",
-   "source_url": "https://bit.ly/4ruWtLi",
-   "confidence": 0.829,
-   "first_seen_at": "2026-10-03T20:48:21Z",
-   "deadline_note": "Rolling",
-   "visa_note": null,
-   "alternate_sources": [
-    "https://bit.ly/4ruWtLi"
    ],
    "salary_min": null,
    "salary_max": null,
