@@ -1,7 +1,7 @@
 {
   "kind": "economics_phd_admissions_observations",
   "scope": "official_programme_sources_only",
-  "generated_at": "2026-12-14T10:40:44Z",
+  "generated_at": "2026-12-14T19:21:04Z",
   "source": {
     "name": "Economics PhD App Deadlines",
     "author": "Paul L. Tran",
@@ -14657,17 +14657,18 @@
       "programme_id": "de-iwh-doctoral-economics",
       "programme_name": "IWH Doctoral Programme in Economics",
       "application_route_id": "de-iwh-doctoral-economics",
-      "status": "verified",
-      "checked_at": "2026-12-03T17:06:13Z",
-      "deadline_iso": "2027-01-15",
-      "evidence_url": "https://www.iwh-halle.de/en/doctoral-programme/admission/open-calls-for-phd-intake",
-      "evidence_excerpt": "The application deadline is 15 January 2027 (24:00 CET).",
+      "status": "no_explicit_deadline",
+      "checked_at": "2026-12-14T19:21:04Z",
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
       "official_details": {},
       "investigated_urls": [
         "https://www.iwh-halle.de/en/doctoral-programme/admission/open-calls-for-phd-intake",
+        "https://www.iwh-halle.de/en/doctoral-programme/admission/open-calls-for-phd-intake",
         "https://www.iwh-halle.de/en/doctoral-programme/admission/how-to-apply"
       ],
-      "extractor_revision": "2026-12-03-admissions-v26",
+      "extractor_revision": "2026-12-04-admissions-v31",
       "admissions_profile": {
         "version": 1,
         "programme_type": "phd",
@@ -14733,19 +14734,6 @@
             }
           },
           {
-            "field": "tests.gre",
-            "value": "recommended",
-            "label": "GRE encouraged; optional submission",
-            "scope": {},
-            "evidence": {
-              "url": "https://www.iwh-halle.de/en/doctoral-programme/admission/how-to-apply",
-              "excerpt": "Reviewed source summary: GRE encouraged; optional submission",
-              "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public",
-              "review_method": "manual"
-            }
-          },
-          {
             "field": "references.count",
             "value": "2",
             "label": "Two faculty recommendations",
@@ -14774,24 +14762,7 @@
             }
           }
         ],
-        "deadlines": [
-          {
-            "kind": "application",
-            "date": "2027-01-15",
-            "label": "Fall 2027 application cutoff",
-            "scope": {
-              "intake": "2027"
-            },
-            "status": "current",
-            "evidence": {
-              "url": "https://www.iwh-halle.de/en/doctoral-programme/admission/open-calls-for-phd-intake",
-              "excerpt": "The application deadline is 15 January 2027 (24:00 CET).",
-              "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public",
-              "review_method": "manual"
-            }
-          }
-        ],
+        "deadlines": [],
         "partners": [],
         "application_routes": [
           {
@@ -14834,16 +14805,17 @@
       "programme_id": "de-iab-fau-gradab",
       "programme_name": "GradAB labour market research doctorate",
       "application_route_id": "de-iab-fau-gradab",
-      "status": "verified",
-      "checked_at": "2026-12-03T17:06:13Z",
-      "deadline_iso": "2027-03-14",
-      "evidence_url": "https://iab.de/en/gradab/application/",
-      "evidence_excerpt": "Application deadline: 14 March 2027 (there is no deadline for applications of severely disabled candidates)",
+      "status": "no_explicit_deadline",
+      "checked_at": "2026-12-14T19:21:04Z",
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
       "official_details": {},
       "investigated_urls": [
-        "https://iab.de/en/gradab/application/"
+        "https://iab.de/en/gradab/application/",
+        "https://iab.de/en/career/information-for-applicants/"
       ],
-      "extractor_revision": "2026-12-03-admissions-v26",
+      "extractor_revision": "2026-12-04-admissions-v31",
       "admissions_profile": {
         "version": 1,
         "programme_type": "joint_phd",
@@ -14969,24 +14941,7 @@
             }
           }
         ],
-        "deadlines": [
-          {
-            "kind": "application",
-            "date": "2027-03-14",
-            "label": "Regular 2027 programme deadline",
-            "scope": {
-              "intake": "2027"
-            },
-            "status": "current",
-            "evidence": {
-              "url": "https://iab.de/en/gradab/application/",
-              "excerpt": "Application deadline: 14 March 2027 (there is no deadline for applications of severely disabled candidates)",
-              "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public",
-              "review_method": "manual"
-            }
-          }
-        ],
+        "deadlines": [],
         "partners": [
           {
             "name": "IAB",
@@ -15036,84 +14991,22 @@
       "programme_id": "de-kiel-asp-international-economics",
       "programme_name": "Advanced Studies PhD Programme in International Economics",
       "application_route_id": "de-kiel-asp-international-economics",
-      "status": "verified",
-      "checked_at": "2026-12-03T17:06:13Z",
-      "deadline_iso": "2027-01-15",
-      "evidence_url": "https://www.kielinstitut.de/de/institut/advanced-studies-program/how-to-apply/",
-      "evidence_excerpt": "Application deadline: 15 January 2027",
+      "status": "no_explicit_deadline",
+      "checked_at": "2026-12-14T19:21:04Z",
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
       "official_details": {},
       "investigated_urls": [
         "https://www.kielinstitut.de/de/institut/advanced-studies-program/how-to-apply/",
-        "https://www.kielinstitut.de/de/institut/advanced-studies-program",
-        "https://www.kielinstitut.de/de/institut/advanced-studies-program/why-choose-our-program/"
+        "https://www.kielinstitut.de/de/veranstaltungen/individual-asp-courses/",
+        "https://www.kielinstitut.de/institute/advanced-studies-program/how-to-apply/"
       ],
-      "extractor_revision": "2026-12-03-admissions-v26",
+      "extractor_revision": "2026-12-04-admissions-v31",
       "admissions_profile": {
         "version": 1,
         "programme_type": "phd",
         "claims": [
-          {
-            "field": "tests.gre",
-            "value": "recommended",
-            "label": "GRE strongly recommended",
-            "scope": {
-              "intake": "2027"
-            },
-            "evidence": {
-              "url": "https://www.kielinstitut.de/de/institut/advanced-studies-program/how-to-apply/",
-              "excerpt": "Reviewed source summary: GRE strongly recommended",
-              "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public",
-              "review_method": "manual"
-            }
-          },
-          {
-            "field": "tests.english",
-            "value": "required",
-            "label": "TOEFL or IELTS for applicable non-native speakers",
-            "scope": {
-              "intake": "2027"
-            },
-            "evidence": {
-              "url": "https://www.kielinstitut.de/de/institut/advanced-studies-program/how-to-apply/",
-              "excerpt": "Reviewed source summary: TOEFL or IELTS for applicable non-native speakers",
-              "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public",
-              "review_method": "manual"
-            }
-          },
-          {
-            "field": "tests.english.exemption",
-            "value": "not_required",
-            "label": "At least one year of English-speaking university study",
-            "scope": {
-              "intake": "2027",
-              "applicant_group": "At least one year at an English-speaking university"
-            },
-            "evidence": {
-              "url": "https://www.kielinstitut.de/de/institut/advanced-studies-program/how-to-apply/",
-              "excerpt": "Reviewed source summary: At least one year of English-speaking university study",
-              "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public",
-              "review_method": "manual"
-            }
-          },
-          {
-            "field": "tests.english.exemption",
-            "value": "not_required",
-            "label": "Native English speakers exempt",
-            "scope": {
-              "intake": "2027",
-              "applicant_group": "Native English speaker"
-            },
-            "evidence": {
-              "url": "https://www.kielinstitut.de/de/institut/advanced-studies-program/how-to-apply/",
-              "excerpt": "Reviewed source summary: Native English speakers exempt",
-              "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public",
-              "review_method": "manual"
-            }
-          },
           {
             "field": "references.count",
             "value": "2",
@@ -15223,24 +15116,7 @@
             }
           }
         ],
-        "deadlines": [
-          {
-            "kind": "application",
-            "date": "2027-01-15",
-            "label": "September 2027 entry",
-            "scope": {
-              "intake": "2027"
-            },
-            "status": "current",
-            "evidence": {
-              "url": "https://www.kielinstitut.de/de/institut/advanced-studies-program/how-to-apply/",
-              "excerpt": "Application deadline: 15 January 2027",
-              "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public",
-              "review_method": "manual"
-            }
-          }
-        ],
+        "deadlines": [],
         "partners": [],
         "application_routes": []
       }
@@ -15253,45 +15129,22 @@
       "programme_id": "de-rgs-econ",
       "programme_name": "RGS Econ PhD Programme",
       "application_route_id": "de-rgs-econ",
-      "status": "verified",
-      "checked_at": "2026-12-03T17:06:13Z",
-      "deadline_iso": "2027-03-14",
-      "evidence_url": "https://www.rgs-econ.org/",
-      "evidence_excerpt": "Join the 2027 RGS Econ PhD Program. Application deadline: March 14, 2027",
-      "official_details": {
-        "institution_country": {
-          "value": "Germany",
-          "evidence_url": "https://www.rgs-econ.org/",
-          "evidence_excerpt": "Germany",
-          "checked_at": "2026-12-03T17:06:13Z"
-        }
-      },
+      "status": "no_explicit_deadline",
+      "checked_at": "2026-12-14T19:21:04Z",
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "official_details": {},
       "investigated_urls": [
-        "https://www.rgs-econ.org/"
+        "https://www.rgs-econ.org/",
+        "https://www.rgs-econ.org/application"
       ],
-      "extractor_revision": "2026-12-03-admissions-v26",
+      "extractor_revision": "2026-12-04-admissions-v31",
       "admissions_profile": {
         "version": 1,
         "programme_type": "phd",
         "claims": [],
-        "deadlines": [
-          {
-            "kind": "application",
-            "date": "2027-03-14",
-            "label": "2027 RGS Econ cohort",
-            "scope": {
-              "intake": "2027"
-            },
-            "status": "current",
-            "evidence": {
-              "url": "https://www.rgs-econ.org/",
-              "excerpt": "Join the 2027 RGS Econ PhD Program. Application deadline: March 14, 2027",
-              "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public",
-              "review_method": "manual"
-            }
-          }
-        ],
+        "deadlines": [],
         "partners": [
           {
             "name": "Ruhr-Universität Bochum",
@@ -15357,73 +15210,21 @@
         "https://berlinschoolofeconomics.de/phd-program/application",
         "https://applications.berlinschoolofeconomics.de/"
       ],
-      "status": "verified",
-      "checked_at": "2026-12-03T17:06:13Z",
-      "deadline_iso": "2027-01-15",
-      "evidence_url": "https://www.rfberlin.com/job/phd-27/",
-      "evidence_excerpt": "Doctoral Student in Applied/Labour Economics 2027. Deadline: 15 January 2027",
-      "official_details": {
-        "institution_country": {
-          "value": "Germany",
-          "evidence_url": "https://www.rfberlin.com/job/phd-27/",
-          "evidence_excerpt": "Location: Berlin, Germany",
-          "checked_at": "2026-12-03T17:06:13Z"
-        }
-      },
+      "status": "no_explicit_deadline",
+      "checked_at": "2026-12-14T19:21:04Z",
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "official_details": {},
       "investigated_urls": [
-        "https://www.rfberlin.com/job/phd-27/"
+        "https://www.rfberlin.com/job/phd-27/",
+        "https://www.rfberlin.com/contact/"
       ],
-      "extractor_revision": "2026-12-03-admissions-v26",
+      "extractor_revision": "2026-12-04-admissions-v31",
       "admissions_profile": {
         "version": 1,
         "programme_type": "doctoral_track",
         "claims": [
-          {
-            "field": "tests.gre",
-            "value": "recommended",
-            "label": "GRE strongly encouraged, not compulsory",
-            "scope": {
-              "intake": "2027"
-            },
-            "evidence": {
-              "url": "https://www.rfberlin.com/job/phd-27/",
-              "excerpt": "Reviewed source summary: GRE strongly encouraged, not compulsory",
-              "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public",
-              "review_method": "manual"
-            }
-          },
-          {
-            "field": "tests.english",
-            "value": "required",
-            "label": "Non-native speakers provide TOEFL or IELTS",
-            "scope": {
-              "intake": "2027"
-            },
-            "evidence": {
-              "url": "https://www.rfberlin.com/job/phd-27/",
-              "excerpt": "Reviewed source summary: Non-native speakers provide TOEFL or IELTS",
-              "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public",
-              "review_method": "manual"
-            }
-          },
-          {
-            "field": "tests.english.exemption",
-            "value": "not_required",
-            "label": "English-speaking degree or at least one year of study",
-            "scope": {
-              "intake": "2027",
-              "applicant_group": "English-speaking university degree or one year of study"
-            },
-            "evidence": {
-              "url": "https://www.rfberlin.com/job/phd-27/",
-              "excerpt": "Reviewed source summary: English-speaking degree or at least one year of study",
-              "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public",
-              "review_method": "manual"
-            }
-          },
           {
             "field": "eligibility.degree",
             "value": "master",
@@ -15470,24 +15271,7 @@
             }
           }
         ],
-        "deadlines": [
-          {
-            "kind": "application",
-            "date": "2027-01-15",
-            "label": "2027 BSE application with RFBerlin preference",
-            "scope": {
-              "intake": "2027"
-            },
-            "status": "current",
-            "evidence": {
-              "url": "https://www.rfberlin.com/job/phd-27/",
-              "excerpt": "Doctoral Student in Applied/Labour Economics 2027. Deadline: 15 January 2027",
-              "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public",
-              "review_method": "manual"
-            }
-          }
-        ],
+        "deadlines": [],
         "partners": [
           {
             "name": "RFBerlin",
@@ -15672,16 +15456,17 @@
       "official_partner_urls": [
         "https://cgs.uni-koeln.de/en/economics/phd-programme"
       ],
-      "status": "verified",
-      "checked_at": "2026-12-03T17:06:13Z",
-      "deadline_iso": "2027-03-15",
-      "evidence_url": "https://www.econ.mpg.de/419085/application",
-      "evidence_excerpt": "until March 15th 2027",
+      "status": "no_explicit_deadline",
+      "checked_at": "2026-12-14T19:21:04Z",
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
       "official_details": {},
       "investigated_urls": [
-        "https://www.econ.mpg.de/419085/application"
+        "https://www.econ.mpg.de/419085/application",
+        "https://www.econ.mpg.de/419085/application?print=yes"
       ],
-      "extractor_revision": "2026-12-03-admissions-v26",
+      "extractor_revision": "2026-12-04-admissions-v31",
       "admissions_profile": {
         "version": 1,
         "programme_type": "phd",
@@ -15702,24 +15487,7 @@
             }
           }
         ],
-        "deadlines": [
-          {
-            "kind": "application",
-            "date": "2027-03-15",
-            "label": "October 2027 PhD stage application window ends",
-            "scope": {
-              "intake": "2027"
-            },
-            "status": "current",
-            "evidence": {
-              "url": "https://www.econ.mpg.de/419085/application",
-              "excerpt": "The next application round for the academic year starting October 2027 will start December 15th 2026 until March 15th 2027.",
-              "checked_at": "2026-12-03T17:06:13Z",
-              "kind": "official_public",
-              "review_method": "manual"
-            }
-          }
-        ],
+        "deadlines": [],
         "partners": [],
         "application_routes": [
           {

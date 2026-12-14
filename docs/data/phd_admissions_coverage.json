@@ -1,31 +1,31 @@
 {
   "kind": "economics_phd_admissions_coverage_audit",
-  "audited_at": "2026-12-14T10:40:44Z",
-  "catalogue_generated_at": "2026-12-14T10:40:44Z",
+  "audited_at": "2026-12-14T19:21:09Z",
+  "catalogue_generated_at": "2026-12-14T19:21:04Z",
   "scope": "stored_evidence_only_no_network",
   "metadata_issues": [],
   "unexpected_observations": [],
   "summary": {
     "total_programmes": 463,
-    "current_confirmed_deadlines": 64,
-    "remaining_programmes": 399,
+    "current_confirmed_deadlines": 58,
+    "remaining_programmes": 405,
     "all_programmes_have_current_deadlines": false,
     "programmes_with_reviewed_sources": 323,
-    "reviewed_source_count": 808,
+    "reviewed_source_count": 812,
     "status_counts": {
       "ambiguous_deadline": 3,
       "fetch_failed": 42,
-      "no_explicit_deadline": 256,
+      "no_explicit_deadline": 262,
       "robots_disallowed": 3,
       "robots_unavailable": 94,
       "stale": 1,
-      "verified": 64
+      "verified": 58
     },
     "reason_counts": {
       "ambiguous_deadline": 3,
-      "current_deadline": 64,
+      "current_deadline": 58,
       "fetch_failed": 42,
-      "no_explicit_deadline": 256,
+      "no_explicit_deadline": 262,
       "robots_disallowed": 3,
       "robots_unavailable": 94,
       "stale": 1
@@ -10479,108 +10479,121 @@
       "programme_id": "de-iwh-doctoral-economics",
       "country_code": "DE",
       "official_programme_url": "https://www.iwh-halle.de/en/doctoral-programme/admission/open-calls-for-phd-intake",
-      "status": "verified",
-      "current_deadline_confirmed": true,
-      "reason": "current_deadline",
-      "issues": [],
-      "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-12-03T17:06:13Z",
-      "next_scheduled_check_due_at": "2026-12-14T17:06:13Z",
-      "deadline_iso": "2027-01-15",
-      "evidence_url": "https://www.iwh-halle.de/en/doctoral-programme/admission/open-calls-for-phd-intake",
-      "evidence_excerpt": "The application deadline is 15 January 2027 (24:00 CET).",
+      "status": "no_explicit_deadline",
+      "current_deadline_confirmed": false,
+      "reason": "no_explicit_deadline",
+      "issues": [
+        "no_explicit_deadline"
+      ],
+      "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
+      "checked_at": "2026-12-14T19:21:04Z",
+      "next_scheduled_check_due_at": "2026-12-25T19:21:04Z",
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
       "reviewed_source_count": 2,
       "investigated_urls": [
         "https://www.iwh-halle.de/en/doctoral-programme/admission/how-to-apply",
         "https://www.iwh-halle.de/en/doctoral-programme/admission/open-calls-for-phd-intake"
       ],
-      "extractor_revision": "2026-12-03-admissions-v26"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "Institute for Employment Research (IAB) / FAU",
       "programme_id": "de-iab-fau-gradab",
       "country_code": "DE",
       "official_programme_url": "https://iab.de/en/gradab/application/",
-      "status": "verified",
-      "current_deadline_confirmed": true,
-      "reason": "current_deadline",
-      "issues": [],
-      "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-12-03T17:06:13Z",
-      "next_scheduled_check_due_at": "2026-12-14T17:06:13Z",
-      "deadline_iso": "2027-03-14",
-      "evidence_url": "https://iab.de/en/gradab/application/",
-      "evidence_excerpt": "Application deadline: 14 March 2027 (there is no deadline for applications of severely disabled candidates)",
-      "reviewed_source_count": 1,
+      "status": "no_explicit_deadline",
+      "current_deadline_confirmed": false,
+      "reason": "no_explicit_deadline",
+      "issues": [
+        "no_explicit_deadline"
+      ],
+      "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
+      "checked_at": "2026-12-14T19:21:04Z",
+      "next_scheduled_check_due_at": "2026-12-25T19:21:04Z",
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 2,
       "investigated_urls": [
+        "https://iab.de/en/career/information-for-applicants/",
         "https://iab.de/en/gradab/application/"
       ],
-      "extractor_revision": "2026-12-03-admissions-v26"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "Kiel Institute for the World Economy",
       "programme_id": "de-kiel-asp-international-economics",
       "country_code": "DE",
       "official_programme_url": "https://www.kielinstitut.de/de/institut/advanced-studies-program/how-to-apply/",
-      "status": "verified",
-      "current_deadline_confirmed": true,
-      "reason": "current_deadline",
-      "issues": [],
-      "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-12-03T17:06:13Z",
-      "next_scheduled_check_due_at": "2026-12-14T17:06:13Z",
-      "deadline_iso": "2027-01-15",
-      "evidence_url": "https://www.kielinstitut.de/de/institut/advanced-studies-program/how-to-apply/",
-      "evidence_excerpt": "Application deadline: 15 January 2027",
+      "status": "no_explicit_deadline",
+      "current_deadline_confirmed": false,
+      "reason": "no_explicit_deadline",
+      "issues": [
+        "no_explicit_deadline"
+      ],
+      "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
+      "checked_at": "2026-12-14T19:21:04Z",
+      "next_scheduled_check_due_at": "2026-12-25T19:21:04Z",
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
       "reviewed_source_count": 3,
       "investigated_urls": [
-        "https://www.kielinstitut.de/de/institut/advanced-studies-program",
         "https://www.kielinstitut.de/de/institut/advanced-studies-program/how-to-apply/",
-        "https://www.kielinstitut.de/de/institut/advanced-studies-program/why-choose-our-program/"
+        "https://www.kielinstitut.de/de/veranstaltungen/individual-asp-courses/",
+        "https://www.kielinstitut.de/institute/advanced-studies-program/how-to-apply/"
       ],
-      "extractor_revision": "2026-12-03-admissions-v26"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "Ruhr Graduate School in Economics",
       "programme_id": "de-rgs-econ",
       "country_code": "DE",
       "official_programme_url": "https://www.rgs-econ.org/",
-      "status": "verified",
-      "current_deadline_confirmed": true,
-      "reason": "current_deadline",
-      "issues": [],
-      "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-12-03T17:06:13Z",
-      "next_scheduled_check_due_at": "2026-12-14T17:06:13Z",
-      "deadline_iso": "2027-03-14",
-      "evidence_url": "https://www.rgs-econ.org/",
-      "evidence_excerpt": "Join the 2027 RGS Econ PhD Program. Application deadline: March 14, 2027",
-      "reviewed_source_count": 1,
-      "investigated_urls": [
-        "https://www.rgs-econ.org/"
+      "status": "no_explicit_deadline",
+      "current_deadline_confirmed": false,
+      "reason": "no_explicit_deadline",
+      "issues": [
+        "no_explicit_deadline"
       ],
-      "extractor_revision": "2026-12-03-admissions-v26"
+      "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
+      "checked_at": "2026-12-14T19:21:04Z",
+      "next_scheduled_check_due_at": "2026-12-25T19:21:04Z",
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 2,
+      "investigated_urls": [
+        "https://www.rgs-econ.org/",
+        "https://www.rgs-econ.org/application"
+      ],
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "RFBerlin",
       "programme_id": "de-rfberlin-applied-labour-economics",
       "country_code": "DE",
       "official_programme_url": "https://www.rfberlin.com/job/phd-27/",
-      "status": "verified",
-      "current_deadline_confirmed": true,
-      "reason": "current_deadline",
-      "issues": [],
-      "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-12-03T17:06:13Z",
-      "next_scheduled_check_due_at": "2026-12-14T17:06:13Z",
-      "deadline_iso": "2027-01-15",
-      "evidence_url": "https://www.rfberlin.com/job/phd-27/",
-      "evidence_excerpt": "Doctoral Student in Applied/Labour Economics 2027. Deadline: 15 January 2027",
-      "reviewed_source_count": 1,
+      "status": "no_explicit_deadline",
+      "current_deadline_confirmed": false,
+      "reason": "no_explicit_deadline",
+      "issues": [
+        "no_explicit_deadline"
+      ],
+      "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
+      "checked_at": "2026-12-14T19:21:04Z",
+      "next_scheduled_check_due_at": "2026-12-25T19:21:04Z",
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 2,
       "investigated_urls": [
+        "https://www.rfberlin.com/contact/",
         "https://www.rfberlin.com/job/phd-27/"
       ],
-      "extractor_revision": "2026-12-03-admissions-v26"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "Max Planck Institute for the Study of Societies",
@@ -10608,21 +10621,24 @@
       "programme_id": "de-imprs-behavioral-economics",
       "country_code": "DE",
       "official_programme_url": "https://www.econ.mpg.de/419085/application",
-      "status": "verified",
-      "current_deadline_confirmed": true,
-      "reason": "current_deadline",
-      "issues": [],
-      "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-12-03T17:06:13Z",
-      "next_scheduled_check_due_at": "2026-12-14T17:06:13Z",
-      "deadline_iso": "2027-03-15",
-      "evidence_url": "https://www.econ.mpg.de/419085/application",
-      "evidence_excerpt": "until March 15th 2027",
-      "reviewed_source_count": 1,
-      "investigated_urls": [
-        "https://www.econ.mpg.de/419085/application"
+      "status": "no_explicit_deadline",
+      "current_deadline_confirmed": false,
+      "reason": "no_explicit_deadline",
+      "issues": [
+        "no_explicit_deadline"
       ],
-      "extractor_revision": "2026-12-03-admissions-v26"
+      "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
+      "checked_at": "2026-12-14T19:21:04Z",
+      "next_scheduled_check_due_at": "2026-12-25T19:21:04Z",
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 2,
+      "investigated_urls": [
+        "https://www.econ.mpg.de/419085/application",
+        "https://www.econ.mpg.de/419085/application?print=yes"
+      ],
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "Max Planck Institute for Demographic Research",
