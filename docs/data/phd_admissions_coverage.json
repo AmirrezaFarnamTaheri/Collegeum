@@ -1,7 +1,7 @@
 {
   "kind": "economics_phd_admissions_coverage_audit",
-  "audited_at": "2026-12-14T19:21:09Z",
-  "catalogue_generated_at": "2026-12-14T19:21:04Z",
+  "audited_at": "2026-12-15T06:39:51Z",
+  "catalogue_generated_at": "2026-12-15T06:39:48Z",
   "scope": "stored_evidence_only_no_network",
   "metadata_issues": [],
   "unexpected_observations": [],
@@ -959,14 +959,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-12-03T20:59:35Z",
-      "next_scheduled_check_due_at": "2026-12-14T20:59:35Z",
+      "checked_at": "2026-12-15T06:39:48Z",
+      "next_scheduled_check_due_at": "2026-12-26T06:39:48Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "City St George's, University of London",
@@ -1092,14 +1092,14 @@
         "fetch_failed"
       ],
       "next_action": "Check whether the official URL moved or needs an alternative readable university page.",
-      "checked_at": "2026-12-04T04:20:13Z",
-      "next_scheduled_check_due_at": "2026-12-15T04:20:13Z",
+      "checked_at": "2026-12-15T06:39:48Z",
+      "next_scheduled_check_due_at": "2026-12-26T06:39:48Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "Complutesnse University of Madrid",
@@ -1666,14 +1666,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-12-03T20:59:35Z",
-      "next_scheduled_check_due_at": "2026-12-14T20:59:35Z",
+      "checked_at": "2026-12-15T06:39:48Z",
+      "next_scheduled_check_due_at": "2026-12-26T06:39:48Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "Florida State University",
@@ -2035,14 +2035,14 @@
         "fetch_failed"
       ],
       "next_action": "Check whether the official URL moved or needs an alternative readable university page.",
-      "checked_at": "2026-12-04T04:20:13Z",
-      "next_scheduled_check_due_at": "2026-12-15T04:20:13Z",
+      "checked_at": "2026-12-15T06:39:48Z",
+      "next_scheduled_check_due_at": "2026-12-26T06:39:48Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "Hebrew University of Jerusalem",
@@ -3686,14 +3686,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-12-03T20:59:35Z",
-      "next_scheduled_check_due_at": "2026-12-14T20:59:35Z",
+      "checked_at": "2026-12-15T06:39:48Z",
+      "next_scheduled_check_due_at": "2026-12-26T06:39:48Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "Oklahoma State University",
@@ -4469,14 +4469,14 @@
         "fetch_failed"
       ],
       "next_action": "Check whether the official URL moved or needs an alternative readable university page.",
-      "checked_at": "2026-12-03T20:59:35Z",
-      "next_scheduled_check_due_at": "2026-12-14T20:59:35Z",
+      "checked_at": "2026-12-15T06:39:48Z",
+      "next_scheduled_check_due_at": "2026-12-26T06:39:48Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "Singapore Management University",
@@ -5102,14 +5102,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-12-04T04:20:13Z",
-      "next_scheduled_check_due_at": "2026-12-15T04:20:13Z",
+      "checked_at": "2026-12-15T06:39:48Z",
+      "next_scheduled_check_due_at": "2026-12-26T06:39:48Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "UC, Merced",
@@ -5515,14 +5515,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-12-03T20:59:35Z",
-      "next_scheduled_check_due_at": "2026-12-14T20:59:35Z",
+      "checked_at": "2026-12-15T06:39:48Z",
+      "next_scheduled_check_due_at": "2026-12-26T06:39:48Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "University of Alabama",
@@ -8361,14 +8361,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-12-03T20:59:35Z",
-      "next_scheduled_check_due_at": "2026-12-14T20:59:35Z",
+      "checked_at": "2026-12-15T06:39:48Z",
+      "next_scheduled_check_due_at": "2026-12-26T06:39:48Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "University of Oregon",
@@ -8949,14 +8949,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-12-03T20:59:35Z",
-      "next_scheduled_check_due_at": "2026-12-14T20:59:35Z",
+      "checked_at": "2026-12-15T06:39:48Z",
+      "next_scheduled_check_due_at": "2026-12-26T06:39:48Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "University of Southern California",
@@ -9213,14 +9213,14 @@
         "fetch_failed"
       ],
       "next_action": "Check whether the official URL moved or needs an alternative readable university page.",
-      "checked_at": "2026-12-03T20:59:35Z",
-      "next_scheduled_check_due_at": "2026-12-14T20:59:35Z",
+      "checked_at": "2026-12-15T06:39:48Z",
+      "next_scheduled_check_due_at": "2026-12-26T06:39:48Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "University of Tennessee, Knoxville",
@@ -9589,14 +9589,14 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-12-03T20:59:35Z",
-      "next_scheduled_check_due_at": "2026-12-14T20:59:35Z",
+      "checked_at": "2026-12-15T06:39:48Z",
+      "next_scheduled_check_due_at": "2026-12-26T06:39:48Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "reviewed_source_count": 0,
       "investigated_urls": [],
-      "extractor_revision": "2026-12-01-admissions-v25"
+      "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
       "institution": "University of Virginia",
