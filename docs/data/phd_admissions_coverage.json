@@ -1,34 +1,34 @@
 {
   "kind": "economics_phd_admissions_coverage_audit",
-  "audited_at": "2026-12-15T23:11:34Z",
-  "catalogue_generated_at": "2026-12-15T23:11:11Z",
+  "audited_at": "2026-12-16T03:48:31Z",
+  "catalogue_generated_at": "2026-12-16T03:48:09Z",
   "scope": "stored_evidence_only_no_network",
   "metadata_issues": [],
   "unexpected_observations": [],
   "summary": {
     "total_programmes": 463,
-    "current_confirmed_deadlines": 58,
-    "remaining_programmes": 405,
+    "current_confirmed_deadlines": 50,
+    "remaining_programmes": 413,
     "all_programmes_have_current_deadlines": false,
-    "programmes_with_reviewed_sources": 327,
-    "reviewed_source_count": 821,
+    "programmes_with_reviewed_sources": 317,
+    "reviewed_source_count": 791,
     "status_counts": {
       "ambiguous_deadline": 3,
       "fetch_failed": 38,
-      "no_explicit_deadline": 266,
+      "no_explicit_deadline": 264,
       "robots_disallowed": 3,
-      "robots_unavailable": 94,
-      "stale": 1,
-      "verified": 58
+      "robots_unavailable": 96,
+      "stale": 9,
+      "verified": 50
     },
     "reason_counts": {
       "ambiguous_deadline": 3,
-      "current_deadline": 58,
+      "current_deadline": 50,
       "fetch_failed": 38,
-      "no_explicit_deadline": 266,
+      "no_explicit_deadline": 264,
       "robots_disallowed": 3,
-      "robots_unavailable": 94,
-      "stale": 1
+      "robots_unavailable": 96,
+      "stale": 9
     }
   },
   "programmes": [
@@ -771,23 +771,20 @@
       "programme_id": "us-carnegie-mellon-university-economics-phd",
       "country_code": "US",
       "official_programme_url": "https://www.cmu.edu/tepper/programs/phd/admissions/index.html",
-      "status": "verified",
-      "current_deadline_confirmed": true,
-      "reason": "current_deadline",
-      "issues": [],
-      "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
+      "status": "stale",
+      "current_deadline_confirmed": false,
+      "reason": "stale",
+      "issues": [
+        "stale"
+      ],
+      "next_action": "Refresh the official source before displaying a confirmed date.",
       "checked_at": "2026-12-10T09:34:45Z",
       "next_scheduled_check_due_at": "2026-12-21T09:34:45Z",
-      "deadline_iso": "2026-12-15",
-      "evidence_url": "https://www.cmu.edu/tepper/programs/phd/admissions",
-      "evidence_excerpt": "Tepper Economics Ph.D. application: The application site will remain open until December 15, 2026.",
-      "reviewed_source_count": 4,
-      "investigated_urls": [
-        "https://www.cmu.edu/admission/majors-programs",
-        "https://www.cmu.edu/graduate/prospective/",
-        "https://www.cmu.edu/sfs/",
-        "https://www.cmu.edu/tepper/programs/phd/admissions"
-      ],
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
       "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
@@ -1203,8 +1200,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-04T18:09:19Z",
-      "next_scheduled_check_due_at": "2026-12-15T18:09:19Z",
+      "checked_at": "2026-12-16T03:48:09Z",
+      "next_scheduled_check_due_at": "2026-12-27T03:48:09Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -1228,8 +1225,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-04T18:09:19Z",
-      "next_scheduled_check_due_at": "2026-12-15T18:09:19Z",
+      "checked_at": "2026-12-16T03:48:09Z",
+      "next_scheduled_check_due_at": "2026-12-27T03:48:09Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -1253,8 +1250,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-04T18:09:19Z",
-      "next_scheduled_check_due_at": "2026-12-15T18:09:19Z",
+      "checked_at": "2026-12-16T03:48:09Z",
+      "next_scheduled_check_due_at": "2026-12-27T03:48:09Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -1312,23 +1309,20 @@
       "programme_id": "us-drexel-university-economics-phd",
       "country_code": "US",
       "official_programme_url": "https://www.lebow.drexel.edu/admissions/doctorate/admission-standards",
-      "status": "verified",
-      "current_deadline_confirmed": true,
-      "reason": "current_deadline",
-      "issues": [],
-      "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
+      "status": "stale",
+      "current_deadline_confirmed": false,
+      "reason": "stale",
+      "issues": [
+        "stale"
+      ],
+      "next_action": "Refresh the official source before displaying a confirmed date.",
       "checked_at": "2026-12-10T09:34:45Z",
       "next_scheduled_check_due_at": "2026-12-21T09:34:45Z",
-      "deadline_iso": "2026-12-15",
-      "evidence_url": "https://www.lebow.drexel.edu/admissions/doctorate/admission-standards",
-      "evidence_excerpt": "Dec. 15, 2026 — Application deadline for Fall 2027",
-      "reviewed_source_count": 4,
-      "investigated_urls": [
-        "https://www.lebow.drexel.edu/admissions/doctorate/admission-standards",
-        "https://www.lebow.drexel.edu/admissions/doctorate/information-request",
-        "https://www.lebow.drexel.edu/admissions/doctorate/online-application",
-        "https://www.lebow.drexel.edu/admissions/doctorate/phd-admissions/assistantships-and-financial-aid"
-      ],
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
       "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
@@ -1454,8 +1448,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-04T18:09:19Z",
-      "next_scheduled_check_due_at": "2026-12-15T18:09:19Z",
+      "checked_at": "2026-12-16T03:48:09Z",
+      "next_scheduled_check_due_at": "2026-12-27T03:48:09Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -1477,8 +1471,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-04T18:09:19Z",
-      "next_scheduled_check_due_at": "2026-12-15T18:09:19Z",
+      "checked_at": "2026-12-16T03:48:09Z",
+      "next_scheduled_check_due_at": "2026-12-27T03:48:09Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -1525,8 +1519,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-04T18:09:19Z",
-      "next_scheduled_check_due_at": "2026-12-15T18:09:19Z",
+      "checked_at": "2026-12-16T03:48:09Z",
+      "next_scheduled_check_due_at": "2026-12-27T03:48:09Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -1548,8 +1542,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-04T18:09:19Z",
-      "next_scheduled_check_due_at": "2026-12-15T18:09:19Z",
+      "checked_at": "2026-12-16T03:48:09Z",
+      "next_scheduled_check_due_at": "2026-12-27T03:48:09Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -1594,8 +1588,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-04T18:09:19Z",
-      "next_scheduled_check_due_at": "2026-12-15T18:09:19Z",
+      "checked_at": "2026-12-16T03:48:09Z",
+      "next_scheduled_check_due_at": "2026-12-27T03:48:09Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -1640,8 +1634,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-04T18:09:19Z",
-      "next_scheduled_check_due_at": "2026-12-15T18:09:19Z",
+      "checked_at": "2026-12-16T03:48:09Z",
+      "next_scheduled_check_due_at": "2026-12-27T03:48:09Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -1722,23 +1716,20 @@
       "programme_id": "be-free-university-of-brussels-economics-phd",
       "country_code": "BE",
       "official_programme_url": "https://ecares.ulb.be/phd/apply/",
-      "status": "no_explicit_deadline",
+      "status": "robots_unavailable",
       "current_deadline_confirmed": false,
-      "reason": "no_explicit_deadline",
+      "reason": "robots_unavailable",
       "issues": [
-        "no_explicit_deadline"
+        "robots_unavailable"
       ],
-      "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-04T18:09:19Z",
-      "next_scheduled_check_due_at": "2026-12-15T18:09:19Z",
+      "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
+      "checked_at": "2026-12-16T03:48:09Z",
+      "next_scheduled_check_due_at": "2026-12-27T03:48:09Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "reviewed_source_count": 2,
-      "investigated_urls": [
-        "https://ecares.ulb.be/phd/apply/",
-        "https://ecares.ulb.be/phd/funding-fees/"
-      ],
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
       "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
@@ -1795,8 +1786,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-04T18:09:19Z",
-      "next_scheduled_check_due_at": "2026-12-15T18:09:19Z",
+      "checked_at": "2026-12-16T03:48:09Z",
+      "next_scheduled_check_due_at": "2026-12-27T03:48:09Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -1821,8 +1812,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-04T18:09:19Z",
-      "next_scheduled_check_due_at": "2026-12-15T18:09:19Z",
+      "checked_at": "2026-12-16T03:48:09Z",
+      "next_scheduled_check_due_at": "2026-12-27T03:48:09Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -1846,8 +1837,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-04T18:09:19Z",
-      "next_scheduled_check_due_at": "2026-12-15T18:09:19Z",
+      "checked_at": "2026-12-16T03:48:09Z",
+      "next_scheduled_check_due_at": "2026-12-27T03:48:09Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -1872,8 +1863,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-04T18:09:19Z",
-      "next_scheduled_check_due_at": "2026-12-15T18:09:19Z",
+      "checked_at": "2026-12-16T03:48:09Z",
+      "next_scheduled_check_due_at": "2026-12-27T03:48:09Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -1897,8 +1888,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-04T18:09:19Z",
-      "next_scheduled_check_due_at": "2026-12-15T18:09:19Z",
+      "checked_at": "2026-12-16T03:48:09Z",
+      "next_scheduled_check_due_at": "2026-12-27T03:48:09Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -1920,8 +1911,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-04T18:09:19Z",
-      "next_scheduled_check_due_at": "2026-12-15T18:09:19Z",
+      "checked_at": "2026-12-16T03:48:09Z",
+      "next_scheduled_check_due_at": "2026-12-27T03:48:09Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -1943,8 +1934,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-04T18:09:19Z",
-      "next_scheduled_check_due_at": "2026-12-15T18:09:19Z",
+      "checked_at": "2026-12-16T03:48:09Z",
+      "next_scheduled_check_due_at": "2026-12-27T03:48:09Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -2053,8 +2044,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-04T18:09:19Z",
-      "next_scheduled_check_due_at": "2026-12-15T18:09:19Z",
+      "checked_at": "2026-12-16T03:48:09Z",
+      "next_scheduled_check_due_at": "2026-12-27T03:48:09Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -2076,8 +2067,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-04T18:09:19Z",
-      "next_scheduled_check_due_at": "2026-12-15T18:09:19Z",
+      "checked_at": "2026-12-16T03:48:09Z",
+      "next_scheduled_check_due_at": "2026-12-27T03:48:09Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -2169,8 +2160,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-04T18:09:19Z",
-      "next_scheduled_check_due_at": "2026-12-15T18:09:19Z",
+      "checked_at": "2026-12-16T03:48:09Z",
+      "next_scheduled_check_due_at": "2026-12-27T03:48:09Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -2238,8 +2229,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-04T18:09:19Z",
-      "next_scheduled_check_due_at": "2026-12-15T18:09:19Z",
+      "checked_at": "2026-12-16T03:48:09Z",
+      "next_scheduled_check_due_at": "2026-12-27T03:48:09Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -2281,22 +2272,20 @@
       "programme_id": "hk-hong-kong-shue-yan-university-economics-phd",
       "country_code": "HK",
       "official_programme_url": "https://ef.hksyu.edu/Programmes/M.Phil.-Ph.D.-in-Economics",
-      "status": "no_explicit_deadline",
+      "status": "robots_unavailable",
       "current_deadline_confirmed": false,
-      "reason": "no_explicit_deadline",
+      "reason": "robots_unavailable",
       "issues": [
-        "no_explicit_deadline"
+        "robots_unavailable"
       ],
-      "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-04T18:09:19Z",
-      "next_scheduled_check_due_at": "2026-12-15T18:09:19Z",
+      "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
+      "checked_at": "2026-12-16T03:48:09Z",
+      "next_scheduled_check_due_at": "2026-12-27T03:48:09Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "reviewed_source_count": 1,
-      "investigated_urls": [
-        "https://ef.hksyu.edu/Programmes/M.Phil.-Ph.D.-in-Economics"
-      ],
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
       "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
@@ -2334,8 +2323,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-04T18:09:19Z",
-      "next_scheduled_check_due_at": "2026-12-15T18:09:19Z",
+      "checked_at": "2026-12-16T03:48:09Z",
+      "next_scheduled_check_due_at": "2026-12-27T03:48:09Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -2357,8 +2346,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-04T18:09:19Z",
-      "next_scheduled_check_due_at": "2026-12-15T18:09:19Z",
+      "checked_at": "2026-12-16T03:48:09Z",
+      "next_scheduled_check_due_at": "2026-12-27T03:48:09Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -2381,8 +2370,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-04T18:09:19Z",
-      "next_scheduled_check_due_at": "2026-12-15T18:09:19Z",
+      "checked_at": "2026-12-16T03:48:09Z",
+      "next_scheduled_check_due_at": "2026-12-27T03:48:09Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -3029,22 +3018,20 @@
       "programme_id": "us-massachusetts-institute-of-technology-economics-phd",
       "country_code": "US",
       "official_programme_url": "https://economics.mit.edu/academic-programs/phd-program/admissions",
-      "status": "verified",
-      "current_deadline_confirmed": true,
-      "reason": "current_deadline",
-      "issues": [],
-      "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
+      "status": "stale",
+      "current_deadline_confirmed": false,
+      "reason": "stale",
+      "issues": [
+        "stale"
+      ],
+      "next_action": "Refresh the official source before displaying a confirmed date.",
       "checked_at": "2026-12-10T02:59:06Z",
       "next_scheduled_check_due_at": "2026-12-21T02:59:06Z",
-      "deadline_iso": "2026-12-15",
-      "evidence_url": "https://economics.mit.edu/academic-programs/phd-program/admissions",
-      "evidence_excerpt": "mber. The application for a September 2027 start is now available at the MIT Application Management portal through December 15, 2026. Your application i",
-      "reviewed_source_count": 3,
-      "investigated_urls": [
-        "https://economics.mit.edu/academic-programs/phd-program/admissions",
-        "https://economics.mit.edu/academic-programs/phd-program/admissions-faq",
-        "https://economics.mit.edu/contact"
-      ],
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
       "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
@@ -3568,23 +3555,20 @@
       "programme_id": "us-northwestern-university-economics-phd",
       "country_code": "US",
       "official_programme_url": "https://economics.northwestern.edu/graduate/prospective/admissions.html",
-      "status": "verified",
-      "current_deadline_confirmed": true,
-      "reason": "current_deadline",
-      "issues": [],
-      "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
+      "status": "stale",
+      "current_deadline_confirmed": false,
+      "reason": "stale",
+      "issues": [
+        "stale"
+      ],
+      "next_action": "Refresh the official source before displaying a confirmed date.",
       "checked_at": "2026-12-10T18:00:07Z",
       "next_scheduled_check_due_at": "2026-12-21T18:00:07Z",
-      "deadline_iso": "2026-12-15",
-      "evidence_url": "https://economics.northwestern.edu/graduate/prospective/admissions.html",
-      "evidence_excerpt": "h any individual requests or concerns. The application will be available in September. The application deadline is December 15, 2026, 11:59pm CST Expand",
-      "reviewed_source_count": 4,
-      "investigated_urls": [
-        "https://economics.northwestern.edu/graduate/goals-requirements/financial-economics/",
-        "https://economics.northwestern.edu/graduate/goals-requirements/jdphd-combined-degree/",
-        "https://economics.northwestern.edu/graduate/goals-requirements/second-third-year-goals/economics-501-seminar.html",
-        "https://economics.northwestern.edu/graduate/prospective/admissions.html"
-      ],
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
       "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
@@ -3662,23 +3646,20 @@
       "programme_id": "us-nyu-stern-school-of-business-economics-phd",
       "country_code": "US",
       "official_programme_url": "https://www.stern.nyu.edu/programs-admissions/phd/admissions/how-to-apply",
-      "status": "verified",
-      "current_deadline_confirmed": true,
-      "reason": "current_deadline",
-      "issues": [],
-      "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
+      "status": "stale",
+      "current_deadline_confirmed": false,
+      "reason": "stale",
+      "issues": [
+        "stale"
+      ],
+      "next_action": "Refresh the official source before displaying a confirmed date.",
       "checked_at": "2026-12-15T12:04:25Z",
       "next_scheduled_check_due_at": "2026-12-26T12:04:25Z",
-      "deadline_iso": "2026-12-15",
-      "evidence_url": "https://www.stern.nyu.edu/programs-admissions/phd/admissions/how-to-apply",
-      "evidence_excerpt": "Our Fall 2027 application is now open. Please see below for information on how to apply. The application deadline is December 15, 2026 at 11:59PM ET.",
-      "reviewed_source_count": 4,
-      "investigated_urls": [
-        "https://www.stern.nyu.edu/programs-admissions/phd",
-        "https://www.stern.nyu.edu/programs-admissions/phd/academics",
-        "https://www.stern.nyu.edu/programs-admissions/phd/academics/degree-requirements",
-        "https://www.stern.nyu.edu/programs-admissions/phd/admissions/how-to-apply"
-      ],
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
       "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
@@ -8578,23 +8559,20 @@
       "programme_id": "us-university-of-pennsylvania-wharton-economics-phd",
       "country_code": "US",
       "official_programme_url": "https://doctoral.wharton.upenn.edu/application-requirements/",
-      "status": "verified",
-      "current_deadline_confirmed": true,
-      "reason": "current_deadline",
-      "issues": [],
-      "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
+      "status": "stale",
+      "current_deadline_confirmed": false,
+      "reason": "stale",
+      "issues": [
+        "stale"
+      ],
+      "next_action": "Refresh the official source before displaying a confirmed date.",
       "checked_at": "2026-12-08T14:15:25Z",
       "next_scheduled_check_due_at": "2026-12-19T14:15:25Z",
-      "deadline_iso": "2026-12-15",
-      "evidence_url": "https://doctoral.wharton.upenn.edu/application-requirements/",
-      "evidence_excerpt": "lication Requirements Application Requirements The application for Fall 2027 is now open. The deadline to apply is December 15, 2026, 11:59PM EST. Apply",
-      "reviewed_source_count": 4,
-      "investigated_urls": [
-        "https://doctoral.wharton.upenn.edu/admissions-decisions/",
-        "https://doctoral.wharton.upenn.edu/application-requirements/",
-        "https://doctoral.wharton.upenn.edu/contact-us/",
-        "https://doctoral.wharton.upenn.edu/overview/degree-requirements/"
-      ],
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
       "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
@@ -8788,20 +8766,20 @@
       "programme_id": "us-university-of-rochester-economics-phd",
       "country_code": "US",
       "official_programme_url": "https://www.sas.rochester.edu/eco/graduate/apply.html",
-      "status": "verified",
-      "current_deadline_confirmed": true,
-      "reason": "current_deadline",
-      "issues": [],
-      "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
+      "status": "stale",
+      "current_deadline_confirmed": false,
+      "reason": "stale",
+      "issues": [
+        "stale"
+      ],
+      "next_action": "Refresh the official source before displaying a confirmed date.",
       "checked_at": "2026-12-10T05:47:25Z",
       "next_scheduled_check_due_at": "2026-12-21T05:47:25Z",
-      "deadline_iso": "2026-12-15",
-      "evidence_url": "https://www.sas.rochester.edu/eco/graduate/apply.html",
-      "evidence_excerpt": "to Rochester How and When to Apply Applicants can apply using our online application . The application deadline is December 15, 2026 , and there is a $7",
-      "reviewed_source_count": 1,
-      "investigated_urls": [
-        "https://www.sas.rochester.edu/eco/graduate/apply.html"
-      ],
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
       "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
@@ -9714,22 +9692,20 @@
       "programme_id": "us-university-of-washington-economics-phd",
       "country_code": "US",
       "official_programme_url": "https://econ.washington.edu/graduate-application-procedure-forms",
-      "status": "verified",
-      "current_deadline_confirmed": true,
-      "reason": "current_deadline",
-      "issues": [],
-      "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
+      "status": "stale",
+      "current_deadline_confirmed": false,
+      "reason": "stale",
+      "issues": [
+        "stale"
+      ],
+      "next_action": "Refresh the official source before displaying a confirmed date.",
       "checked_at": "2026-12-10T05:47:25Z",
       "next_scheduled_check_due_at": "2026-12-21T05:47:25Z",
-      "deadline_iso": "2026-12-15",
-      "evidence_url": "https://econ.washington.edu/phd-admissions",
-      "evidence_excerpt": "e is no separate application. The Application APPLY NOW The application opens on September 1st, 2026 and closes on December 15th, 2026 at 5pm (Pacific Tim",
-      "reviewed_source_count": 3,
-      "investigated_urls": [
-        "https://econ.washington.edu/admissions",
-        "https://econ.washington.edu/phd-admissions",
-        "https://econ.washington.edu/scholarships-and-financial-support"
-      ],
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
       "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
