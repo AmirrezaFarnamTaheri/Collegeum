@@ -1,7 +1,7 @@
 {
   "kind": "economics_phd_admissions_coverage_audit",
-  "audited_at": "2026-12-16T19:27:57Z",
-  "catalogue_generated_at": "2026-12-16T19:27:30Z",
+  "audited_at": "2026-12-16T22:38:00Z",
+  "catalogue_generated_at": "2026-12-16T22:37:33Z",
   "scope": "stored_evidence_only_no_network",
   "metadata_issues": [],
   "unexpected_observations": [],
@@ -10,24 +10,24 @@
     "current_confirmed_deadlines": 50,
     "remaining_programmes": 413,
     "all_programmes_have_current_deadlines": false,
-    "programmes_with_reviewed_sources": 316,
-    "reviewed_source_count": 790,
+    "programmes_with_reviewed_sources": 314,
+    "reviewed_source_count": 787,
     "status_counts": {
       "ambiguous_deadline": 3,
-      "fetch_failed": 38,
-      "no_explicit_deadline": 263,
+      "fetch_failed": 39,
+      "no_explicit_deadline": 261,
       "robots_disallowed": 3,
-      "robots_unavailable": 97,
+      "robots_unavailable": 98,
       "stale": 9,
       "verified": 50
     },
     "reason_counts": {
       "ambiguous_deadline": 3,
       "current_deadline": 50,
-      "fetch_failed": 38,
-      "no_explicit_deadline": 263,
+      "fetch_failed": 39,
+      "no_explicit_deadline": 261,
       "robots_disallowed": 3,
-      "robots_unavailable": 97,
+      "robots_unavailable": 98,
       "stale": 9
     }
   },
@@ -9249,8 +9249,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-04T18:09:19Z",
-      "next_scheduled_check_due_at": "2026-12-15T18:09:19Z",
+      "checked_at": "2026-12-16T22:37:33Z",
+      "next_scheduled_check_due_at": "2026-12-27T22:37:33Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -9272,8 +9272,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-04T18:09:19Z",
-      "next_scheduled_check_due_at": "2026-12-15T18:09:19Z",
+      "checked_at": "2026-12-16T22:37:33Z",
+      "next_scheduled_check_due_at": "2026-12-27T22:37:33Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -9295,8 +9295,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-04T18:09:19Z",
-      "next_scheduled_check_due_at": "2026-12-15T18:09:19Z",
+      "checked_at": "2026-12-16T22:37:33Z",
+      "next_scheduled_check_due_at": "2026-12-27T22:37:33Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -9360,8 +9360,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-04T18:09:19Z",
-      "next_scheduled_check_due_at": "2026-12-15T18:09:19Z",
+      "checked_at": "2026-12-16T22:37:33Z",
+      "next_scheduled_check_due_at": "2026-12-27T22:37:33Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -9408,8 +9408,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-04T18:09:19Z",
-      "next_scheduled_check_due_at": "2026-12-15T18:09:19Z",
+      "checked_at": "2026-12-16T22:37:33Z",
+      "next_scheduled_check_due_at": "2026-12-27T22:37:33Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -9433,8 +9433,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-04T18:09:19Z",
-      "next_scheduled_check_due_at": "2026-12-15T18:09:19Z",
+      "checked_at": "2026-12-16T22:37:33Z",
+      "next_scheduled_check_due_at": "2026-12-27T22:37:33Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -9458,8 +9458,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-04T18:09:19Z",
-      "next_scheduled_check_due_at": "2026-12-15T18:09:19Z",
+      "checked_at": "2026-12-16T22:37:33Z",
+      "next_scheduled_check_due_at": "2026-12-27T22:37:33Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -9505,8 +9505,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-04T18:09:19Z",
-      "next_scheduled_check_due_at": "2026-12-15T18:09:19Z",
+      "checked_at": "2026-12-16T22:37:33Z",
+      "next_scheduled_check_due_at": "2026-12-27T22:37:33Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -9522,23 +9522,20 @@
       "programme_id": "it-university-of-verona-economics-phd",
       "country_code": "IT",
       "official_programme_url": "https://www.corsi.univr.it/?ent=cs&id=1008&lang=en&menu=iscriversi&tab=comeiscriversi",
-      "status": "no_explicit_deadline",
+      "status": "fetch_failed",
       "current_deadline_confirmed": false,
-      "reason": "no_explicit_deadline",
+      "reason": "fetch_failed",
       "issues": [
-        "no_explicit_deadline"
+        "fetch_failed"
       ],
-      "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-04T18:09:19Z",
-      "next_scheduled_check_due_at": "2026-12-15T18:09:19Z",
+      "next_action": "Check whether the official URL moved or needs an alternative readable university page.",
+      "checked_at": "2026-12-16T22:37:33Z",
+      "next_scheduled_check_due_at": "2026-12-27T22:37:33Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "reviewed_source_count": 2,
-      "investigated_urls": [
-        "https://www.corsi.univr.it/?ent=cs&id=1008&lang=en&menu=iscriversi&tab=comeiscriversi",
-        "https://www.corsi.univr.it/?ent=cs&id=1008&menu=iscriversi&tab=comeiscriversi&lang=en"
-      ],
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
       "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
@@ -9553,8 +9550,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-04T18:09:19Z",
-      "next_scheduled_check_due_at": "2026-12-15T18:09:19Z",
+      "checked_at": "2026-12-16T22:37:33Z",
+      "next_scheduled_check_due_at": "2026-12-27T22:37:33Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -9599,8 +9596,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-04T18:09:19Z",
-      "next_scheduled_check_due_at": "2026-12-15T18:09:19Z",
+      "checked_at": "2026-12-16T22:37:33Z",
+      "next_scheduled_check_due_at": "2026-12-27T22:37:33Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -9624,8 +9621,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-04T18:09:19Z",
-      "next_scheduled_check_due_at": "2026-12-15T18:09:19Z",
+      "checked_at": "2026-12-16T22:37:33Z",
+      "next_scheduled_check_due_at": "2026-12-27T22:37:33Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -9649,8 +9646,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-04T18:09:19Z",
-      "next_scheduled_check_due_at": "2026-12-15T18:09:19Z",
+      "checked_at": "2026-12-16T22:37:33Z",
+      "next_scheduled_check_due_at": "2026-12-27T22:37:33Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -9718,8 +9715,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-04T18:09:19Z",
-      "next_scheduled_check_due_at": "2026-12-15T18:09:19Z",
+      "checked_at": "2026-12-16T22:37:33Z",
+      "next_scheduled_check_due_at": "2026-12-27T22:37:33Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -9743,8 +9740,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-04T18:09:19Z",
-      "next_scheduled_check_due_at": "2026-12-15T18:09:19Z",
+      "checked_at": "2026-12-16T22:37:33Z",
+      "next_scheduled_check_due_at": "2026-12-27T22:37:33Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -9768,8 +9765,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-04T18:09:19Z",
-      "next_scheduled_check_due_at": "2026-12-15T18:09:19Z",
+      "checked_at": "2026-12-16T22:37:33Z",
+      "next_scheduled_check_due_at": "2026-12-27T22:37:33Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -9794,8 +9791,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-04T18:09:19Z",
-      "next_scheduled_check_due_at": "2026-12-15T18:09:19Z",
+      "checked_at": "2026-12-16T22:37:33Z",
+      "next_scheduled_check_due_at": "2026-12-27T22:37:33Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -9820,8 +9817,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-04T18:09:19Z",
-      "next_scheduled_check_due_at": "2026-12-15T18:09:19Z",
+      "checked_at": "2026-12-16T22:37:33Z",
+      "next_scheduled_check_due_at": "2026-12-27T22:37:33Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -9867,8 +9864,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-04T18:09:19Z",
-      "next_scheduled_check_due_at": "2026-12-15T18:09:19Z",
+      "checked_at": "2026-12-16T22:37:33Z",
+      "next_scheduled_check_due_at": "2026-12-27T22:37:33Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -9927,22 +9924,20 @@
       "programme_id": "ch-university-of-zurich-economics-phd",
       "country_code": "CH",
       "official_programme_url": "https://www.econ.uzh.ch/en/study/phd/zurichgse/faq.html",
-      "status": "no_explicit_deadline",
+      "status": "robots_unavailable",
       "current_deadline_confirmed": false,
-      "reason": "no_explicit_deadline",
+      "reason": "robots_unavailable",
       "issues": [
-        "no_explicit_deadline"
+        "robots_unavailable"
       ],
-      "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-04T18:09:19Z",
-      "next_scheduled_check_due_at": "2026-12-15T18:09:19Z",
+      "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
+      "checked_at": "2026-12-16T22:37:33Z",
+      "next_scheduled_check_due_at": "2026-12-27T22:37:33Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "reviewed_source_count": 1,
-      "investigated_urls": [
-        "https://www.econ.uzh.ch/en/study/phd/zurichgse/faq.html"
-      ],
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
       "extractor_revision": "2026-12-04-admissions-v31"
     },
     {
@@ -9957,8 +9952,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-04T18:09:19Z",
-      "next_scheduled_check_due_at": "2026-12-15T18:09:19Z",
+      "checked_at": "2026-12-16T22:37:33Z",
+      "next_scheduled_check_due_at": "2026-12-27T22:37:33Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -9982,8 +9977,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-04T18:09:19Z",
-      "next_scheduled_check_due_at": "2026-12-15T18:09:19Z",
+      "checked_at": "2026-12-16T22:37:33Z",
+      "next_scheduled_check_due_at": "2026-12-27T22:37:33Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -10007,8 +10002,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-04T18:09:19Z",
-      "next_scheduled_check_due_at": "2026-12-15T18:09:19Z",
+      "checked_at": "2026-12-16T22:37:33Z",
+      "next_scheduled_check_due_at": "2026-12-27T22:37:33Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -10030,8 +10025,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-04T18:09:19Z",
-      "next_scheduled_check_due_at": "2026-12-15T18:09:19Z",
+      "checked_at": "2026-12-16T22:37:33Z",
+      "next_scheduled_check_due_at": "2026-12-27T22:37:33Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -10039,7 +10034,7 @@
       "investigated_urls": [
         "https://www.unsw.edu.au/business/study-with-us/international-pathways",
         "https://www.unsw.edu.au/business/study-with-us/postgraduate-research/phd-degrees/doctor-philosophy-phd-economics",
-        "https://www.unsw.edu.au/research/hdr/phd"
+        "https://www.unsw.edu.au/research/hdr/hdr-programs/phd"
       ],
       "extractor_revision": "2026-12-04-admissions-v31"
     },
@@ -10076,8 +10071,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-04T18:09:19Z",
-      "next_scheduled_check_due_at": "2026-12-15T18:09:19Z",
+      "checked_at": "2026-12-16T22:37:33Z",
+      "next_scheduled_check_due_at": "2026-12-27T22:37:33Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
