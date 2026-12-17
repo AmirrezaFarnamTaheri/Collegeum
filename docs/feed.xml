@@ -6,7 +6,7 @@
 <link>https://amirrezafarnamtaheri.github.io/Collegeum/</link>
 <description>US research positions, PhD and postdoc posts, and openings at central banks, international organizations and firms.</description>
 <language>en</language>
-<lastBuildDate>Wed, 16 Dec 2026 23:11:59 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 05:46:24 +0000</lastBuildDate>
 <atom:link href="https://amirrezafarnamtaheri.github.io/Collegeum/feed.xml" rel="self" type="application/rss+xml" />
 <item>
 <title>Research Associate, Agriculture, Morocco Innovation and Evaluation Lab - UM6P/J-PAL/CID — Morocco Innovation and Evaluation Lab (MEL), University Mohammed VI Polytechnic (UM6P), in collaboration with J-PAL and Harvard Center for International Development</title>
@@ -272,8 +272,10 @@
 <link>https://www.academictransfer.com/en/jobs/366248/postdoc-position-inclusive-prosperity-initiative</link>
 <guid isPermaLink="false">https://www.academictransfer.com/en/jobs/366248/postdoc-position-inclusive-prosperity-initiative</guid>
 <pubDate>Tue, 08 Dec 2026 21:30:14 +0000</pubDate>
-<description>Erasmus School of Economics — Rotterdam Netherlands. Deadline: 2026-12-18T00:00:00Z. The position is a 36‑month postdoctoral research role at Erasmus School of Economics focusing on quantitative spatial models of urban economies. Candidates should have PhD‑level expertise in relevant methodologies and be interested in policy‑relevant research.</description>
-<category>Other</category>
+<description>Erasmus School of Economics — Rotterdam Netherlands. Deadline: 2026-12-18T00:00:00Z. This postdoctoral research role at Erasmus School of Economics focuses on extending quantitative spatial models to study how housing, labor, infrastructure and ecological factors interact in cities. It seeks PhD-level scholars to contribute theoretically, methodologically and empirically to the Inclusive Prosperity Initiative.</description>
+<category>Quantitative Social Sciences</category>
+<category>Econometrics</category>
+<category>Public Policy</category>
 </item>
 <item>
 <title>Economist/Post-Doctoral Researcher with Expertise in Tax Policy — Bruegel</title>
@@ -356,14 +358,6 @@
 <category>Political Economy</category>
 </item>
 <item>
-<title>Postdoctoral Researcher in Innovation and Entrepreneurship — University of Gothenburg</title>
-<link>https://web103.reachmee.com/ext/I005/1035/job?site=7&amp;lang=UK&amp;validator=9b89bead79bb7258ad55c8d75228e5b7&amp;job_id=42052</link>
-<guid isPermaLink="false">https://web103.reachmee.com/ext/I005/1035/main?lang=UK&amp;rmjob=42052&amp;rmpage=job&amp;site=7&amp;validator=9b89bead79bb7258ad55c8d75228e5b7</guid>
-<pubDate>Fri, 04 Dec 2026 20:46:15 +0000</pubDate>
-<description>University of Gothenburg — Gothenburg Sweden. Deadline: 2026-12-16T23:59:59Z. The position is a postdoctoral researcher role at the University of Gothenburg focusing on innovation and entrepreneurship. It is suited for candidates who hold a doctoral degree in innovation, entrepreneurship, or related fields.</description>
-<category>Business and Management</category>
-</item>
-<item>
 <title>Doctoral students in Economics — Lund University</title>
 <link>https://lu.varbi.com/en/what:job/jobID:989787</link>
 <guid isPermaLink="false">https://lu.varbi.com/en/what:job/jobID:989787</guid>
@@ -418,14 +412,6 @@
 <description>Yale University — New Haven United States. Deadline: not recorded (availability unverified). A one-year residential postdoctoral research fellowship at Inclusion Economics at Yale University for the 2027-2028 academic year, with possible renewal for one additional year. The role involves development and gender economics research, including research design, data collection and analysis, stakeholder engagement, and writing, with mentorship by Professor Rohini Pande.</description>
 <category>Development Economics</category>
 <category>Labor Economics</category>
-</item>
-<item>
-<title>Postdoctoral position in computational analysis of population-scale social networks — Uppsala University</title>
-<link>https://uu.varbi.com/en/what:job/jobID:995100</link>
-<guid isPermaLink="false">https://uu.varbi.com/en/what:job/jobID:995100</guid>
-<pubDate>Thu, 03 Dec 2026 11:44:26 +0000</pubDate>
-<description>Uppsala University — Uppsala Sweden. Deadline: 2026-12-17T00:00:00Z. A two-year, full-time postdoctoral position at Uppsala University's Department of Information Technology to perform and lead research on segregation and social opportunity structures using population-scale multilayer social networks for Sweden. The role suits candidates holding a PhD in data science, computational social science, computer science, or a related discipline, with experience in social data, network analysis, and programming.</description>
-<category>Quantitative Social Sciences</category>
 </item>
 <item>
 <title>University Assistant postdoctoral - General Sociology (temporary position) — University of Vienna</title>
@@ -908,6 +894,25 @@
 <category>Behavioral/Experimental Economics</category>
 <category>Quantitative Social Sciences</category>
 <category>Other</category>
+</item>
+<item>
+<title>Research Professional — Becker Friedman Institute, University of Chicago</title>
+<link>https://job-boards.greenhouse.io/bfiprep/jobs/8037396003</link>
+<guid isPermaLink="false">https://bit.ly/4ANaFTJ</guid>
+<pubDate>Thu, 12 Nov 2026 07:13:26 +0000</pubDate>
+<description>Becker Friedman Institute, University of Chicago —  United States. Deadline: not recorded (availability unverified). Full-time predoctoral research role at Becker Friedman Institute, University of Chicago, working with Juanma Castro-Vincenzi, Alejandro Sabal, Vincent Rollet. Research focus: Urban Economics, International Trade, and Industrial Organization. Application deadline: Ongoing Deadline.</description>
+<category>Econometrics</category>
+<category>Industrial Organization</category>
+<category>International Trade</category>
+</item>
+<item>
+<title>Research Professional (RP) — Becker Friedman Institute for Economics</title>
+<link>https://bit.ly/4iOh21s</link>
+<guid isPermaLink="false">https://bit.ly/4iOh21s</guid>
+<pubDate>Thu, 12 Nov 2026 07:05:41 +0000</pubDate>
+<description>Becker Friedman Institute for Economics — Chicago United States. Deadline: not recorded (availability unverified). The Becker Friedman Institute for Economics is seeking a full‑time Research Professional to support its Predoctoral Research in Economics Program (PREP) in applied econometrics and econometric theory. Applicants will create statistical programs, run simulation experiments, and communicate findings with academics and policymakers.</description>
+<category>Econometrics</category>
+<category>Public Policy</category>
 </item>
 </channel>
 </rss>
