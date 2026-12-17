@@ -1,7 +1,7 @@
 {
   "kind": "economics_phd_admissions_observations",
   "scope": "official_programme_sources_only",
-  "generated_at": "2026-12-16T22:40:12Z",
+  "generated_at": "2026-12-17T01:46:55Z",
   "source": {
     "name": "Economics PhD App Deadlines",
     "author": "Paul L. Tran",
@@ -7198,16 +7198,13 @@
       "country_code": "US",
       "official_programme_url": "https://econ.ucsb.edu/programs/graduate",
       "programme_structure_hint": null,
-      "status": "verified",
+      "status": "stale",
       "checked_at": "2026-12-10T05:47:25Z",
-      "deadline_iso": "2026-12-16",
-      "evidence_url": "https://econ.ucsb.edu/programs/graduate",
-      "evidence_excerpt": "e admission to our program. PhD Application Deadlines Priority Financial Support: December 2, 2026 Final Deadline: December 16, 2026 Apply Online Import",
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
       "official_details": {},
-      "investigated_urls": [
-        "https://econ.ucsb.edu/programs/graduate",
-        "https://econ.ucsb.edu/programs/graduate/apply"
-      ],
+      "investigated_urls": [],
       "extractor_revision": "2026-12-04-admissions-v31",
       "programme_id": "us-uc-santa-barbara-economics-phd",
       "programme_name": "Economics PhD",
