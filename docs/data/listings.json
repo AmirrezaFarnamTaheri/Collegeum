@@ -1,7 +1,49 @@
 {
- "generated_at": "2026-12-17T15:08:36Z",
- "count": 231,
+ "generated_at": "2026-12-17T20:36:12Z",
+ "count": 232,
  "listings": [
+  {
+   "id": 600,
+   "title": "Postdoctoral Research Fellow",
+   "institution": "J-PAL Middle East and North Africa",
+   "principal_investigator": null,
+   "country": "Morocco",
+   "city": "Rabat",
+   "is_remote": false,
+   "duration_years": 2.0,
+   "deadline": "2027-01-31T23:59:59Z",
+   "days_left": 45,
+   "disciplines": [
+    "Development Economics",
+    "Econometrics"
+   ],
+   "visa": "unknown",
+   "summary": "The position is a postdoctoral research fellow at the Morocco Innovation and Evaluation Lab (MEL) based at UM6P in Rabat, focusing on conducting randomized evaluations in development economics. It is suited for recent PhD graduates and junior academics with strong quantitative skills and interest in impact evaluation.",
+   "language": "en",
+   "apply_url": "https://www.povertyactionlab.org/careers/postdoctoral-research-fellow-morocco-innovation-and-evaluation-lab-um6pj-palcid-job-105675",
+   "source_url": "https://www.povertyactionlab.org/careers/postdoctoral-research-fellow-morocco-innovation-and-evaluation-lab-um6pj-palcid-job-105675",
+   "confidence": 0.953,
+   "first_seen_at": "2026-12-17T20:35:38Z",
+   "deadline_note": null,
+   "visa_note": null,
+   "alternate_sources": [],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "salary_raw": null,
+   "tools_required": [
+    "Stata",
+    "R"
+   ],
+   "tools_preferred": [],
+   "min_degree": "phd",
+   "degree_note": null,
+   "start_term": "December 2026",
+   "start_date": "2026-12-01",
+   "kind": "postdoc",
+   "sector": "academic"
+  },
   {
    "id": 599,
    "title": "PhD student in Political Science, specialization in Public Administration",
