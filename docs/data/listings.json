@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T05:02:59Z",
+ "generated_at": "2026-12-19T14:15:40Z",
  "count": 237,
  "listings": [
   {
@@ -349,7 +349,9 @@
    "first_seen_at": "2026-12-18T05:11:59Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [],
+   "alternate_sources": [
+    "https://bit.ly/3YBGpgr"
+   ],
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
