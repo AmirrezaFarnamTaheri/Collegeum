@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-19T23:05:16Z",
- "count": 237,
+ "generated_at": "2026-12-20T04:52:11Z",
+ "count": 235,
  "listings": [
   {
    "id": 613,
@@ -12,7 +12,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-02-01T00:00:00Z",
-   "days_left": 44,
+   "days_left": 43,
    "disciplines": [
     "Public Policy",
     "Other"
@@ -51,7 +51,7 @@
    "is_remote": false,
    "duration_years": 3.0,
    "deadline": "2027-01-24T22:59:59Z",
-   "days_left": 36,
+   "days_left": 35,
    "disciplines": [
     "Applied Microeconomics",
     "Labor Economics",
@@ -91,7 +91,7 @@
    "is_remote": false,
    "duration_years": 1.5,
    "deadline": "2026-12-29T22:59:00Z",
-   "days_left": 10,
+   "days_left": 9,
    "disciplines": [
     "Macroeconomics"
    ],
@@ -135,7 +135,7 @@
    "is_remote": false,
    "duration_years": 4.0,
    "deadline": "2027-02-17T23:59:59Z",
-   "days_left": 60,
+   "days_left": 59,
    "disciplines": [
     "Public Policy",
     "Political Economy"
@@ -174,7 +174,7 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": "2027-01-31T00:00:00Z",
-   "days_left": 43,
+   "days_left": 42,
    "disciplines": [
     "Environmental and Energy Economics"
    ],
@@ -212,7 +212,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-01-12T23:59:59Z",
-   "days_left": 24,
+   "days_left": 23,
    "disciplines": [
     "Environmental and Energy Economics",
     "Business and Management"
@@ -251,7 +251,7 @@
    "is_remote": false,
    "duration_years": 4.0,
    "deadline": "2027-02-17T23:59:59Z",
-   "days_left": 60,
+   "days_left": 59,
    "disciplines": [
     "Public Policy",
     "Political Economy",
@@ -291,7 +291,7 @@
    "is_remote": false,
    "duration_years": 1.0,
    "deadline": "2027-01-21T00:00:00Z",
-   "days_left": 33,
+   "days_left": 32,
    "disciplines": [
     "Labor Economics",
     "Public Policy",
@@ -380,7 +380,7 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": "2027-01-31T23:59:59Z",
-   "days_left": 43,
+   "days_left": 42,
    "disciplines": [
     "Development Economics",
     "Econometrics"
@@ -422,7 +422,7 @@
    "is_remote": false,
    "duration_years": 4.0,
    "deadline": "2027-02-06T00:00:00Z",
-   "days_left": 49,
+   "days_left": 48,
    "disciplines": [
     "Public Policy"
    ],
@@ -544,7 +544,7 @@
    "is_remote": false,
    "duration_years": 3.0,
    "deadline": "2027-01-03T23:59:00Z",
-   "days_left": 15,
+   "days_left": 14,
    "disciplines": [
     "Business and Management",
     "Finance",
@@ -584,7 +584,7 @@
    "is_remote": false,
    "duration_years": 1.0,
    "deadline": "2027-12-10T07:59:00Z",
-   "days_left": 356,
+   "days_left": 355,
    "disciplines": [
     "Applied Microeconomics",
     "Health Economics",
@@ -624,7 +624,7 @@
    "is_remote": false,
    "duration_years": 3.0,
    "deadline": "2027-03-15T00:00:00Z",
-   "days_left": 86,
+   "days_left": 85,
    "disciplines": [
     "Behavioral/Experimental Economics"
    ],
@@ -662,7 +662,7 @@
    "is_remote": false,
    "duration_years": 4.0,
    "deadline": "2027-02-01T00:00:00Z",
-   "days_left": 44,
+   "days_left": 43,
    "disciplines": [
     "Business and Management"
    ],
@@ -700,7 +700,7 @@
    "is_remote": false,
    "duration_years": 4.0,
    "deadline": "2027-02-01T00:00:00Z",
-   "days_left": 44,
+   "days_left": 43,
    "disciplines": [
     "Finance"
    ],
@@ -738,7 +738,7 @@
    "is_remote": false,
    "duration_years": 3.0,
    "deadline": "2027-02-26T23:59:59Z",
-   "days_left": 69,
+   "days_left": 68,
    "disciplines": [
     "Political Economy",
     "Finance",
@@ -778,7 +778,7 @@
    "is_remote": false,
    "duration_years": 4.0,
    "deadline": "2027-02-01T00:00:00Z",
-   "days_left": 44,
+   "days_left": 43,
    "disciplines": [
     "Business and Management"
    ],
@@ -816,7 +816,7 @@
    "is_remote": false,
    "duration_years": 4.0,
    "deadline": "2027-02-01T00:00:00Z",
-   "days_left": 44,
+   "days_left": 43,
    "disciplines": [
     "Business and Management"
    ],
@@ -854,7 +854,7 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": "2027-01-31T00:00:00Z",
-   "days_left": 43,
+   "days_left": 42,
    "disciplines": [
     "Other"
    ],
@@ -894,7 +894,7 @@
    "is_remote": false,
    "duration_years": 4.0,
    "deadline": "2026-12-24T00:00:00Z",
-   "days_left": 5,
+   "days_left": 4,
    "disciplines": [
     "Law and Economics"
    ],
@@ -932,7 +932,7 @@
    "is_remote": false,
    "duration_years": 3.0,
    "deadline": "2027-02-10T00:00:00Z",
-   "days_left": 53,
+   "days_left": 52,
    "disciplines": [
     "Environmental and Energy Economics"
    ],
@@ -972,7 +972,7 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": "2027-01-13T23:59:59Z",
-   "days_left": 25,
+   "days_left": 24,
    "disciplines": [
     "Behavioral/Experimental Economics",
     "Econometrics",
@@ -1014,7 +1014,7 @@
    "is_remote": false,
    "duration_years": 1.0,
    "deadline": "2027-01-03T22:59:00Z",
-   "days_left": 15,
+   "days_left": 14,
    "disciplines": [
     "International Trade",
     "Public Policy",
@@ -1057,7 +1057,7 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": "2027-02-15T23:59:59Z",
-   "days_left": 58,
+   "days_left": 57,
    "disciplines": [
     "Business and Management"
    ],
@@ -1095,7 +1095,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-01-04T23:59:00Z",
-   "days_left": 16,
+   "days_left": 15,
    "disciplines": [
     "Health Economics",
     "Environmental and Energy Economics",
@@ -1135,7 +1135,7 @@
    "is_remote": false,
    "duration_years": 4.0,
    "deadline": "2027-02-06T00:00:00Z",
-   "days_left": 49,
+   "days_left": 48,
    "disciplines": [
     "Quantitative Social Sciences"
    ],
@@ -1175,7 +1175,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-01-15T00:00:00Z",
-   "days_left": 27,
+   "days_left": 26,
    "disciplines": [
     "Other"
    ],
@@ -1215,7 +1215,7 @@
    "is_remote": false,
    "duration_years": 2.5,
    "deadline": "2027-01-11T00:00:00Z",
-   "days_left": 23,
+   "days_left": 22,
    "disciplines": [
     "Public Policy",
     "Quantitative Social Sciences",
@@ -1294,7 +1294,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-06-10T23:59:59Z",
-   "days_left": 173,
+   "days_left": 172,
    "disciplines": [
     "Applied Microeconomics",
     "Industrial Organization"
@@ -1372,7 +1372,7 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": "2026-12-28T00:00:00Z",
-   "days_left": 9,
+   "days_left": 8,
    "disciplines": [
     "Other"
    ],
@@ -1412,7 +1412,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-01-14T00:00:00Z",
-   "days_left": 26,
+   "days_left": 25,
    "disciplines": [
     "Business and Management"
    ],
@@ -1496,7 +1496,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-01-05T00:00:00Z",
-   "days_left": 17,
+   "days_left": 16,
    "disciplines": [
     "Quantitative Social Sciences"
    ],
@@ -1536,7 +1536,7 @@
    "is_remote": false,
    "duration_years": 3.0,
    "deadline": "2027-01-07T23:59:59Z",
-   "days_left": 19,
+   "days_left": 18,
    "disciplines": [
     "Behavioral/Experimental Economics",
     "Labor Economics",
@@ -1578,7 +1578,7 @@
    "is_remote": false,
    "duration_years": 1.0,
    "deadline": "2027-01-03T22:59:00Z",
-   "days_left": 15,
+   "days_left": 14,
    "disciplines": [
     "Public Policy"
    ],
@@ -1616,7 +1616,7 @@
    "is_remote": false,
    "duration_years": 1.0,
    "deadline": "2027-01-03T22:59:00Z",
-   "days_left": 15,
+   "days_left": 14,
    "disciplines": [
     "Public Policy"
    ],
@@ -1654,7 +1654,7 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": "2027-01-18T23:59:59Z",
-   "days_left": 30,
+   "days_left": 29,
    "disciplines": [
     "Law and Economics",
     "Political Economy",
@@ -1694,7 +1694,7 @@
    "is_remote": false,
    "duration_years": 4.0,
    "deadline": "2027-02-07T23:59:59Z",
-   "days_left": 50,
+   "days_left": 49,
    "disciplines": [
     "Political Economy",
     "Quantitative Social Sciences",
@@ -1736,7 +1736,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-06-07T23:59:59Z",
-   "days_left": 170,
+   "days_left": 169,
    "disciplines": [
     "Law and Economics",
     "Econometrics",
@@ -1782,7 +1782,7 @@
    "is_remote": false,
    "duration_years": 4.0,
    "deadline": "2027-02-07T23:59:59Z",
-   "days_left": 50,
+   "days_left": 49,
    "disciplines": [
     "Quantitative Social Sciences"
    ],
@@ -1822,7 +1822,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2026-12-31T23:59:59Z",
-   "days_left": 12,
+   "days_left": 11,
    "disciplines": [
     "Macroeconomics",
     "Econometrics",
@@ -1867,7 +1867,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2026-12-31T00:00:00Z",
-   "days_left": 12,
+   "days_left": 11,
    "disciplines": [
     "Health Economics"
    ],
@@ -1907,7 +1907,7 @@
    "is_remote": false,
    "duration_years": 4.0,
    "deadline": "2027-01-22T23:59:59Z",
-   "days_left": 34,
+   "days_left": 33,
    "disciplines": [
     "Political Economy"
    ],
@@ -1945,7 +1945,7 @@
    "is_remote": false,
    "duration_years": 4.0,
    "deadline": "2027-01-15T00:00:00Z",
-   "days_left": 27,
+   "days_left": 26,
    "disciplines": [
     "Other"
    ],
@@ -2024,7 +2024,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2026-12-25T23:59:59Z",
-   "days_left": 6,
+   "days_left": 5,
    "disciplines": [
     "Environmental and Energy Economics",
     "Public Policy",
@@ -2183,7 +2183,7 @@
    "is_remote": false,
    "duration_years": 0.3,
    "deadline": "2026-12-20T23:59:59Z",
-   "days_left": 1,
+   "days_left": 0,
    "disciplines": [
     "Quantitative Social Sciences",
     "Other"
@@ -2222,7 +2222,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-01-31T00:00:00Z",
-   "days_left": 43,
+   "days_left": 42,
    "disciplines": [
     "Business and Management"
    ],
@@ -2307,7 +2307,7 @@
    "is_remote": false,
    "duration_years": 3.5,
    "deadline": "2027-01-31T23:59:00Z",
-   "days_left": 43,
+   "days_left": 42,
    "disciplines": [
     "Public Policy"
    ],
@@ -2345,7 +2345,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-01-06T23:59:59Z",
-   "days_left": 18,
+   "days_left": 17,
    "disciplines": [
     "Labor Economics",
     "Environmental and Energy Economics",
@@ -2389,7 +2389,7 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": "2026-12-31T23:59:59Z",
-   "days_left": 12,
+   "days_left": 11,
    "disciplines": [
     "Econometrics",
     "Public Policy",
@@ -2435,7 +2435,7 @@
    "is_remote": false,
    "duration_years": 4.0,
    "deadline": "2027-02-28T23:59:59Z",
-   "days_left": 71,
+   "days_left": 70,
    "disciplines": [
     "Public Policy",
     "Quantitative Social Sciences"
@@ -2474,7 +2474,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-01-04T00:00:00Z",
-   "days_left": 16,
+   "days_left": 15,
    "disciplines": [
     "Quantitative Social Sciences",
     "Behavioral/Experimental Economics"
@@ -2515,7 +2515,7 @@
    "is_remote": false,
    "duration_years": 3.0,
    "deadline": "2026-12-28T22:59:59Z",
-   "days_left": 9,
+   "days_left": 8,
    "disciplines": [
     "Public Policy",
     "Macroeconomics",
@@ -2644,7 +2644,7 @@
    "is_remote": false,
    "duration_years": 3.0,
    "deadline": "2027-01-05T00:00:00Z",
-   "days_left": 17,
+   "days_left": 16,
    "disciplines": [
     "Business and Management",
     "Quantitative Social Sciences"
@@ -2689,7 +2689,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-01-03T23:59:59Z",
-   "days_left": 15,
+   "days_left": 14,
    "disciplines": [
     "Public Policy",
     "Environmental and Energy Economics",
@@ -2729,7 +2729,7 @@
    "is_remote": false,
    "duration_years": 1.0,
    "deadline": "2026-12-31T23:59:59Z",
-   "days_left": 12,
+   "days_left": 11,
    "disciplines": [
     "Labor Economics",
     "Quantitative Social Sciences"
@@ -2815,7 +2815,7 @@
    "is_remote": false,
    "duration_years": 4.0,
    "deadline": "2027-01-15T00:00:00Z",
-   "days_left": 27,
+   "days_left": 26,
    "disciplines": [
     "Labor Economics",
     "Macroeconomics",
@@ -2855,7 +2855,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-01-03T23:59:59Z",
-   "days_left": 15,
+   "days_left": 14,
    "disciplines": [
     "Business and Management"
    ],
@@ -2976,7 +2976,7 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": "2026-12-30T00:00:00Z",
-   "days_left": 11,
+   "days_left": 10,
    "disciplines": [
     "Econometrics",
     "Behavioral/Experimental Economics",
@@ -3018,7 +3018,7 @@
    "is_remote": false,
    "duration_years": 4.0,
    "deadline": "2027-01-11T00:00:00Z",
-   "days_left": 23,
+   "days_left": 22,
    "disciplines": [
     "Law and Economics"
    ],
@@ -3056,7 +3056,7 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": "2027-01-31T00:00:00Z",
-   "days_left": 43,
+   "days_left": 42,
    "disciplines": [
     "Public Policy",
     "Quantitative Social Sciences",
@@ -3096,7 +3096,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-01-15T23:59:59Z",
-   "days_left": 27,
+   "days_left": 26,
    "disciplines": [
     "Environmental and Energy Economics",
     "Public Policy",
@@ -3136,7 +3136,7 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": "2026-12-22T23:00:00Z",
-   "days_left": 3,
+   "days_left": 2,
    "disciplines": [
     "Business and Management"
    ],
@@ -3176,7 +3176,7 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": "2027-01-10T23:59:59Z",
-   "days_left": 22,
+   "days_left": 21,
    "disciplines": [
     "Finance",
     "Behavioral/Experimental Economics"
@@ -3217,7 +3217,7 @@
    "is_remote": false,
    "duration_years": 3.0,
    "deadline": "2027-01-31T22:59:59Z",
-   "days_left": 43,
+   "days_left": 42,
    "disciplines": [
     "Macroeconomics",
     "Finance"
@@ -3258,7 +3258,7 @@
    "is_remote": false,
    "duration_years": 3.0,
    "deadline": "2027-03-01T23:59:59Z",
-   "days_left": 72,
+   "days_left": 71,
    "disciplines": [
     "Political Economy",
     "Applied Microeconomics",
@@ -3300,7 +3300,7 @@
    "is_remote": false,
    "duration_years": 1.0,
    "deadline": "2027-01-04T23:59:59Z",
-   "days_left": 16,
+   "days_left": 15,
    "disciplines": [
     "Environmental and Energy Economics",
     "Business and Management"
@@ -3344,7 +3344,7 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": "2027-01-11T23:59:59Z",
-   "days_left": 23,
+   "days_left": 22,
    "disciplines": [
     "Business and Management"
    ],
@@ -3422,7 +3422,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-01-11T23:59:59Z",
-   "days_left": 23,
+   "days_left": 22,
    "disciplines": [
     "Business and Management"
    ],
@@ -3460,7 +3460,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-01-03T23:59:00Z",
-   "days_left": 15,
+   "days_left": 14,
    "disciplines": [
     "Finance"
    ],
@@ -3500,7 +3500,7 @@
    "is_remote": false,
    "duration_years": 3.0,
    "deadline": "2027-01-15T00:00:00Z",
-   "days_left": 27,
+   "days_left": 26,
    "disciplines": [
     "Finance",
     "Environmental and Energy Economics"
@@ -3539,7 +3539,7 @@
    "is_remote": false,
    "duration_years": 3.0,
    "deadline": "2027-02-01T22:59:00Z",
-   "days_left": 44,
+   "days_left": 43,
    "disciplines": [
     "Political Economy",
     "Quantitative Social Sciences"
@@ -3578,7 +3578,7 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": "2027-02-15T00:00:00Z",
-   "days_left": 58,
+   "days_left": 57,
    "disciplines": [
     "Econometrics",
     "Labor Economics",
@@ -3621,7 +3621,7 @@
    "is_remote": false,
    "duration_years": 3.0,
    "deadline": "2027-01-31T21:59:00Z",
-   "days_left": 43,
+   "days_left": 42,
    "disciplines": [
     "Environmental and Energy Economics"
    ],
@@ -3661,7 +3661,7 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": "2026-12-29T23:59:59Z",
-   "days_left": 10,
+   "days_left": 9,
    "disciplines": [
     "Quantitative Social Sciences",
     "Law and Economics"
@@ -3743,7 +3743,7 @@
    "is_remote": false,
    "duration_years": 1.0,
    "deadline": "2027-01-31T23:59:59Z",
-   "days_left": 43,
+   "days_left": 42,
    "disciplines": [
     "Other"
    ],
@@ -3783,7 +3783,7 @@
    "is_remote": false,
    "duration_years": 1.0,
    "deadline": "2027-01-31T23:59:59Z",
-   "days_left": 43,
+   "days_left": 42,
    "disciplines": [
     "Industrial Organization",
     "International Trade",
@@ -3825,7 +3825,7 @@
    "is_remote": false,
    "duration_years": 1.0,
    "deadline": "2027-01-31T23:59:59Z",
-   "days_left": 43,
+   "days_left": 42,
    "disciplines": [
     "Macroeconomics",
     "Development Economics"
@@ -3908,7 +3908,7 @@
    "is_remote": false,
    "duration_years": 1.5,
    "deadline": "2027-01-08T23:59:00Z",
-   "days_left": 20,
+   "days_left": 19,
    "disciplines": [
     "Health Economics",
     "Development Economics",
@@ -4115,7 +4115,7 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": "2027-01-11T00:00:00Z",
-   "days_left": 23,
+   "days_left": 22,
    "disciplines": [
     "Public Policy",
     "Political Economy"
@@ -4585,7 +4585,7 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": "2027-01-04T23:59:59Z",
-   "days_left": 16,
+   "days_left": 15,
    "disciplines": [
     "Political Economy",
     "Behavioral/Experimental Economics"
@@ -4856,7 +4856,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-05-06T23:59:59Z",
-   "days_left": 138,
+   "days_left": 137,
    "disciplines": [
     "Business and Management",
     "Quantitative Social Sciences"
@@ -5051,46 +5051,6 @@
    "start_term": null,
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic"
-  },
-  {
-   "id": 380,
-   "title": "Doctoral Researcher: Islamic Finance, Governance and Constitutional Legitimacy",
-   "institution": "Bristol Business School, University of the West of England (UWE Bristol)",
-   "principal_investigator": null,
-   "country": "United Kingdom",
-   "city": "Bristol",
-   "is_remote": false,
-   "duration_years": 3.0,
-   "deadline": "2026-12-19T23:59:59Z",
-   "days_left": 0,
-   "disciplines": [
-    "Finance",
-    "Public Policy",
-    "Law and Economics"
-   ],
-   "visa": "unknown",
-   "summary": "This is a 36-month PhD Researcher position in the MSCA Doctoral Network MINARET at UWE Bristol, focusing on Islamic finance, governance, and constitutional legitimacy in Central Asia and Southeast Asia. The role involves interdisciplinary research combining economics, law, and public policy to understand how Islamic finance institutions shape public trust and governance.",
-   "language": "en",
-   "apply_url": "https://www.linkedin.com/jobs/view/4484710125",
-   "source_url": "https://www.linkedin.com/jobs/view/4484710125",
-   "confidence": 0.91,
-   "first_seen_at": "2026-11-06T15:59:52Z",
-   "deadline_note": null,
-   "visa_note": null,
-   "alternate_sources": [],
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_period": "month",
-   "salary_raw": "€4,008/month (approx. £3,447/month); mobility allowance of €489/month (approx. £421/month); and family allowance of €455/month (approx. £391/month)",
-   "tools_required": [],
-   "tools_preferred": [],
-   "min_degree": "masters",
-   "degree_note": null,
-   "start_term": null,
-   "start_date": null,
-   "kind": "phd",
    "sector": "academic"
   },
   {
@@ -6389,7 +6349,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-01-04T00:00:00Z",
-   "days_left": 16,
+   "days_left": 15,
    "disciplines": [
     "Public Policy"
    ],
@@ -6429,7 +6389,7 @@
    "is_remote": false,
    "duration_years": 4.0,
    "deadline": "2027-01-28T23:59:59Z",
-   "days_left": 40,
+   "days_left": 39,
    "disciplines": [
     "Quantitative Social Sciences",
     "Public Policy"
@@ -6498,46 +6458,6 @@
    "start_term": null,
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic"
-  },
-  {
-   "id": 274,
-   "title": "Doctoral Researcher (DFG-funded project 'The ethnic stratification of housing')",
-   "institution": "Johannes Gutenberg University Mainz / Johann Wolfgang Goethe University Frankfurt am Main",
-   "principal_investigator": "Nils Witte",
-   "country": "Germany",
-   "city": null,
-   "is_remote": false,
-   "duration_years": null,
-   "deadline": null,
-   "days_left": null,
-   "disciplines": [
-    "Development Economics",
-    "Public Policy",
-    "Quantitative Social Sciences"
-   ],
-   "visa": "unknown",
-   "summary": "A DFG-funded doctoral researcher position in the project 'The ethnic stratification of housing', supervised by Nils Witte, focusing on migration, inequality, and urban studies. The role involves planning and implementing scientific studies, analyzing international and national datasets, and publishing research findings, suitable for a Master's graduate in social or economic sciences.",
-   "language": "en",
-   "apply_url": "https://www.bib.bund.de/EN/Institute/Jobs/B010-26-Doctoral-Researcher-DFG-funded-project.pdf?__blob=publicationFile&v=2",
-   "source_url": "https://www.linkedin.com/jobs/view/4481881855",
-   "confidence": 0.91,
-   "first_seen_at": "2026-10-27T20:44:11Z",
-   "deadline_note": null,
-   "visa_note": null,
-   "alternate_sources": [],
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_period": null,
-   "salary_raw": null,
-   "tools_required": [],
-   "tools_preferred": [],
-   "min_degree": "masters",
-   "degree_note": null,
-   "start_term": null,
-   "start_date": null,
-   "kind": "phd",
    "sector": "academic"
   },
   {
@@ -6799,7 +6719,7 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": "2027-01-10T22:59:00Z",
-   "days_left": 22,
+   "days_left": 21,
    "disciplines": [
     "Environmental and Energy Economics"
    ],
@@ -6877,7 +6797,7 @@
    "is_remote": false,
    "duration_years": 3.0,
    "deadline": "2027-01-04T23:59:00Z",
-   "days_left": 16,
+   "days_left": 15,
    "disciplines": [
     "Public Policy",
     "Law and Economics"
@@ -6916,7 +6836,7 @@
    "is_remote": false,
    "duration_years": 1.0,
    "deadline": "2027-04-20T23:59:59Z",
-   "days_left": 122,
+   "days_left": 121,
    "disciplines": [
     "Public Policy",
     "Behavioral/Experimental Economics",
@@ -7119,7 +7039,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-02-25T23:59:59Z",
-   "days_left": 68,
+   "days_left": 67,
    "disciplines": [
     "Behavioral/Experimental Economics",
     "Public Policy"
@@ -7237,7 +7157,7 @@
    "is_remote": false,
    "duration_years": 5.0,
    "deadline": "2027-01-15T22:59:00Z",
-   "days_left": 27,
+   "days_left": 26,
    "disciplines": [
     "Applied Microeconomics",
     "Macroeconomics",
@@ -7309,7 +7229,7 @@
    "is_remote": false,
    "duration_years": 3.0,
    "deadline": "2027-01-15T00:00:00Z",
-   "days_left": 27,
+   "days_left": 26,
    "disciplines": [
     "Labor Economics",
     "International Trade",
@@ -7394,7 +7314,7 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": "2026-12-31T00:00:00Z",
-   "days_left": 12,
+   "days_left": 11,
    "disciplines": [
     "Applied Microeconomics"
    ],
@@ -7813,7 +7733,7 @@
    "is_remote": false,
    "duration_years": 3.0,
    "deadline": "2027-01-15T23:59:59Z",
-   "days_left": 27,
+   "days_left": 26,
    "disciplines": [
     "Econometrics",
     "Labor Economics",
@@ -7903,7 +7823,7 @@
    "is_remote": false,
    "duration_years": 3.0,
    "deadline": "2027-01-15T00:00:00Z",
-   "days_left": 27,
+   "days_left": 26,
    "disciplines": [
     "Development Economics",
     "Labor Economics",
@@ -7949,7 +7869,7 @@
    "is_remote": false,
    "duration_years": 1.0,
    "deadline": "2027-02-08T23:59:59Z",
-   "days_left": 51,
+   "days_left": 50,
    "disciplines": [
     "Quantitative Social Sciences"
    ],
@@ -7995,7 +7915,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-02-25T23:59:59Z",
-   "days_left": 68,
+   "days_left": 67,
    "disciplines": [
     "Finance",
     "Environmental and Energy Economics",
@@ -8042,7 +7962,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-01-10T23:59:59Z",
-   "days_left": 22,
+   "days_left": 21,
    "disciplines": [
     "Environmental and Energy Economics",
     "Public Policy"
@@ -8087,7 +8007,7 @@
    "is_remote": false,
    "duration_years": 1.0,
    "deadline": "2027-03-14T23:59:59Z",
-   "days_left": 85,
+   "days_left": 84,
    "disciplines": [
     "Other"
    ],
@@ -8129,7 +8049,7 @@
    "is_remote": false,
    "duration_years": 1.0,
    "deadline": "2027-03-14T23:59:59Z",
-   "days_left": 85,
+   "days_left": 84,
    "disciplines": [
     "Econometrics",
     "Political Economy"
@@ -8938,7 +8858,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-05-23T23:59:59Z",
-   "days_left": 155,
+   "days_left": 154,
    "disciplines": [
     "Labor Economics",
     "Development Economics"
@@ -8979,7 +8899,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-04-30T00:00:00Z",
-   "days_left": 132,
+   "days_left": 131,
    "disciplines": [
     "Macroeconomics"
    ],
@@ -9100,7 +9020,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-01-29T23:59:59Z",
-   "days_left": 41,
+   "days_left": 40,
    "disciplines": [
     "Other"
    ],
@@ -9142,7 +9062,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-02-26T00:00:00Z",
-   "days_left": 69,
+   "days_left": 68,
    "disciplines": [
     "Business and Management",
     "Econometrics"
@@ -9351,7 +9271,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2026-12-30T23:59:59Z",
-   "days_left": 11,
+   "days_left": 10,
    "disciplines": [
     "Econometrics",
     "Quantitative Social Sciences",
@@ -9849,7 +9769,7 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-06-30T23:59:59Z",
-   "days_left": 193,
+   "days_left": 192,
    "disciplines": [
     "Labor Economics",
     "Development Economics",
