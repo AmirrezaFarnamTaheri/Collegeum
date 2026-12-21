@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T05:37:57Z",
+ "generated_at": "2026-12-21T18:10:34Z",
  "count": 234,
  "listings": [
   {
@@ -2025,15 +2025,15 @@
    "city": "Lund",
    "is_remote": false,
    "duration_years": null,
-   "deadline": "2026-12-25T23:59:59Z",
-   "days_left": 4,
+   "deadline": "2027-01-07T23:59:59Z",
+   "days_left": 17,
    "disciplines": [
-    "Environmental and Energy Economics",
     "Public Policy",
-    "Law and Economics"
+    "Law and Economics",
+    "Environmental and Energy Economics"
    ],
    "visa": "unknown",
-   "summary": "Doctoral student position at Lund University's International Institute for Industrial Environmental Economics focusing on product policies and circular economy. The role involves research on EU product policy, right-to-repair, and exnovation within Horizon and MISTRA projects, with up to 20% teaching duties.",
+   "summary": "The position is a doctoral student position in product policies and circular economy at Lund University. It is for applicants eligible for admission to a doctoral programme in a relevant field, with duties including research, doctoral studies, and teaching.",
    "language": "en",
    "apply_url": "https://lu.varbi.com/en/what:job/jobID:997539",
    "source_url": "https://lu.varbi.com/en/what:job/jobID:997539",
@@ -2041,7 +2041,9 @@
    "first_seen_at": "2026-12-04T09:30:19Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [],
+   "alternate_sources": [
+    "https://lu.varbi.com/en/what:job/jobID:997539"
+   ],
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
