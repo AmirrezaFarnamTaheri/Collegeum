@@ -1,7 +1,7 @@
 {
   "kind": "economics_phd_admissions_observations",
   "scope": "official_programme_sources_only",
-  "generated_at": "2026-12-21T01:32:45Z",
+  "generated_at": "2026-12-21T07:52:28Z",
   "source": {
     "name": "Economics PhD App Deadlines",
     "author": "Paul L. Tran",
@@ -17,7 +17,7 @@
       "official_programme_url": "https://www.aalto.fi/en/study-options/aalto-doctoral-programme-in-business-economics-and-finance",
       "programme_structure_hint": "PhD only",
       "status": "verified",
-      "checked_at": "2026-12-10T02:59:06Z",
+      "checked_at": "2026-12-21T07:52:28Z",
       "deadline_iso": "2027-01-05",
       "evidence_url": "https://www.aalto.fi/en/study-options/aalto-doctoral-programme-in-business-economics-and-finance",
       "evidence_excerpt": "in September. Admission schedule 2027: Application period opens on 8 December 2026 at 09:00 (UTC+2) and closes on 5 January 2027 at 23:59 (UTC +2).",
@@ -26,25 +26,25 @@
           "value": "No tuition fees",
           "evidence_url": "https://www.aalto.fi/en/study-options/aalto-doctoral-programme-in-business-economics-and-finance",
           "evidence_excerpt": "Aalto Doctoral Programme in Business, Economics and Finance is free of tuition fees. Aalto University does not charge fees for enrollment to the University. Doctoral candidates are welcome to join the Aalto University St",
-          "checked_at": "2026-12-10T02:59:06Z"
+          "checked_at": "2026-12-21T07:52:28Z"
         },
         "funding_note": {
           "value": "If you are admitted as a full-time doctoral student, you will receive funding for the first two years of your studies from the School of Business.",
           "evidence_url": "https://www.aalto.fi/en/study-options/aalto-doctoral-programme-in-business-economics-and-finance",
           "evidence_excerpt": "If you are admitted as a full-time doctoral student, you will receive funding for the first two years of your studies from the School of Business.",
-          "checked_at": "2026-12-10T02:59:06Z"
+          "checked_at": "2026-12-21T07:52:28Z"
         },
         "language": {
           "value": "English",
           "evidence_url": "https://www.aalto.fi/en/study-options/aalto-doctoral-programme-in-business-economics-and-finance",
           "evidence_excerpt": "Language of instruction: English",
-          "checked_at": "2026-12-10T02:59:06Z"
+          "checked_at": "2026-12-21T07:52:28Z"
         },
         "duration": {
           "value": "4 years, full-time",
           "evidence_url": "https://www.aalto.fi/en/study-options/aalto-doctoral-programme-in-business-economics-and-finance",
           "evidence_excerpt": "Duration: 4 years, full-time",
-          "checked_at": "2026-12-10T02:59:06Z"
+          "checked_at": "2026-12-21T07:52:28Z"
         }
       },
       "investigated_urls": [
@@ -69,7 +69,7 @@
             "evidence": {
               "url": "https://www.aalto.fi/en/study-options/aalto-doctoral-programme-in-business-economics-and-finance",
               "excerpt": "50% employment contract with a department.",
-              "checked_at": "2026-12-10T02:59:06Z",
+              "checked_at": "2026-12-21T07:52:28Z",
               "kind": "official_public"
             }
           },
@@ -81,7 +81,7 @@
             "evidence": {
               "url": "https://www.aalto.fi/en/study-options/aalto-doctoral-programme-in-business-economics-and-finance",
               "excerpt": "This salary is taxable income.",
-              "checked_at": "2026-12-10T02:59:06Z",
+              "checked_at": "2026-12-21T07:52:28Z",
               "kind": "official_public"
             }
           },
@@ -93,7 +93,7 @@
             "evidence": {
               "url": "https://www.aalto.fi/en/study-options/aalto-doctoral-programme-in-business-economics-and-finance",
               "excerpt": "The employment contract has a six (6) month trial period and will contain a mid term review after the first year to guarantee satisfactory progress in the studies and ensure active funding applications for the second year.",
-              "checked_at": "2026-12-10T02:59:06Z",
+              "checked_at": "2026-12-21T07:52:28Z",
               "kind": "official_public"
             }
           },
@@ -105,7 +105,7 @@
             "evidence": {
               "url": "https://www.aalto.fi/en/study-options/aalto-doctoral-programme-in-business-economics-and-finance",
               "excerpt": "In some cases, 50% (replacing the foundation grant) or 100% (replacing both above components) employment contract with a department funded by a research project, with tasks related to that research project which should be highly synergistic with the thesis research.",
-              "checked_at": "2026-12-10T02:59:06Z",
+              "checked_at": "2026-12-21T07:52:28Z",
               "kind": "official_public"
             }
           },
@@ -117,7 +117,7 @@
             "evidence": {
               "url": "https://www.aalto.fi/en/study-options/aalto-doctoral-programme-in-business-economics-and-finance",
               "excerpt": "50% employment contract as described in previous section .",
-              "checked_at": "2026-12-10T02:59:06Z",
+              "checked_at": "2026-12-21T07:52:28Z",
               "kind": "official_public"
             }
           },
@@ -129,7 +129,7 @@
             "evidence": {
               "url": "https://www.aalto.fi/en/study-options/aalto-doctoral-programme-in-business-economics-and-finance",
               "excerpt": "In some cases, 50% (replacing the foundation grant) or 100% (replacing both above components) employment contract with a department for instance funded by a research project.",
-              "checked_at": "2026-12-10T02:59:06Z",
+              "checked_at": "2026-12-21T07:52:28Z",
               "kind": "official_public"
             }
           },
@@ -141,7 +141,7 @@
             "evidence": {
               "url": "https://www.aalto.fi/en/study-options/aalto-doctoral-programme-in-business-economics-and-finance",
               "excerpt": "Usually, the foundations are open for extending a full grant over two years, if the researcher has 50% employment contract.",
-              "checked_at": "2026-12-10T02:59:06Z",
+              "checked_at": "2026-12-21T07:52:28Z",
               "kind": "official_public"
             }
           },
@@ -153,7 +153,7 @@
             "evidence": {
               "url": "https://www.aalto.fi/en/study-options/aalto-doctoral-programme-in-business-economics-and-finance",
               "excerpt": "50% or 100% employment contract with a department funded by a research project or otherwise, depending on department policy and funding situation.",
-              "checked_at": "2026-12-10T02:59:06Z",
+              "checked_at": "2026-12-21T07:52:28Z",
               "kind": "official_public"
             }
           },
@@ -165,7 +165,7 @@
             "evidence": {
               "url": "https://www.aalto.fi/en/study-options/aalto-doctoral-programme-in-business-economics-and-finance",
               "excerpt": "In admission group 2, all applicants are required to have taken either the Graduate Management Admission Test (GMAT) or the Graduate Records Examination (GRE) .",
-              "checked_at": "2026-12-10T02:59:06Z",
+              "checked_at": "2026-12-21T07:52:28Z",
               "kind": "official_public"
             }
           },
@@ -177,7 +177,7 @@
             "evidence": {
               "url": "https://www.aalto.fi/en/study-options/aalto-doctoral-programme-in-business-economics-and-finance",
               "excerpt": "In admission group 2, all applicants are required to have taken either the Graduate Management Admission Test (GMAT) or the Graduate Records Examination (GRE) .",
-              "checked_at": "2026-12-10T02:59:06Z",
+              "checked_at": "2026-12-21T07:52:28Z",
               "kind": "official_public"
             }
           },
@@ -189,7 +189,7 @@
             "evidence": {
               "url": "https://www.aalto.fi/en/study-options/aalto-doctoral-programme-in-business-economics-and-finance",
               "excerpt": "*Applicants who have graduated with a Master's degree from Aalto University or Aalto’s predecessors are only required to submit their transcript of records, not their degree certificate.",
-              "checked_at": "2026-12-10T02:59:06Z",
+              "checked_at": "2026-12-21T07:52:28Z",
               "kind": "official_public"
             }
           }
@@ -204,7 +204,7 @@
             "evidence": {
               "url": "https://www.aalto.fi/en/study-options/aalto-doctoral-programme-in-business-economics-and-finance",
               "excerpt": "After submitting your application by the deadline on 5 January 2027 at 23:59 (UTC +2), you can view and edit your application during the application period through My Studyinfo and attach electronic application documents before the document deadline on 12 January 2027 at 23:59 (UTC +2).",
-              "checked_at": "2026-12-10T02:59:06Z",
+              "checked_at": "2026-12-21T07:52:28Z",
               "kind": "official_public"
             }
           },
@@ -217,7 +217,7 @@
             "evidence": {
               "url": "https://www.aalto.fi/en/study-options/aalto-doctoral-programme-in-business-economics-and-finance",
               "excerpt": "A student copy of a language test report from a test taken no later than the application deadline 5 January 2027.",
-              "checked_at": "2026-12-10T02:59:06Z",
+              "checked_at": "2026-12-21T07:52:28Z",
               "kind": "official_public"
             }
           }
@@ -702,7 +702,7 @@
       "official_programme_url": "https://bse.eu/study/masters-programs/upf-phd-track",
       "programme_structure_hint": "Master's + PhD",
       "status": "verified",
-      "checked_at": "2026-12-10T02:59:06Z",
+      "checked_at": "2026-12-21T07:52:28Z",
       "deadline_iso": "2027-01-15",
       "evidence_url": "https://bse.eu/masters-degrees/economics-finance/upf-phd-track",
       "evidence_excerpt": "e English 60 ECTS Campus: Ciutadella (UPF) Request Brochure 2027-2028 applications are open! Application deadline: January 15, 2027 Learn more Master's",
@@ -711,25 +711,25 @@
           "value": "PhD track — first-year Master's-stage entry",
           "evidence_url": "https://bse.eu/masters-degrees/economics-finance/upf-phd-track",
           "evidence_excerpt": "This program is the first year of the PhD in Economics and Finance at Universitat Pompeu Fabra (UPF).",
-          "checked_at": "2026-12-10T02:59:06Z"
+          "checked_at": "2026-12-21T07:52:28Z"
         },
         "tests": {
           "value": "GRE required for PhD-track entry",
           "evidence_url": "https://bse.eu/masters-degrees/economics-finance/upf-phd-track",
           "evidence_excerpt": "A GRE score is required to be considered for admission.",
-          "checked_at": "2026-12-10T02:59:06Z"
+          "checked_at": "2026-12-21T07:52:28Z"
         },
         "tuition": {
           "value": "€18,500 (first-year programme fee)",
           "evidence_url": "https://bse.eu/masters-degrees/economics-finance/upf-phd-track",
           "evidence_excerpt": "Student Fee: €18,500",
-          "checked_at": "2026-12-10T02:59:06Z"
+          "checked_at": "2026-12-21T07:52:28Z"
         },
         "funding_note": {
           "value": "Merit-based support; award not guaranteed (first-year PhD track)",
           "evidence_url": "https://bse.eu/masters-degrees/economics-finance/upf-phd-track",
           "evidence_excerpt": "Funding opportunities at BSE are awarded on the basis of academic excellence. All applicants admitted to a BSE Master’s program have demonstrated strong potential to succeed in a demanding and rigorous academic environme",
-          "checked_at": "2026-12-10T02:59:06Z"
+          "checked_at": "2026-12-21T07:52:28Z"
         }
       },
       "investigated_urls": [
@@ -757,7 +757,7 @@
       "official_programme_url": "https://berlinschoolofeconomics.de/phd-programm/application",
       "programme_structure_hint": "PhD only",
       "status": "verified",
-      "checked_at": "2026-12-10T02:59:06Z",
+      "checked_at": "2026-12-21T07:52:28Z",
       "deadline_iso": "2027-01-15",
       "evidence_url": "https://berlinschoolofeconomics.de/phd-program/application",
       "evidence_excerpt": "plication deadline to the Berlin School of Economics PhD Program for an intake into the program in October 2027 is January 15, 2027 (CET) Application P",
@@ -766,43 +766,43 @@
           "value": "Applicants should have a Master’s degree in economics or business studies and have performed exceptionally well in their studies. Applicants from related fields (such as indus",
           "evidence_url": "https://berlinschoolofeconomics.de/phd-program/application",
           "evidence_excerpt": "Applicants should have a Master’s degree in economics or business studies and have performed exceptionally well in their studies. Applicants from related fields (such as industrial engineering, statistics, or quantitativ",
-          "checked_at": "2026-12-10T02:59:06Z"
+          "checked_at": "2026-12-21T07:52:28Z"
         },
         "tests": {
           "value": "GRE: recommended, not mandatory",
           "evidence_url": "https://berlinschoolofeconomics.de/phd-program/application",
           "evidence_excerpt": "All applicants are asked to provide GRE General Test scores with their application. The GRE General Test at Home scores are also accepted. Providing GRE General Test scores is highly recommended but not mandatory. In add",
-          "checked_at": "2026-12-10T02:59:06Z"
+          "checked_at": "2026-12-21T07:52:28Z"
         },
         "references": {
           "value": "Two academic reference letters",
           "evidence_url": "https://berlinschoolofeconomics.de/phd-program/application",
           "evidence_excerpt": "Two academic reference letters that the referees will send directly to us through the Application Portal.",
-          "checked_at": "2026-12-10T02:59:06Z"
+          "checked_at": "2026-12-21T07:52:28Z"
         },
         "tuition": {
           "value": "No tuition fees",
           "evidence_url": "https://berlinschoolofeconomics.de/phd-program/application",
           "evidence_excerpt": "There are no tuition fees. Berlin School of Economics students will receive funding for the expected length of the program. For the Qualification Phase, a monthly stipend of 1,650 Euros and a family allowance for your ch",
-          "checked_at": "2026-12-10T02:59:06Z"
+          "checked_at": "2026-12-21T07:52:28Z"
         },
         "stipend": {
           "value": "€1,650/month (qualification phase)",
           "evidence_url": "https://berlinschoolofeconomics.de/phd-program/application",
           "evidence_excerpt": "There are no tuition fees. Berlin School of Economics students will receive funding for the expected length of the program. For the Qualification Phase, a monthly stipend of 1,650 Euros and a family allowance for your ch",
-          "checked_at": "2026-12-10T02:59:06Z"
+          "checked_at": "2026-12-21T07:52:28Z"
         },
         "semester_fee": {
           "value": "€300–350/semester (approx.)",
           "evidence_url": "https://berlinschoolofeconomics.de/phd-program/application",
           "evidence_excerpt": "Since the Berlin School of Economics itself cannot award doctoral degrees, you also have to be admitted as a doctoral student at one of the Berlin School of Economics institutions with the right to award doctoral degrees",
-          "checked_at": "2026-12-10T02:59:06Z"
+          "checked_at": "2026-12-21T07:52:28Z"
         },
         "funding_note": {
           "value": "Funding for the Dissertation Phase is conditional on having fulfilled the program’s performance criteria.",
           "evidence_url": "https://berlinschoolofeconomics.de/phd-program/application",
           "evidence_excerpt": "Funding for the Dissertation Phase is conditional on having fulfilled the program’s performance criteria.",
-          "checked_at": "2026-12-10T02:59:06Z"
+          "checked_at": "2026-12-21T07:52:28Z"
         }
       },
       "investigated_urls": [
@@ -959,7 +959,7 @@
       "official_programme_url": "https://www.unibocconi.it/en/programs/phd/admission-phd-programs/preparing-apply",
       "programme_structure_hint": "PhD only",
       "status": "verified",
-      "checked_at": "2026-12-10T02:59:06Z",
+      "checked_at": "2026-12-21T07:52:28Z",
       "deadline_iso": "2027-01-18",
       "evidence_url": "https://www.unibocconi.it/en/programs/phd/admission-phd-programs/preparing-apply",
       "evidence_excerpt": "The deadline for submitting the application is 18 January 2027 at 23:59 CET",
@@ -1109,7 +1109,7 @@
       "official_programme_url": "https://graduateprograms.brown.edu/graduate-program/economics-phd",
       "programme_structure_hint": null,
       "status": "verified",
-      "checked_at": "2026-12-10T02:59:06Z",
+      "checked_at": "2026-12-21T07:52:28Z",
       "deadline_iso": "2027-01-01",
       "evidence_url": "https://graduateprograms.brown.edu/graduate-program/economics-phd",
       "evidence_excerpt": "Economics PhD Application Deadline (Brown): January 1, 2027",
@@ -2038,7 +2038,7 @@
       "official_programme_url": "https://econ.duke.edu/phd-program/prospective-students/application-instructions",
       "programme_structure_hint": null,
       "status": "verified",
-      "checked_at": "2026-12-10T02:59:06Z",
+      "checked_at": "2026-12-21T07:52:28Z",
       "deadline_iso": "2027-01-06",
       "evidence_url": "https://econ.duke.edu/phd-program/prospective-students/application-instructions",
       "evidence_excerpt": "Durham and North Carolina through the menu items on the right. Applications must be submitted online no later than January 6, 2027 , 11:59:59 p.m. EST",
@@ -2121,7 +2121,7 @@
       "official_programme_url": "https://economics.emory.edu/doctoral/apply-to-phd/faq.html",
       "programme_structure_hint": null,
       "status": "verified",
-      "checked_at": "2026-12-10T02:59:06Z",
+      "checked_at": "2026-12-21T07:52:28Z",
       "deadline_iso": "2027-01-01",
       "evidence_url": "https://economics.emory.edu/doctoral/apply-to-phd/index.html",
       "evidence_excerpt": "Deadline for submission of your application (table): Jan 1, 2027",
@@ -2235,7 +2235,7 @@
       "official_programme_url": "https://www.eui.eu/apply?id=doctoral-programme-in-economics",
       "programme_structure_hint": "PhD only",
       "status": "verified",
-      "checked_at": "2026-12-10T02:59:06Z",
+      "checked_at": "2026-12-21T07:52:28Z",
       "deadline_iso": "2027-01-15",
       "evidence_url": "https://www.eui.eu/apply?id=doctoral-programme-in-economics",
       "evidence_excerpt": "in Economics Programme Start Date 01/09/2027 Methodology Residential Location Villa La Fonte Application Deadline: 15/01/2027 14:00 CET Apply App",
@@ -2244,7 +2244,7 @@
           "value": "Italy",
           "evidence_url": "https://www.eui.eu/apply?id=doctoral-programme-in-economics",
           "evidence_excerpt": "© European University Institute 2026, Badia Fiesolana - Via dei Roccettini 9, I-50014 San Domenico di Fiesole (FI) - Italy Go back to top of the page",
-          "checked_at": "2026-12-10T02:59:06Z"
+          "checked_at": "2026-12-21T07:52:28Z"
         }
       },
       "investigated_urls": [
@@ -2272,7 +2272,7 @@
             "evidence": {
               "url": "https://www.eui.eu/apply?id=doctoral-programme-in-economics",
               "excerpt": "Application Deadline: 15/01/2027 14:00 CET",
-              "checked_at": "2026-12-10T02:59:06Z",
+              "checked_at": "2026-12-21T07:52:28Z",
               "kind": "official_public"
             }
           },
@@ -2285,7 +2285,7 @@
             "evidence": {
               "url": "https://www.eui.eu/apply?id=doctoral-programme-in-economics&subpage=conditionsOfAward",
               "excerpt": "Application Deadline: 15/01/2027 14:00 CET",
-              "checked_at": "2026-12-10T02:59:06Z",
+              "checked_at": "2026-12-21T07:52:28Z",
               "kind": "official_public"
             }
           }
@@ -3778,7 +3778,7 @@
       "official_programme_url": "https://feb.kuleuven.be/research/economics/PHD/phdcall",
       "programme_structure_hint": "PhD; funded doctoral call with optional preparatory MASE route",
       "status": "verified",
-      "checked_at": "2026-12-10T02:59:06Z",
+      "checked_at": "2026-12-21T07:52:28Z",
       "deadline_iso": "2027-01-31",
       "evidence_url": "https://feb.kuleuven.be/research/economics/PHD/phdcall",
       "evidence_excerpt": "PhD Call. Find out who can apply, what the selection process involves and how to submit your application. Apply by 31 January 2027. Apply here Who can",
@@ -3787,7 +3787,7 @@
           "value": "GRE/GMAT: recommended, not mandatory",
           "evidence_url": "https://feb.kuleuven.be/research/economics/PHD/phdcall",
           "evidence_excerpt": "Recommended : a GRE or GMAT score and proof of English proficiency (e.g. TOEFL or IELTS). They are not mandatory at this stage, but a strong score can strengthen your application.",
-          "checked_at": "2026-12-10T02:59:06Z"
+          "checked_at": "2026-12-21T07:52:28Z"
         }
       },
       "investigated_urls": [
@@ -4339,13 +4339,17 @@
       "country_code": "US",
       "official_programme_url": "https://economics.mit.edu/academic-programs/phd-program/admissions",
       "programme_structure_hint": null,
-      "status": "stale",
-      "checked_at": "2026-12-10T02:59:06Z",
+      "status": "no_explicit_deadline",
+      "checked_at": "2026-12-21T07:52:28Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "official_details": {},
-      "investigated_urls": [],
+      "investigated_urls": [
+        "https://economics.mit.edu/academic-programs/phd-program/admissions",
+        "https://economics.mit.edu/contact",
+        "https://economics.mit.edu/academic-programs/phd-program/admissions-faq"
+      ],
       "extractor_revision": "2026-12-04-admissions-v31",
       "programme_id": "us-massachusetts-institute-of-technology-economics-phd",
       "programme_name": "Economics PhD",
@@ -6193,17 +6197,13 @@
       "country_code": "SG",
       "official_programme_url": "https://economics.smu.edu.sg/phd-economics/admissions/online-application",
       "programme_structure_hint": "MPhil + PhD",
-      "status": "verified",
-      "checked_at": "2026-12-10T02:59:06Z",
-      "deadline_iso": "2026-12-31",
-      "evidence_url": "https://economics.smu.edu.sg/phd-economics/admissions/online-application",
-      "evidence_excerpt": "of each academic year. Intake Opening Date for Application Closing Date for Application August 2027 1 August 2026 31 December 2026 Note: Please indica",
+      "status": "robots_unavailable",
+      "checked_at": "2026-12-21T07:52:28Z",
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
       "official_details": {},
-      "investigated_urls": [
-        "https://economics.smu.edu.sg/phd-economics/admissions/online-application",
-        "https://economics.smu.edu.sg/phd-economics/admissions/admission-requirements",
-        "https://economics.smu.edu.sg/phd-economics/admissions/faqs"
-      ],
+      "investigated_urls": [],
       "extractor_revision": "2026-12-04-admissions-v31",
       "programme_id": "sg-singapore-management-university-economics-phd",
       "programme_name": "Economics PhD",
@@ -6306,7 +6306,7 @@
       "official_programme_url": "https://economics.stanford.edu/graduate/applying-stanford",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-10T02:59:06Z",
+      "checked_at": "2026-12-21T07:52:28Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -9727,7 +9727,7 @@
       "official_programme_url": "https://ww1.udg.mx/es/oferta-academica/doctorado-en-estudios-economicos",
       "programme_structure_hint": "PhD only",
       "status": "robots_unavailable",
-      "checked_at": "2026-12-10T02:59:06Z",
+      "checked_at": "2026-12-21T07:52:28Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -10092,7 +10092,7 @@
       "official_programme_url": "https://sie.uibe.edu.cn/en/xmjs/bsyjsxlxm/76726.htm",
       "programme_structure_hint": "PhD only",
       "status": "robots_unavailable",
-      "checked_at": "2026-12-10T02:59:06Z",
+      "checked_at": "2026-12-21T07:52:28Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -10118,7 +10118,7 @@
       "official_programme_url": "https://www.uj.ac.za/university-courses/phd-economics/",
       "programme_structure_hint": "PhD only",
       "status": "fetch_failed",
-      "checked_at": "2026-12-10T02:59:06Z",
+      "checked_at": "2026-12-21T07:52:28Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -10638,7 +10638,7 @@
       "official_programme_url": "https://grs.um.edu.mo/index.php/prospective-students/doctoral-degrees-programmes/",
       "programme_structure_hint": "PhD only",
       "status": "fetch_failed",
-      "checked_at": "2026-12-10T02:59:06Z",
+      "checked_at": "2026-12-21T07:52:28Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -11225,7 +11225,7 @@
       "official_programme_url": "https://economics.uonbi.ac.ke/index.php/programs-content-type/doctor-philosophy-economics",
       "programme_structure_hint": null,
       "status": "robots_unavailable",
-      "checked_at": "2026-12-10T02:59:06Z",
+      "checked_at": "2026-12-21T07:52:28Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -11624,7 +11624,7 @@
       "official_programme_url": "https://www.unh.edu/program/doctor-philosophy/economics",
       "programme_structure_hint": null,
       "status": "fetch_failed",
-      "checked_at": "2026-12-10T02:59:06Z",
+      "checked_at": "2026-12-21T07:52:28Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -12478,7 +12478,7 @@
       "official_programme_url": "https://unisa.ac.za/sites/corporate/default/Apply-for-admission/Master%27s-%26-doctoral-degrees/Qualifications/All-qualifications/Doctor-of-Philosophy-in-Economics-%2890022%29",
       "programme_structure_hint": "PhD only",
       "status": "robots_unavailable",
-      "checked_at": "2026-12-10T02:59:06Z",
+      "checked_at": "2026-12-21T07:52:28Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -13154,7 +13154,7 @@
       "official_programme_url": "https://www.uwc.ac.za/study/all-areas-of-study/departments/department-of-economics/postgraduate-programmes",
       "programme_structure_hint": null,
       "status": "fetch_failed",
-      "checked_at": "2026-12-10T02:59:06Z",
+      "checked_at": "2026-12-21T07:52:28Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -13903,7 +13903,7 @@
       "official_programme_url": "https://www.efzg.unizg.hr/studiji-29719/doktorski-studij-ekonomija-i-poslovna-ekonomija/natjecaj-za-upis-na-doktorski-studij-u-akademskoj-godini-2026-2027/29690",
       "programme_structure_hint": null,
       "status": "robots_unavailable",
-      "checked_at": "2026-12-10T02:59:06Z",
+      "checked_at": "2026-12-21T07:52:28Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -13929,7 +13929,7 @@
       "official_programme_url": "https://titulaciones.unizar.es/estudio/ver-doct?anyo_academico=2026&id=7090",
       "programme_structure_hint": null,
       "status": "robots_unavailable",
-      "checked_at": "2026-12-10T02:59:06Z",
+      "checked_at": "2026-12-21T07:52:28Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -14283,7 +14283,7 @@
       "official_programme_url": "https://econ.vt.edu/graduate/prospectivestudents.html",
       "programme_structure_hint": null,
       "status": "robots_unavailable",
-      "checked_at": "2026-12-10T02:59:06Z",
+      "checked_at": "2026-12-21T07:52:28Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -14479,7 +14479,7 @@
       "official_programme_url": "https://admissions.xmu.edu.cn/Programs/English_Medium_Doctoral.htm",
       "programme_structure_hint": "PhD only",
       "status": "fetch_failed",
-      "checked_at": "2026-12-10T02:59:06Z",
+      "checked_at": "2026-12-21T07:52:28Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -14596,7 +14596,7 @@
       "official_programme_url": "https://www.oru.se/english/study/doctoral-studies/subjects-and-general-syllabuses/economics",
       "programme_structure_hint": null,
       "status": "robots_unavailable",
-      "checked_at": "2026-12-10T02:59:06Z",
+      "checked_at": "2026-12-21T07:52:28Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
