@@ -1,7 +1,7 @@
 {
   "kind": "economics_phd_admissions_observations",
   "scope": "official_programme_sources_only",
-  "generated_at": "2026-12-21T22:39:42Z",
+  "generated_at": "2026-12-22T00:27:57Z",
   "source": {
     "name": "Economics PhD App Deadlines",
     "author": "Paul L. Tran",
@@ -8482,18 +8482,14 @@
       "country_code": "CA",
       "official_programme_url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/phd-economics",
       "programme_structure_hint": "Master's + PhD",
-      "status": "verified",
+      "status": "stale",
       "checked_at": "2026-12-19T14:59:23Z",
-      "deadline_iso": "2026-12-21",
-      "evidence_url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/phd-economics",
-      "evidence_excerpt": "Canadian Applicants Application Deadline 21 December 2026",
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
       "extractor_revision": "2026-12-04-admissions-v31",
       "official_details": {},
-      "investigated_urls": [
-        "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/phd-economics",
-        "https://www.grad.ubc.ca/awards/minimum-funding-policy-phd-students",
-        "https://www.grad.ubc.ca/prospective-students/application-admission"
-      ],
+      "investigated_urls": [],
       "programme_id": "ca-university-of-british-columbia-economics-phd",
       "programme_name": "Economics PhD",
       "application_route_id": "ca-university-of-british-columbia-economics-phd",
