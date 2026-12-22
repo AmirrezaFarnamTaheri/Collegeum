@@ -1,53 +1,1976 @@
 {
- "generated_at": "2026-12-22T02:11:12Z",
+ "generated_at": "2026-12-22T10:26:00Z",
  "counts": {
-  "listings": 614,
-  "published": 598,
+  "listings": 615,
+  "published": 599,
   "pending": 9,
   "pending_closed": 6,
   "expired": 262,
   "closed": 76,
-  "seen_items": 1544,
-  "dlq": 15,
+  "seen_items": 1547,
+  "dlq": 21,
   "runs": 31
  },
  "last_run": {
-  "run_id": "50950185813",
-  "ingested": 339,
-  "already_seen": 328,
-  "gated": 2,
-  "extracted": 6,
+  "run_id": "51032186844",
+  "ingested": 361,
+  "already_seen": 357,
+  "gated": 0,
+  "extracted": 2,
   "low_confidence": 0,
-  "duplicates": 4,
+  "duplicates": 1,
   "refreshed": 1,
-  "published": 0,
-  "errors": 1,
-  "source_errors": 22,
+  "published": 1,
+  "errors": 6,
+  "source_errors": 30,
   "sources": {
-   "total": 89,
+   "total": 90,
    "successful": 60,
    "empty": 11,
    "failed": 8,
-   "partial": 6,
+   "partial": 7,
    "skipped": 4
   },
-  "llm_calls": 6,
+  "llm_calls": 2,
   "quota_stopped": false,
-  "expired": 1,
-  "not_wanted": 5,
+  "expired": 0,
+  "not_wanted": 2,
   "closed_before_send": 0,
   "closed_found": 0,
   "refiltered": 0,
   "outcome": "partial",
   "gate_reasons": {
-   "board:no-field-in-detail": 2,
-   "board:wrong-field-detail": 2,
-   "board:filled-or-closed": 1,
-   "model:already_closed": 1,
-   "model:not_a_vacancy": 1
+   "board:wrong-field-detail": 1,
+   "board:no-field-in-detail": 1
   }
  },
  "runs": [
+  {
+   "source_stats": {
+    "_boards": {
+     "deferred": 24,
+     "kind": "summary",
+     "known": 358,
+     "rejected": {
+      "excluded-title": 199,
+      "expired": 57,
+      "filled-or-closed": 16,
+      "no-field-in-detail": 38,
+      "no-role-term": 1117,
+      "not-academic-employer": 18,
+      "stale": 1,
+      "wrong-field": 221,
+      "wrong-field-context": 25,
+      "wrong-field-detail": 87
+     },
+     "messages": [],
+     "status": "empty"
+    },
+    "board:aarhus_jobs": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 70,
+     "kind": "board",
+     "may_be_empty": true,
+     "new": 4,
+     "ok": true,
+     "raw": 70,
+     "relevant": 10,
+     "seconds": 1.9,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    },
+    "board:academics_com": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 15,
+     "kind": "board",
+     "may_be_empty": false,
+     "new": 2,
+     "ok": true,
+     "raw": 15,
+     "relevant": 2,
+     "seconds": 4.4,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    },
+    "board:academics_de": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 90,
+     "kind": "board",
+     "may_be_empty": false,
+     "new": 0,
+     "ok": true,
+     "raw": 90,
+     "relevant": 8,
+     "seconds": 16.6,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    },
+    "board:academictransfer": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 10,
+     "kind": "board",
+     "may_be_empty": false,
+     "new": 1,
+     "ok": true,
+     "raw": 10,
+     "relevant": 1,
+     "seconds": 9.8,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    },
+    "board:amsterdam_university_research": {
+     "errors": 3,
+     "fetched": 0,
+     "items": 17,
+     "kind": "board",
+     "may_be_empty": false,
+     "new": 0,
+     "ok": false,
+     "raw": 17,
+     "relevant": 7,
+     "seconds": 4.4,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 3,
+      "limit": 0
+     },
+     "failure_stage": "parse",
+     "messages": [
+      "Advert detail could not be corroborated; candidate deferred"
+     ],
+     "status": "partial"
+    },
+    "board:bank_canada_jobs": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 13,
+     "kind": "board",
+     "may_be_empty": true,
+     "new": 1,
+     "ok": true,
+     "raw": 13,
+     "relevant": 1,
+     "seconds": 2.4,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    },
+    "board:bank_of_england": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 14,
+     "kind": "board",
+     "may_be_empty": false,
+     "new": 0,
+     "ok": true,
+     "raw": 14,
+     "relevant": 0,
+     "seconds": 0.9,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    },
+    "board:bde_spain": {
+     "errors": 1,
+     "fetched": 0,
+     "items": 0,
+     "kind": "board",
+     "may_be_empty": true,
+     "new": 0,
+     "ok": false,
+     "raw": 0,
+     "relevant": 0,
+     "seconds": 7.1,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 1,
+      "parse": 0,
+      "limit": 0
+     },
+     "failure_stage": "fetch",
+     "messages": [
+      "Source request failed"
+     ],
+     "status": "failed"
+    },
+    "board:bis": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 4,
+     "kind": "board",
+     "may_be_empty": false,
+     "new": 0,
+     "ok": true,
+     "raw": 4,
+     "relevant": 0,
+     "seconds": 1.0,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    },
+    "board:bocconi_igier": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 24,
+     "kind": "board",
+     "may_be_empty": false,
+     "new": 0,
+     "ok": true,
+     "raw": 24,
+     "relevant": 0,
+     "seconds": 9.1,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    },
+    "board:bocconi_leap": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 3,
+     "kind": "board",
+     "may_be_empty": true,
+     "new": 0,
+     "ok": true,
+     "raw": 3,
+     "relevant": 0,
+     "seconds": 4.7,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    },
+    "board:bonn_econ": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 0,
+     "kind": "board",
+     "may_be_empty": true,
+     "new": 0,
+     "ok": true,
+     "raw": 0,
+     "relevant": 0,
+     "seconds": 7.6,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "empty"
+    },
+    "board:brandeis_business_econ": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 1,
+     "kind": "board",
+     "may_be_empty": true,
+     "new": 1,
+     "ok": true,
+     "raw": 1,
+     "relevant": 1,
+     "seconds": 7.1,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    },
+    "board:brown_econ": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 2,
+     "kind": "board",
+     "may_be_empty": false,
+     "new": 0,
+     "ok": true,
+     "raw": 2,
+     "relevant": 0,
+     "seconds": 8.4,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    },
+    "board:carlo_alberto": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 1,
+     "kind": "board",
+     "may_be_empty": false,
+     "new": 1,
+     "ok": true,
+     "raw": 1,
+     "relevant": 1,
+     "seconds": 4.5,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    },
+    "board:cemfi": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 0,
+     "kind": "board",
+     "may_be_empty": true,
+     "new": 0,
+     "ok": true,
+     "raw": 0,
+     "relevant": 0,
+     "seconds": 5.9,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "empty"
+    },
+    "board:ceps_brussels_research": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 0,
+     "kind": "board",
+     "may_be_empty": true,
+     "new": 0,
+     "ok": true,
+     "raw": 0,
+     "relevant": 0,
+     "seconds": 2.3,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "empty"
+    },
+    "board:crei": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 23,
+     "kind": "board",
+     "may_be_empty": true,
+     "new": 1,
+     "ok": true,
+     "raw": 23,
+     "relevant": 4,
+     "seconds": 5.0,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    },
+    "board:duke_jobs": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 18,
+     "kind": "board",
+     "may_be_empty": true,
+     "new": 2,
+     "ok": true,
+     "raw": 18,
+     "relevant": 2,
+     "seconds": 2.1,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    },
+    "board:ecb": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 10,
+     "kind": "board",
+     "may_be_empty": false,
+     "new": 0,
+     "ok": true,
+     "raw": 10,
+     "relevant": 0,
+     "seconds": 6.6,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    },
+    "board:econjobmarket": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 0,
+     "kind": "board",
+     "may_be_empty": false,
+     "new": 0,
+     "ok": true,
+     "raw": 0,
+     "relevant": 0,
+     "seconds": 15.8,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [
+      "Unexpected empty source result"
+     ],
+     "status": "failed"
+    },
+    "board:economic_misfit": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 6,
+     "kind": "board",
+     "may_be_empty": false,
+     "new": 3,
+     "ok": true,
+     "raw": 6,
+     "relevant": 4,
+     "seconds": 7.5,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    },
+    "board:eief": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 67,
+     "kind": "board",
+     "may_be_empty": false,
+     "new": 0,
+     "ok": true,
+     "raw": 67,
+     "relevant": 0,
+     "seconds": 7.2,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    },
+    "board:esmt_berlin_research": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 2,
+     "kind": "board",
+     "may_be_empty": false,
+     "new": 2,
+     "ok": true,
+     "raw": 2,
+     "relevant": 2,
+     "seconds": 2.0,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    },
+    "board:essec_jobs": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 14,
+     "kind": "board",
+     "may_be_empty": true,
+     "new": 0,
+     "ok": true,
+     "raw": 14,
+     "relevant": 0,
+     "seconds": 1.8,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    },
+    "board:eth_lawecon": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 2,
+     "kind": "board",
+     "may_be_empty": true,
+     "new": 2,
+     "ok": true,
+     "raw": 2,
+     "relevant": 2,
+     "seconds": 15.6,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    },
+    "board:eui_florence": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 6,
+     "kind": "board",
+     "may_be_empty": true,
+     "new": 0,
+     "ok": true,
+     "raw": 6,
+     "relevant": 0,
+     "seconds": 1.2,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    },
+    "board:euraxess": {
+     "errors": 8,
+     "fetched": 0,
+     "items": 20,
+     "kind": "board",
+     "may_be_empty": false,
+     "new": 0,
+     "ok": false,
+     "raw": 20,
+     "relevant": 0,
+     "seconds": 32.1,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 8
+     },
+     "failure_stage": "limit",
+     "messages": [
+      "Discovery truncated by configured limit"
+     ],
+     "status": "partial",
+     "search_diagnostics": {
+      "coverage": "bounded_recent_feed",
+      "advertised_response_limit": 20,
+      "advertised_window_days": 15,
+      "feeds_expected": 8,
+      "feeds_received": 8,
+      "saturated_feeds": 8,
+      "cached_results_possible": true,
+      "identical_nonempty_results": true
+     }
+    },
+    "board:european_job_market": {
+     "errors": 0,
+     "fetched": 0,
+     "items": 0,
+     "kind": "board",
+     "may_be_empty": false,
+     "new": 0,
+     "ok": true,
+     "raw": 0,
+     "relevant": 0,
+     "seconds": 4.8,
+     "skipped": true,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [
+      "Source skipped by its adapter"
+     ],
+     "status": "skipped"
+    },
+    "board:federal_reserve_system_jobs": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 3,
+     "kind": "board",
+     "may_be_empty": true,
+     "new": 3,
+     "ok": true,
+     "raw": 3,
+     "relevant": 3,
+     "seconds": 8.7,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    },
+    "board:gothenburg_jobs": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 47,
+     "kind": "board",
+     "may_be_empty": true,
+     "new": 7,
+     "ok": true,
+     "raw": 47,
+     "relevant": 22,
+     "seconds": 2.8,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    },
+    "board:iese": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 6,
+     "kind": "board",
+     "may_be_empty": false,
+     "new": 2,
+     "ok": true,
+     "raw": 6,
+     "relevant": 2,
+     "seconds": 5.2,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    },
+    "board:ifau_sweden_labour": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 0,
+     "kind": "board",
+     "may_be_empty": true,
+     "new": 0,
+     "ok": true,
+     "raw": 0,
+     "relevant": 0,
+     "seconds": 3.1,
+     "skipped": false,
+     "verified_empty_evidence": true,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "empty"
+    },
+    "board:ifn_stockholm_research": {
+     "errors": 0,
+     "fetched": 0,
+     "items": 0,
+     "kind": "board",
+     "may_be_empty": false,
+     "new": 0,
+     "ok": true,
+     "raw": 0,
+     "relevant": 0,
+     "seconds": 3.1,
+     "skipped": true,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [
+      "Source skipped by its adapter"
+     ],
+     "status": "skipped"
+    },
+    "board:ifo": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 0,
+     "kind": "board",
+     "may_be_empty": false,
+     "new": 0,
+     "ok": true,
+     "raw": 0,
+     "relevant": 0,
+     "seconds": 0.1,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [
+      "Unexpected empty source result"
+     ],
+     "status": "failed"
+    },
+    "board:ifw_kiel": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 1,
+     "kind": "board",
+     "may_be_empty": false,
+     "new": 0,
+     "ok": true,
+     "raw": 1,
+     "relevant": 0,
+     "seconds": 6.8,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    },
+    "board:iies_stockholm": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 0,
+     "kind": "board",
+     "may_be_empty": true,
+     "new": 0,
+     "ok": true,
+     "raw": 0,
+     "relevant": 0,
+     "seconds": 7.4,
+     "skipped": false,
+     "verified_empty_evidence": true,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "empty"
+    },
+    "board:inomics": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 0,
+     "kind": "board",
+     "may_be_empty": false,
+     "new": 0,
+     "ok": true,
+     "raw": 0,
+     "relevant": 0,
+     "seconds": 8.6,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [
+      "Unexpected empty source result"
+     ],
+     "status": "failed"
+    },
+    "board:isb_academic_research": {
+     "errors": 2,
+     "fetched": 0,
+     "items": 13,
+     "kind": "board",
+     "may_be_empty": false,
+     "new": 9,
+     "ok": false,
+     "raw": 13,
+     "relevant": 13,
+     "seconds": 3.9,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 2,
+      "limit": 0
+     },
+     "failure_stage": "parse",
+     "messages": [
+      "Advert start date has passed; current recruitment unconfirmed"
+     ],
+     "status": "partial"
+    },
+    "board:iwh_halle": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 1,
+     "kind": "board",
+     "may_be_empty": false,
+     "new": 0,
+     "ok": true,
+     "raw": 1,
+     "relevant": 0,
+     "seconds": 4.3,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    },
+    "board:jobs_ac_uk": {
+     "errors": 1,
+     "fetched": 0,
+     "items": 0,
+     "kind": "board",
+     "may_be_empty": false,
+     "new": 0,
+     "ok": false,
+     "raw": 0,
+     "relevant": 0,
+     "seconds": 5.6,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 1,
+      "parse": 0,
+      "limit": 0
+     },
+     "failure_stage": "fetch",
+     "messages": [
+      "Source request failed"
+     ],
+     "status": "failed"
+    },
+    "board:jpal_global": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 9,
+     "kind": "board",
+     "may_be_empty": false,
+     "new": 3,
+     "ok": true,
+     "raw": 9,
+     "relevant": 3,
+     "seconds": 0.4,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    },
+    "board:linkedin": {
+     "errors": 0,
+     "fetched": 0,
+     "items": 14,
+     "kind": "board",
+     "may_be_empty": false,
+     "new": 0,
+     "ok": true,
+     "raw": 14,
+     "relevant": 14,
+     "seconds": 0.0,
+     "skipped": true,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [
+      "Provider access cooldown; discovery deferred"
+     ],
+     "status": "skipped",
+     "search_diagnostics": {
+      "total_pairs": 675,
+      "plan_size": 80,
+      "requests": 0,
+      "completed_queries": 0,
+      "failed_requests": 0,
+      "pending_queries": 274,
+      "incomplete_queries": 274,
+      "checkpointed_queries": 313,
+      "replay_candidates": 14,
+      "pages_with_more_possible": 0,
+      "unprocessed_selected": 0,
+      "coverage_gaps": 0,
+      "truncated_queries": 0,
+      "unverified_empty": 0,
+      "access_limited": false,
+      "time_budget_reached": false,
+      "backpressure": false,
+      "provider_cooldown_active": true
+     }
+    },
+    "board:linkoping_jobs": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 0,
+     "kind": "board",
+     "may_be_empty": true,
+     "new": 0,
+     "ok": true,
+     "raw": 0,
+     "relevant": 0,
+     "seconds": 2.3,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "empty"
+    },
+    "board:liser_luxembourg_jobs": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 6,
+     "kind": "board",
+     "may_be_empty": false,
+     "new": 2,
+     "ok": true,
+     "raw": 6,
+     "relevant": 2,
+     "seconds": 4.0,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    },
+    "board:lund": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 128,
+     "kind": "board",
+     "may_be_empty": false,
+     "new": 7,
+     "ok": true,
+     "raw": 128,
+     "relevant": 22,
+     "seconds": 7.9,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    },
+    "board:maastricht_university_research": {
+     "errors": 2,
+     "fetched": 0,
+     "items": 16,
+     "kind": "board",
+     "may_be_empty": false,
+     "new": 1,
+     "ok": false,
+     "raw": 16,
+     "relevant": 6,
+     "seconds": 3.9,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 2,
+      "limit": 0
+     },
+     "failure_stage": "parse",
+     "messages": [
+      "Advert detail could not be corroborated; candidate deferred"
+     ],
+     "status": "partial"
+    },
+    "board:max_planck_econ": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 36,
+     "kind": "board",
+     "may_be_empty": true,
+     "new": 0,
+     "ok": true,
+     "raw": 36,
+     "relevant": 1,
+     "seconds": 7.1,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    },
+    "board:mcgill": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 35,
+     "kind": "board",
+     "may_be_empty": false,
+     "new": 1,
+     "ok": true,
+     "raw": 35,
+     "relevant": 4,
+     "seconds": 11.4,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    },
+    "board:mit_blueprint": {
+     "errors": 1,
+     "fetched": 0,
+     "items": 0,
+     "kind": "board",
+     "may_be_empty": false,
+     "new": 0,
+     "ok": false,
+     "raw": 0,
+     "relevant": 0,
+     "seconds": 5.7,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 1,
+      "parse": 0,
+      "limit": 0
+     },
+     "failure_stage": "fetch",
+     "messages": [
+      "Source request failed"
+     ],
+     "status": "failed"
+    },
+    "board:mpi_behavioral_economics": {
+     "errors": 1,
+     "fetched": 0,
+     "items": 0,
+     "kind": "board",
+     "may_be_empty": true,
+     "new": 0,
+     "ok": false,
+     "raw": 0,
+     "relevant": 0,
+     "seconds": 5.2,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 1,
+      "limit": 0
+     },
+     "failure_stage": "parse",
+     "messages": [
+      "Response could not be parsed"
+     ],
+     "status": "failed"
+    },
+    "board:mpi_demographic_research": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 2,
+     "kind": "board",
+     "may_be_empty": false,
+     "new": 0,
+     "ok": true,
+     "raw": 2,
+     "relevant": 0,
+     "seconds": 5.5,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    },
+    "board:mpi_geoanthropology": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 1,
+     "kind": "board",
+     "may_be_empty": true,
+     "new": 0,
+     "ok": true,
+     "raw": 1,
+     "relevant": 0,
+     "seconds": 7.9,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    },
+    "board:mpi_innovation_competition": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 2,
+     "kind": "board",
+     "may_be_empty": false,
+     "new": 2,
+     "ok": true,
+     "raw": 2,
+     "relevant": 2,
+     "seconds": 4.1,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    },
+    "board:niesr": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 0,
+     "kind": "board",
+     "may_be_empty": true,
+     "new": 0,
+     "ok": true,
+     "raw": 0,
+     "relevant": 0,
+     "seconds": 2.8,
+     "skipped": false,
+     "verified_empty_evidence": true,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "empty"
+    },
+    "board:nuffield_jobs": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 1,
+     "kind": "board",
+     "may_be_empty": true,
+     "new": 1,
+     "ok": true,
+     "raw": 1,
+     "relevant": 1,
+     "seconds": 4.2,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    },
+    "board:nus_policy_research": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 2,
+     "kind": "board",
+     "may_be_empty": false,
+     "new": 2,
+     "ok": true,
+     "raw": 2,
+     "relevant": 2,
+     "seconds": 1.7,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    },
+    "board:ny_fed": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 0,
+     "kind": "board",
+     "may_be_empty": true,
+     "new": 0,
+     "ok": true,
+     "raw": 0,
+     "relevant": 0,
+     "seconds": 0.8,
+     "skipped": false,
+     "verified_empty_evidence": true,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "empty"
+    },
+    "board:oecd": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 16,
+     "kind": "board",
+     "may_be_empty": false,
+     "new": 0,
+     "ok": true,
+     "raw": 16,
+     "relevant": 0,
+     "seconds": 0.6,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    },
+    "board:opportunity_insights": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 1,
+     "kind": "board",
+     "may_be_empty": true,
+     "new": 0,
+     "ok": true,
+     "raw": 1,
+     "relevant": 0,
+     "seconds": 0.4,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    },
+    "board:piie": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 59,
+     "kind": "board",
+     "may_be_empty": false,
+     "new": 1,
+     "ok": true,
+     "raw": 59,
+     "relevant": 1,
+     "seconds": 5.1,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    },
+    "board:predoc_org": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 183,
+     "kind": "board",
+     "may_be_empty": false,
+     "new": 88,
+     "ok": true,
+     "raw": 183,
+     "relevant": 102,
+     "seconds": 10.2,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    },
+    "board:rfberlin_research": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 3,
+     "kind": "board",
+     "may_be_empty": false,
+     "new": 2,
+     "ok": true,
+     "raw": 3,
+     "relevant": 3,
+     "seconds": 3.5,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    },
+    "board:rwi_essen": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 1,
+     "kind": "board",
+     "may_be_empty": false,
+     "new": 1,
+     "ok": true,
+     "raw": 1,
+     "relevant": 1,
+     "seconds": 4.3,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    },
+    "board:sciencespo_jobs": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 1,
+     "kind": "board",
+     "may_be_empty": true,
+     "new": 0,
+     "ok": true,
+     "raw": 1,
+     "relevant": 0,
+     "seconds": 2.9,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    },
+    "board:somma": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 44,
+     "kind": "board",
+     "may_be_empty": false,
+     "new": 1,
+     "ok": true,
+     "raw": 44,
+     "relevant": 9,
+     "seconds": 8.0,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    },
+    "board:stanford_siepr": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 111,
+     "kind": "board",
+     "may_be_empty": false,
+     "new": 11,
+     "ok": true,
+     "raw": 111,
+     "relevant": 11,
+     "seconds": 0.5,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    },
+    "board:stockholm_school_of_economics": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 9,
+     "kind": "board",
+     "may_be_empty": false,
+     "new": 4,
+     "ok": true,
+     "raw": 9,
+     "relevant": 4,
+     "seconds": 13.6,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    },
+    "board:stockholm_university": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 36,
+     "kind": "board",
+     "may_be_empty": false,
+     "new": 11,
+     "ok": true,
+     "raw": 36,
+     "relevant": 14,
+     "seconds": 9.3,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    },
+    "board:tamu_public_policy": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 0,
+     "kind": "board",
+     "may_be_empty": true,
+     "new": 0,
+     "ok": true,
+     "raw": 0,
+     "relevant": 0,
+     "seconds": 6.3,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "empty"
+    },
+    "board:the_unijobs": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 0,
+     "kind": "board",
+     "may_be_empty": false,
+     "new": 0,
+     "ok": true,
+     "raw": 0,
+     "relevant": 0,
+     "seconds": 0.4,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [
+      "Unexpected empty source result"
+     ],
+     "status": "failed"
+    },
+    "board:toronto": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 57,
+     "kind": "board",
+     "may_be_empty": false,
+     "new": 0,
+     "ok": true,
+     "raw": 57,
+     "relevant": 2,
+     "seconds": 5.5,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    },
+    "board:tse": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 180,
+     "kind": "board",
+     "may_be_empty": true,
+     "new": 0,
+     "ok": true,
+     "raw": 180,
+     "relevant": 0,
+     "seconds": 9.2,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    },
+    "board:uab_ufae": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 0,
+     "kind": "board",
+     "may_be_empty": true,
+     "new": 0,
+     "ok": true,
+     "raw": 0,
+     "relevant": 0,
+     "seconds": 6.1,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "empty"
+    },
+    "board:ubc": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 44,
+     "kind": "board",
+     "may_be_empty": false,
+     "new": 0,
+     "ok": true,
+     "raw": 44,
+     "relevant": 0,
+     "seconds": 12.2,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    },
+    "board:uchicago_bfi": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 248,
+     "kind": "board",
+     "may_be_empty": false,
+     "new": 8,
+     "ok": true,
+     "raw": 248,
+     "relevant": 23,
+     "seconds": 33.8,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    },
+    "board:umea_usbe_jobs": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 1,
+     "kind": "board",
+     "may_be_empty": true,
+     "new": 0,
+     "ok": true,
+     "raw": 1,
+     "relevant": 0,
+     "seconds": 1.0,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    },
+    "board:uppsala": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 140,
+     "kind": "board",
+     "may_be_empty": false,
+     "new": 3,
+     "ok": true,
+     "raw": 140,
+     "relevant": 17,
+     "seconds": 8.8,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    },
+    "board:urban_institute_policy": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 1,
+     "kind": "board",
+     "may_be_empty": true,
+     "new": 1,
+     "ok": true,
+     "raw": 1,
+     "relevant": 1,
+     "seconds": 6.1,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    },
+    "board:utrecht_university_research": {
+     "errors": 2,
+     "fetched": 0,
+     "items": 15,
+     "kind": "board",
+     "may_be_empty": false,
+     "new": 2,
+     "ok": false,
+     "raw": 15,
+     "relevant": 5,
+     "seconds": 2.1,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 2,
+      "limit": 0
+     },
+     "failure_stage": "parse",
+     "messages": [
+      "Advert detail could not be corroborated; candidate deferred"
+     ],
+     "status": "partial"
+    },
+    "board:uzh": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 1,
+     "kind": "board",
+     "may_be_empty": false,
+     "new": 0,
+     "ok": true,
+     "raw": 1,
+     "relevant": 0,
+     "seconds": 5.7,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    },
+    "board:vatt_finland_jobs": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 0,
+     "kind": "board",
+     "may_be_empty": false,
+     "new": 0,
+     "ok": true,
+     "raw": 0,
+     "relevant": 0,
+     "seconds": 3.7,
+     "skipped": false,
+     "verified_empty_evidence": true,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "empty"
+    },
+    "board:vienna_university_research": {
+     "errors": 2,
+     "fetched": 0,
+     "items": 32,
+     "kind": "board",
+     "may_be_empty": false,
+     "new": 4,
+     "ok": false,
+     "raw": 32,
+     "relevant": 26,
+     "seconds": 8.2,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 2,
+      "limit": 0
+     },
+     "failure_stage": "parse",
+     "messages": [
+      "Advert detail could not be corroborated; candidate deferred"
+     ],
+     "status": "partial"
+    },
+    "board:warwick_jobs": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 50,
+     "kind": "board",
+     "may_be_empty": true,
+     "new": 9,
+     "ok": true,
+     "raw": 50,
+     "relevant": 10,
+     "seconds": 4.3,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    },
+    "board:wharton_predoc": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 20,
+     "kind": "board",
+     "may_be_empty": true,
+     "new": 4,
+     "ok": true,
+     "raw": 20,
+     "relevant": 4,
+     "seconds": 6.3,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    },
+    "board:wifo_austria_jobs": {
+     "errors": 0,
+     "fetched": 0,
+     "items": 0,
+     "kind": "board",
+     "may_be_empty": false,
+     "new": 0,
+     "ok": true,
+     "raw": 0,
+     "relevant": 0,
+     "seconds": 7.4,
+     "skipped": true,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [
+      "Source skipped by its adapter"
+     ],
+     "status": "skipped"
+    },
+    "board:wu_vienna_research": {
+     "errors": 3,
+     "fetched": 0,
+     "items": 3,
+     "kind": "board",
+     "may_be_empty": false,
+     "new": 2,
+     "ok": false,
+     "raw": 3,
+     "relevant": 3,
+     "seconds": 2.8,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 3,
+      "limit": 0
+     },
+     "failure_stage": "parse",
+     "messages": [
+      "Response could not be parsed"
+     ],
+     "status": "partial"
+    },
+    "board:wzb": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 1,
+     "kind": "board",
+     "may_be_empty": false,
+     "new": 0,
+     "ok": true,
+     "raw": 1,
+     "relevant": 0,
+     "seconds": 8.9,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    },
+    "board:yale_egc_jobs": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 8,
+     "kind": "board",
+     "may_be_empty": true,
+     "new": 7,
+     "ok": true,
+     "raw": 8,
+     "relevant": 7,
+     "seconds": 3.5,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    },
+    "board:zew": {
+     "errors": 0,
+     "fetched": 1,
+     "items": 2,
+     "kind": "board",
+     "may_be_empty": false,
+     "new": 0,
+     "ok": true,
+     "raw": 2,
+     "relevant": 0,
+     "seconds": 7.7,
+     "skipped": false,
+     "failure_counts": {
+      "fetch": 0,
+      "parse": 0,
+      "limit": 0
+     },
+     "messages": [],
+     "status": "successful"
+    }
+   },
+   "source_summary": {
+    "total": 90,
+    "successful": 60,
+    "empty": 11,
+    "failed": 8,
+    "partial": 7,
+    "skipped": 4
+   },
+   "run_id": "51032186844",
+   "started_at": "2026-12-22T10:18:38Z",
+   "finished_at": "2026-12-22T10:26:00Z",
+   "ingested": 361,
+   "gated": 0,
+   "extracted": 2,
+   "duplicates": 1,
+   "published": 1,
+   "errors": 6,
+   "llm_calls": 2,
+   "outcome": "partial"
+  },
   {
    "source_stats": {
     "_boards": {
@@ -168,7 +2091,7 @@
      },
      "failure_stage": "parse",
      "messages": [
-      "Advert detail could not be corroborated; candidate deferred"
+      "Source request failed"
      ],
      "status": "partial"
     },
@@ -493,7 +2416,7 @@
       "limit": 0
      },
      "messages": [
-      "Unexpected empty source result"
+      "Source request failed"
      ],
      "status": "failed"
     },
@@ -824,7 +2747,7 @@
       "limit": 0
      },
      "messages": [
-      "Unexpected empty source result"
+      "Source request failed"
      ],
      "status": "failed"
     },
@@ -847,7 +2770,7 @@
      },
      "failure_stage": "parse",
      "messages": [
-      "Advert start date has passed; current recruitment unconfirmed"
+      "Source request failed"
      ],
      "status": "partial"
     },
@@ -1035,7 +2958,7 @@
      },
      "failure_stage": "parse",
      "messages": [
-      "Advert detail could not be corroborated; candidate deferred"
+      "Source request failed"
      ],
      "status": "partial"
     },
@@ -1525,7 +3448,7 @@
       "limit": 0
      },
      "messages": [
-      "Unexpected empty source result"
+      "Source request failed"
      ],
      "status": "failed"
     },
@@ -1708,7 +3631,7 @@
      },
      "failure_stage": "parse",
      "messages": [
-      "Advert detail could not be corroborated; candidate deferred"
+      "Source request failed"
      ],
      "status": "partial"
     },
@@ -1772,7 +3695,7 @@
      },
      "failure_stage": "parse",
      "messages": [
-      "Advert detail could not be corroborated; candidate deferred"
+      "Source request failed"
      ],
      "status": "partial"
     },
@@ -51948,1967 +53871,45 @@
    "errors": 6,
    "llm_calls": 14,
    "outcome": "partial"
-  },
-  {
-   "source_stats": {
-    "_boards": {
-     "deferred": 22,
-     "kind": "summary",
-     "known": 342,
-     "rejected": {
-      "excluded-title": 200,
-      "expired": 56,
-      "filled-or-closed": 18,
-      "no-field-in-detail": 32,
-      "no-role-term": 1084,
-      "not-academic-employer": 20,
-      "stale": 1,
-      "wrong-field": 179,
-      "wrong-field-context": 24,
-      "wrong-field-detail": 77
-     },
-     "messages": [],
-     "status": "empty"
-    },
-    "board:aarhus_jobs": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 63,
-     "kind": "board",
-     "may_be_empty": true,
-     "new": 4,
-     "ok": true,
-     "raw": 63,
-     "relevant": 6,
-     "seconds": 6.9,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:academics_com": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 10,
-     "kind": "board",
-     "may_be_empty": false,
-     "new": 2,
-     "ok": true,
-     "raw": 10,
-     "relevant": 2,
-     "seconds": 1.6,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:academics_de": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 85,
-     "kind": "board",
-     "may_be_empty": false,
-     "new": 3,
-     "ok": true,
-     "raw": 85,
-     "relevant": 6,
-     "seconds": 7.3,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:academictransfer": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 10,
-     "kind": "board",
-     "may_be_empty": false,
-     "new": 3,
-     "ok": true,
-     "raw": 10,
-     "relevant": 3,
-     "seconds": 4.7,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:amsterdam_university_research": {
-     "errors": 2,
-     "fetched": 0,
-     "items": 20,
-     "kind": "board",
-     "may_be_empty": false,
-     "new": 0,
-     "ok": false,
-     "raw": 20,
-     "relevant": 9,
-     "seconds": 6.6,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 2,
-      "limit": 0
-     },
-     "failure_stage": "parse",
-     "messages": [
-      "Source request failed"
-     ],
-     "status": "partial"
-    },
-    "board:bank_canada_jobs": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 18,
-     "kind": "board",
-     "may_be_empty": true,
-     "new": 1,
-     "ok": true,
-     "raw": 18,
-     "relevant": 1,
-     "seconds": 2.9,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:bank_of_england": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 14,
-     "kind": "board",
-     "may_be_empty": false,
-     "new": 0,
-     "ok": true,
-     "raw": 14,
-     "relevant": 0,
-     "seconds": 1.1,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:bde_spain": {
-     "errors": 1,
-     "fetched": 0,
-     "items": 0,
-     "kind": "board",
-     "may_be_empty": true,
-     "new": 0,
-     "ok": false,
-     "raw": 0,
-     "relevant": 0,
-     "seconds": 4.0,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 1,
-      "parse": 0,
-      "limit": 0
-     },
-     "failure_stage": "fetch",
-     "messages": [
-      "Source request failed"
-     ],
-     "status": "failed"
-    },
-    "board:bis": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 5,
-     "kind": "board",
-     "may_be_empty": false,
-     "new": 0,
-     "ok": true,
-     "raw": 5,
-     "relevant": 0,
-     "seconds": 1.7,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:bocconi_igier": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 23,
-     "kind": "board",
-     "may_be_empty": false,
-     "new": 0,
-     "ok": true,
-     "raw": 23,
-     "relevant": 0,
-     "seconds": 8.9,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:bocconi_leap": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 3,
-     "kind": "board",
-     "may_be_empty": true,
-     "new": 0,
-     "ok": true,
-     "raw": 3,
-     "relevant": 0,
-     "seconds": 7.4,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:bonn_econ": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 1,
-     "kind": "board",
-     "may_be_empty": true,
-     "new": 0,
-     "ok": true,
-     "raw": 1,
-     "relevant": 0,
-     "seconds": 8.7,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:brandeis_business_econ": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 1,
-     "kind": "board",
-     "may_be_empty": true,
-     "new": 1,
-     "ok": true,
-     "raw": 1,
-     "relevant": 1,
-     "seconds": 6.5,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:brown_econ": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 2,
-     "kind": "board",
-     "may_be_empty": false,
-     "new": 0,
-     "ok": true,
-     "raw": 2,
-     "relevant": 0,
-     "seconds": 6.7,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:carlo_alberto": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 1,
-     "kind": "board",
-     "may_be_empty": false,
-     "new": 1,
-     "ok": true,
-     "raw": 1,
-     "relevant": 1,
-     "seconds": 5.9,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:cemfi": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 0,
-     "kind": "board",
-     "may_be_empty": true,
-     "new": 0,
-     "ok": true,
-     "raw": 0,
-     "relevant": 0,
-     "seconds": 4.3,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "empty"
-    },
-    "board:ceps_brussels_research": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 0,
-     "kind": "board",
-     "may_be_empty": true,
-     "new": 0,
-     "ok": true,
-     "raw": 0,
-     "relevant": 0,
-     "seconds": 4.6,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "empty"
-    },
-    "board:crei": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 19,
-     "kind": "board",
-     "may_be_empty": true,
-     "new": 0,
-     "ok": true,
-     "raw": 19,
-     "relevant": 0,
-     "seconds": 4.8,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:duke_jobs": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 18,
-     "kind": "board",
-     "may_be_empty": true,
-     "new": 2,
-     "ok": true,
-     "raw": 18,
-     "relevant": 2,
-     "seconds": 2.1,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:ecb": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 10,
-     "kind": "board",
-     "may_be_empty": false,
-     "new": 0,
-     "ok": true,
-     "raw": 10,
-     "relevant": 0,
-     "seconds": 5.7,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:econjobmarket": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 0,
-     "kind": "board",
-     "may_be_empty": false,
-     "new": 0,
-     "ok": true,
-     "raw": 0,
-     "relevant": 0,
-     "seconds": 12.1,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [
-      "Source request failed"
-     ],
-     "status": "failed"
-    },
-    "board:economic_misfit": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 8,
-     "kind": "board",
-     "may_be_empty": false,
-     "new": 3,
-     "ok": true,
-     "raw": 8,
-     "relevant": 4,
-     "seconds": 6.0,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:eief": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 72,
-     "kind": "board",
-     "may_be_empty": false,
-     "new": 0,
-     "ok": true,
-     "raw": 72,
-     "relevant": 0,
-     "seconds": 7.4,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:esmt_berlin_research": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 2,
-     "kind": "board",
-     "may_be_empty": false,
-     "new": 2,
-     "ok": true,
-     "raw": 2,
-     "relevant": 2,
-     "seconds": 4.7,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:essec_jobs": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 12,
-     "kind": "board",
-     "may_be_empty": true,
-     "new": 0,
-     "ok": true,
-     "raw": 12,
-     "relevant": 0,
-     "seconds": 3.6,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:eth_lawecon": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 2,
-     "kind": "board",
-     "may_be_empty": true,
-     "new": 2,
-     "ok": true,
-     "raw": 2,
-     "relevant": 2,
-     "seconds": 8.9,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:eui_florence": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 5,
-     "kind": "board",
-     "may_be_empty": true,
-     "new": 0,
-     "ok": true,
-     "raw": 5,
-     "relevant": 0,
-     "seconds": 1.5,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:euraxess": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 2,
-     "kind": "board",
-     "may_be_empty": false,
-     "new": 0,
-     "ok": true,
-     "raw": 2,
-     "relevant": 0,
-     "seconds": 33.0,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful",
-     "search_diagnostics": {
-      "coverage": "bounded_recent_feed",
-      "advertised_response_limit": 20,
-      "advertised_window_days": 15,
-      "feeds_expected": 8,
-      "feeds_received": 8,
-      "saturated_feeds": 0,
-      "cached_results_possible": true,
-      "identical_nonempty_results": false
-     }
-    },
-    "board:european_job_market": {
-     "errors": 0,
-     "fetched": 0,
-     "items": 0,
-     "kind": "board",
-     "may_be_empty": false,
-     "new": 0,
-     "ok": true,
-     "raw": 0,
-     "relevant": 0,
-     "seconds": 3.5,
-     "skipped": true,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [
-      "Source skipped by its adapter"
-     ],
-     "status": "skipped"
-    },
-    "board:federal_reserve_system_jobs": {
-     "errors": 1,
-     "fetched": 0,
-     "items": 0,
-     "kind": "board",
-     "may_be_empty": true,
-     "new": 0,
-     "ok": false,
-     "raw": 0,
-     "relevant": 0,
-     "seconds": 2.1,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 1,
-      "parse": 0,
-      "limit": 0
-     },
-     "failure_stage": "fetch",
-     "messages": [
-      "Source request failed"
-     ],
-     "status": "failed"
-    },
-    "board:gothenburg_jobs": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 42,
-     "kind": "board",
-     "may_be_empty": true,
-     "new": 6,
-     "ok": true,
-     "raw": 42,
-     "relevant": 17,
-     "seconds": 3.0,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:iese": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 6,
-     "kind": "board",
-     "may_be_empty": false,
-     "new": 2,
-     "ok": true,
-     "raw": 6,
-     "relevant": 2,
-     "seconds": 1.2,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:ifau_sweden_labour": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 0,
-     "kind": "board",
-     "may_be_empty": true,
-     "new": 0,
-     "ok": true,
-     "raw": 0,
-     "relevant": 0,
-     "seconds": 2.4,
-     "skipped": false,
-     "verified_empty_evidence": true,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "empty"
-    },
-    "board:ifn_stockholm_research": {
-     "errors": 0,
-     "fetched": 0,
-     "items": 0,
-     "kind": "board",
-     "may_be_empty": false,
-     "new": 0,
-     "ok": true,
-     "raw": 0,
-     "relevant": 0,
-     "seconds": 2.2,
-     "skipped": true,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [
-      "Source skipped by its adapter"
-     ],
-     "status": "skipped"
-    },
-    "board:ifo": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 4,
-     "kind": "board",
-     "may_be_empty": false,
-     "new": 0,
-     "ok": true,
-     "raw": 4,
-     "relevant": 0,
-     "seconds": 0.3,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:ifw_kiel": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 1,
-     "kind": "board",
-     "may_be_empty": false,
-     "new": 0,
-     "ok": true,
-     "raw": 1,
-     "relevant": 0,
-     "seconds": 8.6,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:iies_stockholm": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 0,
-     "kind": "board",
-     "may_be_empty": true,
-     "new": 0,
-     "ok": true,
-     "raw": 0,
-     "relevant": 0,
-     "seconds": 5.3,
-     "skipped": false,
-     "verified_empty_evidence": true,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "empty"
-    },
-    "board:inomics": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 0,
-     "kind": "board",
-     "may_be_empty": false,
-     "new": 0,
-     "ok": true,
-     "raw": 0,
-     "relevant": 0,
-     "seconds": 4.3,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [
-      "Source request failed"
-     ],
-     "status": "failed"
-    },
-    "board:isb_academic_research": {
-     "errors": 2,
-     "fetched": 0,
-     "items": 13,
-     "kind": "board",
-     "may_be_empty": false,
-     "new": 9,
-     "ok": false,
-     "raw": 13,
-     "relevant": 13,
-     "seconds": 4.7,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 2,
-      "limit": 0
-     },
-     "failure_stage": "parse",
-     "messages": [
-      "Source request failed"
-     ],
-     "status": "partial"
-    },
-    "board:iwh_halle": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 1,
-     "kind": "board",
-     "may_be_empty": false,
-     "new": 0,
-     "ok": true,
-     "raw": 1,
-     "relevant": 0,
-     "seconds": 5.8,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:jobs_ac_uk": {
-     "errors": 1,
-     "fetched": 0,
-     "items": 0,
-     "kind": "board",
-     "may_be_empty": false,
-     "new": 0,
-     "ok": false,
-     "raw": 0,
-     "relevant": 0,
-     "seconds": 3.4,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 1,
-      "parse": 0,
-      "limit": 0
-     },
-     "failure_stage": "fetch",
-     "messages": [
-      "Source request failed"
-     ],
-     "status": "failed"
-    },
-    "board:jpal_global": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 9,
-     "kind": "board",
-     "may_be_empty": false,
-     "new": 3,
-     "ok": true,
-     "raw": 9,
-     "relevant": 3,
-     "seconds": 1.2,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:linkedin": {
-     "errors": 0,
-     "fetched": 0,
-     "items": 14,
-     "kind": "board",
-     "may_be_empty": false,
-     "new": 0,
-     "ok": true,
-     "raw": 14,
-     "relevant": 14,
-     "seconds": 0.0,
-     "skipped": true,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [
-      "Provider access cooldown; discovery deferred"
-     ],
-     "status": "skipped",
-     "search_diagnostics": {
-      "total_pairs": 675,
-      "plan_size": 0,
-      "requests": 0,
-      "completed_queries": 0,
-      "failed_requests": 0,
-      "pending_queries": 274,
-      "incomplete_queries": 274,
-      "checkpointed_queries": 313,
-      "replay_candidates": 14,
-      "pages_with_more_possible": 0,
-      "unprocessed_selected": 0,
-      "coverage_gaps": 0,
-      "truncated_queries": 0,
-      "unverified_empty": 0,
-      "access_limited": false,
-      "time_budget_reached": false,
-      "backpressure": false,
-      "provider_cooldown_active": true
-     }
-    },
-    "board:linkoping_jobs": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 0,
-     "kind": "board",
-     "may_be_empty": true,
-     "new": 0,
-     "ok": true,
-     "raw": 0,
-     "relevant": 0,
-     "seconds": 2.4,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "empty"
-    },
-    "board:liser_luxembourg_jobs": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 5,
-     "kind": "board",
-     "may_be_empty": false,
-     "new": 1,
-     "ok": true,
-     "raw": 5,
-     "relevant": 1,
-     "seconds": 5.2,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:lund": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 131,
-     "kind": "board",
-     "may_be_empty": false,
-     "new": 6,
-     "ok": true,
-     "raw": 131,
-     "relevant": 18,
-     "seconds": 10.6,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:maastricht_university_research": {
-     "errors": 1,
-     "fetched": 0,
-     "items": 13,
-     "kind": "board",
-     "may_be_empty": false,
-     "new": 1,
-     "ok": false,
-     "raw": 13,
-     "relevant": 5,
-     "seconds": 3.5,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 1,
-      "limit": 0
-     },
-     "failure_stage": "parse",
-     "messages": [
-      "Source request failed"
-     ],
-     "status": "partial"
-    },
-    "board:max_planck_econ": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 34,
-     "kind": "board",
-     "may_be_empty": true,
-     "new": 0,
-     "ok": true,
-     "raw": 34,
-     "relevant": 1,
-     "seconds": 3.0,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:mcgill": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 34,
-     "kind": "board",
-     "may_be_empty": false,
-     "new": 1,
-     "ok": true,
-     "raw": 34,
-     "relevant": 4,
-     "seconds": 12.0,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:mit_blueprint": {
-     "errors": 1,
-     "fetched": 0,
-     "items": 0,
-     "kind": "board",
-     "may_be_empty": false,
-     "new": 0,
-     "ok": false,
-     "raw": 0,
-     "relevant": 0,
-     "seconds": 5.1,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 1,
-      "parse": 0,
-      "limit": 0
-     },
-     "failure_stage": "fetch",
-     "messages": [
-      "Source request failed"
-     ],
-     "status": "failed"
-    },
-    "board:mpi_behavioral_economics": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 1,
-     "kind": "board",
-     "may_be_empty": true,
-     "new": 1,
-     "ok": true,
-     "raw": 1,
-     "relevant": 1,
-     "seconds": 5.9,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:mpi_demographic_research": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 2,
-     "kind": "board",
-     "may_be_empty": false,
-     "new": 0,
-     "ok": true,
-     "raw": 2,
-     "relevant": 0,
-     "seconds": 6.6,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:mpi_geoanthropology": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 5,
-     "kind": "board",
-     "may_be_empty": true,
-     "new": 1,
-     "ok": true,
-     "raw": 5,
-     "relevant": 4,
-     "seconds": 9.3,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:mpi_innovation_competition": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 2,
-     "kind": "board",
-     "may_be_empty": false,
-     "new": 2,
-     "ok": true,
-     "raw": 2,
-     "relevant": 2,
-     "seconds": 4.7,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:niesr": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 0,
-     "kind": "board",
-     "may_be_empty": true,
-     "new": 0,
-     "ok": true,
-     "raw": 0,
-     "relevant": 0,
-     "seconds": 9.3,
-     "skipped": false,
-     "verified_empty_evidence": true,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "empty"
-    },
-    "board:nuffield_jobs": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 0,
-     "kind": "board",
-     "may_be_empty": true,
-     "new": 0,
-     "ok": true,
-     "raw": 0,
-     "relevant": 0,
-     "seconds": 6.3,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "empty"
-    },
-    "board:nus_policy_research": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 2,
-     "kind": "board",
-     "may_be_empty": false,
-     "new": 2,
-     "ok": true,
-     "raw": 2,
-     "relevant": 2,
-     "seconds": 2.1,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:ny_fed": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 0,
-     "kind": "board",
-     "may_be_empty": true,
-     "new": 0,
-     "ok": true,
-     "raw": 0,
-     "relevant": 0,
-     "seconds": 0.8,
-     "skipped": false,
-     "verified_empty_evidence": true,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "empty"
-    },
-    "board:oecd": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 22,
-     "kind": "board",
-     "may_be_empty": false,
-     "new": 0,
-     "ok": true,
-     "raw": 22,
-     "relevant": 0,
-     "seconds": 0.5,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:opportunity_insights": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 1,
-     "kind": "board",
-     "may_be_empty": true,
-     "new": 0,
-     "ok": true,
-     "raw": 1,
-     "relevant": 0,
-     "seconds": 0.5,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:piie": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 59,
-     "kind": "board",
-     "may_be_empty": false,
-     "new": 1,
-     "ok": true,
-     "raw": 59,
-     "relevant": 1,
-     "seconds": 5.4,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:predoc_org": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 183,
-     "kind": "board",
-     "may_be_empty": false,
-     "new": 85,
-     "ok": true,
-     "raw": 183,
-     "relevant": 103,
-     "seconds": 13.6,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:rfberlin_research": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 3,
-     "kind": "board",
-     "may_be_empty": false,
-     "new": 2,
-     "ok": true,
-     "raw": 3,
-     "relevant": 3,
-     "seconds": 2.7,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:rwi_essen": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 1,
-     "kind": "board",
-     "may_be_empty": false,
-     "new": 1,
-     "ok": true,
-     "raw": 1,
-     "relevant": 1,
-     "seconds": 4.7,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:sciencespo_jobs": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 1,
-     "kind": "board",
-     "may_be_empty": true,
-     "new": 0,
-     "ok": true,
-     "raw": 1,
-     "relevant": 0,
-     "seconds": 3.6,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:somma": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 36,
-     "kind": "board",
-     "may_be_empty": false,
-     "new": 0,
-     "ok": true,
-     "raw": 36,
-     "relevant": 10,
-     "seconds": 11.3,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:stanford_siepr": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 112,
-     "kind": "board",
-     "may_be_empty": false,
-     "new": 11,
-     "ok": true,
-     "raw": 112,
-     "relevant": 11,
-     "seconds": 4.6,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:stockholm_school_of_economics": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 6,
-     "kind": "board",
-     "may_be_empty": false,
-     "new": 4,
-     "ok": true,
-     "raw": 6,
-     "relevant": 4,
-     "seconds": 15.9,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:stockholm_university": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 18,
-     "kind": "board",
-     "may_be_empty": false,
-     "new": 4,
-     "ok": true,
-     "raw": 18,
-     "relevant": 4,
-     "seconds": 10.4,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:tamu_public_policy": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 0,
-     "kind": "board",
-     "may_be_empty": true,
-     "new": 0,
-     "ok": true,
-     "raw": 0,
-     "relevant": 0,
-     "seconds": 6.6,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "empty"
-    },
-    "board:the_unijobs": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 21,
-     "kind": "board",
-     "may_be_empty": false,
-     "new": 5,
-     "ok": true,
-     "raw": 21,
-     "relevant": 6,
-     "seconds": 1.7,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:toronto": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 59,
-     "kind": "board",
-     "may_be_empty": false,
-     "new": 1,
-     "ok": true,
-     "raw": 59,
-     "relevant": 1,
-     "seconds": 6.6,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:tse": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 180,
-     "kind": "board",
-     "may_be_empty": true,
-     "new": 0,
-     "ok": true,
-     "raw": 180,
-     "relevant": 0,
-     "seconds": 9.8,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:uab_ufae": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 0,
-     "kind": "board",
-     "may_be_empty": true,
-     "new": 0,
-     "ok": true,
-     "raw": 0,
-     "relevant": 0,
-     "seconds": 4.6,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "empty"
-    },
-    "board:ubc": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 28,
-     "kind": "board",
-     "may_be_empty": false,
-     "new": 0,
-     "ok": true,
-     "raw": 28,
-     "relevant": 0,
-     "seconds": 10.3,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:uchicago_bfi": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 247,
-     "kind": "board",
-     "may_be_empty": false,
-     "new": 8,
-     "ok": true,
-     "raw": 247,
-     "relevant": 22,
-     "seconds": 31.9,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:umea_usbe_jobs": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 1,
-     "kind": "board",
-     "may_be_empty": true,
-     "new": 0,
-     "ok": true,
-     "raw": 1,
-     "relevant": 0,
-     "seconds": 2.7,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:uppsala": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 95,
-     "kind": "board",
-     "may_be_empty": false,
-     "new": 4,
-     "ok": true,
-     "raw": 95,
-     "relevant": 13,
-     "seconds": 10.4,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:urban_institute_policy": {
-     "errors": 1,
-     "fetched": 0,
-     "items": 1,
-     "kind": "board",
-     "may_be_empty": true,
-     "new": 1,
-     "ok": false,
-     "raw": 1,
-     "relevant": 1,
-     "seconds": 6.0,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 1,
-      "parse": 0,
-      "limit": 0
-     },
-     "failure_stage": "fetch",
-     "messages": [
-      "Source request failed"
-     ],
-     "status": "partial"
-    },
-    "board:utrecht_university_research": {
-     "errors": 2,
-     "fetched": 0,
-     "items": 11,
-     "kind": "board",
-     "may_be_empty": false,
-     "new": 2,
-     "ok": false,
-     "raw": 11,
-     "relevant": 6,
-     "seconds": 2.5,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 2,
-      "limit": 0
-     },
-     "failure_stage": "parse",
-     "messages": [
-      "Source request failed"
-     ],
-     "status": "partial"
-    },
-    "board:uzh": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 1,
-     "kind": "board",
-     "may_be_empty": false,
-     "new": 0,
-     "ok": true,
-     "raw": 1,
-     "relevant": 0,
-     "seconds": 8.3,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:vatt_finland_jobs": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 0,
-     "kind": "board",
-     "may_be_empty": false,
-     "new": 0,
-     "ok": true,
-     "raw": 0,
-     "relevant": 0,
-     "seconds": 3.5,
-     "skipped": false,
-     "verified_empty_evidence": true,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "empty"
-    },
-    "board:vienna_university_research": {
-     "errors": 2,
-     "fetched": 0,
-     "items": 31,
-     "kind": "board",
-     "may_be_empty": false,
-     "new": 4,
-     "ok": false,
-     "raw": 31,
-     "relevant": 26,
-     "seconds": 4.4,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 2,
-      "limit": 0
-     },
-     "failure_stage": "parse",
-     "messages": [
-      "Source request failed"
-     ],
-     "status": "partial"
-    },
-    "board:warwick_jobs": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 50,
-     "kind": "board",
-     "may_be_empty": true,
-     "new": 6,
-     "ok": true,
-     "raw": 50,
-     "relevant": 9,
-     "seconds": 4.0,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:wharton_predoc": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 19,
-     "kind": "board",
-     "may_be_empty": true,
-     "new": 5,
-     "ok": true,
-     "raw": 19,
-     "relevant": 5,
-     "seconds": 4.7,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:wifo_austria_jobs": {
-     "errors": 0,
-     "fetched": 0,
-     "items": 0,
-     "kind": "board",
-     "may_be_empty": false,
-     "new": 0,
-     "ok": true,
-     "raw": 0,
-     "relevant": 0,
-     "seconds": 4.2,
-     "skipped": true,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [
-      "Source skipped by its adapter"
-     ],
-     "status": "skipped"
-    },
-    "board:wu_vienna_research": {
-     "errors": 4,
-     "fetched": 0,
-     "items": 5,
-     "kind": "board",
-     "may_be_empty": false,
-     "new": 3,
-     "ok": false,
-     "raw": 5,
-     "relevant": 5,
-     "seconds": 4.0,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 4,
-      "limit": 0
-     },
-     "failure_stage": "parse",
-     "messages": [
-      "Response could not be parsed"
-     ],
-     "status": "partial"
-    },
-    "board:wzb": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 1,
-     "kind": "board",
-     "may_be_empty": false,
-     "new": 0,
-     "ok": true,
-     "raw": 1,
-     "relevant": 0,
-     "seconds": 9.8,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:yale_egc_jobs": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 8,
-     "kind": "board",
-     "may_be_empty": true,
-     "new": 7,
-     "ok": true,
-     "raw": 8,
-     "relevant": 7,
-     "seconds": 2.6,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    },
-    "board:zew": {
-     "errors": 0,
-     "fetched": 1,
-     "items": 2,
-     "kind": "board",
-     "may_be_empty": false,
-     "new": 1,
-     "ok": true,
-     "raw": 2,
-     "relevant": 1,
-     "seconds": 8.2,
-     "skipped": false,
-     "failure_counts": {
-      "fetch": 0,
-      "parse": 0,
-      "limit": 0
-     },
-     "messages": [],
-     "status": "successful"
-    }
-   },
-   "source_summary": {
-    "total": 90,
-    "successful": 62,
-    "empty": 11,
-    "failed": 6,
-    "partial": 7,
-    "skipped": 4
-   },
-   "run_id": "49003132010",
-   "started_at": "2026-12-12T17:20:44Z",
-   "finished_at": "2026-12-12T17:29:21Z",
-   "ingested": 343,
-   "gated": 0,
-   "extracted": 9,
-   "duplicates": 8,
-   "published": 1,
-   "errors": 2,
-   "llm_calls": 9,
-   "outcome": "partial"
   }
  ],
  "status": "degraded",
  "source_summary": {
-  "total": 89,
+  "total": 90,
   "successful": 60,
   "empty": 11,
   "failed": 8,
-  "partial": 6,
+  "partial": 7,
   "skipped": 4
  },
  "sources": {
   "board:aarhus_jobs": {
    "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:academics_com": {
    "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:academics_de": {
    "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:academictransfer": {
    "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:amsterdam_university_research": {
    "status": "partial",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
    "last_successful_at": "2026-12-07T08:09:55Z",
    "messages": [
     "Advert detail could not be corroborated; candidate deferred"
@@ -53916,19 +53917,19 @@
   },
   "board:bank_canada_jobs": {
    "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:bank_of_england": {
    "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:bde_spain": {
    "status": "failed",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
    "last_successful_at": "2026-11-21T21:46:49Z",
    "messages": [
     "Source request failed"
@@ -53936,79 +53937,79 @@
   },
   "board:bis": {
    "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:bocconi_igier": {
    "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:bocconi_leap": {
    "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:bonn_econ": {
    "status": "empty",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:brandeis_business_econ": {
    "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:brown_econ": {
    "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:carlo_alberto": {
    "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:cemfi": {
    "status": "empty",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:ceps_brussels_research": {
    "status": "empty",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:crei": {
    "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:duke_jobs": {
    "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:ecb": {
    "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:econjobmarket": {
    "status": "failed",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
    "last_successful_at": "2026-11-06T21:32:18Z",
    "messages": [
     "Unexpected empty source result"
@@ -54016,43 +54017,51 @@
   },
   "board:economic_misfit": {
    "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:eief": {
    "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:esmt_berlin_research": {
    "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:essec_jobs": {
    "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:eth_lawecon": {
    "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:eui_florence": {
    "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
+  },
+  "board:euraxess": {
+   "status": "partial",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-20T19:57:57Z",
+   "messages": [
+    "Discovery truncated by configured limit"
+   ]
   },
   "board:european_job_market": {
    "status": "skipped",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
    "last_successful_at": "2026-10-11T21:55:31Z",
    "messages": [
     "Source skipped by its adapter"
@@ -54060,59 +54069,59 @@
   },
   "board:federal_reserve_system_jobs": {
    "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:gothenburg_jobs": {
-   "status": "failed",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-21T05:37:57Z",
-   "messages": [
-    "Source request failed"
-   ]
+   "status": "successful",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
+   "messages": []
   },
   "board:iese": {
    "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:ifau_sweden_labour": {
    "status": "empty",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:ifn_stockholm_research": {
    "status": "skipped",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
    "last_successful_at": null,
    "messages": [
     "Source skipped by its adapter"
    ]
   },
   "board:ifo": {
-   "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
+   "status": "failed",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
    "last_successful_at": "2026-12-22T02:11:12Z",
-   "messages": []
+   "messages": [
+    "Unexpected empty source result"
+   ]
   },
   "board:ifw_kiel": {
    "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:iies_stockholm": {
    "status": "empty",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:inomics": {
    "status": "failed",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
    "last_successful_at": "2026-12-21T05:37:57Z",
    "messages": [
     "Unexpected empty source result"
@@ -54120,7 +54129,7 @@
   },
   "board:isb_academic_research": {
    "status": "partial",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
    "last_successful_at": null,
    "messages": [
     "Advert start date has passed; current recruitment unconfirmed"
@@ -54128,13 +54137,13 @@
   },
   "board:iwh_halle": {
    "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:jobs_ac_uk": {
    "status": "failed",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
    "last_successful_at": "2026-11-30T08:04:09Z",
    "messages": [
     "Source request failed"
@@ -54142,13 +54151,13 @@
   },
   "board:jpal_global": {
    "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:linkedin": {
    "status": "skipped",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
    "last_successful_at": "2026-11-16T06:24:17Z",
    "messages": [
     "Provider access cooldown; discovery deferred"
@@ -54156,25 +54165,25 @@
   },
   "board:linkoping_jobs": {
    "status": "empty",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:liser_luxembourg_jobs": {
    "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:lund": {
    "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:maastricht_university_research": {
    "status": "partial",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
    "last_successful_at": null,
    "messages": [
     "Advert detail could not be corroborated; candidate deferred"
@@ -54182,19 +54191,19 @@
   },
   "board:max_planck_econ": {
    "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:mcgill": {
    "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:mit_blueprint": {
    "status": "failed",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
    "last_successful_at": "2026-11-21T21:46:49Z",
    "messages": [
     "Source request failed"
@@ -54202,7 +54211,7 @@
   },
   "board:mpi_behavioral_economics": {
    "status": "failed",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
    "last_successful_at": "2026-12-13T23:00:34Z",
    "messages": [
     "Response could not be parsed"
@@ -54210,121 +54219,121 @@
   },
   "board:mpi_demographic_research": {
    "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:mpi_geoanthropology": {
    "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:mpi_innovation_competition": {
    "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:niesr": {
    "status": "empty",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:nuffield_jobs": {
    "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:nus_policy_research": {
    "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:ny_fed": {
    "status": "empty",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:oecd": {
    "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:opportunity_insights": {
    "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:piie": {
    "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:predoc_org": {
    "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:rfberlin_research": {
    "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:rwi_essen": {
    "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:sciencespo_jobs": {
    "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:somma": {
    "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:stanford_siepr": {
    "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:stockholm_school_of_economics": {
    "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:stockholm_university": {
    "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:tamu_public_policy": {
    "status": "empty",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:the_unijobs": {
    "status": "failed",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
    "last_successful_at": "2026-12-16T03:47:14Z",
    "messages": [
     "Unexpected empty source result"
@@ -54332,55 +54341,55 @@
   },
   "board:toronto": {
    "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:tse": {
    "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:uab_ufae": {
    "status": "empty",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:ubc": {
    "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:uchicago_bfi": {
    "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:umea_usbe_jobs": {
    "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:uppsala": {
    "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:urban_institute_policy": {
    "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:utrecht_university_research": {
    "status": "partial",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
    "last_successful_at": "2026-12-01T05:56:44Z",
    "messages": [
     "Advert detail could not be corroborated; candidate deferred"
@@ -54388,19 +54397,19 @@
   },
   "board:uzh": {
    "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:vatt_finland_jobs": {
    "status": "empty",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:vienna_university_research": {
    "status": "partial",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
    "last_successful_at": "2026-12-08T23:35:09Z",
    "messages": [
     "Advert detail could not be corroborated; candidate deferred"
@@ -54408,19 +54417,19 @@
   },
   "board:warwick_jobs": {
    "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:wharton_predoc": {
    "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:wifo_austria_jobs": {
    "status": "skipped",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
    "last_successful_at": "2026-12-04T04:35:53Z",
    "messages": [
     "Source skipped by its adapter"
@@ -54428,7 +54437,7 @@
   },
   "board:wu_vienna_research": {
    "status": "partial",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
    "last_successful_at": "2026-11-25T00:44:34Z",
    "messages": [
     "Response could not be parsed"
@@ -54436,32 +54445,30 @@
   },
   "board:wzb": {
    "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:yale_egc_jobs": {
    "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
   },
   "board:zew": {
    "status": "successful",
-   "last_attempt_at": "2026-12-22T02:11:12Z",
-   "last_successful_at": "2026-12-22T02:11:12Z",
+   "last_attempt_at": "2026-12-22T10:26:00Z",
+   "last_successful_at": "2026-12-22T10:26:00Z",
    "messages": []
-  },
-  "board:euraxess": {
-   "status": "partial",
-   "last_attempt_at": "2026-12-21T18:10:35Z",
-   "last_successful_at": "2026-12-20T19:57:57Z",
-   "messages": [
-    "Source request failed"
-   ]
   }
  },
  "llm_usage": [
+  {
+   "day": "2026-12-22",
+   "requests": 2,
+   "tokens": 12016,
+   "errors": 0
+  },
   {
    "day": "2026-12-21",
    "requests": 10,
@@ -54647,12 +54654,6 @@
    "requests": 45,
    "tokens": 273184,
    "errors": 0
-  },
-  {
-   "day": "2026-11-20",
-   "requests": 51,
-   "tokens": 287660,
-   "errors": 0
   }
  ],
  "last_successful_run_at": "2026-11-05T09:39:35Z",
@@ -54694,48 +54695,48 @@
   "permanent_failure": 0,
   "uncertain": 0,
   "last_confirmed_at": "2026-12-04T09:37:43Z",
-  "generated_at": "2026-12-22T00:27:57Z"
+  "generated_at": "2026-12-22T10:17:24Z"
  },
  "component_snapshots": {
   "official_calls": {
    "state": "current",
-   "generated_at": "2026-12-22T00:27:57Z",
-   "age_seconds": 6201,
+   "generated_at": "2026-12-22T10:17:24Z",
+   "age_seconds": 521,
    "updated_after_pipeline": false,
-   "previous_summary_generated_at": "2026-12-22T00:27:57Z",
+   "previous_summary_generated_at": "2026-12-22T10:17:24Z",
    "reconciled": false,
-   "content_sha256": "ac95ef70b5f9711efe5338079d3c8a4c835b1158cc1eb81f099061b3f40f57ac"
+   "content_sha256": "41a21ee4f33690f1fa297df68e5b9cd866bd49b766b1f3089d206fed9d90fcbb"
   },
   "phd_admissions": {
    "state": "current",
-   "generated_at": "2026-12-22T00:27:57Z",
-   "age_seconds": 6201,
+   "generated_at": "2026-12-22T10:17:23Z",
+   "age_seconds": 522,
    "updated_after_pipeline": false,
-   "content_sha256": "5deaf1e68d8ffbe926e475065cc9e41ac70a72d213da044fbbb4f6975c544e51"
+   "content_sha256": "0301f09ade9d209d9dc3ab60b55c7db1db424d168d5ca5d80b465575c3dce8c9"
   },
   "life_sciences": {
    "state": "current",
-   "generated_at": "2026-12-22T02:08:25.509429+00:00",
-   "age_seconds": 172,
+   "generated_at": "2026-12-22T10:24:10.901918+00:00",
+   "age_seconds": 114,
    "updated_after_pipeline": false,
-   "content_sha256": "087817f2cb8297fc5b652e498fcd14cf5fcbd37747db7d9065ffe81a720fb41c"
+   "content_sha256": "8228cf0f68ee8a340966c522efcfa2b2d35f6b69d64f3d1e4b28cce7e0b5543c"
   },
   "career": {
    "state": "current",
-   "generated_at": "2026-12-22T02:08:21.891413+00:00",
-   "age_seconds": 176,
+   "generated_at": "2026-12-22T10:24:07.478308+00:00",
+   "age_seconds": 118,
    "updated_after_pipeline": false,
-   "content_sha256": "f05f19f12f071a3a10947b66131bc549f16b22d9266c5bedd43d3e4b0c8dafed"
+   "content_sha256": "2ef521892830c4751b9c7b5aa930680a33f1e6c4f9bb1919b2192cd6d5d6a118"
   },
   "listings": {
    "state": "current",
-   "generated_at": "2026-12-22T02:11:12Z",
-   "age_seconds": 6,
+   "generated_at": "2026-12-22T10:26:00Z",
+   "age_seconds": 5,
    "updated_after_pipeline": false,
-   "content_sha256": "508f3313373737d65247577cd62758db0b11aaaf0bce91461a23187e569e0059"
+   "content_sha256": "572af7405ac9a7bdb082d46e2e8c68d4f5994c9da16dd88a4535c126ca6fd70c"
   }
  },
- "component_snapshots_observed_at": "2026-12-22T02:11:18Z",
+ "component_snapshots_observed_at": "2026-12-22T10:26:05Z",
  "delivery_journal_sha256": {
   "official_calls": "557c09b552e881847e3417400675ed7243b76f51fe82d2116d3aa042ce01c668",
   "phd_admissions": "b86729faeb96cdd46991318021bd239d6c556741f0fb70fa7b0684ca13d6824d"
