@@ -1,7 +1,51 @@
 {
- "generated_at": "2026-12-22T10:26:00Z",
- "count": 234,
+ "generated_at": "2026-12-22T11:39:12Z",
+ "count": 235,
  "listings": [
+  {
+   "id": 617,
+   "title": "Postdoctoral position in the project Linking International Assessments and National Register Data for Educational Research (LINK-ED), based in Aarhus or Copenhagen",
+   "institution": "The Danish School of Education (DPU) at the Faculty of Arts, Aarhus University",
+   "principal_investigator": null,
+   "country": "Denmark",
+   "city": "Aarhus or Copenhagen",
+   "is_remote": false,
+   "duration_years": 2.5,
+   "deadline": "2027-01-22T23:59:59Z",
+   "days_left": 31,
+   "disciplines": [
+    "Quantitative Social Sciences",
+    "Econometrics",
+    "Labor Economics"
+   ],
+   "visa": "unknown",
+   "summary": "The position is a 30-month, full-time postdoctoral research position in the LINK-ED project, based in Aarhus or Copenhagen. It involves developing independent research, methodological work, comparative analyses, and coordinating partners, and applicants must hold a PhD or equivalent qualifications or be in the final stage of a PhD if the dissertation is submitted before the start.",
+   "language": "en",
+   "apply_url": "https://international.au.dk/about/profile/vacant-positions/job/postdoctoral-position-in-the-project-linking-international-assessments-and-national-register-data-for-educational-research-link-ed-based-in-aarhus-or-copenhagen",
+   "source_url": "https://international.au.dk/about/profile/vacant-positions/job/postdoctoral-position-in-the-project-linking-international-assessments-and-national-register-data-for-educational-research-link-ed-based-in-aarhus-or-copenhagen",
+   "confidence": 0.985,
+   "first_seen_at": "2026-12-22T11:36:56Z",
+   "deadline_note": null,
+   "visa_note": "International applications welcome; sponsorship unstated (“International applicants are encouraged”)",
+   "alternate_sources": [],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "salary_raw": null,
+   "tools_required": [
+    "R",
+    "Stata",
+    "Python"
+   ],
+   "tools_preferred": [],
+   "min_degree": "phd",
+   "degree_note": null,
+   "start_term": "1 April 2027",
+   "start_date": "2027-04-01",
+   "kind": "postdoc",
+   "sector": "academic"
+  },
   {
    "id": 613,
    "title": "Research Associate – Junior Professional Researcher (JPR) Program",
