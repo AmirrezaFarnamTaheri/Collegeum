@@ -1,7 +1,7 @@
 {
   "kind": "economics_phd_admissions_coverage_audit",
-  "audited_at": "2026-12-23T07:49:56Z",
-  "catalogue_generated_at": "2026-12-23T07:49:46Z",
+  "audited_at": "2026-12-23T10:06:09Z",
+  "catalogue_generated_at": "2026-12-23T10:05:54Z",
   "scope": "stored_evidence_only_no_network",
   "metadata_issues": [],
   "unexpected_observations": [],
@@ -6091,8 +6091,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-12T07:45:42Z",
-      "next_scheduled_check_due_at": "2026-12-23T07:45:42Z",
+      "checked_at": "2026-12-23T10:05:54Z",
+      "next_scheduled_check_due_at": "2027-01-03T10:05:54Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -6906,8 +6906,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-12T07:45:42Z",
-      "next_scheduled_check_due_at": "2026-12-23T07:45:42Z",
+      "checked_at": "2026-12-23T10:05:54Z",
+      "next_scheduled_check_due_at": "2027-01-03T10:05:54Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -7134,8 +7134,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-12T07:45:42Z",
-      "next_scheduled_check_due_at": "2026-12-23T07:45:42Z",
+      "checked_at": "2026-12-23T10:05:54Z",
+      "next_scheduled_check_due_at": "2027-01-03T10:05:54Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -7711,8 +7711,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-12T07:45:42Z",
-      "next_scheduled_check_due_at": "2026-12-23T07:45:42Z",
+      "checked_at": "2026-12-23T10:05:54Z",
+      "next_scheduled_check_due_at": "2027-01-03T10:05:54Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
