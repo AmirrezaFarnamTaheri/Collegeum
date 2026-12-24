@@ -1,7 +1,7 @@
 {
   "kind": "economics_phd_admissions_coverage_audit",
-  "audited_at": "2026-12-24T16:30:21Z",
-  "catalogue_generated_at": "2026-12-24T16:30:21Z",
+  "audited_at": "2026-12-24T20:41:44Z",
+  "catalogue_generated_at": "2026-12-24T20:41:42Z",
   "scope": "stored_evidence_only_no_network",
   "metadata_issues": [],
   "unexpected_observations": [],
@@ -6766,8 +6766,8 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-12-13T17:47:54Z",
-      "next_scheduled_check_due_at": "2026-12-24T17:47:54Z",
+      "checked_at": "2026-12-24T20:41:42Z",
+      "next_scheduled_check_due_at": "2027-01-04T20:41:42Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -7462,8 +7462,8 @@
         "robots_unavailable"
       ],
       "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
-      "checked_at": "2026-12-13T17:47:54Z",
-      "next_scheduled_check_due_at": "2026-12-24T17:47:54Z",
+      "checked_at": "2026-12-24T20:41:42Z",
+      "next_scheduled_check_due_at": "2027-01-04T20:41:42Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,

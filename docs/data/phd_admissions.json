@@ -1,7 +1,7 @@
 {
   "kind": "economics_phd_admissions_observations",
   "scope": "official_programme_sources_only",
-  "generated_at": "2026-12-24T16:30:21Z",
+  "generated_at": "2026-12-24T20:41:42Z",
   "source": {
     "name": "Economics PhD App Deadlines",
     "author": "Paul L. Tran",
@@ -9386,7 +9386,7 @@
       "official_programme_url": "https://www.unige.ch/gsem/en/programs/phd/economics/",
       "programme_structure_hint": "PhD only",
       "status": "robots_unavailable",
-      "checked_at": "2026-12-13T17:47:54Z",
+      "checked_at": "2026-12-24T20:41:42Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -10358,7 +10358,7 @@
       "official_programme_url": "https://business.leeds.ac.uk/research-degrees-apply/doc/apply-4",
       "programme_structure_hint": "PhD only",
       "status": "robots_unavailable",
-      "checked_at": "2026-12-13T17:47:54Z",
+      "checked_at": "2026-12-24T20:41:42Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
