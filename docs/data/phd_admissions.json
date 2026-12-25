@@ -1,7 +1,7 @@
 {
   "kind": "economics_phd_admissions_observations",
   "scope": "official_programme_sources_only",
-  "generated_at": "2026-12-24T20:51:09Z",
+  "generated_at": "2026-12-25T01:16:35Z",
   "source": {
     "name": "Economics PhD App Deadlines",
     "author": "Paul L. Tran",
@@ -3660,17 +3660,13 @@
       "country_code": "JP",
       "official_programme_url": "https://www.keio.ac.jp/en/admissions/grad/doctoral/gsecon/",
       "programme_structure_hint": "PhD only",
-      "status": "verified",
+      "status": "stale",
       "checked_at": "2026-12-15T12:04:25Z",
-      "deadline_iso": "2026-12-24",
-      "evidence_url": "https://www.keio.ac.jp/en/admissions/grad/doctoral/gsecon/",
-      "evidence_excerpt": "Economics Doctoral Program — Online Registration: 10:00 a.m. on December 14 (Mon) - 3:00 p.m. on December 24 (Thu), 2026 [application period]",
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
       "official_details": {},
-      "investigated_urls": [
-        "https://www.keio.ac.jp/en/admissions/grad/doctoral/gsecon/",
-        "https://www.keio.ac.jp/en/admissions/grad/doctoral/",
-        "https://www.keio.ac.jp/ja/admissions/grad/doctoral/gsecon/"
-      ],
+      "investigated_urls": [],
       "extractor_revision": "2026-12-04-admissions-v31",
       "programme_id": "jp-keio-university-economics-phd",
       "programme_name": "Economics PhD",
