@@ -1,7 +1,7 @@
 {
   "kind": "official_phd_call_observations",
   "version": 1,
-  "generated_at": "2026-12-25T16:36:11Z",
+  "generated_at": "2026-12-25T20:37:59Z",
   "sources": [
     {
       "id": "ieb-news",
@@ -26,7 +26,7 @@
       "document_only_index": false,
       "index_empty": false,
       "unsupported_documents": 0,
-      "checked_at": "2026-12-25T16:36:11Z"
+      "checked_at": "2026-12-25T20:37:59Z"
     },
     {
       "id": "ieb-application-calls",
@@ -51,7 +51,7 @@
       "document_only_index": false,
       "index_empty": false,
       "unsupported_documents": 0,
-      "checked_at": "2026-12-25T16:36:11Z"
+      "checked_at": "2026-12-25T20:37:59Z"
     },
     {
       "id": "ieb-document-index",
@@ -76,7 +76,7 @@
       "document_only_index": false,
       "index_empty": false,
       "unsupported_documents": 0,
-      "checked_at": "2026-12-25T16:36:11Z"
+      "checked_at": "2026-12-25T20:37:59Z"
     },
     {
       "id": "ieb-economics-2027",
@@ -101,7 +101,7 @@
       "document_only_index": false,
       "index_empty": false,
       "unsupported_documents": 0,
-      "checked_at": "2026-12-25T16:36:11Z"
+      "checked_at": "2026-12-25T20:37:59Z"
     },
     {
       "id": "ieb-energy-climate",
@@ -126,7 +126,7 @@
       "document_only_index": false,
       "index_empty": false,
       "unsupported_documents": 0,
-      "checked_at": "2026-12-25T16:36:11Z"
+      "checked_at": "2026-12-25T20:37:59Z"
     },
     {
       "id": "henley-finance-accounting",
@@ -151,7 +151,7 @@
       "document_only_index": false,
       "index_empty": false,
       "unsupported_documents": 0,
-      "checked_at": "2026-12-25T16:36:11Z"
+      "checked_at": "2026-12-25T20:37:59Z"
     },
     {
       "id": "henley-international-business",
@@ -176,7 +176,7 @@
       "document_only_index": false,
       "index_empty": false,
       "unsupported_documents": 0,
-      "checked_at": "2026-12-25T16:36:11Z"
+      "checked_at": "2026-12-25T20:37:59Z"
     },
     {
       "id": "henley-informatics",
@@ -201,7 +201,7 @@
       "document_only_index": false,
       "index_empty": false,
       "unsupported_documents": 0,
-      "checked_at": "2026-12-25T16:36:11Z"
+      "checked_at": "2026-12-25T20:37:59Z"
     },
     {
       "id": "henley-entrepreneurship",
@@ -226,7 +226,7 @@
       "document_only_index": false,
       "index_empty": false,
       "unsupported_documents": 0,
-      "checked_at": "2026-12-25T16:36:11Z"
+      "checked_at": "2026-12-25T20:37:59Z"
     },
     {
       "id": "henley-leadership",
@@ -251,7 +251,7 @@
       "document_only_index": false,
       "index_empty": false,
       "unsupported_documents": 0,
-      "checked_at": "2026-12-25T16:36:11Z"
+      "checked_at": "2026-12-25T20:37:59Z"
     },
     {
       "id": "reading-international-studentships",
@@ -276,7 +276,7 @@
       "document_only_index": false,
       "index_empty": false,
       "unsupported_documents": 0,
-      "checked_at": "2026-12-25T16:36:11Z"
+      "checked_at": "2026-12-25T20:37:59Z"
     },
     {
       "id": "reading-home-phd-bursaries",
@@ -301,7 +301,7 @@
       "document_only_index": false,
       "index_empty": false,
       "unsupported_documents": 0,
-      "checked_at": "2026-12-25T16:36:11Z"
+      "checked_at": "2026-12-25T20:37:59Z"
     },
     {
       "id": "iab-gradab-doctoral-scholarships",
@@ -326,7 +326,7 @@
       "document_only_index": false,
       "index_empty": false,
       "unsupported_documents": 0,
-      "checked_at": "2026-12-25T16:36:11Z"
+      "checked_at": "2026-12-25T20:37:59Z"
     }
   ],
   "calls": [
@@ -354,7 +354,7 @@
       "evidence_excerpt": "Application deadline: 14 March 2027",
       "location_evidence": "DE: official national institutional domain iab.de",
       "location_evidence_url": "https://iab.de/en/gradab/application/",
-      "checked_at": "2026-12-25T16:36:11Z"
+      "checked_at": "2026-12-25T20:37:59Z"
     },
     {
       "source_id": "ieb-energy-climate",
@@ -432,7 +432,7 @@
       "evidence_excerpt": "/27 academic year are now closed. Studentship applications for the 2027/28 academic year are now open and will close on 21 February 2027. Please note that scholarships are avai",
       "location_evidence": "UK: official national institutional domain henley.ac.uk",
       "location_evidence_url": "https://www.henley.ac.uk/study/phds/accounting-and-financial-management",
-      "checked_at": "2026-12-25T16:36:11Z"
+      "checked_at": "2026-12-25T20:37:59Z"
     },
     {
       "source_id": "henley-entrepreneurship",
@@ -458,7 +458,7 @@
       "evidence_excerpt": "/27 academic year are now closed. Studentship applications for the 2027/28 academic year are now open and will close on 21 February 2027. Please note that scholarships are avai",
       "location_evidence": "UK: official national institutional domain henley.ac.uk",
       "location_evidence_url": "https://www.henley.ac.uk/study/phds/entrepreneurship-innovation-phd",
-      "checked_at": "2026-12-25T16:36:11Z"
+      "checked_at": "2026-12-25T20:37:59Z"
     },
     {
       "source_id": "henley-informatics",
@@ -484,7 +484,7 @@
       "evidence_excerpt": "/27 academic year are now closed. Studentship applications for the 2027/28 academic year are now open and will close on 21 February 2027. Please note that scholarships are avai",
       "location_evidence": "UK: official national institutional domain henley.ac.uk",
       "location_evidence_url": "https://www.henley.ac.uk/study/phds/informatics-and-operations-phd-opportunities",
-      "checked_at": "2026-12-25T16:36:11Z"
+      "checked_at": "2026-12-25T20:37:59Z"
     },
     {
       "source_id": "henley-international-business",
@@ -510,7 +510,7 @@
       "evidence_excerpt": "/27 academic year are now closed. Studentship applications for the 2027/28 academic year are now open and will close on 21 February 2027. Please note that scholarships are avai",
       "location_evidence": "UK: official national institutional domain henley.ac.uk",
       "location_evidence_url": "https://www.henley.ac.uk/study/phds/international-business-and-strategy",
-      "checked_at": "2026-12-25T16:36:11Z"
+      "checked_at": "2026-12-25T20:37:59Z"
     },
     {
       "source_id": "henley-leadership",
@@ -536,7 +536,7 @@
       "evidence_excerpt": "/27 academic year are now closed. Studentship applications for the 2027/28 academic year are now open and will close on 21 February 2027. Please note that scholarships are avai",
       "location_evidence": "UK: official national institutional domain henley.ac.uk",
       "location_evidence_url": "https://www.henley.ac.uk/study/phds/management-leadership-organisations-and-behaviour",
-      "checked_at": "2026-12-25T16:36:11Z"
+      "checked_at": "2026-12-25T20:37:59Z"
     },
     {
       "source_id": "reading-international-studentships",
@@ -562,7 +562,7 @@
       "evidence_excerpt": "awards to off campus/by-distance applicants do not include a stipend. Deadline The deadline for applications is Friday 15th January 2027. The competition process is in two stag",
       "location_evidence": "UK: official national institutional domain reading.ac.uk",
       "location_evidence_url": "https://www.reading.ac.uk/doctoral-researcher-college/funding/phd-studentships/international-phd-studentships",
-      "checked_at": "2026-12-25T16:36:11Z"
+      "checked_at": "2026-12-25T20:37:59Z"
     },
     {
       "source_id": "reading-home-phd-bursaries",
@@ -588,7 +588,7 @@
       "evidence_excerpt": "requires applicants to submit a 300-word case for support. Deadline for applications The deadline by which to apply is 30th April 2027 . Applicants for the bursary need to ha",
       "location_evidence": "UK: official national institutional domain reading.ac.uk",
       "location_evidence_url": "https://www.reading.ac.uk/doctoral-researcher-college/funding/phd-studentships/uor-phd-bursaries",
-      "checked_at": "2026-12-25T16:36:11Z"
+      "checked_at": "2026-12-25T20:37:59Z"
     }
   ]
 }
