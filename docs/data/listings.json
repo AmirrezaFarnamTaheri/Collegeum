@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T05:48:05Z",
+ "generated_at": "2026-12-26T14:20:55Z",
  "count": 234,
  "listings": [
   {
@@ -6824,7 +6824,9 @@
    "first_seen_at": "2026-10-20T23:19:31Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [],
+   "alternate_sources": [
+    "https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Predoctoral-Scholar_JR35533"
+   ],
    "salary_min": 50000.0,
    "salary_max": 50000.0,
    "salary_currency": "USD",
