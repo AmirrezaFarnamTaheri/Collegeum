@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T05:40:12Z",
+ "generated_at": "2026-12-27T15:32:10Z",
  "count": 234,
  "listings": [
   {
@@ -1108,12 +1108,12 @@
    "deadline": "2027-01-03T22:59:00Z",
    "days_left": 7,
    "disciplines": [
+    "Applied Microeconomics",
     "International Trade",
-    "Public Policy",
-    "Applied Microeconomics"
+    "Public Policy"
    ],
    "visa": "unknown",
-   "summary": "Bruegel is seeking a post-doctoral researcher with expertise in trade policy for a hybrid position in Brussels, Belgium. The role requires a completed PhD in Economics and offers a one-year full-time contract, or part-time for up to two years, with a gross salary of €65,000–€95,000.",
+   "summary": "The position is a post-doctoral researcher role at Bruegel focused on trade policy. It suits applicants with a completed Ph.D. in Economics and 0 to 6 years of post-Ph.D. experience, and it is based in Brussels, Belgium (hybrid).",
    "language": "en",
    "apply_url": "https://inomics.com/job/economistpost-doctoral-researcher-with-expertise-in-trade-policy-1556203",
    "source_url": "https://inomics.com/job/economistpost-doctoral-researcher-with-expertise-in-trade-policy-1556203",
@@ -1121,12 +1121,14 @@
    "first_seen_at": "2026-12-13T22:56:38Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [],
+   "alternate_sources": [
+    "https://inomics.com/job/economistpost-doctoral-researcher-with-expertise-in-trade-policy-1556203"
+   ],
    "salary_min": 65000.0,
    "salary_max": 95000.0,
    "salary_currency": "EUR",
-   "salary_period": null,
-   "salary_raw": "€65,000 - €95,000",
+   "salary_period": "month",
+   "salary_raw": "€65,000 - €95,000 (including 13th month and double holiday pay)",
    "tools_required": [
     "SQL",
     "Python"
@@ -1677,7 +1679,7 @@
     "Public Policy"
    ],
    "visa": "unknown",
-   "summary": "The role is a post‑doctoral researcher position at Bruegel in Brussels, Belgium, focusing on tax policy research. It is intended for candidates who hold a Ph.D. in Economics and have a research record in tax or public economics.",
+   "summary": "The role is a post‑doctoral researcher position at Bruegel in Brussels, Belgium, focusing on tax policy research. It is intended for candidates who hold a PhD in Economics and have a research record in tax or public economics.",
    "language": "en",
    "apply_url": "https://inomics.com/job/economistpost-doctoral-researcher-with-expertise-in-tax-policy-1556130",
    "source_url": "https://inomics.com/job/economistpost-doctoral-researcher-with-expertise-in-tax-policy-1556130",
@@ -1685,7 +1687,9 @@
    "first_seen_at": "2026-12-08T21:30:04Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [],
+   "alternate_sources": [
+    "https://inomics.com/job/economistpost-doctoral-researcher-with-expertise-in-tax-policy-1556130"
+   ],
    "salary_min": 80000.0,
    "salary_max": 100000.0,
    "salary_currency": "EUR",
@@ -1695,7 +1699,7 @@
    "tools_preferred": [],
    "min_degree": "phd",
    "degree_note": null,
-   "start_term": "March–September 2027",
+   "start_term": "between March – September 2027",
    "start_date": null,
    "kind": "postdoc",
    "sector": "academic"
