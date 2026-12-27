@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T15:32:10Z",
+ "generated_at": "2026-12-27T20:42:41Z",
  "count": 234,
  "listings": [
   {
@@ -1832,16 +1832,14 @@
    "country": "United States",
    "city": "Chicago",
    "is_remote": false,
-   "duration_years": null,
+   "duration_years": 1.0,
    "deadline": "2027-06-07T23:59:59Z",
    "days_left": 162,
    "disciplines": [
-    "Law and Economics",
-    "Econometrics",
-    "Quantitative Social Sciences"
+    "Law and Economics"
    ],
    "visa": "unknown",
-   "summary": "The Coase-Sandor Institute for Law & Economics at the University of Chicago Law School is seeking a Research Specialist to work with Professor Jacob Goldin on economic analysis projects. The role is intended for pre‑doctoral candidates with up to two years of experience, suitable for recent undergraduates or early‑career researchers.",
+   "summary": "The Coase-Sandor Institute for Law & Economics at the University of Chicago Law School is seeking a Research Specialist to work with Professor Jacob Goldin on economic analysis projects. The role is intended for pre‑doctoral candidates with up to two years of experience, including recent undergraduates, and involves data analysis, study design, and research documentation.",
    "language": "en",
    "apply_url": "https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Research-Specialist_JR35940",
    "source_url": "https://bit.ly/3VwqoYg",
