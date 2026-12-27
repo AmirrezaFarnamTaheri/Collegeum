@@ -1,7 +1,7 @@
 {
   "kind": "economics_phd_admissions_observations",
   "scope": "official_programme_sources_only",
-  "generated_at": "2026-12-27T02:31:35Z",
+  "generated_at": "2026-12-27T09:26:14Z",
   "source": {
     "name": "Economics PhD App Deadlines",
     "author": "Paul L. Tran",
@@ -1848,7 +1848,7 @@
       "official_programme_url": "https://www.uni-corvinus.hu/post/landing-page/phd/economics/?lang=en",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-16T03:48:09Z",
+      "checked_at": "2026-12-27T09:26:14Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -1878,7 +1878,7 @@
       "official_programme_url": "https://www.curtin.edu.au/study/offering/course-rs-doctor-of-philosophy---economics-finance-and-property--dr-ecfnpr/",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-16T03:48:09Z",
+      "checked_at": "2026-12-27T09:26:14Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -1908,7 +1908,7 @@
       "official_programme_url": "https://apply.dal.ca/portal/program-explorer?cmd=details_page&program=PHD-ECON",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-16T03:48:09Z",
+      "checked_at": "2026-12-27T09:26:14Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -1917,7 +1917,7 @@
           "value": "Canada",
           "evidence_url": "https://apply.dal.ca/portal/program-explorer?cmd=details_page&program=PHD-ECON",
           "evidence_excerpt": "Dalhousie University Halifax, Nova Scotia, Canada B3H 4R2 1.902.494.2211 Agricultural Campus Truro, Nova Scotia, Canada B2N 5E3 1.902.893.6600",
-          "checked_at": "2026-12-16T03:48:09Z"
+          "checked_at": "2026-12-27T09:26:14Z"
         }
       },
       "investigated_urls": [
@@ -2200,7 +2200,7 @@
       "official_programme_url": "https://essec.edu/en/program/program-phd/",
       "programme_structure_hint": "PhD only",
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-16T03:48:09Z",
+      "checked_at": "2026-12-27T09:26:14Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -2228,7 +2228,7 @@
       "official_programme_url": "https://ethz.ch/en/doctorate/registration-admission/zulassungsbedingungen.html",
       "programme_structure_hint": "PhD only",
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-16T03:48:09Z",
+      "checked_at": "2026-12-27T09:26:14Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -2322,7 +2322,7 @@
       "official_programme_url": "https://caen.ufc.br/pt/doutorado/selecao/",
       "programme_structure_hint": "PhD only",
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-16T03:48:09Z",
+      "checked_at": "2026-12-27T09:26:14Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -2349,18 +2349,14 @@
       "country_code": "BR",
       "official_programme_url": "https://cedeplar.ufmg.br/pos-graduacao/processos-seletivos",
       "programme_structure_hint": null,
-      "status": "no_explicit_deadline",
-      "checked_at": "2026-12-16T03:48:09Z",
+      "status": "robots_unavailable",
+      "checked_at": "2026-12-27T09:26:14Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "extractor_revision": "2026-12-04-admissions-v31",
       "official_details": {},
-      "investigated_urls": [
-        "https://cedeplar.ufmg.br/pos-graduacao/processos-seletivos",
-        "https://cedeplar.ufmg.br/noticias/processo-seletivo",
-        "https://cedeplar.ufmg.br/noticias/processo-seletivo/aberto-o-periodo-de-inscricoes-para-selecao-do-doutorado-em-economia"
-      ],
+      "investigated_urls": [],
       "programme_id": "br-federal-university-of-minas-gerais-economics-phd",
       "programme_name": "Economics PhD",
       "application_route_id": "br-federal-university-of-minas-gerais-economics-phd",
@@ -2406,7 +2402,7 @@
       "official_programme_url": "https://www.ie.ufrj.br/pos-graduacao-j/pos-graduacao-em-economia/ppge-selecao.html",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-16T03:48:09Z",
+      "checked_at": "2026-12-27T09:26:14Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -2462,7 +2458,7 @@
       "official_programme_url": "https://eesp.fgv.br/cursos/pos-graduacao-academica-doutorado/doutorado-academico-economia",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-16T03:48:09Z",
+      "checked_at": "2026-12-27T09:26:14Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -2572,13 +2568,16 @@
       "country_code": "BE",
       "official_programme_url": "https://ecares.ulb.be/phd/apply/",
       "programme_structure_hint": "PhD only",
-      "status": "robots_unavailable",
-      "checked_at": "2026-12-16T03:48:09Z",
+      "status": "no_explicit_deadline",
+      "checked_at": "2026-12-27T09:26:14Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "official_details": {},
-      "investigated_urls": [],
+      "investigated_urls": [
+        "https://ecares.ulb.be/phd/apply/",
+        "https://ecares.ulb.be/phd/funding-fees/"
+      ],
       "extractor_revision": "2026-12-04-admissions-v31",
       "programme_id": "be-free-university-of-brussels-economics-phd",
       "programme_name": "Economics PhD",
@@ -2651,7 +2650,7 @@
       "official_programme_url": "https://economics.gmu.edu/programs/la-phd-econ",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-16T03:48:09Z",
+      "checked_at": "2026-12-27T09:26:14Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -2679,7 +2678,7 @@
             "evidence": {
               "url": "https://economics.gmu.edu/programs/LA-PHD-ECON/application",
               "excerpt": "The department considers all applications, considers them as a whole, and there is no minimum GPA or GRE required.",
-              "checked_at": "2026-12-16T03:48:09Z",
+              "checked_at": "2026-12-27T09:26:14Z",
               "kind": "official_public"
             }
           },
@@ -2691,7 +2690,7 @@
             "evidence": {
               "url": "https://economics.gmu.edu/programs/LA-PHD-ECON/application",
               "excerpt": "The submitted GRE scores must be (general exam required) no older than 5 years.",
-              "checked_at": "2026-12-16T03:48:09Z",
+              "checked_at": "2026-12-27T09:26:14Z",
               "kind": "official_public"
             }
           },
@@ -2703,7 +2702,7 @@
             "evidence": {
               "url": "https://economics.gmu.edu/programs/LA-PHD-ECON/application",
               "excerpt": "Funding is awarded in the form of graduate assistantships, with a stipend of $23,000, health insurance, and tuition waivers for 18 credit hours per academic year.",
-              "checked_at": "2026-12-16T03:48:09Z",
+              "checked_at": "2026-12-27T09:26:14Z",
               "kind": "official_public"
             }
           },
@@ -2715,7 +2714,7 @@
             "evidence": {
               "url": "https://economics.gmu.edu/programs/la-phd-econ/application",
               "excerpt": "The department considers all applications, considers them as a whole, and there is no minimum GPA or GRE required.",
-              "checked_at": "2026-12-16T03:48:09Z",
+              "checked_at": "2026-12-27T09:26:14Z",
               "kind": "official_public"
             }
           },
@@ -2727,7 +2726,7 @@
             "evidence": {
               "url": "https://economics.gmu.edu/programs/la-phd-econ/application",
               "excerpt": "The submitted GRE scores must be (general exam required) no older than 5 years.",
-              "checked_at": "2026-12-16T03:48:09Z",
+              "checked_at": "2026-12-27T09:26:14Z",
               "kind": "official_public"
             }
           },
@@ -2739,7 +2738,7 @@
             "evidence": {
               "url": "https://economics.gmu.edu/programs/la-phd-econ/application",
               "excerpt": "Funding is awarded in the form of graduate assistantships, with a stipend of $23,000, health insurance, and tuition waivers for 18 credit hours per academic year.",
-              "checked_at": "2026-12-16T03:48:09Z",
+              "checked_at": "2026-12-27T09:26:14Z",
               "kind": "official_public"
             }
           }
@@ -2755,7 +2754,7 @@
       "official_programme_url": "https://economics.columbian.gwu.edu/faq-prospective-phd-students1",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-16T03:48:09Z",
+      "checked_at": "2026-12-27T09:26:14Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -2785,7 +2784,7 @@
       "official_programme_url": "https://econ.georgetown.edu/academics/phd/admissions/",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-16T03:48:09Z",
+      "checked_at": "2026-12-27T09:26:14Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -2816,7 +2815,7 @@
       "official_programme_url": "https://econ.gatech.edu/graduate/phd-econ",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-16T03:48:09Z",
+      "checked_at": "2026-12-27T09:26:14Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -2846,7 +2845,7 @@
       "official_programme_url": "https://www.gsu.edu/program/economics-phd/",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-16T03:48:09Z",
+      "checked_at": "2026-12-27T09:26:14Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -2874,7 +2873,7 @@
       "official_programme_url": "https://www.ugent.be/eb/economics/en/research/phd-economics",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-16T03:48:09Z",
+      "checked_at": "2026-12-27T09:26:14Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -2902,7 +2901,7 @@
       "official_programme_url": "https://www.gsefm.eu/applicants/requirements-and-deadlines.html",
       "programme_structure_hint": "MSc + PhD",
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-16T03:48:09Z",
+      "checked_at": "2026-12-27T09:26:14Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -3039,16 +3038,14 @@
       "country_code": "IL",
       "official_programme_url": "https://en.economics.huji.ac.il/bogen-internation-graduate-program/",
       "programme_structure_hint": null,
-      "status": "no_explicit_deadline",
-      "checked_at": "2026-12-16T03:48:09Z",
+      "status": "robots_unavailable",
+      "checked_at": "2026-12-27T09:26:14Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "extractor_revision": "2026-12-04-admissions-v31",
       "official_details": {},
-      "investigated_urls": [
-        "https://en.economics.huji.ac.il/bogen-internation-graduate-program/"
-      ],
+      "investigated_urls": [],
       "programme_id": "il-hebrew-university-of-jerusalem-economics-phd",
       "programme_name": "Economics PhD",
       "application_route_id": "il-hebrew-university-of-jerusalem-economics-phd",
@@ -3068,7 +3065,7 @@
       "official_programme_url": "https://www.hec.ca/en/programs/phd/phd-applied-economics",
       "programme_structure_hint": "PhD only",
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-16T03:48:09Z",
+      "checked_at": "2026-12-27T09:26:14Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -3223,7 +3220,7 @@
       "official_programme_url": "https://www.hiroshima-u.ac.jp/en/gshs/d-keizaigakunyuushi",
       "programme_structure_hint": "PhD only",
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-16T03:48:09Z",
+      "checked_at": "2026-12-27T09:26:14Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -3309,7 +3306,7 @@
       "official_programme_url": "https://www.econ.hokudai.ac.jp/en/admission/admission_gs",
       "programme_structure_hint": "PhD only",
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-16T03:48:09Z",
+      "checked_at": "2026-12-27T09:26:14Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -3319,7 +3316,7 @@
           "value": "Japan",
           "evidence_url": "https://www.econ.hokudai.ac.jp/en/admission/admission_gs",
           "evidence_excerpt": "Faculty／Graduate School／School of Economics and Business, Hokkaido University 〒060-0809 Kita9 Nishi7, Kita-ku, Sapporo 060-0809, JAPAN TEL +81-(0)11-706-4058",
-          "checked_at": "2026-12-16T03:48:09Z"
+          "checked_at": "2026-12-27T09:26:14Z"
         }
       },
       "investigated_urls": [
@@ -3375,14 +3372,16 @@
       "country_code": "HK",
       "official_programme_url": "https://ef.hksyu.edu/Programmes/M.Phil.-Ph.D.-in-Economics",
       "programme_structure_hint": "PhD only",
-      "status": "robots_unavailable",
-      "checked_at": "2026-12-16T03:48:09Z",
+      "status": "no_explicit_deadline",
+      "checked_at": "2026-12-27T09:26:14Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "extractor_revision": "2026-12-04-admissions-v31",
       "official_details": {},
-      "investigated_urls": [],
+      "investigated_urls": [
+        "https://ef.hksyu.edu/Programmes/M.Phil.-Ph.D.-in-Economics"
+      ],
       "programme_id": "hk-hong-kong-shue-yan-university-economics-phd",
       "programme_name": "Economics PhD",
       "application_route_id": "hk-hong-kong-shue-yan-university-economics-phd",
@@ -3430,7 +3429,7 @@
       "official_programme_url": "https://apply.iiserkol.ac.in/phd/hss_application.html",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-16T03:48:09Z",
+      "checked_at": "2026-12-27T09:26:14Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -3458,7 +3457,7 @@
       "official_programme_url": "https://econ.iitd.ac.in/phd",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-16T03:48:09Z",
+      "checked_at": "2026-12-27T09:26:14Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -3484,7 +3483,7 @@
             "evidence": {
               "url": "https://econ.iitd.ac.in/phd",
               "excerpt": "All successful UQIDAR PhD applicants will be offered a scholarship to enable students to focus on their research.",
-              "checked_at": "2026-12-16T03:48:09Z",
+              "checked_at": "2026-12-27T09:26:14Z",
               "kind": "official_public"
             }
           }
@@ -3500,7 +3499,7 @@
       "official_programme_url": "https://economics.indiana.edu/graduate/how-to-apply/phd-index.html",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-16T03:48:09Z",
+      "checked_at": "2026-12-27T09:26:14Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
