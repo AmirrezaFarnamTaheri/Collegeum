@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T22:07:19Z",
+ "generated_at": "2026-12-29T22:18:55Z",
  "count": 233,
  "listings": [
   {
@@ -25,7 +25,9 @@
    "first_seen_at": "2026-12-29T22:05:01Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [],
+   "alternate_sources": [
+    "https://www.academics.de/jobs/postdoc-universitaetsassistent-in-entrepreneurship-universitaet-salzburg-1113615"
+   ],
    "salary_min": 70200.2,
    "salary_max": 70200.2,
    "salary_currency": "EUR",
@@ -8367,15 +8369,16 @@
    "deadline": null,
    "days_left": null,
    "disciplines": [
-    "Econometrics",
-    "Public Policy"
+    "Public Policy",
+    "Labor Economics",
+    "Econometrics"
    ],
    "visa": "unknown",
-   "summary": "This is a full-time predoctoral research position at Cornell University ILR School and Law School. The role involves research in data science, public economics, public policy, labor, and econometrics under supervisors Lars Vilhuber and Eleanor Wilking.",
+   "summary": "This is a full-time predoctoral research position at Cornell University ILR School and Law School, supervised by Lars Vilhuber and Eleanor Wilking. The role involves research in Data Science and Tech Innovation, Public Economics, Public Policy, Labor, and Econometrics and Statistics, with applications accepted on a rolling basis until filled.",
    "language": "en",
    "apply_url": "https://cornell.wd1.myworkdayjobs.com/CornellCareerPage/job/Ithaca-Main-Campus/Replication-Lab-Coordinator---Research-Assistant----Hybrid_WDR-00056865-1",
    "source_url": "https://bit.ly/4a4S5Mc",
-   "confidence": 0.931,
+   "confidence": 0.91,
    "first_seen_at": "2026-10-11T09:52:51Z",
    "deadline_note": null,
    "visa_note": null,
