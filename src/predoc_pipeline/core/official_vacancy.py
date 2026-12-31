@@ -143,3 +143,25 @@ def sql_facts(evidence: dict[str, Any]) -> dict[str, Any]:
     """Translate the same public field types into the existing SQLite schema."""
     return {key: json.dumps(value) if key in _LIST_FIELDS else value
             for key, value in evidence["facts"].items()}
+
+
+def reviewed_deadline_change(before: Any, after: Any) -> bool:
+    """Only two comparable primary-source reviews can authorize a change notice."""
+    old, new = load_official_evidence(before), load_official_evidence(after)
+    if not old or not new or old["verified_at"] >= new["verified_at"]:
+        return False
+    for item in (old, new):
+        facts = item["facts"]
+        if (item["method"] != "reviewed_official_source"
+                or not item.get("content_sha256") or not item["identity"].get("requisition_id")
+                or not facts.get("deadline") or not facts.get("start_date")
+                or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", facts["start_date"])
+                or not parse_datetime(facts["start_date"])):
+            return False
+    return (
+        old["source_url"] == new["source_url"]
+        and old["identity"] == new["identity"]
+        and old["facts"]["start_date"] == new["facts"]["start_date"]
+        and old["content_sha256"] != new["content_sha256"]
+        and parse_datetime(old["facts"]["deadline"]) != parse_datetime(new["facts"]["deadline"])
+    )

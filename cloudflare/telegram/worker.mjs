@@ -11,7 +11,7 @@ const GENERAL_CAREER_TOPICS = new Set([
 ]);
 const VIEWS = new Set(["valid", "applied", "hidden", "new", "closing", "search"]);
 const COMMANDS = new Set([...VIEWS, 'positions', 'menu', 'more', 'home', 'help', 'start', 'forget', 'saved',
-  'interested', 'jobs', 'list', 'tracking', 'favorites', 'bookmarks']);
+  'interested', 'jobs', 'list', 'tracking', 'favorites', 'bookmarks', 'savesearch', 'searches', 'dropsearch', 'runsearch']);
 const aiQuestion = message => {
   const input = String(message.text || '').trim();
   const word = input.split(/\s+/)[0].replace(/^\//, '').split('@')[0].toLowerCase();
@@ -525,6 +525,7 @@ export class TelegramBot {
       '🎓 <b>Collegeum bot</b>\n\n/menu · /positions · /saved · /applied · /hidden\n' +
       '/new: added this week · /closing: deadlines within 7 days\n' +
       '🔎 <code>/search economics London</code>: all words must match.\n\n' +
+      'Save a query with <code>/savesearch name economics London</code>. Use /searches to manage it.\n' +
       '✅ Save · ❌ Hide · 📝 Applied. Tap again to undo.\n' +
       '/positions shows My matches across selected academic and career roles.\n' +
       'Replies use the latest uploaded snapshot. Check the original advert before applying.', reply_markup: menu()};
@@ -736,6 +737,8 @@ export class TelegramBot {
         await tx.delete(`delivery_block:${id}`);
         await tx.delete(`page_size:${id}`);
         await tx.delete(`match_window:${id}`);
+        await tx.delete(`saved_searches:${id}`);
+        for (const key of (await tx.list({prefix:`search:${id}:`})).keys()) await tx.delete(key);
         await tx.put(updateKey, {...claim, favorite_mutation_applied:true});
       });
     } else if (parts[1] !== 'page' || parts.length !== 3 ||
@@ -748,6 +751,46 @@ export class TelegramBot {
       ...content,link_preview_options:{is_disabled:true}});
   }
 
+  async savedSearch(kind, words, id, updateKey) {
+    const key = `saved_searches:${id}`;
+    const name = (words[0] || '').toLowerCase();
+    const query = words.slice(1).join(' ');
+    const usage = 'Use /savesearch name keywords, /runsearch name or /dropsearch name. ' +
+      'Names use 1–24 letters, numbers or hyphens. Queries have a 160 character limit.';
+    const result = await this.ctx.storage.transaction(async tx => {
+      const claim = await tx.get(updateKey) || {};
+      if (claim.searchResult) return claim.searchResult;
+      const saved = new Map(await tx.get(key) || []);
+      let result = {text:usage};
+      if (kind === 'searches') {
+        result = {text:[...saved.keys()].map(n => `/runsearch ${n} · /dropsearch ${n}`)
+          .concat(usage).join('\n')};
+      } else if (/^[a-z0-9-]{1,24}$/.test(name)) {
+        if (kind === 'savesearch' && query && query.length <= 160) {
+          if (!saved.has(name) && saved.size >= 10) result = {text:'Remove a search first (limit 10).'};
+          else {
+            saved.set(name, query);
+            await tx.put(key,[...saved]);
+            result = {text:`Saved. Use /runsearch ${name} to refresh results.`};
+          }
+        } else if (kind === 'dropsearch' && !query) {
+          saved.delete(name);
+          if (saved.size) await tx.put(key,[...saved]); else await tx.delete(key);
+          result = {text:'Search removed.'};
+        } else if (kind === 'runsearch' && !query) {
+          result = saved.has(name) ? {query:saved.get(name)} : {text:'Unknown search. Use /searches.'};
+        }
+      }
+      await tx.put(updateKey,{...claim,searchResult:result});
+      return result;
+    });
+    if (result.query) {
+      const content = await this.render('search',0,result.query,id);
+      await this.deliver(updateKey,'sendMessage',{chat_id:id,...content,parse_mode:'HTML',
+        link_preview_options:{is_disabled:true}},result.query);
+    } else await this.deliver(updateKey,'sendMessage',{chat_id:id,text:result.text});
+  }
+
   async command(message, owner = true, admission = {}, updateKey) {
     const [word, ...words] = String(message.text || "/menu").trim().split(/\s+/);
     const aliases = {start: "menu", home: "menu", saved: "valid", interested: "valid"};
@@ -756,7 +799,7 @@ export class TelegramBot {
       /^f_[a-f0-9]{16}$/.test(words[0]) ? words[0].slice(2) : null;
     if (kind === 'delete') {
       await this.deliver(updateKey,'sendMessage',{chat_id:message.chat.id,
-        text:'Delete all your private favorites and active subscription data?',
+        text:'Delete all your private favorites, saved searches and active subscription data?',
         reply_markup:{inline_keyboard:[[{
           text:'Confirm delete my data',callback_data:'fav:delete:yes'
         }]]}});
@@ -805,6 +848,10 @@ export class TelegramBot {
     if (!owner) {
       await this.deliver(updateKey,'sendMessage',{chat_id:message.chat.id,text:'Ask about stored research vacancies with /ask. Public users can ask 3 questions per minute, within a shared hourly cap. Personal tracking is private to the owners.'});
       return;
+    }
+    if (['savesearch','searches','runsearch','dropsearch'].includes(kind)) {
+      if (message.chat.type !== 'private' || message.from?.id !== message.chat.id) return;
+      return this.savedSearch(kind,words,message.chat.id,updateKey);
     }
     if (!VIEWS.has(kind) && !["menu", "help", "more", "tracking"].includes(kind)) kind = "help";
     const query = kind === "search" ? words.join(" ").slice(0, 160) : "";

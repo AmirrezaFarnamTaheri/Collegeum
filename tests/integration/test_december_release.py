@@ -62,6 +62,9 @@ def test_calendar_revisions_and_withdrawals():
         updated = render(public, report, NOW)
         assert re.findall(b"UID:.*", first) == re.findall(b"UID:.*", updated)
         assert day.replace("-", "").encode() in updated
+    report["programmes"][1]["evidence_excerpt"] = "International applicants only"
+    assert b"VEVENT" not in render(public, report, NOW)
+    report["programmes"][1]["evidence_excerpt"] = "Application deadline 1 January 2027."
     row["admissions_profile"] = {"deadlines": [{"kind": "documents"}]}
     assert b"VEVENT" not in render(public, report, NOW)
     for record in report["programmes"]:
@@ -137,3 +140,67 @@ def test_rotating_provider_recovery_resets_failure_streak():
             for status in ("failed", "skipped", "partial", "failed", "successful", "failed")]
     assert recurring_degradation(runs) == {"board:a": 3}
     assert recurring_degradation(runs[1:]) == {}
+
+
+def test_change_notifications_require_two_comparable_reviews_and_opt_in():
+    from datetime import timedelta
+
+    from predoc_pipeline.core.official_vacancy import reviewed_deadline_change
+    from predoc_pipeline.publish.subscriptions import saved_deadlines
+    from tests.core.test_official_vacancy_evidence_20261203 import evidence, observation
+
+    now = datetime.now(UTC).replace(microsecond=0)
+    old = evidence(content_sha256="a" * 64)
+    old["verified_at"] = (now - timedelta(days=3)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    old["facts"].update(start_date="2028-08-01",
+                        deadline=(now + timedelta(days=6)).isoformat())
+    new = {**old, "content_sha256": "b" * 64, "verified_at": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
+           "facts": {**old["facts"], "deadline": (now + timedelta(days=3)).isoformat()}}
+    assert reviewed_deadline_change(old, new)
+    assert not reviewed_deadline_change(old, {**new, "content_sha256": old["content_sha256"]})
+    assert not reviewed_deadline_change(old, {
+        **new, "facts": {**new["facts"], "start_date": "2029-08-01"},
+    })
+    assert not reviewed_deadline_change(old, {**new, "identity": {
+        **new["identity"], "requisition_id": "different",
+    }})
+    with Database(":memory:") as db:
+        db.import_rows([observation(url_hash="a"*64, official_evidence=old)])
+        db.apply_official_evidence(366, new)
+        rows = [db.listing(366)]
+        saved = ["a"*16]
+        assert not saved_deadlines({}, rows, saved, set(), now)
+        prefs = {"change_alerts": True}
+        jobs = saved_deadlines(prefs, rows, saved, set(), now)
+        assert len(jobs) == 1 and jobs[0]["key"].startswith("reminder:change:")
+        assert not saved_deadlines(prefs, rows, [], set(), now)
+        assert not saved_deadlines(prefs, rows, saved, {"a"*64}, now)
+        assert not saved_deadlines(prefs, rows, saved, set(), now + timedelta(days=2))
+
+
+def test_visa_quote_requires_consistent_polarity():
+    from predoc_pipeline.extract.evidence import grounded
+    from predoc_pipeline.models import ExtractionResult
+
+    for note, claim, expected in (
+        ("Visa sponsorship is available.", "explicit", "explicit"),
+        ("Visa sponsorship is not available.", "explicit", "unknown"),
+        ("Visa sponsorship is not available.", "not_offered", "not_offered"),
+        ("Visa sponsorship available only in London.", "explicit", "unknown"),
+        ("Visa sponsorship is available.", "not_offered", "unknown"),
+    ):
+        result = ExtractionResult(is_vacancy=True, confidence=0.9, visa_note=note,
+                                  visa_sponsorship_status=claim)
+        assert grounded(result, note, "https://example.edu").visa_sponsorship_status == expected
+
+
+def test_board_location_disambiguates_durham_only_with_explicit_address():
+    from predoc_pipeline.models import ExtractionResult
+    from predoc_pipeline.pipeline import _merge_hints
+
+    result = ExtractionResult(is_vacancy=True, confidence=0.9, city="Durham",
+                              country="United Kingdom")
+    hints = {"board": True, "country": "United States", "location": "Durham, NC, US, 27710"}
+    assert _merge_hints(result, hints).country == "United States"
+    for location in ("Durham", "Durham, UK", "Cambridge, MA, US, 02139"):
+        assert _merge_hints(result, {**hints, "location": location}).country == "United Kingdom"

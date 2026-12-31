@@ -98,6 +98,7 @@ jobs:
           for f in build/pages/data/*.json build/pages/feed.xml; do
             cmp "$f" "docs/${f#build/pages/}"
           done
+          python3 -m tools.stage_dashboard build/pages
 
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5
         with:

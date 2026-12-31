@@ -82,6 +82,8 @@ test('regional and alert settings show saved state without long instruction bloc
     const delivery = panel(profile(language), 'delivery');
     assert.match(delivery.text, language === 'fa' ? /وضعیت/ : /Status/i);
     assert.ok(actions(delivery).includes('sub:d:mode'));
+    assert.ok(actions(delivery).includes('sub:d:changes'));
+    assert.ok(actions(delivery).includes('sub:d:remind'));
     assert.ok(actions(delivery).includes('sub:a:pause'));
   }
 });

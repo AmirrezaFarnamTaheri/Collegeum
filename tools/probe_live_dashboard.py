@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import os
 import re
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -11,7 +12,7 @@ from playwright.sync_api import expect, sync_playwright
 URL = "https://amirrezafarnamtaheri.github.io/Collegeum/"
 DATA = (
     "phd_admissions.json", "admissions_community_reports.json",
-    "official_phd_calls.json", "listings.json", "health.json",
+    "official_phd_calls.json", "listings.json",
 )
 ARTIFACTS = Path("build/live-dashboard")
 
@@ -48,7 +49,9 @@ def probe_viewport(browser, width):
         expect(page.locator("#health-label")).not_to_contain_text(
             "Checking", timeout=30000,
         )
-        for name in DATA:
+        bundled = page.locator('script[src^="dashboard-"]').count()
+        status = "status.json" if bundled else "health.json"
+        for name in (*DATA, status):
             assert responses.get("/Collegeum/data/" + name) == 200, (name, responses)
         assert page.evaluate(
             "document.documentElement.scrollWidth <= window.innerWidth + 1"
@@ -69,7 +72,9 @@ def probe_viewport(browser, width):
 def main():
     ARTIFACTS.mkdir(parents=True, exist_ok=True)
     with sync_playwright() as playwright:
-        browser = playwright.chromium.launch(headless=True)
+        browser = playwright.chromium.launch(
+            headless=True, executable_path=os.environ.get("COLLEGEUM_CHROMIUM_PATH")
+        )
         try:
             reports = [probe_viewport(browser, width) for width in (390, 1280)]
         finally:

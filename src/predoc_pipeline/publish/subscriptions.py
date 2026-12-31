@@ -337,7 +337,9 @@ def saved_deadlines(
     current: datetime,
 ) -> list[dict[str, str]]:
     """One explicit opt-in per subscriber, deduplicated by deadline revision."""
-    if not member.get("reminders") or not saved or member.get("paused"):
+    if not saved or member.get("paused") or not (
+        member.get("reminders") or member.get("change_alerts")
+    ):
         return []
     from collections import Counter
 
@@ -354,20 +356,39 @@ def saved_deadlines(
             continue
         deadline = parse_datetime(row["deadline"])
         verified = parse_datetime(row["last_verified_at"])
-        if (not deadline or not current < deadline <= current + timedelta(days=1)
-                or not verified or not current - timedelta(days=14) <= verified <= current
-                or row["missing_404_at"]):
+        if not deadline or deadline <= current or row["missing_404_at"]:
             continue
+        fields = dict(row)
         stamp = deadline.astimezone(UTC).isoformat()
-        revision = dict(row).get("deadline_changed_at") or ""
+        revision = fields.get("deadline_changed_at") or ""
+        changed = parse_datetime(fields.get("confirmed_change_at"))
+        previous = parse_datetime(fields.get("previous_deadline"))
+        change = False
+        if (member.get("change_alerts") and previous and changed
+                and current - timedelta(days=1) <= changed <= current):
+            from ..core.official_vacancy import load_official_evidence
+
+            proof = load_official_evidence(fields.get("official_evidence"))
+            change = bool(proof and proof["verified_at"] == fields["confirmed_change_at"]
+                          and proof["source_url"] == row["apply_url"]
+                          and parse_datetime(proof["facts"].get("deadline")) == deadline)
+        if change and previous:
+            label = f"{previous.astimezone(UTC).isoformat()} → {stamp}"
+            key = f"reminder:change:{identity}:{stamp}:{revision}"
+        elif (member.get("reminders") and deadline <= current + timedelta(days=1)
+              and verified and current - timedelta(days=14) <= verified <= current):
+            label = stamp
+            key = f"reminder:24h:{identity}:{stamp}:{revision}"
+        else:
+            continue
         jobs.append({
-            "key": f"reminder:24h:{identity}:{stamp}:{revision}",
+            "key": key,
             "category": Router.kind_for_row(row), "scope": "",
             "title": row["title"], "employer": row["institution"],
             "location": ", ".join(x for x in (row["city"], row["country"]) if x),
-            "url": row["apply_url"], "reminder": stamp,
+            "url": row["apply_url"], "reminder": label, "due_at": stamp,
         })
-    return sorted(jobs, key=lambda job: job["reminder"])
+    return sorted(jobs, key=lambda job: job["due_at"])
 
 
 def matching(member: dict[str, Any], academic: list[sqlite3.Row],

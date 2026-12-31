@@ -1177,3 +1177,26 @@ test('unrelated public channel callbacks cannot modify favorites', async () => {
   assert.equal((await instance.ctx.storage.list({prefix: 'favorite:'})).size, 0);
   assert.equal(instance.calls.length, 0);
 });
+
+test('owner searches refresh privately, respect limits, and erase with account', async () => {
+  const instance = bot();
+  await instance.ctx.storage.put('subscriber:42', {topics:{predoc:new Date().toISOString()},scopes:{}});
+  await instance.fetch(post('/sync',{...snapshot,listings:[{...record,kind:'predoc'}]}));
+  let n = 0;
+  const message = {from:{id:42},chat:{id:42,type:'private'},message_id:90};
+  const command = async text => {
+    await instance.fetch(post('/webhook',{update_id:++n,message:{...message,text}}));
+    return instance.calls.at(-1)?.payload.text;
+  };
+  await command('/savesearch econ economics');
+  assert.match(await command('/searches'),/runsearch econ/);
+  assert.match(await command('/runsearch econ'),/Predoc in Economics/);
+  await command('/dropsearch econ');
+  assert.match(await command('/runsearch econ'),/Unknown search/);
+  for (let i=0;i<10;i++) await command('/savesearch x'+i+' economics');
+  assert.match(await command('/savesearch more economics'),/limit 10/);
+  await instance.fetch(post('/webhook',{update_id:++n,callback_query:{id:'d',from:message.from,
+    message,data:'fav:delete:yes'}}));
+  assert.equal(await instance.ctx.storage.get('saved_searches:42'),undefined);
+  assert.equal(await instance.ctx.storage.get('search:42:900'),undefined);
+});

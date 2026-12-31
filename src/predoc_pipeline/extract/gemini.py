@@ -193,7 +193,8 @@ def _parse_retry_delay(response: httpx.Response) -> float:
             pass
     try:
         payload = response.json()
-    except Exception:
+    except Exception as exc:
+        log.debug("retry_metadata_unreadable: %s", type(exc).__name__)
         return 0.0
     if not isinstance(payload, dict) or not isinstance(payload.get("error"), dict):
         return 0.0
@@ -453,7 +454,8 @@ class Extractor:
         if backend == "auto" and self.store is not None:
             try:
                 cached = self.store.get_meta(_BACKEND_META_KEY)
-            except Exception:  # pragma: no cover - meta lookup is advisory
+            except Exception as exc:  # pragma: no cover - meta lookup is advisory
+                log.warning("backend_preference_unavailable: %s", type(exc).__name__)
                 cached = None
         if backend == "auto" and cached in ("interactions", "generate_content"):
             # A successful probe only determines preference. Retain the other

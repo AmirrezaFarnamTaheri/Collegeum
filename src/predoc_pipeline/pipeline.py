@@ -273,6 +273,14 @@ def _merge_hints(result: ExtractionResult, hints: dict[str, Any]) -> ExtractionR
         update["institution"] = hints["institution"]
     if not result.country and hints.get("country") not in (None, "Europe", "Other"):
         update["country"] = hints["country"]
+    # A configured country alone cannot resolve cities such as Durham or Cambridge.
+    # Require the matching city, state, country and ZIP on the board as well.
+    city = (result.city or "").strip()
+    if city and hints.get("country") == "United States" and re.fullmatch(
+        rf"{re.escape(city)},\s*[A-Z]{{2}},\s*US(?:A)?,?\s+\d{{5}}(?:-\d{{4}})?",
+        str(hints.get("location") or "").strip(), re.I,
+    ):
+        update["country"] = "United States"
     if not result.deadline and hints.get("deadline"):
         update["deadline"] = _deadline_iso(hints["deadline"])
     if not result.principal_investigator and hints.get("pi"):

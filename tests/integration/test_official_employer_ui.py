@@ -56,6 +56,12 @@ assert.match($('#modal-official-evidence').innerHTML, /2026-12-03/);
 assert.equal($('#modal-src-link').href, 'https://aggregator.test/listing/42');
 assert.equal($('#modal-src-link').textContent, 'Discovery source');
 assert.match($('#modal-grid').innerHTML, /German and English/);
+assert.doesNotMatch($('#modal-grid').innerHTML, /Employer evidence/);
+item.official_evidence.facts.degree_note = item.degree_note;
+openModal(item, {updateUrl: false});
+assert.match($('#modal-grid').innerHTML, /Employer evidence · 2026-12-03/);
+openModal({...item, min_degree: 'phd'}, {updateUrl: false});
+assert.doesNotMatch($('#modal-grid').innerHTML, /Employer evidence/);
 for (const change of [{status: 'unverified'}, {evidence_class: 'private_correspondence'},
   {source_url: 'javascript:unsafe()'}, {source_url: 'https://employer.edu.evil.test/job'},
   {source_url: 'https://user:pass@jobs.employer.edu/job'},
@@ -64,6 +70,7 @@ for (const change of [{status: 'unverified'}, {evidence_class: 'private_correspo
   assert.equal(officialEmployerProof(invalid), null, JSON.stringify(change));
   openModal(invalid, {updateUrl: false});
   assert.equal($('#modal-official-evidence').hidden, true);
+  assert.doesNotMatch($('#modal-grid').innerHTML, /Employer evidence/);
   assert.doesNotMatch($('#modal-official-evidence').innerHTML, /Employer source/);
 }
 openModal({...item, official_evidence: null}, {updateUrl: false});

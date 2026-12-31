@@ -75,6 +75,7 @@ CREATE TABLE IF NOT EXISTS listings (
   deadline                  TEXT,
   previous_deadline         TEXT,
   deadline_changed_at       TEXT,
+  confirmed_change_at       TEXT,
   x_last_attempt_at         TEXT,
   x_retry_after             INTEGER,
   x_retry_state             TEXT,
@@ -255,6 +256,7 @@ _ADDED_COLUMNS: tuple[tuple[str, str, str], ...] = (
     ("listings", "deadline_note", "TEXT"),
     ("listings", "previous_deadline", "TEXT"),
     ("listings", "deadline_changed_at", "TEXT"),
+    ("listings", "confirmed_change_at", "TEXT"),
     ("listings", "x_last_attempt_at", "TEXT"),
     ("listings", "x_retry_after", "INTEGER"),
     ("listings", "x_retry_state", "TEXT"),
@@ -602,7 +604,8 @@ class Database:
     def _remember_deadline(stored: sqlite3.Row, updates: dict[str, Any]) -> None:
         if ("deadline" in updates and stored["deadline"]
                 and stored["deadline"] != updates["deadline"]):
-            updates.update(previous_deadline=stored["deadline"], deadline_changed_at=now())
+            updates.update(previous_deadline=stored["deadline"], deadline_changed_at=now(),
+                           confirmed_change_at=None)
 
     def apply_official_evidence(self, listing_id: int, evidence: dict[str, Any]) -> None:
         """Apply matched employer facts without changing bookmarks or deliveries."""
@@ -619,6 +622,11 @@ class Database:
                 return  # replaying weaker/identical proof is not a new observation
             updates = sql_facts(selected)
             self._remember_deadline(stored, updates)
+            if "previous_deadline" in updates:
+                from .official_vacancy import reviewed_deadline_change
+
+                if reviewed_deadline_change(stored["official_evidence"], selected):
+                    updates["confirmed_change_at"] = selected["verified_at"]
             updates["official_evidence"] = json.dumps(selected, ensure_ascii=False)
             urls = json.loads(stored["alternate_sources"] or "[]")
             urls.extend([stored["apply_url"], stored["source_url"], selected["source_url"]])
@@ -657,6 +665,7 @@ class Database:
         assignments = ", ".join(f"{column}=NULL" for column in sorted(columns))
         if "deadline" in columns and stored is not None and stored["deadline"]:
             assignments += ", previous_deadline=deadline, deadline_changed_at=?"
+            assignments += ", confirmed_change_at=NULL"
         with self.transaction():
             result = self.conn.execute(
                 f"UPDATE listings SET {assignments}, last_seen_at=? WHERE id=?",
