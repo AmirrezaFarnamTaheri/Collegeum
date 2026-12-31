@@ -27,6 +27,7 @@ from __future__ import annotations
 
 import json
 import logging
+import re
 import sqlite3
 import threading
 from collections.abc import Iterator, Sequence
@@ -627,6 +628,13 @@ class Database:
 
                 if reviewed_deadline_change(stored["official_evidence"], selected):
                     updates["confirmed_change_at"] = selected["verified_at"]
+            elif stored["confirmed_change_at"]:
+                prior = load_official_evidence(stored["official_evidence"])
+                if (not prior or selected["identity"] != prior["identity"]
+                        or selected["source_url"] != prior["source_url"]
+                        or selected["facts"].get("start_date") != prior["facts"].get("start_date")
+                        or selected["facts"].get("deadline") != stored["deadline"]):
+                    updates["confirmed_change_at"] = None
             updates["official_evidence"] = json.dumps(selected, ensure_ascii=False)
             urls = json.loads(stored["alternate_sources"] or "[]")
             urls.extend([stored["apply_url"], stored["source_url"], selected["source_url"]])
@@ -1463,7 +1471,20 @@ class Database:
                 and updates["last_verified_at"] > updates["missing_404_at"]):
             updates.update(missing_404_at=None, missing_404_observations=0)
 
-        from .official_vacancy import preferred_official_evidence, sql_facts
+        # An explicit employer address resolves an ambiguous city even on cache replay.
+        if (existing["last_seen_at"] == incoming.get("last_seen_at")
+                and incoming.get("country") == "United States"
+                and incoming.get("city") == existing["city"] and existing["city"]
+                and incoming.get("summary") == existing["summary"]
+                and re.search(r"Location:\s*" + re.escape(existing["city"])
+                              + r",\s*[A-Z]{2},\s*US,\s*\d{5}\b", existing["summary"] or "")):
+            updates["country"] = incoming["country"]
+
+        from .official_vacancy import (
+            load_official_evidence,
+            preferred_official_evidence,
+            sql_facts,
+        )
 
         official = preferred_official_evidence(
             existing["official_evidence"], incoming.get("official_evidence"),
@@ -1473,6 +1494,11 @@ class Database:
             # A newer aggregator crawl must not erase a reviewed correction,
             # and an old cache must accept a stronger committed observation.
             updates.update(sql_facts(official))
+            if "deadline" in official["facts"]:
+                local = load_official_evidence(existing["official_evidence"])
+                winner = existing if official == local else incoming
+                for field in ("previous_deadline", "deadline_changed_at", "confirmed_change_at"):
+                    updates[field] = dict(winner).get(field)
             updates["official_evidence"] = json.dumps(official, ensure_ascii=False)
             updates["source"] = existing["source"]
             updates["source_url"] = existing["source_url"]

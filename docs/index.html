@@ -2763,7 +2763,7 @@
       $('#modal-grid').innerHTML = gridData.map(([k, v]) => `
         <div>
           <dt>${esc(k)}</dt>
-          <dd${k === 'Deadline' ? ' id="modal-deadline-value"' : ''}>${esc(v)}${fieldCitation(k)}</dd>
+          <dd><span${k === 'Deadline' ? ' id="modal-deadline-value"' : ''}>${esc(v)}</span>${fieldCitation(k)}</dd>
         </div>
       `).join('');
 

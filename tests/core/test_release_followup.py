@@ -26,6 +26,22 @@ class FollowupTests(unittest.TestCase):
                          "DTSTART:20270106T045959Z")
         self.assertEqual(_start(day, "5 January 2027", now), "DTSTART;VALUE=DATE:20270105")
 
+    def test_collector_preserves_offsets_and_utc_rollover(self):
+        from tools.update_phd_admissions import collect_official_deadline, cutoff_expired
+
+        day = date(2027, 1, 5)
+        now = datetime(2027, 1, 4, tzinfo=UTC)
+        prefix = "Economics PhD application deadline: 5 January 2027 at 23:59:59 "
+        for suffix in ("(UTC +", "(UTC +1", "UTC +", "UTC -"):
+            self.assertIsNone(_start(day, prefix + suffix, now))
+        for suffix, expected in (("(UTC + 2)", "215959"), ("(UTC +10)", "135959")):
+            status, _, text = collect_official_deadline(prefix + suffix, now=now)
+            self.assertEqual(status, "verified")
+            self.assertEqual(_start(day, text, now), "DTSTART:20270105T" + expected + "Z")
+        after = datetime(2027, 1, 6, 2, tzinfo=UTC)
+        self.assertFalse(cutoff_expired(day, prefix + "EST", after))
+        self.assertTrue(cutoff_expired(day, prefix + "CET", after))
+
     def test_staged_bundle_preserves_health_and_private_boundaries(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
@@ -68,3 +84,11 @@ class FollowupTests(unittest.TestCase):
         self.assertEqual(calls, ["https://example.edu"])
         self.assertFalse(any(c["same_scoped_value_found"] for c in report["claims"]))
         self.assertEqual(evidence["checked_at"], "old")
+
+        from http.client import IncompleteRead
+
+        def interrupted(url, now):
+            raise IncompleteRead(b"")
+
+        report = recheck(rows, interrupted, now)
+        self.assertEqual(report["claims"][0]["page_result"], "unavailable:IncompleteRead")

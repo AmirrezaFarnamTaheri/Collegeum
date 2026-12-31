@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import json
 from datetime import UTC, datetime
+from http.client import HTTPException
 from pathlib import Path
 
 from tools.update_phd_admissions import PUBLIC, check_official_url, read_catalogue
@@ -18,7 +19,10 @@ def recheck(programmes, check, now):
                 continue
             url = evidence["url"]
             if url not in observations:
-                observations[url] = check(url, now=now)
+                try:
+                    observations[url] = check(url, now=now)
+                except (HTTPException, OSError) as exc:
+                    observations[url] = {"status": f"unavailable:{type(exc).__name__}"}
             fresh = observations[url]
             candidates = fresh.get("admissions_profile", {}).get("claims", [])
             matched = any(

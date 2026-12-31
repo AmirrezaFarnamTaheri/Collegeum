@@ -225,7 +225,9 @@ export class TelegramBot {
         await tx.put(key, resumed);
         return true;
       }
-      await tx.put(key, {stage:'processing',at:Date.now(),update});
+      const searchEpoch = message?.chat?.id
+        ? await tx.get(`search_epoch:${message.chat.id}`) || 0 : 0;
+      await tx.put(key, {stage:'processing',at:Date.now(),update,searchEpoch});
       return true;
     });
     if (claimed) await this.scheduleRecovery(Date.now() + 90000);
@@ -302,6 +304,11 @@ export class TelegramBot {
   }
 
   async sendPrepared(key,prepared){
+    if (prepared.searchQuery && (prepared.searchEpoch || 0) !==
+        (await this.ctx.storage.get(`search_epoch:${prepared.payload.chat_id}`) || 0)) {
+      await this.ctx.storage.put(key,{stage:'done',at:Date.now()});
+      return;
+    }
     if(prepared.retry_at>Date.now())throw Object.assign(new Error('retry later'),{retryable:true});
     await this.ctx.storage.put(key,{...prepared,stage:'sending'});
     try{
@@ -309,8 +316,11 @@ export class TelegramBot {
       if (prepared.searchQuery && Number.isSafeInteger(result?.message_id)) {
         await this.ctx.storage.transaction(async tx => {
           const at = Date.now();
-          await tx.put(`search:${prepared.payload.chat_id}:${result.message_id}`,
-            {query:prepared.searchQuery,at});
+          const epoch = await tx.get(`search_epoch:${prepared.payload.chat_id}`) || 0;
+          if ((prepared.searchEpoch || 0) === epoch) {
+            await tx.put(`search:${prepared.payload.chat_id}:${result.message_id}`,
+              {query:prepared.searchQuery,at});
+          }
           await tx.put(key,{stage:'done',at});
         });
       }
@@ -737,6 +747,8 @@ export class TelegramBot {
         await tx.delete(`delivery_block:${id}`);
         await tx.delete(`page_size:${id}`);
         await tx.delete(`match_window:${id}`);
+        const epochKey = `search_epoch:${id}`;
+        await tx.put(epochKey, (await tx.get(epochKey) || 0) + 1);
         await tx.delete(`saved_searches:${id}`);
         for (const key of (await tx.list({prefix:`search:${id}:`})).keys()) await tx.delete(key);
         await tx.put(updateKey, {...claim, favorite_mutation_applied:true});
@@ -759,6 +771,8 @@ export class TelegramBot {
       'Names use 1–24 letters, numbers or hyphens. Queries have a 160 character limit.';
     const result = await this.ctx.storage.transaction(async tx => {
       const claim = await tx.get(updateKey) || {};
+      if ((claim.searchEpoch || 0) !== (await tx.get(`search_epoch:${id}`) || 0))
+        return {text:'Search expired.'};
       if (claim.searchResult) return claim.searchResult;
       const saved = new Map(await tx.get(key) || []);
       let result = {text:usage};

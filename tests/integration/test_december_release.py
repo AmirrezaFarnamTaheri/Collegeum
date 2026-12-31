@@ -149,7 +149,7 @@ def test_change_notifications_require_two_comparable_reviews_and_opt_in():
     from predoc_pipeline.publish.subscriptions import saved_deadlines
     from tests.core.test_official_vacancy_evidence_20261203 import evidence, observation
 
-    now = datetime.now(UTC).replace(microsecond=0)
+    now = datetime.now(UTC).replace(microsecond=0) - timedelta(hours=2)
     old = evidence(content_sha256="a" * 64)
     old["verified_at"] = (now - timedelta(days=3)).strftime("%Y-%m-%dT%H:%M:%SZ")
     old["facts"].update(start_date="2028-08-01",
@@ -173,6 +173,15 @@ def test_change_notifications_require_two_comparable_reviews_and_opt_in():
         prefs = {"change_alerts": True}
         jobs = saved_deadlines(prefs, rows, saved, set(), now)
         assert len(jobs) == 1 and jobs[0]["key"].startswith("reminder:change:")
+        with Database(":memory:") as cache:
+            cache.import_rows([observation(url_hash="a"*64, official_evidence=old,
+                                           last_seen_at="2030-01-01T00:00:00Z")])
+            cache.import_rows(db.export_rows())
+            assert saved_deadlines(prefs, [cache.listing(366)], saved, set(), now) == jobs
+        later = now + timedelta(hours=1)
+        review = {**new, "verified_at": later.strftime("%Y-%m-%dT%H:%M:%SZ")}
+        db.apply_official_evidence(366, review)
+        assert saved_deadlines(prefs, [db.listing(366)], saved, set(), later) == jobs
         assert not saved_deadlines(prefs, rows, [], set(), now)
         assert not saved_deadlines(prefs, rows, saved, {"a"*64}, now)
         assert not saved_deadlines(prefs, rows, saved, set(), now + timedelta(days=2))
@@ -183,6 +192,12 @@ def test_visa_quote_requires_consistent_polarity():
     from predoc_pipeline.models import ExtractionResult
 
     for note, claim, expected in (
+        ("US citizenship is required.", "not_offered", "not_offered"),
+        ("We are unable to sponsor visas.", "not_offered", "not_offered"),
+        ("We can sponsor visas for the successful applicant.", "explicit", "explicit"),
+        ("No visa sponsorship is available.", "not_offered", "not_offered"),
+        ("Visa sponsorship is available with no restrictions.", "explicit", "explicit"),
+        ("No visa sponsorship. We can sponsor visas.", "explicit", "unknown"),
         ("Visa sponsorship is available.", "explicit", "explicit"),
         ("Visa sponsorship is not available.", "explicit", "unknown"),
         ("Visa sponsorship is not available.", "not_offered", "not_offered"),
@@ -204,3 +219,14 @@ def test_board_location_disambiguates_durham_only_with_explicit_address():
     assert _merge_hints(result, hints).country == "United States"
     for location in ("Durham", "Durham, UK", "Cambridge, MA, US, 02139"):
         assert _merge_hints(result, {**hints, "location": location}).country == "United Kingdom"
+
+
+def test_replay_explicit_employer_address_on_equal_timestamp():
+    from tests.core.test_official_vacancy_evidence_20261203 import observation
+
+    row = observation(city="Durham", country="United Kingdom",
+                      summary="Location: Durham, NC, US, 27710")
+    with Database(":memory:") as db:
+        db.import_rows([row])
+        db.import_rows([{**row, "country": "United States"}])
+        assert db.listing(366)["country"] == "United States"

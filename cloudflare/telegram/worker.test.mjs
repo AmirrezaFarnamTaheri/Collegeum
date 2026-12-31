@@ -1185,7 +1185,9 @@ test('owner searches refresh privately, respect limits, and erase with account',
   let n = 0;
   const message = {from:{id:42},chat:{id:42,type:'private'},message_id:90};
   const command = async text => {
+    const before = instance.calls.length;
     await instance.fetch(post('/webhook',{update_id:++n,message:{...message,text}}));
+    assert.equal(instance.calls.length, before + 1);
     return instance.calls.at(-1)?.payload.text;
   };
   await command('/savesearch econ economics');
@@ -1197,6 +1199,21 @@ test('owner searches refresh privately, respect limits, and erase with account',
   assert.match(await command('/savesearch more economics'),/limit 10/);
   await instance.fetch(post('/webhook',{update_id:++n,callback_query:{id:'d',from:message.from,
     message,data:'fav:delete:yes'}}));
+  await instance.sendPrepared('update:old',{searchQuery:'economics',payload:{chat_id:42},
+    method:'sendMessage',stage:'prepared'});
+  assert.equal((await instance.ctx.storage.get('update:old')).stage,'done');
   assert.equal(await instance.ctx.storage.get('saved_searches:42'),undefined);
   assert.equal(await instance.ctx.storage.get('search:42:900'),undefined);
+});
+
+test('an in-flight search cannot repopulate pagination after deletion', async () => {
+  const instance = bot();
+  instance.api = async () => {
+    await instance.ctx.storage.put('search_epoch:42', 1);
+    return {message_id: 900};
+  };
+  await instance.sendPrepared('update:pending', {searchQuery:'economics', searchEpoch:0,
+    payload:{chat_id:42}, method:'sendMessage', stage:'prepared'});
+  assert.equal(await instance.ctx.storage.get('search:42:900'), undefined);
+  assert.equal((await instance.ctx.storage.get('update:pending')).stage, 'done');
 });

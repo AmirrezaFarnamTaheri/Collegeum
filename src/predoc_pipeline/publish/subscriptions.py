@@ -369,7 +369,9 @@ def saved_deadlines(
             from ..core.official_vacancy import load_official_evidence
 
             proof = load_official_evidence(fields.get("official_evidence"))
-            change = bool(proof and proof["verified_at"] == fields["confirmed_change_at"]
+            reviewed = parse_datetime(proof["verified_at"]) if proof else None
+            change = bool(proof and reviewed and proof["method"] == "reviewed_official_source"
+                          and changed <= reviewed <= current
                           and proof["source_url"] == row["apply_url"]
                           and parse_datetime(proof["facts"].get("deadline")) == deadline)
         if change and previous:
