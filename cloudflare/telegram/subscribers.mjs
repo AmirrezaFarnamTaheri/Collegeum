@@ -123,7 +123,7 @@ export function browseMatchingListings(rows, careerInventory, marks, member,
 }
 const fresh = () => ({topics: {}, scopes: {}, academic_regions: {},
   paused: false, language: 'en',
-  delivery_mode: 'instant', daily_limit: 6, quiet_hours: false, reminders: false, timezone: 'UTC'});
+  delivery_mode: 'instant', daily_limit: 6, quiet_hours: false, reminders: false, change_alerts: false, timezone: 'UTC'});
 
 export function validPreferences(value) {
   if (value === null) return true;
@@ -136,6 +136,7 @@ export function validPreferences(value) {
     if (Object.entries(value[field]).some(([key, at]) => !allowed.includes(key) ||
       typeof at !== 'string' || !Number.isFinite(Date.parse(at)))) return false;
   }
+  if (value.change_alerts !== undefined && typeof value.change_alerts !== 'boolean') return false;
   if (value.reminders !== undefined && typeof value.reminders !== 'boolean') return false;
   return typeof value.paused === 'boolean' && ['en', 'fa'].includes(value.language) &&
     ['instant', 'digest'].includes(value.delivery_mode) && LIMITS.includes(value.daily_limit) &&
@@ -310,6 +311,8 @@ export function panel(member, page = 'home', size = 4, windowDays = DEFAULT_LOOK
         (m.quiet_hours ? tr('On', 'روشن') : tr('Off', 'خاموش')), 'sub:d:quiet')],
       [button(tr('Saved deadlines (24h): ', 'یادآوری ۲۴ ساعت آخر: ') +
         (m.reminders ? tr('On', 'روشن') : tr('Off', 'خاموش')), 'sub:d:remind')],
+      [button(tr('Saved deadline changes: ', 'تغییر مهلت ذخیره شده: ') +
+        (m.change_alerts ? tr('On', 'روشن') : tr('Off', 'خاموش')), 'sub:d:changes')],
       [button(tr('🕓 Time zone: ', '🕓 منطقه زمانی: ') + m.timezone, 'sub:d:zone')],
       [button(m.paused ? tr('▶ Resume alerts', '▶ ازسرگیری اعلان‌ها') :
         tr('⏸ Pause alerts', '⏸ توقف اعلان‌ها'),
@@ -529,7 +532,7 @@ export async function subscriberUpdate(bot, message, callback, key) {
     } else if (parts[1] === 'd' && old) {
       const fields = {mode: ['delivery_mode', ['instant', 'digest']], limit: ['daily_limit', LIMITS],
         zone: ['timezone', ZONES], quiet: ['quiet_hours', [false, true]],
-        remind: ['reminders', [false, true]]};
+        remind: ['reminders', [false, true]], changes: ['change_alerts', [false, true]]};
       if (!fields[parts[2]]) return 'home';
       const [field, options] = fields[parts[2]];
       m[field] = options[(options.indexOf(m[field] ?? false) + 1) % options.length];

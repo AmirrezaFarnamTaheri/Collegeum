@@ -198,6 +198,9 @@ def _validate_feedback(path: Path, data: dict[str, Any]) -> dict[str, Any]:
         member.setdefault("daily_limit", 6)
         if type(member.get("reminders", False)) is not bool:
             raise _corrupt(path, "invalid deadline reminder preference")
+        if type(member.get("change_alerts", False)) is not bool:
+            raise _corrupt(path, "invalid deadline change preference")
+        member.setdefault("change_alerts", False)
         member.setdefault("reminders", False)
         member.setdefault("quiet_hours", False)
         member.setdefault("timezone", "UTC")
@@ -332,6 +335,7 @@ class FeedbackStore:
             "topics": {}, "scopes": {}, "academic_regions": {}, "deliveries": {},
             "paused": False, "language": "en",
             "delivery_mode": "instant", "daily_limit": 6,
+            "change_alerts": False,
             "quiet_hours": False, "reminders": False, "timezone": "UTC", "digest_day": "",
             "digest_keys": [],
         })
@@ -423,13 +427,14 @@ class FeedbackStore:
             "daily_limit": DAILY_LIMITS,
             "quiet_hours": (True, False),
             "reminders": (True, False),
+            "change_alerts": (True, False),
             "timezone": DELIVERY_ZONES,
         }
         if field not in allowed or type(value) not in (str, int, bool):
             raise ValueError("invalid delivery preference")
         if field == "daily_limit" and type(value) is not int:
             raise ValueError("daily limit must be an integer")
-        if field in ("quiet_hours", "reminders") and type(value) is not bool:
+        if field in ("quiet_hours", "reminders", "change_alerts") and type(value) is not bool:
             raise ValueError("quiet hours must be a boolean")
         if value not in allowed[field]:
             raise ValueError("unsupported delivery preference")

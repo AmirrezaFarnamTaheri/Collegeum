@@ -19,7 +19,7 @@ cost.
 The December 2026 directory covers 463 programmes, including 253 discovery leads
 adapted from an MIT-licensed reference. Only primary sources can confirm dates.
 The [calendar](https://amirrezafarnamtaheri.github.io/Collegeum/deadlines.ics)
-contains a subset of verified date-only application deadlines. Check the linked
+contains verified application dates and timed deadlines with explicit time zones. Check the linked
 university page for your intake, exact cutoff time and eligibility. A subscription
 refreshes when your calendar client polls. A one-time import stays unchanged. An isolated
 scheduled monitor checks primary institution pages four times daily in safe batches and surfaces

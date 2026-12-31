@@ -285,7 +285,8 @@ async def check_still_open(scraper: Any, post: JobPostSchema) -> str | None:
         text = await scraper.fetch_detail(post)
     except FetchError as exc:
         return f"link no longer works (HTTP {exc.status})" if exc.status in DEAD_STATUS else None
-    except Exception:  # noqa: BLE001 - unreachable != closed
+    except Exception as exc:  # noqa: BLE001 - unreachable != closed
+        log.warning("vacancy_recheck_failed: %s", type(exc).__name__)
         return None
     # A missing/empty detail is unverified, never an open-vacancy signal.
     if not text:

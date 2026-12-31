@@ -18,7 +18,7 @@ from .feedback import STATUS_BY_CODE, FeedbackStore
 
 PREFERENCE_FIELDS = ('topics', 'scopes', 'paused', 'language', 'delivery_mode',
                      'daily_limit', 'quiet_hours', 'timezone', 'academic_regions',
-                     'reminders')
+                     'reminders', 'change_alerts')
 
 
 def _validate_subscribers(profiles: object) -> dict[str, Any]:
@@ -37,12 +37,13 @@ def _validate_subscribers(profiles: object) -> dict[str, Any]:
             raise ValueError('Invalid webhook subscriber identity')
         if member is None:
             continue
-        required = set(PREFERENCE_FIELDS) - {'academic_regions', 'reminders'}
+        required = set(PREFERENCE_FIELDS) - {'academic_regions', 'reminders', 'change_alerts'}
         if (not isinstance(member, dict) or not required.issubset(member)
                 or set(member) - set(PREFERENCE_FIELDS)):
             raise ValueError('Invalid webhook subscriber preferences')
         member.setdefault('academic_regions', {})
         member.setdefault('reminders', False)
+        member.setdefault('change_alerts', False)
         for field, allowed in (('topics', TOPICS), ('scopes', CAREER_SCOPES),
                                ('academic_regions', (*ACADEMIC_REGIONS, 'all'))):
             choices = member[field]
@@ -58,6 +59,7 @@ def _validate_subscribers(profiles: object) -> dict[str, Any]:
                 or member['daily_limit'] not in DAILY_LIMITS
                 or type(member['quiet_hours']) is not bool
                 or type(member['reminders']) is not bool
+                or type(member['change_alerts']) is not bool
                 or member['timezone'] not in DELIVERY_ZONES):
             raise ValueError('Invalid webhook delivery preferences')
     return profiles
@@ -109,7 +111,7 @@ def sync_cloud(
     # New selections are enabled only after the compatible Worker is deployed.
     profiles = {identifier: {
         field: member[field] for field in PREFERENCE_FIELDS
-        if field not in ('academic_regions', 'reminders') or member.get(field)
+        if field not in ('academic_regions', 'reminders', 'change_alerts') or member.get(field)
     } for identifier, member in store.subscribers.items()}
     from ..ingest.career import load_career
 

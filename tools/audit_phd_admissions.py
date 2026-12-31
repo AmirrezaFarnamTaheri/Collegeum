@@ -25,6 +25,7 @@ if __package__:
         _institutional_url,
         _parse_date,
         _timestamp,
+        cutoff_expired,
         programme_identity,
         read_catalogue,
     )
@@ -39,6 +40,7 @@ else:
         _institutional_url,
         _parse_date,
         _timestamp,
+        cutoff_expired,
         programme_identity,
         read_catalogue,
     )
@@ -193,7 +195,7 @@ def audit_catalogues(seeds: dict, public: dict, *, now: datetime) -> dict:
             deadline = _day(row.get("deadline_iso"))
             if deadline is None:
                 issues.append("invalid_deadline")
-            elif deadline < now.date():
+            elif cutoff_expired(deadline, row.get("evidence_excerpt"), now):
                 issues.append("expired_deadline")
             elif deadline > date(now.year + 2, 12, 31):
                 issues.append("out_of_range_deadline")

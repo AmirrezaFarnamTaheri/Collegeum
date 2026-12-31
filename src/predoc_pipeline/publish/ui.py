@@ -277,6 +277,7 @@ def menu(
         limit = member.get("daily_limit", 6) if member else 6
         quiet = bool(member and member.get("quiet_hours"))
         remind = bool(member and member.get("reminders"))
+        changes = bool(member and member.get("change_alerts"))
         zone = member.get("timezone", "UTC") if member else "UTC"
         body = (
             "🔔 <b>تنظیمات ارسال اعلان‌ها</b>\n\n"
@@ -312,6 +313,11 @@ def menu(
                 "یادآوری ۲۴ ساعت آخر: " + ("روشن" if remind else "خاموش") if fa else
                 "Saved deadlines (24h): " + ("On" if remind else "Off"),
                 "sub:d:remind",
+            )],
+            [_button(
+                "تغییر مهلت ذخیره شده: " + ("روشن" if changes else "خاموش") if fa else
+                "Saved deadline changes: " + ("On" if changes else "Off"),
+                "sub:d:changes",
             )],
             [_button(
                 ("منطقه زمانی: " if fa else "Time zone: ") + zone,

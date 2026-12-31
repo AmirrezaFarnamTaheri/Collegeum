@@ -228,7 +228,8 @@ class PoliteClient:
             return True
         try:
             return parser.can_fetch(self.user_agent, url)
-        except Exception:  # pragma: no cover - defensive
+        except Exception as exc:  # pragma: no cover - defensive
+            log.warning("robots_decision_failed: %s", type(exc).__name__)
             return False
 
     # -- pacing -----------------------------------------------------------

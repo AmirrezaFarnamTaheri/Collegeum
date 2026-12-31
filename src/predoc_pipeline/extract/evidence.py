@@ -53,8 +53,26 @@ def grounded(result: ExtractionResult, text: str, source_url: str) -> Extraction
             or not re.search(r"\b(required|must|minimum|requirement)\b", wording)):
         data.min_degree = None
     data.visa_note = quote(data.visa_note)
-    if not data.visa_note or not re.search(
-        r"\b(visa|sponsor\w*|citizenship)\b", data.visa_note, re.I
-    ):
-        data.visa_sponsorship_status = "unknown"
+    note = (data.visa_note or "").casefold()
+    denial = (
+        r"\b(?:no visa sponsorship|visa sponsorship (?:is )?not (?:available|offered|provided)"
+        r"|(?:cannot|will not|unable to) sponsor visas?|citizenship (?:is )?(?:required|mandatory)"
+        r"|must be (?:a )?(?:us |u\.s\. )?citizens?)\b"
+    )
+    denied = re.search(denial, note)
+    positive = re.sub(denial, "", note)
+    offered = re.search(
+        r"\b(?:visa sponsorship (?:is )?(?:available|offered|provided)"
+        r"|(?:will|can) sponsor visas?)\b",
+        positive,
+    )
+    qualified = re.search(
+        r"\b(?:not|no|cannot|except|only|if|may|unless|subject to|preferred|generally)\b",
+        positive.replace("with no restrictions", ""),
+    )
+    if not qualified and bool(denied) != bool(offered):
+        expected = "not_offered" if denied else "explicit"
+        if data.visa_sponsorship_status == expected:
+            return data
+    data.visa_sponsorship_status = "unknown"
     return data

@@ -8,6 +8,7 @@ registry maintainable rather than aspirational.
 
 from __future__ import annotations
 
+import logging
 import re
 from dataclasses import dataclass
 from html.parser import HTMLParser
@@ -66,7 +67,8 @@ def discover_in_html(html: str, base_url: str) -> list[DiscoveredFeed]:
     try:
         parser.feed(html or "")
         parser.close()
-    except Exception:  # pragma: no cover - HTMLParser is tolerant
+    except Exception as exc:  # pragma: no cover - HTMLParser is tolerant
+        logging.getLogger(__name__).warning("feed_discovery_parse_failed: %s", type(exc).__name__)
         return []
     seen: set[str] = set()
     out: list[DiscoveredFeed] = []

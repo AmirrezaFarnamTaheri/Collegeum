@@ -2741,10 +2741,29 @@
         ['Sector', sectorLabel],
       ];
 
+      const citedFields = {
+        'Deadline': ['deadline', 'deadline_note'],
+        'Compensation': ['salary_raw', 'salary_raw'],
+        'Degree Requirement': ['min_degree', 'degree_note'],
+        'Visa Terms': ['visa_sponsorship_status', 'visa_note'],
+      };
+      function fieldCitation(label) {
+        if (!employerProof || !citedFields[label]) return '';
+        const [field, note] = citedFields[label];
+        const facts = item.official_evidence.facts;
+        const value = field === 'visa_sponsorship_status' ? item.visa : item[field];
+        if (!value || value === 'unknown' || facts?.[field] !== value ||
+            typeof facts[note] !== 'string' || !facts[note].trim() ||
+            facts[note] !== item[note]) return '';
+        return '<br><small><a target="_blank" rel="noopener noreferrer" href="' +
+          esc(employerProof.url) + '">Employer evidence · ' +
+          esc(formatDate(employerProof.checkedAt)) + '</a></small>';
+      }
+
       $('#modal-grid').innerHTML = gridData.map(([k, v]) => `
         <div>
           <dt>${esc(k)}</dt>
-          <dd${k === 'Deadline' ? ' id="modal-deadline-value"' : ''}>${esc(v)}</dd>
+          <dd><span${k === 'Deadline' ? ' id="modal-deadline-value"' : ''}>${esc(v)}</span>${fieldCitation(k)}</dd>
         </div>
       `).join('');
 

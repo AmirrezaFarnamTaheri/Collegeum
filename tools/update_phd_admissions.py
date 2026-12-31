@@ -19,7 +19,7 @@ import urllib.request
 import urllib.robotparser
 from collections.abc import Callable
 from concurrent.futures import ThreadPoolExecutor
-from datetime import UTC, date, datetime, timedelta
+from datetime import UTC, date, datetime, timedelta, timezone
 from html.parser import HTMLParser
 from pathlib import Path
 
@@ -248,6 +248,45 @@ class PageText(HTMLParser):
 
     def text(self) -> str:
         return " ".join(" ".join(self.chunks).split())
+
+
+def cutoff_time(day: date, excerpt: str) -> datetime | None:
+    """Parse only complete date-bound clock times with explicit zones."""
+    # Match the cutoff date itself. Opening and closing times can share a sentence.
+    month = day.strftime("%B")
+    year = day.year
+    date_text = (rf"(?:0?{day.day} {month} {year}|{month} {day.day}, {year}|"
+                 rf"{day:%d/%m/%Y}|{day.isoformat()})")
+    matches = list(re.finditer(
+        rf"(?<!\d){date_text}\s*,?\s*(?:at\s+)?"
+        r"(\d{1,2}):(\d{2})(?::(\d{2}))?\s*([ap]\.?m\.?)?\s*"
+        r"(?P<bracket>\()?(UTC(?:\s*[+-]\s*\d{1,2})?|CET|CEST|EST|EDT)(?![\w:+−-]|\s*[+−-])(?(bracket)\s*\))",
+        excerpt, re.I,
+    ))
+    if len(matches) != 1:
+        return None
+    hour, minute, second, period, _, zone = matches[0].groups()
+    hours = int(hour)
+    if period:
+        if not 1 <= hours <= 12:
+            return None
+        hours = hours % 12 + (12 if period.lower().startswith("p") else 0)
+    zone = re.sub(r"\s", "", zone.upper())
+    offsets = {"CET": 1, "CEST": 2, "EST": -5, "EDT": -4}
+    offset = int(zone[3:] or 0) if zone.startswith("UTC") else offsets[zone]
+    if abs(offset) > 14:
+        return None
+    try:
+        start = datetime(day.year, day.month, day.day, hours, int(minute), int(second or 0),
+                         tzinfo=timezone(timedelta(hours=offset))).astimezone(UTC)
+    except ValueError:
+        return None
+    return start
+
+
+def cutoff_expired(day: date, excerpt: object, now: datetime) -> bool:
+    instant = cutoff_time(day, excerpt) if isinstance(excerpt, str) else None
+    return instant <= now if instant else day < now.date()
 
 
 def _parse_date(match: re.Match[str]) -> date | None:
@@ -1780,7 +1819,9 @@ def collect_official_deadline(
         )
     for match in DATE_PATTERN.finditer(text):
         day = _parse_date(match)
-        if day is None or not (now.date() <= day <= date(now.year + 2, 12, 31)):
+        if day is None or day > date(now.year + 2, 12, 31) or cutoff_expired(
+            day, text[match.start():match.end() + 42], now,
+        ):
             continue
         # A test-only deadline in a block following a heading called
         # "Application Deadline" is still a test deadline, not a submission
@@ -1880,7 +1921,7 @@ def collect_official_deadline(
             programmes_after = list(PROGRAMME.finditer(gap))
             if not programmes_before and not programmes_after:
                 continue
-        excerpt = text[max(0, match.start() - 115):min(len(text), match.end() + 20)]
+        excerpt = text[max(0, match.start() - 115):min(len(text), match.end() + 42)]
         candidates.append((day.isoformat(), excerpt.strip()))
     distinct = {day for day, _ in candidates}
     if len(distinct) > 1:
@@ -2899,7 +2940,9 @@ def refresh(seeds: dict, public: dict, *, now: datetime, batch_size: int,
         old = _timestamp(entry.get("checked_at"))
         if entry.get("status") == "verified" and (
             old is None or now - old > EXPIRY or
-            entry.get("deadline_iso", "") < now.date().isoformat()
+            not entry.get("deadline_iso") or cutoff_expired(
+                date.fromisoformat(entry["deadline_iso"]), entry.get("evidence_excerpt"), now,
+            )
         ):
             entry.update(
                 status="stale", deadline_iso=None, evidence_url=None,
