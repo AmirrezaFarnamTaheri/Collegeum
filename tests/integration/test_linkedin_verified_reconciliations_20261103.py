@@ -173,6 +173,10 @@ def test_opt_in_subscription_preview_does_not_repeat_verified_requisition_aliase
 
     rows = _journal()
     member = {"topics": {"predoc": "2026-10-01T00:00:00Z"}, "scopes": {}}
+    from datetime import UTC, datetime
+
+    for key in (49, 304):
+        rows[key]["published_at"] = datetime.now(UTC).strftime("%Y-%m-%dT%H:%M:%SZ")
     results = matching(member, [rows[49], rows[304]], [],
                        preview=True, lookback_days=60)
     assert [entry["key"] for entry in results] == [

@@ -1,6 +1,6 @@
 {
  "generated_at": "2026-12-31T16:24:26Z",
- "count": 229,
+ "count": 228,
  "listings": [
   {
    "id": 630,
@@ -68,7 +68,7 @@
    "visa_note": null,
    "alternate_sources": [],
    "salary_min": 52520.0,
-   "salary_max": 52520.0,
+   "salary_max": 65650.0,
    "salary_currency": "USD",
    "salary_period": null,
    "salary_raw": "Min $52,520 - Mid $59,085- Max $65,650 and the current median $55,336.33",
@@ -107,9 +107,7 @@
    "first_seen_at": "2026-12-29T22:05:01Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://www.academics.de/jobs/postdoc-universitaetsassistent-in-entrepreneurship-universitaet-salzburg-1113615"
-   ],
+   "alternate_sources": [],
    "salary_min": 70200.2,
    "salary_max": 70200.2,
    "salary_currency": "EUR",
@@ -151,7 +149,7 @@
    "salary_min": 5079.5,
    "salary_max": 5079.5,
    "salary_currency": "EUR",
-   "salary_period": "year",
+   "salary_period": null,
    "salary_raw": "EUR 5,079.50 (14 times a year)",
    "tools_required": [
     "Stata",
@@ -313,9 +311,7 @@
    "first_seen_at": "2026-12-18T20:34:38Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://www.ifo.de/stellenangebot-deprecated/zwei-doktoranden-wmd-im-umfang-von-je-75-fuer-das-ifo-zentrum-fuer"
-   ],
+   "alternate_sources": [],
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
@@ -554,9 +550,7 @@
    "first_seen_at": "2026-12-18T05:11:59Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://bit.ly/3YBGpgr"
-   ],
+   "alternate_sources": [],
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
@@ -1115,7 +1109,6 @@
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [
-    "https://www.timeshighereducation.com/unijobs/listing/418582/postdoctoral-researcher-in-natural-capital-economics?LinkSource=PremiumListing",
     "https://www.linkedin.com/jobs/view/4499697915"
    ],
    "salary_min": null,
@@ -1157,9 +1150,7 @@
    "first_seen_at": "2026-12-14T06:26:32Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://www.timeshighereducation.com/unijobs/listing/418603/post-doctoral-associate-in-the-division-of-social-science-ssel-dr-andrzej-baranski?LinkSource=PremiumListing"
-   ],
+   "alternate_sources": [],
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
@@ -1199,13 +1190,11 @@
    "first_seen_at": "2026-12-13T22:56:38Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://inomics.com/job/economistpost-doctoral-researcher-with-expertise-in-trade-policy-1556203"
-   ],
+   "alternate_sources": [],
    "salary_min": 65000.0,
    "salary_max": 95000.0,
    "salary_currency": "EUR",
-   "salary_period": "month",
+   "salary_period": null,
    "salary_raw": "€65,000 - €95,000 (including 13th month and double holiday pay)",
    "tools_required": [
     "SQL",
@@ -1282,9 +1271,7 @@
    "first_seen_at": "2026-12-11T19:46:29Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://workwithus.warwick.ac.uk/job/COVENTRY-Research-Fellow-Economics-%28THRIVING%29-CV4-7AL/1465613233"
-   ],
+   "alternate_sources": [],
    "salary_min": 37369.0,
    "salary_max": 46970.0,
    "salary_currency": "GBP",
@@ -1322,9 +1309,7 @@
    "first_seen_at": "2026-12-11T10:13:35Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://su.varbi.com/en/what:job/jobID:998848"
-   ],
+   "alternate_sources": [],
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
@@ -1362,9 +1347,7 @@
    "first_seen_at": "2026-12-11T10:13:35Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://www.academics.de/jobs/wissenschaftlicher-mitarbeiter-wissenschaftliche-mitarbeiterin-postdoc-w-m-d-universitaet-regensburg-regensburg-1113180"
-   ],
+   "alternate_sources": [],
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
@@ -1422,7 +1405,7 @@
   {
    "id": 572,
    "title": "Pre-doctoral Researcher",
-   "institution": "MIT, Sloan School of Management",
+   "institution": "MIT Sloan School of Management",
    "principal_investigator": "Nicolas Hommel and Oliver Xie",
    "country": "United States",
    "city": null,
@@ -1500,7 +1483,7 @@
   {
    "id": 570,
    "title": "Pre-doctoral Researcher",
-   "institution": "MIT, Sloan School of Management",
+   "institution": "MIT Sloan School of Management",
    "principal_investigator": "Joseph Doyle",
    "country": "United States",
    "city": null,
@@ -1560,9 +1543,7 @@
    "first_seen_at": "2026-12-10T00:17:23Z",
    "deadline_note": "Deadline 14 Jan ’27 Published 9 Dec ’26 Vacancy ID 24940 Apply now 30 days remaining Save Research fields Economics Job types PhD Education level University graduate Weekly hours 40 hours per week Location Warandelaan 2, 5037 AB, Tilburg View on Google Maps Job description As a PhD candidate in Accounting at Tilburg University, you will join an ambitious and internationally recognized research environment that is dedicated to high-quality research on fundamental and societally relevant questions in accounting. This position is an excellent opportunity for candidates who aspire to build an academic career in the accounting research community through rigorous and innovative scholarship. The Department of Accounting at Tilburg School of Economics and Management (TiSEM) consists of around 25 research-active faculty members and PhD candidates, who regularly publish in leading accounting, business, and economics journals. We conduct research across a wide range of topics, including financial reporting, management accounting, auditing, sustainability reporting, corporate governance, and behavioral accounting. Researchers in our group employ state-of-the-art archival, experimental, and analytical methods to address important scientific and real-world challenges. Our research group has a strong international reputation, an extensive global research network, and a successful track record of PhD placements at leading institutions in- and outside of Europe. As a PhD candidate, you will be mentored by scholars who are committed to helping you develop into an independent researcher and successful academic. Your position You will be enrolled in the prestigious PhD program of the CentER Graduate School of Business , one of Europe's leading doctoral programs in economics and business. The program combines rigorous methodological and theoretical training with intensive research development. Through a personalized curriculum of doctoral-level courses (36 ECTS), designed together with your supervisors and the Graduate Program Coordinator (GPC), you will acquire advanced knowledge and cutting-edge research skills tailored to your interests and career goals. This training will equip you with the theoretical, empirical, and methodological foundations needed to produce original research that can meet the standards of the world's leading academic journals. All courses are taught in English and embedded in a highly international academic community. Applicants with a strong research background (e.g., who have completed a research master) can be partially exempted from the required coursework. Alongside your coursework, you will begin developing your doctoral research portfolio. Your dissertation will consist of three research projects that contribute novel insights to the accounting literature and are intended for publication in top international journals. You will work",
    "visa_note": null,
-   "alternate_sources": [
-    "https://www.academictransfer.com/en/jobs/366277/phd-candidate-in-accounting"
-   ],
+   "alternate_sources": [],
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
@@ -1644,9 +1625,7 @@
    "first_seen_at": "2026-12-09T11:10:48Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://www.academics.de/jobs/wissenschaftliche-r-mitarbeiter-in-postdoc-w-m-d-im-bereich-data-science-fernuniversitaet-in-hagen-1113017"
-   ],
+   "alternate_sources": [],
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
@@ -1686,9 +1665,7 @@
    "first_seen_at": "2026-12-08T23:34:39Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://www.timeshighereducation.com/unijobs/listing/418492/postdoctoral-associate-in-behavioral-and-experimental-social-science?LinkSource=PremiumListing"
-   ],
+   "alternate_sources": [],
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
@@ -1726,51 +1703,11 @@
    "first_seen_at": "2026-12-08T21:30:04Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://inomics.com/job/economistpost-doctoral-researcher-with-expertise-in-tax-policy-1556130"
-   ],
-   "salary_min": 80000.0,
-   "salary_max": 100000.0,
-   "salary_currency": "EUR",
-   "salary_period": "month",
-   "salary_raw": "€80,000 - €100,000 (including 13th month and double holiday pay)",
-   "tools_required": [],
-   "tools_preferred": [],
-   "min_degree": "phd",
-   "degree_note": null,
-   "start_term": "between March – September 2027",
-   "start_date": null,
-   "kind": "postdoc",
-   "sector": "academic"
-  },
-  {
-   "id": 558,
-   "title": "Economist/Post-Doctoral Researcher with Expertise in Tax Policy",
-   "institution": "Bruegel",
-   "principal_investigator": null,
-   "country": "Belgium",
-   "city": "Brussels",
-   "is_remote": false,
-   "duration_years": 1.0,
-   "deadline": "2027-01-03T22:59:00Z",
-   "days_left": 3,
-   "disciplines": [
-    "Public Policy"
-   ],
-   "visa": "unknown",
-   "summary": "Bruegel is seeking a post-doctoral researcher with expertise in taxation policy to contribute to the EUTAX COMP project at the EU Tax Observatory. The position requires a Ph.D. in Economics and is based in Brussels, Belgium, with hybrid on-site and remote work arrangements.",
-   "language": "en",
-   "apply_url": "https://inomics.com/job/economistpost-doctoral-researcher-with-expertise-in-taxation-policy-1556130",
-   "source_url": "https://inomics.com/job/economistpost-doctoral-researcher-with-expertise-in-taxation-policy-1556130",
-   "confidence": 0.939,
-   "first_seen_at": "2026-12-08T10:55:56Z",
-   "deadline_note": null,
-   "visa_note": null,
    "alternate_sources": [],
    "salary_min": 80000.0,
    "salary_max": 100000.0,
    "salary_currency": "EUR",
-   "salary_period": "month",
+   "salary_period": null,
    "salary_raw": "€80,000 - €100,000 (including 13th month and double holiday pay)",
    "tools_required": [],
    "tools_preferred": [],
@@ -1846,9 +1783,7 @@
    "first_seen_at": "2026-12-07T21:49:38Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://lu.varbi.com/en/what:job/jobID:999008"
-   ],
+   "alternate_sources": [],
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
@@ -1887,7 +1822,6 @@
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [
-    "https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Research-Specialist_JR35940",
     "https://bit.ly/3VwqoYg"
    ],
    "salary_min": 58000.0,
@@ -1930,9 +1864,7 @@
    "first_seen_at": "2026-12-07T21:49:27Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://lu.varbi.com/en/what:job/jobID:999027"
-   ],
+   "alternate_sources": [],
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
@@ -2053,9 +1985,7 @@
    "first_seen_at": "2026-12-04T10:17:47Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://lu.varbi.com/en/what:job/jobID:989787"
-   ],
+   "alternate_sources": [],
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
@@ -2134,9 +2064,7 @@
    "first_seen_at": "2026-12-04T09:30:19Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://lu.varbi.com/en/what:job/jobID:997539"
-   ],
+   "alternate_sources": [],
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
@@ -2293,9 +2221,7 @@
    "first_seen_at": "2026-12-03T11:44:03Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://www.academics.de/jobs/wissenschaftliche-mitarbeiter-innen-doktorand-innen-am-institut-fuer-unternehmertum-technische-universitaet-hamburg-tuhh-1112951"
-   ],
+   "alternate_sources": [],
    "salary_min": 4759.37,
    "salary_max": 6764.69,
    "salary_currency": "EUR",
@@ -2380,9 +2306,7 @@
    "first_seen_at": "2026-12-02T14:00:07Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://workwithus.warwick.ac.uk/job/COVENTRY-Research-Fellow-CV4-7AL/1462609633"
-   ],
+   "alternate_sources": [],
    "salary_min": 37369.0,
    "salary_max": 46970.0,
    "salary_currency": "GBP",
@@ -2422,9 +2346,7 @@
    "first_seen_at": "2026-12-02T13:55:10Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://jobs.wu.ac.at/Research-and-Teaching-Associate-eng-j2977.html"
-   ],
+   "alternate_sources": [],
    "salary_min": 2877.08,
    "salary_max": 2877.08,
    "salary_currency": "EUR",
@@ -2550,9 +2472,7 @@
    "first_seen_at": "2026-12-01T15:57:56Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://www.academics.de/jobs/wissenschaftliche-r-mitarbeiter-in-postdoc-mit-dem-schwerpunkt-digitale-verhaltensdaten-gesis-leibniz-institut-fuer-sozialwissenschaften-1112925"
-   ],
+   "alternate_sources": [],
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
@@ -2591,9 +2511,7 @@
    "first_seen_at": "2026-12-01T15:57:53Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://www.jobs.ethz.ch/job/en/12400?mw_source=jobs_ethz"
-   ],
+   "alternate_sources": [],
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
@@ -2632,9 +2550,7 @@
    "first_seen_at": "2026-12-01T15:57:53Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://www.academics.de/jobs/wissenschaftliche-r-mitarbeiter-in-doktorand-in-mit-schwerpunkt-generative-ki-und-digital-business-friedrich-schiller-universitaet-jena-jena-1112912"
-   ],
+   "alternate_sources": [],
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
@@ -2756,9 +2672,7 @@
    "first_seen_at": "2026-12-01T05:32:53Z",
    "deadline_note": null,
    "visa_note": "No sponsorship / citizenship restriction (“does not sponsor visa”)",
-   "alternate_sources": [
-    "https://www.povertyactionlab.org/careers/senior-research-associate-j-pal-global-job-105663"
-   ],
+   "alternate_sources": [],
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
@@ -2842,9 +2756,7 @@
    "first_seen_at": "2026-11-30T21:20:21Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://www.academics.de/jobs/wissenschaftlicher-mitarbeiter-doktorand-m-w-d-mit-schwerpunkt-strategisches-management-technische-universitaet-muenchen-tum-1112900"
-   ],
+   "alternate_sources": [],
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
@@ -3123,9 +3035,7 @@
    "first_seen_at": "2026-11-24T19:18:14Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://jobs.esmt.berlin/de?id=f47b7c"
-   ],
+   "alternate_sources": [],
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
@@ -3165,9 +3075,7 @@
    "first_seen_at": "2026-11-24T09:20:28Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://www.timeshighereducation.com/unijobs/listing/417981/post-doctoral-associate-in-the-division-of-social-science-economics-?LinkSource=PremiumListing"
-   ],
+   "alternate_sources": [],
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
@@ -3249,9 +3157,7 @@
    "first_seen_at": "2026-11-23T16:21:34Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://liu.se/en/work-at-liu/vacancies/30310"
-   ],
+   "alternate_sources": [],
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
@@ -3365,9 +3271,7 @@
    "first_seen_at": "2026-11-19T20:06:22Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://workwithus.warwick.ac.uk/job/COVENTRY-Research-Fellow-CV4-7AL/1458895833"
-   ],
+   "alternate_sources": [],
    "salary_min": 37369.0,
    "salary_max": 46970.0,
    "salary_currency": "GBP",
@@ -3463,7 +3367,7 @@
   {
    "id": 468,
    "title": "Postdoctoral Researcher in Urban Economics",
-   "institution": "AALTO UNIVERSITY",
+   "institution": "Aalto University",
    "principal_investigator": "Tuukka Saarimaa",
    "country": "Finland",
    "city": "Espoo",
@@ -3486,7 +3390,6 @@
    "deadline_note": "Closing date 15 Feb 2027 View more categories View less categories Academic Discipline Economics & Econometrics , Business & Economics Job Type Academic Posts , Postdocs Contract Type Fixed Term Hours Full Time Apply on website Save job Click to add the job to your shortlist You need to sign in or create an account to save a job. Send job Job Details Aalto University is where science and art meet technology and business. We shape a sustainable future by making research breakthroughs in and across our disciplines, sparking the game changers of tomorrow and creating novel solutions to major global challenges. Our community is made up of 16 000 students and 5 200 employees, including 446 professors. Our campus is in Espoo, Greater Helsinki, Finland. Diversity is part of who we are, and we actively work to ensure our community’s diversity and inclusiveness. This is why we warmly encourage qualified candidates from all backgrounds to join our community. The Department of Economics at Aalto University School of Business is the leading research-oriented economics unit in Finland and focuses on theoretical and empirical microeconomics broadly defined. For more information about the Department, please visit: http://economics.aalto.fi/en/ We are now looking for a Postdoctoral Researcher in Urban Economics (2 years) Do you want to study how homeownership shapes local politics, neighbourhoods and housing supply, using exceptionally rich register data? We are now looking for a postdoctoral researcher to join the Research Council of Finland project “Societal Impacts of Homeownership” at the Department of Economics, Aalto University. The position is for two years, starting no later than September 2027. In this position you will have a chance to make an impact by producing research on how homeownership shapes local political behaviour and decision-making, and what this means for neighbourhood amenities and housing supply. We welcome applicants with experience in applied microeconomics broadly defined and prefer candidates with strengths in urban, housing or spatial economics. The project uses Finnish administrative registers that link residents, local politicians and elections to neighbourhoods and detailed housing outcomes. It is a collaboration between Aalto University and the VATT Institute for Economic Research within the Helsinki GSE urban economics community, which offers an active seminar environment, excellent data infrastructure and travel support. Alongside the project, you will have time and mentorship to develop your own research agenda. Your role and goals Carry out empirical research for the project using Finnish administrative register data on residents, local politicians, elections, neighbourhoods and housing outcomes Contribute to modelling work that informs policy-relevant counterfactuals Write papers with the project team and present them at seminars and conferences Pursue your own independent research projects, with dedicated time and support from the project team Teach one six-week course per academic year on quantitative methods in spatial economics or a related field Take part in graduate student supervision Your network and team The project is led by Tuukka Saarimaa (Aalto University), who will be your supervisor. The project team includes researchers at Aalto University and the VATT Institute for Economic Research. You will be an active member of the Helsinki GSE urban economics research group ( https://www.helsinkigse.fi/groups/urban-economics ). More broadly, you will join the Helsinki Graduate School of Economics ( https://www.helsinkigse.fi ), which brings together economists from Aalto University, the University of Helsinki and Hanken School of Economics, and collaborates close collaboration with economists across Finnish universities and research institutes. Teaching and supervision experience with a light teaching load of one six-week course per year. Culture that inspires and includes everyone. All our work is guided by the values of the university: responsibility, courage, and collaboration. We want to be an open community where equality and inclusion enable curiosity, innovation, collaboration and wellbeing. At the start of the postdoctoral career stage, the gross monthly salary is approximately 4 600 EUR/month. We value work-life balance and well-being in all aspects of life. The primary workplace is the Otaniemi campus in Espoo, next to Helsinki. Please note that Aalto expects employees to reside and work in Finland. Life on the revitalised campus is vibrant, featuring stunning architecture, tranquil nature, and a variety of cafes, restaurants and services, with excellent connections via the metro and the new fast tram line. Join us! To apply, please submit the following through our recruitment site (“Apply now!”) by 23:59 (EET) on 15 February 2027: Cover letter CV with a list of publications and working papers Job market paper Optionally, up to two additional papers Names and contact information of three referees* Please note : Immediately after submitting your application, you will receive a separate task in the system to provide referee details . In that task, please enter the names and contact information of three (3) referees. Once submitted, the system will automatically send each referee a request for a reference letter. Please submit all application materials in English. Aalto University’s employees should apply for the position via our internal HR system Workday (Internal Jobs) by using their existing Workday user account (not via the external webpage for open positions). If you are a student or visitor at Aalto University, please apply with your personal email address (not aalto.fi) via Aalto University open positions ( https://www.aalto.fi/en/careers-at-aalto ). For more information about the position, please contact Tuukka Saarimaa ( tuukka.saarimaa@aalto.fi ). For questions related to the recruitment process, please contact HR Partner Hanna Multisilta-Gagua ( hanna.multisilta-gagua@aalto.fi ). Applications will be reviewed on a rolling basis, so we encourage you to apply early.",
    "visa_note": null,
    "alternate_sources": [
-    "https://www.timeshighereducation.com/unijobs/listing/417827/postdoctoral-researcher-in-urban-economics?LinkSource=PremiumListing",
     "https://www.linkedin.com/jobs/view/4491829461"
    ],
    "salary_min": 4600.0,
@@ -3527,7 +3430,6 @@
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [
-    "https://www.timeshighereducation.com/unijobs/listing/417825/postdoctoral-researcher-in-biodiversity-economics?LinkSource=PremiumListing",
     "https://www.linkedin.com/jobs/view/4491853841"
    ],
    "salary_min": 4600.0,
@@ -3606,9 +3508,7 @@
    "first_seen_at": "2026-11-17T23:33:14Z",
    "deadline_note": "Employer lists January 31, 2027 (date only; exact time and time zone not stated). Stored as end-of-date UTC under the existing date-only convention, not a confirmed clock time.",
    "visa_note": null,
-   "alternate_sources": [
-    "https://egc.yale.edu/opportunities/postdoctoral-associate-economic-history-program-1"
-   ],
+   "alternate_sources": [],
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
@@ -3648,9 +3548,7 @@
    "first_seen_at": "2026-11-17T23:33:10Z",
    "deadline_note": "Employer lists January 31, 2027 (date only; exact time and time zone not stated). Stored as end-of-date UTC under the existing date-only convention, not a confirmed clock time.",
    "visa_note": null,
-   "alternate_sources": [
-    "https://egc.yale.edu/opportunities/postdoctoral-associate-kuznets-markets-and-development"
-   ],
+   "alternate_sources": [],
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
@@ -3689,9 +3587,7 @@
    "first_seen_at": "2026-11-17T23:32:54Z",
    "deadline_note": "Employer lists January 31, 2027 (date only; exact time and time zone not stated). Stored as end-of-date UTC under the existing date-only convention, not a confirmed clock time.",
    "visa_note": null,
-   "alternate_sources": [
-    "https://egc.yale.edu/opportunities/postdoctoral-associate-macro-development"
-   ],
+   "alternate_sources": [],
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
@@ -3773,9 +3669,7 @@
    "first_seen_at": "2026-11-17T11:12:28Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://www.jobs.ac.uk/job/DTR311/research-officer-health-and-conflict-in-the-middle-east-and-north-africa"
-   ],
+   "alternate_sources": [],
    "salary_min": 44143.0,
    "salary_max": 52749.0,
    "salary_currency": "GBP",
@@ -3979,9 +3873,7 @@
    "first_seen_at": "2026-11-14T00:57:28Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://web103.reachmee.com/ext/I005/1035/main?lang=UK&rmjob=41981&rmpage=job&site=7&validator=9b89bead79bb7258ad55c8d75228e5b7"
-   ],
+   "alternate_sources": [],
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
@@ -4101,9 +3993,7 @@
    "first_seen_at": "2026-11-13T01:10:14Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://www.linkedin.com/jobs/view/4487865057"
-   ],
+   "alternate_sources": [],
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
@@ -4271,9 +4161,7 @@
    "first_seen_at": "2026-11-12T07:05:41Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://bit.ly/4iOh21s"
-   ],
+   "alternate_sources": [],
    "salary_min": 59000.0,
    "salary_max": 62000.0,
    "salary_currency": "USD",
@@ -4362,9 +4250,7 @@
    "first_seen_at": "2026-11-12T07:05:23Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://bit.ly/4exSHf8"
-   ],
+   "alternate_sources": [],
    "salary_min": 59000.0,
    "salary_max": 62000.0,
    "salary_currency": "USD",
@@ -4449,9 +4335,7 @@
    "first_seen_at": "2026-11-10T12:35:14Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://web103.reachmee.com/ext/I005/1035/main?lang=UK&rmjob=41928&rmpage=job&site=7&validator=9b89bead79bb7258ad55c8d75228e5b7"
-   ],
+   "alternate_sources": [],
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
@@ -4491,9 +4375,7 @@
    "first_seen_at": "2026-11-10T02:44:57Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://bit.ly/4C04ywH"
-   ],
+   "alternate_sources": [],
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
@@ -4531,9 +4413,7 @@
    "first_seen_at": "2026-11-08T20:31:01Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://www.linkedin.com/jobs/view/4479729817"
-   ],
+   "alternate_sources": [],
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
@@ -4572,8 +4452,7 @@
    "deadline_note": "Open until filled, as stated in the official vacancy advert.",
    "visa_note": null,
    "alternate_sources": [
-    "https://www.linkedin.com/jobs/view/4480697553",
-    "https://www.mpg.de/27057371/phd-researcher-m-f-d-economic-impacts-from-complex-climate-risks"
+    "https://www.linkedin.com/jobs/view/4480697553"
    ],
    "salary_min": null,
    "salary_max": null,
@@ -4679,9 +4558,7 @@
    "first_seen_at": "2026-11-08T20:30:46Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://www.linkedin.com/jobs/view/4478237125"
-   ],
+   "alternate_sources": [],
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
@@ -4759,9 +4636,7 @@
    "first_seen_at": "2026-11-06T16:03:14Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://www.linkedin.com/jobs/view/4487554733"
-   ],
+   "alternate_sources": [],
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
@@ -5109,7 +4984,7 @@
   {
    "id": 371,
    "title": "Postdoctoral Research Fellow in Climate and Environmental Governance",
-   "institution": "UiT, The Arctic University of Norway",
+   "institution": "UiT The Arctic University of Norway",
    "principal_investigator": null,
    "country": "Norway",
    "city": "Tromsø",
@@ -5168,9 +5043,7 @@
    "first_seen_at": "2026-11-05T22:05:06Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://www.linkedin.com/jobs/view/4483063349"
-   ],
+   "alternate_sources": [],
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
@@ -5289,9 +5162,9 @@
    "visa_note": null,
    "alternate_sources": [],
    "salary_min": 2200.0,
-   "salary_max": 2200.0,
+   "salary_max": 2420.0,
    "salary_currency": "EUR",
-   "salary_period": null,
+   "salary_period": "month",
    "salary_raw": "Salaire mensuel brut : entre 2 200 € et 2 420€ selon grille de l’Université",
    "tools_required": [],
    "tools_preferred": [],
@@ -5491,9 +5364,7 @@
    "first_seen_at": "2026-11-01T05:55:45Z",
    "deadline_note": null,
    "visa_note": "Existing work authorisation may be required (“authorized to work in the United States”)",
-   "alternate_sources": [
-    "https://www.linkedin.com/jobs/view/4483116680"
-   ],
+   "alternate_sources": [],
    "salary_min": 58000.0,
    "salary_max": 58000.0,
    "salary_currency": "USD",
@@ -5534,9 +5405,7 @@
    "first_seen_at": "2026-11-01T05:55:38Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://www.linkedin.com/jobs/view/4484752270"
-   ],
+   "alternate_sources": [],
    "salary_min": 4166.67,
    "salary_max": 4166.67,
    "salary_currency": "USD",
@@ -5583,7 +5452,6 @@
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [
-    "https://www.linkedin.com/jobs/view/4482245948",
     "https://bit.ly/4jDIaR9"
    ],
    "salary_min": 50000.0,
@@ -5748,9 +5616,7 @@
    "first_seen_at": "2026-10-29T21:09:32Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://upenn.wd1.myworkdayjobs.com/Wharton/job/Dinan-Hall---3rd-Floor/Pre-Doctoral-Research-Specialist_JR00128503"
-   ],
+   "alternate_sources": [],
    "salary_min": 57000.0,
    "salary_max": 61000.0,
    "salary_currency": "USD",
@@ -5793,9 +5659,7 @@
    "first_seen_at": "2026-10-29T21:09:24Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://upenn.wd1.myworkdayjobs.com/Wharton/job/Dinan-Hall---4th-Floor/Pre-Doctoral-Research-Specialist--Real-Estate-Center-_JR00124462"
-   ],
+   "alternate_sources": [],
    "salary_min": 61000.0,
    "salary_max": 65000.0,
    "salary_currency": "USD",
@@ -5876,11 +5740,9 @@
    "first_seen_at": "2026-10-29T21:09:14Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://urban.wd115.myworkdayjobs.com/Urban-Careers/job/The-Urban-Institute-DC/Research-Assistant---Quantitative--Health--Income--and-Benefits-Policy-Division-_R-801655"
-   ],
+   "alternate_sources": [],
    "salary_min": 52520.0,
-   "salary_max": 52520.0,
+   "salary_max": 65650.0,
    "salary_currency": "USD",
    "salary_period": null,
    "salary_raw": "Min $52,520 - Mid $59,085- Max $65,650 and the current median $55,336.33",
@@ -5964,9 +5826,7 @@
    "first_seen_at": "2026-10-29T21:08:56Z",
    "deadline_note": "Yale EGC states applications are accepted and reviewed on a rolling basis; no fixed cutoff stated.",
    "visa_note": null,
-   "alternate_sources": [
-    "https://egc.yale.edu/opportunities/development-economics-research-fellow-2"
-   ],
+   "alternate_sources": [],
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
@@ -6007,9 +5867,7 @@
    "first_seen_at": "2026-10-29T21:08:53Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://upenn.wd1.myworkdayjobs.com/Wharton/job/Solomon-Lab-Psychology/Pre-Doctoral-Research-Specialist_JR00127654-1"
-   ],
+   "alternate_sources": [],
    "salary_min": 45278.0,
    "salary_max": 50000.0,
    "salary_currency": "USD",
@@ -6048,9 +5906,7 @@
    "first_seen_at": "2026-10-29T21:08:47Z",
    "deadline_note": "Yale EGC states applications are accepted and reviewed on a rolling basis; no fixed cutoff stated.",
    "visa_note": null,
-   "alternate_sources": [
-    "https://egc.yale.edu/opportunities/development-and-experimental-economics-research-fellow-1"
-   ],
+   "alternate_sources": [],
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
@@ -6108,7 +5964,7 @@
   {
    "id": 291,
    "title": "Postdoctoral Research Fellow in Climate and Environmental Governance",
-   "institution": "UiT, The Arctic University of Norway",
+   "institution": "UiT The Arctic University of Norway",
    "principal_investigator": null,
    "country": "Norway",
    "city": "Tromsø",
@@ -6167,9 +6023,7 @@
    "first_seen_at": "2026-10-28T21:16:39Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://siepr.stanford.edu/programs/young-scholars-program/young-scholars-program-postdoctoral-fellows-application"
-   ],
+   "alternate_sources": [],
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
@@ -6248,9 +6102,7 @@
    "first_seen_at": "2026-10-27T20:44:25Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://bit.ly/4eCLTwH"
-   ],
+   "alternate_sources": [],
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
@@ -6268,7 +6120,7 @@
   {
    "id": 271,
    "title": "Postdoctoral Research Fellow - Climate Change and socioecological interaction in Arctic Salmon rivers",
-   "institution": "UiT, The Arctic University of Norway",
+   "institution": "UiT The Arctic University of Norway",
    "principal_investigator": null,
    "country": "Norway",
    "city": "Tromsø",
@@ -6326,9 +6178,7 @@
    "first_seen_at": "2026-10-24T04:35:46Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://www.linkedin.com/jobs/view/4481002717"
-   ],
+   "alternate_sources": [],
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
@@ -6575,9 +6425,7 @@
    "first_seen_at": "2026-10-21T20:14:09Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://bit.ly/4ixbvgS"
-   ],
+   "alternate_sources": [],
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
@@ -6656,9 +6504,7 @@
    "first_seen_at": "2026-10-20T23:19:31Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Predoctoral-Scholar_JR35533"
-   ],
+   "alternate_sources": [],
    "salary_min": 50000.0,
    "salary_max": 50000.0,
    "salary_currency": "USD",
@@ -6718,7 +6564,7 @@
   {
    "id": 235,
    "title": "Postdoctoral Research Fellow in Climate and Environmental Governance",
-   "institution": "UiT- The Arctic University of Norway",
+   "institution": "UiT The Arctic University of Norway",
    "principal_investigator": null,
    "country": "Norway",
    "city": null,
@@ -6758,7 +6604,7 @@
   {
    "id": 233,
    "title": "Postdoctoral Research Fellow in Climate and Environmental Governance",
-   "institution": "UiT, The Arctic University of Norway",
+   "institution": "UiT The Arctic University of Norway",
    "principal_investigator": "Sari Päivikki Pietikäinen",
    "country": "Norway",
    "city": "Tromsø",
@@ -6819,9 +6665,7 @@
    "first_seen_at": "2026-10-16T13:20:15Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://bit.ly/4nRYwaJ"
-   ],
+   "alternate_sources": [],
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
@@ -6860,9 +6704,7 @@
    "first_seen_at": "2026-10-16T13:19:25Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://bit.ly/3OnnZLn"
-   ],
+   "alternate_sources": [],
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
@@ -6918,7 +6760,7 @@
   {
    "id": 222,
    "title": "Postdoctoral Research Fellow in Climate and Environmental Governance",
-   "institution": "UiT, The Arctic University of Norway",
+   "institution": "UiT The Arctic University of Norway",
    "principal_investigator": null,
    "country": "Norway",
    "city": "Tromsø",
@@ -6980,8 +6822,7 @@
    "deadline_note": "15 January 2027, 23:59 CET (22:59 UTC). Applications and both academic references must arrive by this cutoff.",
    "visa_note": null,
    "alternate_sources": [
-    "https://www.academics.com/jobs/doctoral-students-for-the-diw-graduate-center-phd-program-in-economics-diw-berlin-deutsches-institut-fuer-wirtschaftsforschung-e-v-berlin-1111897",
-    "https://www.diw.de/en/diw_01.c.799242.en/application.html"
+    "https://www.academics.com/jobs/doctoral-students-for-the-diw-graduate-center-phd-program-in-economics-diw-berlin-deutsches-institut-fuer-wirtschaftsforschung-e-v-berlin-1111897"
    ],
    "salary_min": null,
    "salary_max": null,
@@ -7051,9 +6892,7 @@
    "first_seen_at": "2026-10-15T13:28:02Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://www.timeshighereducation.com/unijobs/listing/416604/post-doctoral-fellow-hku-stone-centre-on-socio-economic-inequality-in-asia-?LinkSource=PremiumListing"
-   ],
+   "alternate_sources": [],
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
@@ -7219,9 +7058,7 @@
    "first_seen_at": "2026-10-14T04:51:03Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://www.povertyactionlab.org/careers/predoctoral-fellows-princeton-university-job-105630"
-   ],
+   "alternate_sources": [],
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
@@ -7299,9 +7136,7 @@
    "first_seen_at": "2026-10-12T17:53:46Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://bit.ly/4yAJGJz"
-   ],
+   "alternate_sources": [],
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
@@ -7407,7 +7242,7 @@
   {
    "id": 166,
    "title": "Senior Research Fellow (Evaluation)",
-   "institution": "King’s College London",
+   "institution": "King's College London",
    "principal_investigator": null,
    "country": "United Kingdom",
    "city": "London",
@@ -7490,7 +7325,7 @@
   {
    "id": 140,
    "title": "Post-doctoral Associate in the Division of Social Science (Social Research and Public Policy)",
-   "institution": "NEW YORK UNIVERSITY ABU DHABI",
+   "institution": "New York University Abu Dhabi",
    "principal_investigator": "Professor Luca Maria Pesando",
    "country": "United Arab Emirates",
    "city": "Abu Dhabi",
@@ -7512,9 +7347,7 @@
    "first_seen_at": "2026-10-11T10:10:23Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://www.timeshighereducation.com/unijobs/listing/415847/post-doctoral-associate-in-the-division-of-social-science-social-research-and-public-policy-?LinkSource=PremiumListing"
-   ],
+   "alternate_sources": [],
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
@@ -7602,9 +7435,7 @@
    "first_seen_at": "2026-10-11T10:09:50Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://www.timeshighereducation.com/unijobs/listing/415846/post-doctoral-associate-in-the-division-of-social-science-economics-?LinkSource=PremiumListing"
-   ],
+   "alternate_sources": [],
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
@@ -7694,9 +7525,7 @@
    "first_seen_at": "2026-10-11T10:05:38Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Research-Professional_JR34894"
-   ],
+   "alternate_sources": [],
    "salary_min": 59000.0,
    "salary_max": 62000.0,
    "salary_currency": "USD",
@@ -7740,9 +7569,7 @@
    "first_seen_at": "2026-10-11T10:03:45Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Research-Professional--EPIC_JR34256"
-   ],
+   "alternate_sources": [],
    "salary_min": 59000.0,
    "salary_max": 62000.0,
    "salary_currency": "USD",
@@ -7827,9 +7654,7 @@
    "first_seen_at": "2026-10-11T10:02:46Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Research-Professional_JR35086"
-   ],
+   "alternate_sources": [],
    "salary_min": 59000.0,
    "salary_max": 62000.0,
    "salary_currency": "USD",
@@ -8104,7 +7929,7 @@
   {
    "id": 101,
    "title": "Pre-Doctoral Technical Associate Position",
-   "institution": "MIT, Sloan School of Management",
+   "institution": "MIT Sloan School of Management",
    "principal_investigator": "Mert Demirer and Catherine Wolfram",
    "country": "United States",
    "city": "Cambridge",
@@ -8167,9 +7992,7 @@
    "first_seen_at": "2026-10-11T09:58:41Z",
    "deadline_note": null,
    "visa_note": "Visa support mentioned (“Visa sponsorship is available”)",
-   "alternate_sources": [
-    "https://bit.ly/3VcFTUE"
-   ],
+   "alternate_sources": [],
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
@@ -8192,7 +8015,7 @@
   {
    "id": 98,
    "title": "Pre-Doctoral Technical Associate Position",
-   "institution": "MIT, Sloan School of Management",
+   "institution": "MIT Sloan School of Management",
    "principal_investigator": "Benjamin Armstrong",
    "country": "United States",
    "city": null,
@@ -8398,7 +8221,7 @@
   {
    "id": 89,
    "title": "Empirical Research Fellow",
-   "institution": "Northwestern University - Kellogg School of Management",
+   "institution": "Northwestern University, Kellogg School of Management",
    "principal_investigator": "Professors Sara Moreira, Meghan Busse, Ryan Hill, and Shengmao Cao",
    "country": "United States",
    "city": "Evanston",
@@ -8513,9 +8336,7 @@
    "first_seen_at": "2026-10-11T09:51:23Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://bit.ly/4uDP7Fg"
-   ],
+   "alternate_sources": [],
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
@@ -8594,9 +8415,7 @@
    "first_seen_at": "2026-10-11T09:50:46Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://bit.ly/4tDNFDG"
-   ],
+   "alternate_sources": [],
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
@@ -8675,9 +8494,7 @@
    "first_seen_at": "2026-10-11T09:48:38Z",
    "deadline_note": "Closes April 30, 2027; employer's closing hour not verified",
    "visa_note": "Priority to citizens/residents (“Priority will be given to Canadian”); Relocation assistance mentioned; sponsorship unstated (“Relocation assistance”)",
-   "alternate_sources": [
-    "https://careers.bankofcanada.ca/job/Ottawa-%28Downtown%29-PhD-Researcher-%282026-2027-PhD-Job-Market%29-ON/606660617"
-   ],
+   "alternate_sources": [],
    "salary_min": 114952.5,
    "salary_max": 156778.0,
    "salary_currency": "CAD",
@@ -8756,9 +8573,7 @@
    "first_seen_at": "2026-10-11T09:44:27Z",
    "deadline_note": null,
    "visa_note": "No sponsorship / citizenship restriction (“sponsorship is not available”)",
-   "alternate_sources": [
-    "https://careers.duke.edu/job/Durham-Policy-Research-Associate%2C-Duke-Margolis-Institute-%28Hybrid%29-Washington-DC-or-Durham-NC-NC-27710/1419567300"
-   ],
+   "alternate_sources": [],
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
@@ -8796,9 +8611,7 @@
    "first_seen_at": "2026-10-08T23:14:40Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://www.linkedin.com/jobs/view/4468239976"
-   ],
+   "alternate_sources": [],
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
@@ -8839,9 +8652,7 @@
    "first_seen_at": "2026-10-08T23:13:57Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://www.linkedin.com/jobs/view/4468246882"
-   ],
+   "alternate_sources": [],
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
@@ -8921,9 +8732,7 @@
    "first_seen_at": "2026-10-03T21:00:41Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://bit.ly/4zFggLT"
-   ],
+   "alternate_sources": [],
    "salary_min": 70500.0,
    "salary_max": 70500.0,
    "salary_currency": "USD",
@@ -8963,9 +8772,7 @@
    "first_seen_at": "2026-10-03T21:00:32Z",
    "deadline_note": "Rolling",
    "visa_note": null,
-   "alternate_sources": [
-    "https://bit.ly/46DTuar"
-   ],
+   "alternate_sources": [],
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
@@ -9003,9 +8810,7 @@
    "first_seen_at": "2026-10-03T20:55:42Z",
    "deadline_note": null,
    "visa_note": null,
-   "alternate_sources": [
-    "https://www.povertyactionlab.org/careers/pre-doctoral-program-global-talent-common-application-job-105623"
-   ],
+   "alternate_sources": [],
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
@@ -9251,9 +9056,7 @@
    "first_seen_at": "2026-10-03T20:54:30Z",
    "deadline_note": "Rolling",
    "visa_note": null,
-   "alternate_sources": [
-    "https://bit.ly/4rciaxY"
-   ],
+   "alternate_sources": [],
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,

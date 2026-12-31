@@ -36,12 +36,17 @@ __all__ = ["Policy"]
 
 
 class Policy:
-    def __init__(self, prefs: Preferences, *, trust_model_fields: bool = False) -> None:
+    def __init__(
+        self, prefs: Preferences, *, trust_model_fields: bool = False,
+        extraction: dict[str, Any] | None = None,
+    ) -> None:
         self.prefs = prefs
         # Eligibility preferences are immutable during one pipeline execution;
         # compute the rejection cache version once rather than per candidate.
         self.decision_fingerprint = hashlib.sha256(json.dumps(
-            prefs.filters.model_dump(mode="json"), sort_keys=True, ensure_ascii=False
+            {"filters": prefs.filters.model_dump(mode="json"),
+             "trust_model_fields": trust_model_fields, "extraction": extraction},
+            sort_keys=True, ensure_ascii=False
         ).encode("utf-8")).hexdigest()[:16]
         self.flt = RelevanceFilter(prefs.filters)
         # With a language model, its discipline labels count as evidence of the

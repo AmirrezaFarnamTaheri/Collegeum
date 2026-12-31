@@ -66,7 +66,7 @@ def test_retry_restores_acknowledged_ids_after_database_cache_loss(tmp_path, fai
     error = caught.value
     assert error.created_ids == tuple(str(101 + i) for i in range(failed_index))
     assert error.next_index == failed_index and not error.uncertain and error.status == 429
-    journal = json.loads(path.with_suffix('.ndjson').read_text())
+    journal = json.loads(path.with_suffix('.ndjson').read_text(encoding="utf-8"))
     assert journal['ids'] == list(error.created_ids) and journal['pending'] == 0
     path.unlink()  # The durable text journal must suffice on a fresh runner.
     second = client(path, [response(post_id=str(101 + i)) for i in range(failed_index, 4)])
@@ -136,7 +136,7 @@ def test_acknowledgement_write_failure_returns_observed_id_and_blocks_replay(tmp
     with pytest.raises(XError) as caught:
         first.post_thread(['Root', 'Details'])
     assert caught.value.created_ids == ('101',) and caught.value.uncertain
-    stored = json.loads(path.with_suffix('.ndjson').read_text())
+    stored = json.loads(path.with_suffix('.ndjson').read_text(encoding="utf-8"))
     assert stored['ids'] == [] and stored['pending'] == 1
     second = client(path, [response(post_id='102')])
     with pytest.raises(XError):
@@ -163,7 +163,7 @@ def test_intent_write_failure_prevents_network_submission(tmp_path, monkeypatch)
     with pytest.raises(XError):
         first.post_thread(['Root'])
     first._session.post.assert_not_called()
-    assert json.loads(path.with_suffix('.ndjson').read_text())['pending'] == 0
+    assert json.loads(path.with_suffix('.ndjson').read_text(encoding="utf-8"))['pending'] == 0
 
 
 @pytest.mark.parametrize('contents', ['', '{broken', '[]',
@@ -175,7 +175,7 @@ def test_corrupt_journal_preserved_and_never_replayed(tmp_path, contents):
     publisher = client(path, [response()])
     with pytest.raises(XError):
         publisher.post_thread(['Root'])
-    assert journal.read_text() == contents
+    assert journal.read_text(encoding="utf-8") == contents
     publisher._session.post.assert_not_called()
 
 
@@ -257,7 +257,7 @@ def test_stable_account_scope_survives_credential_rotation_without_reposting(tmp
     second.consumer_key, second.access_token = 'rotated-consumer', 'rotated-token'
     assert second.post_thread(['Root']) == ['101']
     second._session.post.assert_not_called()
-    raw = path.with_suffix('.ndjson').read_text()
+    raw = path.with_suffix('.ndjson').read_text(encoding="utf-8")
     assert 'original-token' not in raw and 'rotated-token' not in raw and 'Root' not in raw
     other = client(path, [response(post_id='201')])
     other.publication_scope = 'account-2'
@@ -343,7 +343,7 @@ def test_invalid_nested_journal_fields_preserved(tmp_path, field, value):
     with pytest.raises(XError):
         first.post_thread(['Root', 'Details'])
     journal = path.with_suffix('.ndjson')
-    record = json.loads(journal.read_text())
+    record = json.loads(journal.read_text(encoding="utf-8"))
     record[field] = value
     damaged = json.dumps(record)
     journal.write_text(damaged)
@@ -351,7 +351,7 @@ def test_invalid_nested_journal_fields_preserved(tmp_path, field, value):
     with pytest.raises(XError):
         second.post_thread(['Root', 'Details'])
     second._session.post.assert_not_called()
-    assert journal.read_text() == damaged
+    assert journal.read_text(encoding="utf-8") == damaged
 
 
 def test_older_text_snapshot_cannot_erase_newer_cache_acknowledgements(tmp_path):
@@ -367,7 +367,7 @@ def test_older_text_snapshot_cannot_erase_newer_cache_acknowledgements(tmp_path)
     third = client(path, [])
     assert third.post_thread(['Root', 'Details']) == ['101', '102']
     third._session.post.assert_not_called()
-    assert json.loads(journal.read_text())['ids'] == ['101', '102']
+    assert json.loads(journal.read_text(encoding="utf-8"))['ids'] == ['101', '102']
 
 
 def test_older_cache_restores_more_advanced_text_acknowledgements(tmp_path):
@@ -390,7 +390,7 @@ def test_pending_cache_intent_is_preserved_when_text_snapshot_says_ready(tmp_pat
     with pytest.raises(XError):
         first.post_thread(['Root'])
     journal = path.with_suffix('.ndjson')
-    older = json.loads(journal.read_text())
+    older = json.loads(journal.read_text(encoding="utf-8"))
     older['pending'] = 0
     journal.write_text(json.dumps(older))
     second = client(path, [])
@@ -398,7 +398,7 @@ def test_pending_cache_intent_is_preserved_when_text_snapshot_says_ready(tmp_pat
         second.post_thread(['Root'])
     assert caught.value.uncertain
     second._session.post.assert_not_called()
-    assert json.loads(journal.read_text())['pending'] == 1
+    assert json.loads(journal.read_text(encoding="utf-8"))['pending'] == 1
 
 
 def test_conflicting_acknowledgement_sequences_fail_without_overwriting_either(tmp_path):
@@ -406,7 +406,7 @@ def test_conflicting_acknowledgement_sequences_fail_without_overwriting_either(t
     first = client(path, [response()])
     assert first.post_thread(['Root']) == ['101']
     journal = path.with_suffix('.ndjson')
-    other = json.loads(journal.read_text())
+    other = json.loads(journal.read_text(encoding="utf-8"))
     other['ids'] = ['999']
     damaged = json.dumps(other)
     journal.write_text(damaged)
@@ -415,7 +415,7 @@ def test_conflicting_acknowledgement_sequences_fail_without_overwriting_either(t
         second.post_thread(['Root'])
     assert caught.value.created_ids == ('101',)
     second._session.post.assert_not_called()
-    assert journal.read_text() == damaged
+    assert journal.read_text(encoding="utf-8") == damaged
 
 
 def test_confirmed_empty_search_metadata_returns_no_results(tmp_path):

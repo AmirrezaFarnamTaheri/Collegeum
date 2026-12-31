@@ -11,7 +11,7 @@ from tests.integration.test_phd_admissions_ui import ROOT
 @unittest.skipUnless(shutil.which("node"), "Node is needed for dashboard verification")
 class OfficialEmployerUiTests(unittest.TestCase):
     def test_dossier_keeps_official_and_discovery_links_separate(self):
-        page = (ROOT / "docs/index.html").read_text()
+        page = (ROOT / "docs/index.html").read_text(encoding="utf-8")
         proof = "function officialEmployerProof" + page.split(
             "function officialEmployerProof", 1,
         )[1].split("function linkedInDiscovery", 1)[0]

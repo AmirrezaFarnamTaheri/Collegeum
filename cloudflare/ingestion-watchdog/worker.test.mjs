@@ -19,8 +19,8 @@ function mockFetch({health = HEALTH, runs = [RUN], healthStatus = 200,
     calls.push({url, options});
     if (url === repo + '/contents/docs/data/health.json?ref=main') {
       if (healthStatus !== 200) return new Response('', {status: healthStatus});
-      return Response.json({type: 'file', path: 'docs/data/health.json', encoding: 'base64',
-        content: btoa(JSON.stringify(health))});
+      assert.equal(options.headers.Accept, 'application/vnd.github.raw+json');
+      return Response.json(health);
     }
     if (url === repo + '/actions/workflows/pipeline.yml/runs?branch=main&per_page=100') {
       if (runsStatus !== 200) return new Response('', {status: runsStatus});
@@ -142,4 +142,12 @@ test('Cloudflare cron is independent and remains opt-in until credential activat
   assert.match(config, /"crons": \["37 \*\/2 \* \* \*"\]/);
   assert.match(config, /"RECOVERY_ENABLED": "false"/);
   assert.doesNotMatch(config, /GITHUB_TOKEN/);
+});
+
+test('large raw snapshot is readable and oversized input cannot dispatch', async () => {
+  const valid = mockFetch({health: {...HEALTH, padding: 'x'.repeat(1_200_000)}});
+  assert.equal((await checkAndRecover(ENV, {...valid, nowMs: NOW})).action, 'requested');
+  const huge = mockFetch({health: {...HEALTH, padding: 'x'.repeat(8_388_608)}});
+  await assert.rejects(checkAndRecover(ENV, {...huge, nowMs: NOW}));
+  assert.equal(huge.calls.length, 1);
 });

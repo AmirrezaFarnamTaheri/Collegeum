@@ -1370,7 +1370,14 @@
       .dropdowns-row { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     }
     @media (max-width: 780px) {
-      .hero { grid-template-columns: 1fr; }
+      .hero { grid-template-columns: 1fr; padding: 18px 0 0; gap: 0; }
+      .hero .arcade, .hero .lede, #board > .sub { display:none; }
+      .hero h1 { font-size:clamp(26px,7vw,34px); }
+      .hero .cta { margin-top:12px; gap:6px; }
+      .hero .cta .btn { font-size:13px; padding:7px 10px; }
+      #board { padding-top:18px; }
+      #board .board-controls { margin-top:12px; }
+      #board .status-bar { flex-wrap:wrap; gap:8px; }
       .arcade { justify-self: start; max-width: 240px; order: -1; }
       .footer-cols { grid-template-columns: 1fr; gap: 28px; }
       .row-main { grid-template-columns: minmax(0, 1fr) 14px; gap: 10px 12px; align-items: start; }
@@ -1415,7 +1422,7 @@
       .dropdowns-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
     @media (max-width: 360px) {
-      .dropdowns-row { grid-template-columns: 1fr; }
+      .dropdowns-row .filter-select { min-width:0; padding-left:6px; }
     }
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { animation: none !important; transition: none !important; }
@@ -1524,6 +1531,16 @@
       .admissions-action .status { max-width: none; text-align: left; }
     }
 
+    #filter-link { margin: 0 0 12px; overflow-wrap:anywhere; }
+    #filter-url { width:100%; padding:8px; color:inherit; background:transparent; border:1px solid var(--line); }
+    #listing-checks { margin-top:18px; }
+    #listing-checks summary { cursor:pointer; font-weight:600; }
+    #listing-checks label { display:flex; flex-wrap:wrap; gap:6px; justify-content:space-between; margin:10px 0; }
+    #listing-checks select { color:inherit; background:var(--bg); max-width:100%; }
+    #listing-more { margin:16px auto; }
+    #listing-more[hidden], #filter-link[hidden] { display:none; }
+    #board .status-bar { display:flex; flex-wrap:wrap; gap:10px; }
+    #board #cnt { margin-right:auto; }
   </style>
 </head>
 <body>
@@ -1617,9 +1634,9 @@
           </select>
           <select class="filter-select" id="filter-sector" aria-label="Filter by sector">
             <option value="">All Sectors</option>
-            <option value="institutional">Central Banks &amp; Multilateral</option>
+            <option value="institutional">Banks &amp; Multilaterals</option>
             <option value="academic">Universities &amp; Academic Hubs</option>
-            <option value="private">Private Sector &amp; Consultancies</option>
+            <option value="private">Consultancies &amp; Independent Research</option>
           </select>
           <select class="filter-select" id="filter-country" aria-label="Filter by country">
             <option value="">All Countries</option>
@@ -1642,19 +1659,26 @@
           <button class="chip" data-k="all" aria-pressed="true">All <span class="chip-count" id="count-all"></span></button>
           <button class="chip" data-k="us">US pre-docs <span class="chip-count" id="count-us"></span></button>
           <button class="chip" data-k="postdoc-phd">Postdocs &amp; PhDs <span class="chip-count" id="count-postdoc"></span></button>
-          <button class="chip" data-k="institutional">Central banks <span class="chip-count" id="count-inst"></span></button>
+          <button class="chip" data-k="institutional">Banks &amp; multilaterals <span class="chip-count" id="count-inst"></span></button>
           <button class="chip" data-k="closing-soon">Closing &le; 7 days <span class="chip-count" id="count-soon"></span></button>
           <button class="reset-btn" id="reset-btn" style="display:none;">Reset filters</button>
         </div>
       </div>
 
       <div class="status-bar">
-        <span id="cnt">Loading positions…</span>
+        <span id="cnt" role="status">Loading positions…</span>
+        <button class="export-btn" id="share-filters" aria-controls="filter-link" aria-expanded="false">Share filters</button>
+        <button class="export-btn" id="reload-listings">Refresh listings</button>
         <button class="export-btn" id="export-csv-btn">
           <span>↓ Export CSV</span>
         </button>
       </div>
 
+      <div id="filter-link" hidden>
+        <label>Share this link to your filters and search text. Personal checks stay private.
+          <input id="filter-url" readonly>
+        </label>
+      </div>
       <!-- Ledger View -->
       <div class="rows-container" id="ledger-wrap">
         <div id="list"></div>
@@ -1666,6 +1690,7 @@
       <!-- Analytics View -->
       <div class="analytics-wrap" id="analytics-wrap" style="display:none;"></div>
 
+      <button id="listing-more" class="btn alt" hidden>Show more positions</button>
       <p class="note" id="src" style="font-size:12.5px; color:var(--soft); margin-top:8px;"></p>
     </section>
 
@@ -1673,7 +1698,8 @@
     <!-- Admissions research: distinct data and provenance from paid research vacancies. -->
     <section id="phd-admissions" aria-labelledby="phd-admissions-heading">
       <h2 class="rv" id="phd-admissions-heading">Economics PhD programmes</h2>
-      <p class="sub rv">Find a programme and check its application dates and entry requirements.</p>
+      <p class="sub rv">Find a programme and check its application dates and entry requirements.
+        <a href="deadlines.ics" type="text/calendar">Verified programme application dates (.ics)</a></p>
       <div class="admissions-controls">
         <div class="search-input-wrap">
           <input class="search-input" type="search" id="phd-admissions-search"
@@ -1684,7 +1710,7 @@
         </select>
         <select class="filter-select" id="phd-admissions-status" aria-label="Deadline verification">
           <option value="">All programmes</option>
-          <option value="verified">Verified deadlines</option>
+          <option value="verified">Verified application deadlines</option>
           <option value="unverified">Date unconfirmed</option>
         </select>
       </div>
@@ -1817,6 +1843,13 @@
         <div class="modal-summary-box" id="modal-official-evidence" hidden></div>
         <div class="modal-section-title">Overview &amp; Scope</div>
         <div class="modal-summary-box" id="modal-summary"></div>
+        <details id="listing-checks">
+          <summary>Check my requirements</summary>
+          <p>Self-assessment for this tab only. Confirm all conditions in the original advert.</p>
+          <div id="check-fields"></div>
+        </details>
+        <p><a id="report-listing" target="_blank" rel="noopener noreferrer">Report an error on GitHub ↗</a>
+          <small>Public draft. Do not include personal information.</small></p>
       </div>
 
       <footer class="modal-footer">
@@ -1952,6 +1985,28 @@
 
     // Data State & Enrichment
     let listings = [];
+    let inventoryStatus = 'loading';
+    const checksByListing = new Map();
+    function populateChecklist(item) {
+      const fields = $('#check-fields');
+      fields.replaceChildren();
+      const checks = [
+        ['Degree', item.min_degree && item.min_degree !== 'unstated' ? formatDegree(item.min_degree) : null],
+        ['Skills', item.tools_required?.join(', ')],
+        ['Eligibility', item.visa_note],
+      ];
+      for (const [label, requirement] of checks) {
+        const row = document.createElement('label');
+        row.textContent = label + ' · ' + (requirement || 'Check employer advert');
+        const select = document.createElement('select');
+        const key = JSON.stringify([item.id, label, requirement]);
+        for (const option of ['Unresolved', 'Satisfied', 'Not satisfied']) select.add(new Option(option));
+        select.value = checksByListing.get(key) || 'Unresolved';
+        select.onchange = () => checksByListing.set(key, select.value);
+        row.append(select);
+        fields.append(row);
+      }
+    }
     let currentKind = 'all';
     function readViewPreference() {
       try {
@@ -1990,15 +2045,32 @@
     }
 
     function refreshDeadlineState(now = Date.now()) {
-      listings.forEach(item => { item.days_left = deadlineDays(item, now); });
+      let changed = false;
+      listings.forEach(item => {
+        let days = deadlineDays(item, now);
+        // Keep UTC calendar arithmetic for dates. Qualified instants can expire within today.
+        if (days === 0 && item.deadline.includes('T') && Date.parse(item.deadline) < now) days = -1;
+        if (item.days_left !== days) changed = true;
+        item.days_left = days;
+      });
       const source = $('#src');
       if (source && listingsGeneratedAt !== null) {
         const label = `${snapshotLabel(listingsGeneratedAt, now)} · Deadline dates use UTC`;
         if (source.textContent !== label) source.textContent = label;
       }
+      return changed;
     }
 
     function enrichItem(item) {
+      if (/^(?:united states(?: of america)?|u\.?s\.?(?:a\.?)?)$/i.test(item.country?.trim())) {
+        item.country = 'United States';
+      }
+      if (/^unstated$/i.test(item.degree_note?.trim())) item.degree_note = null;
+      // The publisher's institutional destination also includes these non-bank employers.
+      // Adjust the display and CSV category only. This never changes delivery eligibility.
+      if (/\b(?:consulting|consultancy|cornerstone research|analysis group|nera|charles river associates|cra|compass lexecon|brattle|bates white|keystone strategy|mathematica|mdrc|rand corporation|rti international)\b/i.test(item.institution || '')) {
+        item.sector = 'private';
+      }
       if (!item.kind) {
         const t = (item.title || '').toLowerCase();
         if (/\bph\.?d\.?\s+researcher\b.*\bph\.?d\.?\s+job\s+market\b/i.test(t)) {
@@ -2103,7 +2175,8 @@
     function deadlineBadge(item) {
       if (!item.deadline || item.days_left == null) {
         const label = item.deadline ? 'Check deadline' :
-          (/rolling|until filled/i.test(item.deadline_note || '') ? 'Rolling' : 'Unstated');
+          (!/\b(?:not|no|never)\b/i.test(item.deadline_note || '') &&
+            /\b(?:rolling|ongoing deadline|(?:until|till) (?:the (?:position|role) is )?filled)\b/i.test(item.deadline_note || '') ? 'Rolling' : 'Unstated');
         return { cls: 'r', label, days: 999, pip: '○' };
       }
       const days = item.days_left;
@@ -2146,7 +2219,7 @@
         opt.textContent = d;
         discSel.appendChild(opt);
       });
-      discSel.value = curDisc;
+      discSel.value = disciplines.has(curDisc) ? curDisc : '';
 
       const cSel = $('#filter-country');
       const curC = cSel.value;
@@ -2157,7 +2230,7 @@
         opt.textContent = c;
         cSel.appendChild(opt);
       });
-      cSel.value = curC;
+      cSel.value = countries.has(curC) ? curC : '';
     }
 
     // Shared selection for the board and downloaded exports.
@@ -2174,8 +2247,12 @@
       };
     }
 
+    // A refresh replaces listing objects, releasing the previous search index.
+    const searchIndex = new WeakMap();
+    const searchText = text => text.trim().toLowerCase().replace(/\s+/g, ' ');
     function selectListingRows(data, filters) {
       const {q, disc, kindSel, sector, country, visa, sort, category} = filters;
+      const needle = searchText(q || '');
       const rows = data.filter(r => {
         if (category === 'us') {
           const isUS = (r.country || '').toLowerCase().includes('united states');
@@ -2190,9 +2267,12 @@
         if (sector && r.sector !== sector) return false;
         if (country && r.country !== country) return false;
         if (visa && r.visa !== visa) return false;
-        const hay = [r.title, r.institution, r.principal_investigator, r.city, r.country, r.summary]
-          .filter(Boolean).join(' ').toLowerCase();
-        return !q || hay.includes(q);
+        if (!needle) return true;
+        if (!searchIndex.has(r)) {
+          searchIndex.set(r, searchText([r.title, r.institution, r.principal_investigator,
+            r.city, r.country, r.summary, ...(r.disciplines || [])].filter(Boolean).join(' ')));
+        }
+        return searchIndex.get(r).includes(needle);
       });
       rows.sort((a, b) => {
         if (sort === 'i') return (a.institution || '').localeCompare(b.institution || '');
@@ -2217,7 +2297,7 @@
       const visa = $('#filter-visa').value;
       const sort = $('#filter-sort').value;
 
-      const activeFilters = [q, disc, kindSel, sector, country, visa, currentKind !== 'all' ? currentKind : ''].filter(Boolean);
+      const activeFilters = [q, disc, kindSel, sector, country, visa, sort !== 'd' ? sort : '', currentKind !== 'all' ? currentKind : ''].filter(Boolean);
       const hasFilters = activeFilters.length > 0;
       const resetBtn = $('#reset-btn');
       resetBtn.style.display = hasFilters ? 'inline-block' : 'none';
@@ -2232,14 +2312,25 @@
       $('#filter-sort').classList.toggle('active', sort !== 'd');
 
       const rows = selectListingRows(listings, activeListingFilters());
-
+      const key = JSON.stringify(activeListingFilters());
+      if (draw.filterKey !== key) draw.limit = 40;
+      draw.filterKey = key;
+      const more = $('#listing-more');
+      more.hidden = viewMode === 'stats' || rows.length <= draw.limit;
+      if (!more.hidden) more.textContent = 'Show more positions (' + (rows.length - draw.limit) + ' remaining)';
+      $('#filter-link').hidden = true;
+      $('#share-filters').setAttribute?.('aria-expanded', 'false');
       $('#cnt').textContent = `${rows.length} of ${listings.length} positions`;
 
       if (rows.length === 0) {
         $('#ledger-wrap').style.display = 'block';
         $('#grid-wrap').style.display = 'none';
         $('#analytics-wrap').style.display = 'none';
-        $('#list').innerHTML = '<div class="empty-state">No positions match these criteria.</div>';
+        const message = listings.length ? 'No positions match these criteria.' :
+          listingsGeneratedAt !== null ? 'No positions in this snapshot.' :
+          inventoryStatus === 'loading' ? 'Loading positions…' : 'Listings unavailable. Try the retry button.';
+        if (!listings.length) $('#cnt').textContent = message;
+        $('#list').innerHTML = '<div class="empty-state">' + message + '</div>';
         return;
       }
 
@@ -2247,7 +2338,7 @@
         $('#ledger-wrap').style.display = 'none';
         $('#grid-wrap').style.display = 'grid';
         $('#analytics-wrap').style.display = 'none';
-        renderGrid(rows);
+        renderGrid(rows.slice(0, draw.limit));
       } else if (viewMode === 'stats') {
         $('#ledger-wrap').style.display = 'none';
         $('#grid-wrap').style.display = 'none';
@@ -2257,12 +2348,16 @@
         $('#ledger-wrap').style.display = 'block';
         $('#grid-wrap').style.display = 'none';
         $('#analytics-wrap').style.display = 'none';
-        renderLedger(rows);
+        renderLedger(rows.slice(0, draw.limit));
       }
     }
 
     // Render Ledger Rows
     function renderLedger(rows) {
+      const expanded = new Set($$('#list .row.open').map(row => row.dataset.id));
+      const focused = document.activeElement;
+      const focusId = focused?.closest('#list .row')?.dataset.id;
+      const focusSelector = focused?.matches('a') ? 'a' : focused?.matches('[data-open]') ? '[data-open]' : '.row-main';
       $('#list').innerHTML = rows.map((r, i) => {
         const b = deadlineBadge(r);
         const place = [r.city, r.country].filter(Boolean).join(', ') || 'Unstated';
@@ -2277,12 +2372,12 @@
         const salBadge = sal ? `<span class="tag-salary">${esc(sal)}</span>` : '';
 
         return `
-          <div class="row" data-id="${r.id}" style="animation-delay:${Math.min(i * 30, 300)}ms">
-            <div class="row-main" tabindex="0" role="button" aria-expanded="false">
+          <div class="row${expanded.has(String(r.id)) ? ' open' : ''}" data-id="${r.id}" style="animation-delay:${Math.min(i * 30, 300)}ms">
+            <div class="row-main" tabindex="0" role="button" aria-controls="more-${r.id}" aria-expanded="${expanded.has(String(r.id))}">
               <span class="dl ${b.cls}"><span class="pip">${b.pip}</span>${esc(b.label)}</span>
               <div class="row-info">
                 <h4>${esc(r.title)}</h4>
-                <p>${esc(r.institution)}${r.principal_investigator ? ' &middot; Prof. ' + esc(r.principal_investigator) : ''} &middot; ${esc(place)}</p>
+                <p>${esc(r.institution)}${r.principal_investigator ? ' &middot; ' + esc(r.principal_investigator) : ''} &middot; ${esc(place)}</p>
               </div>
               <div class="row-badges">
                 <span class="tag">${esc(kindLabel)}</span>
@@ -2292,7 +2387,7 @@
               </div>
               <i class="chev"></i>
             </div>
-            <div class="more">
+            <div class="more" id="more-${r.id}" ${expanded.has(String(r.id)) ? '' : 'inert'}>
               <div class="more-inner">
                 <p style="margin-bottom:8px;">${esc(r.summary || 'See the official posting for full requirements, stipend details, and application materials.')}</p>
                 ${(r.tools_required && r.tools_required.length) || r.start_term || r.start_date || (r.min_degree && r.min_degree !== 'unstated') ? `
@@ -2312,26 +2407,32 @@
         `;
       }).join('');
 
-      // Wire row accordion and actions
-      $$('.row-main').forEach(btn => {
-        btn.onclick = () => {
-          const row = btn.closest('.row');
-          const isOpen = row.classList.toggle('open');
-          btn.setAttribute('aria-expanded', isOpen);
-        };
-        wireKeyboardActivation(btn);
-      });
+      if (focusId) $('#list [data-id="' + focusId + '"] ' + focusSelector)?.focus({preventScroll:true});
+    }
 
-      $$('[data-open]').forEach(btn => {
-        btn.onclick = () => {
-          const item = listings.find(l => l.id === Number(btn.dataset.open));
-          if (item) openModal(item);
-        };
-      });
+    // One handler per container, including newly paged rows.
+    function activateListing(event) {
+      const main = event.target.closest('.row-main');
+      if (main) {
+        const row = main.closest('.row');
+        const isOpen = row.classList.toggle('open');
+        main.setAttribute('aria-expanded', isOpen);
+        row.querySelector('.more').inert = !isOpen;
+        return;
+      }
+      const details = event.target.closest('[data-open]');
+      if (!details) return;
+      const item = listings.find(l => l.id === Number(details.dataset.open));
+      if (item) openModal(item);
+    }
+    for (const container of [$('#list'), $('#grid-wrap')]) {
+      container.onclick = activateListing;
+      wireKeyboardActivation(container);
     }
 
     // Render Grid Cards
     function renderGrid(rows) {
+      const focusId = document.activeElement?.closest('.job-card')?.dataset.open;
       $('#grid-wrap').innerHTML = rows.map(r => {
         const b = deadlineBadge(r);
         const place = [r.city, r.country].filter(Boolean).join(', ') || 'Unstated';
@@ -2346,7 +2447,7 @@
             </div>
             <h3 class="card-title">${esc(r.title)}</h3>
             <div style="font-size:13px; color:var(--soft); margin-bottom:10px;">
-              ${r.principal_investigator ? `Prof. ${esc(r.principal_investigator)} &middot; ` : ''}
+              ${r.principal_investigator ? `${esc(r.principal_investigator)} &middot; ` : ''}
               <span>${esc(place)}</span>
             </div>
             <div style="display:flex; gap:6px; margin-bottom:10px; flex-wrap:wrap;">
@@ -2369,21 +2470,14 @@
           </article>
         `;
       }).join('');
-
-      $$('.job-card').forEach(c => {
-        c.onclick = () => {
-          const item = listings.find(l => l.id === Number(c.dataset.open));
-          if (item) openModal(item);
-        };
-        wireKeyboardActivation(c);
-      });
+      if (focusId) $('#grid-wrap [data-open="' + focusId + '"]')?.focus({preventScroll:true});
     }
 
-    function wireKeyboardActivation(element) {
-      element.onkeydown = event => {
-        if (event.target !== element || !['Enter', ' '].includes(event.key)) return;
+    function wireKeyboardActivation(container) {
+      container.onkeydown = event => {
+        if (!['Enter', ' '].includes(event.key) || !event.target.matches('.row-main, .job-card')) return;
         event.preventDefault();
-        if (!event.repeat) element.click();
+        if (!event.repeat) event.target.click();
       };
     }
 
@@ -2578,11 +2672,15 @@
       }
 
       $('#modal-title').textContent = item.title;
-      $('#modal-inst').textContent = item.institution + (item.principal_investigator ? ` · Prof. ${item.principal_investigator}` : '');
+      $('#report-listing').href = 'https://github.com/AmirrezaFarnamTaheri/Collegeum/issues/new?' +
+        new URLSearchParams({title: 'Correction for position #' + item.id,
+          body: 'Position #' + item.id + '\nWhat should change?\n\nPublic source (no personal details): '});
+      if (typeof populateChecklist === 'function') populateChecklist(item);
+      $('#modal-inst').textContent = item.institution + (item.principal_investigator ? ` · ${item.principal_investigator}` : '');
 
       const b = deadlineBadge(item);
       const kindLabel = item.kind === 'postdoc' ? 'Postdoctoral Appointment' : (item.kind === 'phd' ? 'PhD Studentship' : (item.kind === 'research' ? 'Research Staff Position' : 'Predoctoral Research Associate'));
-      const sectorLabel = item.sector === 'institutional' ? 'Central Bank / Multilateral' : (item.sector === 'private' ? 'Private Sector / Consultancy' : 'Academic Institution');
+      const sectorLabel = item.sector === 'institutional' ? 'Bank / Multilateral' : (item.sector === 'private' ? 'Consultancy / Independent Research' : 'Academic Institution');
       const sal = formatSalary(item);
       const employerProof = officialEmployerProof(item);
 
@@ -2625,6 +2723,12 @@
       const gridData = [
         ['Location', place + (item.is_remote ? ' (Remote option)' : '')],
         ['Deadline', b.label + (item.deadline ? ` (${formatDate(item.deadline)})` : '')],
+        ...(item.previous_deadline && item.deadline_changed_at
+          ? [['Previous deadline', formatDate(item.previous_deadline)],
+             ['Change recorded', formatDate(item.deadline_changed_at)]] : []),
+        ...(item.deadline_note ? [['Deadline notes', item.deadline_note]] : []),
+        ...(item.deadline?.includes('T') && Number.isFinite(Date.parse(item.deadline))
+          ? [['Deadline time (UTC)', new Date(item.deadline).toISOString().slice(11,19)]] : []),
         ['Duration', item.duration_years ? `${item.duration_years} year(s)` : 'Unstated'],
         ['Compensation', item.salary_raw || sal || 'Unstated'],
         ['Degree Requirement', degreeStr],
@@ -2705,7 +2809,8 @@
 
     // Keyboard shortcuts
     document.addEventListener('keydown', (e) => {
-      if (e.key === '/' && document.activeElement !== $('#q') && !modal.open) {
+      if (e.key === '/' && !modal.open && !e.isComposing && !e.altKey && !e.ctrlKey && !e.metaKey &&
+          !e.target.isContentEditable && !e.target.closest('input, textarea, select')) {
         e.preventDefault();
         $('#q').focus();
         $('#q').select();
@@ -2716,7 +2821,17 @@
     });
 
     // Event listeners
-    $('#q').oninput = draw;
+    let searchFrame;
+    $('#q').oninput = () => {
+      cancelAnimationFrame(searchFrame);
+      searchFrame = requestAnimationFrame(draw);
+    };
+    $('#listing-more').onclick = () => {
+      const next = draw.limit;
+      draw.limit += 40;
+      draw();
+      $$(viewMode === 'grid' ? '.job-card' : '.row-main')[next]?.focus();
+    };
     $('#search-clear-btn').onclick = () => {
       $('#q').value = '';
       draw();
@@ -3218,8 +3333,9 @@
       const shown = phdAdmissions.map(row => {
         const allDates = admissionsDeadlines(row, context, now);
         const dates = allDates.filter(item => item.current);
-        const historical = allDates.filter(item => !item.current).at(-1);
-        const primary = dates.find(item => ['application', 'priority'].includes(item.kind)) || dates[0];
+        const isApplication = item => ['application', 'priority'].includes(item.kind);
+        const historical = allDates.filter(item => isApplication(item) && !item.current).at(-1);
+        const primary = dates.find(isApplication);
         return {row, dates, primary, historical, confirmed: !!primary};
       }).filter(({row, confirmed}) => {
         const countries = admissionsCountries(row, now);
@@ -3232,7 +3348,7 @@
         (a.confirmed ? a.primary.date.localeCompare(b.primary.date) : 0) ||
         a.row.institution.localeCompare(b.row.institution) ||
         (a.row.programme_name || '').localeCompare(b.row.programme_name || ''));
-      const verified = shown.reduce((total, item) => total + item.dates.length, 0);
+      const verified = shown.reduce((total, item) => total + item.dates.filter(date => ['application','priority'].includes(date.kind)).length, 0);
       $('#phd-admissions-summary').textContent =
         `${shown.length} ${shown.length === 1 ? 'programme' : 'programmes'} · ` +
         `${verified} verified ${verified === 1 ? 'deadline' : 'deadlines'}`;
@@ -3363,7 +3479,7 @@
           '</div></article>';
       }).join('') || '<p class="empty-state">No reviewed applicant experiences have been shared yet.</p>';
     }
-    fetch('data/phd_admissions.json', { cache: 'no-store' })
+    fetch('data/phd_admissions.json', { cache: 'no-cache' })
       .then(response => response.ok ? response.json() : Promise.reject())
       .then(payload => {
         if (payload.kind !== 'economics_phd_admissions_observations' ||
@@ -3398,7 +3514,7 @@
     function verifiedOfficialCall(row) {
       if (!row || typeof row !== 'object' || row.status !== 'verified') return false;
       if (!(row.kind === 'phd_studentship' || row.kind === 'phd_fellowship' ||
-            row.kind === 'phd_scholarship')) return false;
+            row.kind === 'phd_scholarship' || row.kind === 'phd_bursary')) return false;
       if (!(row.deadline_kind === 'funding' || row.deadline_kind === 'scholarship')) return false;
       const todayUtc = new Date(Date.now()).toISOString().slice(0, 10);
       if (typeof row.deadline_iso !== 'string' ||
@@ -3436,7 +3552,8 @@
         const deadline = row.deadline_kind === 'funding' ? 'Funding deadline' :
           'Scholarship deadline';
         const kind = row.kind === 'phd_studentship' ? 'Studentship' :
-          row.kind === 'phd_fellowship' ? 'Fellowship' : 'Scholarship';
+          row.kind === 'phd_fellowship' ? 'Fellowship' :
+          row.kind === 'phd_bursary' ? 'Bursary' : 'Scholarship';
         const recommendation = typeof row.recommended_admission_iso === 'string' &&
           /^20\d{2}-\d{2}-\d{2}$/.test(row.recommended_admission_iso)
           ? '<p>Recommended programme application date (not funding deadline): ' +
@@ -3453,6 +3570,8 @@
             esc(admissionsCountry(row.country_code)) + ' · ' + esc(kind) + '</p>' +
           '<p class="status verified">' + esc(deadline) + ': ' +
             esc(formatDate(row.deadline_iso)) + '</p>' +
+          (row.eligibility_evidence_excerpt ? '<p>Eligibility: ' + esc(row.eligibility_evidence_excerpt) + '</p>' : '') +
+          (row.funding_evidence_excerpt ? '<p>Coverage: ' + esc(row.funding_evidence_excerpt) + '</p>' : '') +
           recommendation +
           scopedException +
           '<p>Source checked: ' + esc(row.checked_at.slice(0, 10)) +
@@ -3499,26 +3618,75 @@
       });
 
     // Load Listings Data from pipeline
-    fetch('data/listings.json', { cache: 'no-store' })
-      .then(r => r.ok ? r.json() : Promise.reject())
-      .then(payload => {
-        listingsGeneratedAt = payload.generated_at || '';
-        listings = (payload.listings || []).map(enrichItem);
-        const srcEl = $('#src');
-        if (srcEl) srcEl.textContent = `${snapshotLabel(listingsGeneratedAt)} · Deadline dates use UTC`;
-        populateFilters();
-        updateChipCounts();
-        draw();
+    const shareableFilters = ['q', 'discipline', 'kind', 'sector', 'country', 'visa', 'sort'];
+    const filterControl = key => $(key === 'q' ? '#q' : '#filter-' + key);
+    $('#share-filters').onclick = () => {
+      const field = $('#filter-link');
+      field.hidden = !field.hidden;
+      $('#share-filters').setAttribute('aria-expanded', String(!field.hidden));
+      if (field.hidden) return;
+      const link = new URL(location.pathname, location.origin);
+      for (const key of shareableFilters) {
+        const value = filterControl(key).value.trim();
+        if (value && !(key === 'sort' && value === 'd')) link.searchParams.set(key, value);
+      }
+      if (currentKind !== 'all') link.searchParams.set('category', currentKind);
+      link.hash = 'board';
+      $('#filter-url').value = link.href;
+      $('#filter-url').select();
+    };
+    function restoreSharedFilters() {
+      const query = new URLSearchParams(location.search);
+      for (const key of shareableFilters) {
+        const control = filterControl(key);
+        const value = query.get(key);
+        if (!value) continue;
+        if (key === 'q' || [...control.options].some(option => option.value === value)) control.value = value;
+      }
+      const selected = $$('.chip').find(chip => chip.dataset.k === query.get('category'));
+      if (selected) {
+        currentKind = selected.dataset.k;
+        $$('.chip').forEach(chip => chip.setAttribute('aria-pressed', chip === selected));
+      }
+    }
 
-        syncModalWithUrl();
-      })
-      .catch(() => {
-        listingsGeneratedAt = null;
-        listings = [];
-        const srcEl = $('#src');
-        if (srcEl) srcEl.textContent = 'The listings file could not be loaded. Please reload the page.';
+    async function loadListings() {
+      const refresh = $('#reload-listings');
+      refresh.disabled = true;
+      refresh.textContent = 'Refreshing…';
+      try {
+        const response = await fetch('data/listings.json', { cache: 'no-store' });
+        if (!response.ok) throw Error('Listings unavailable');
+        const payload = await response.json();
+        if (!Array.isArray(payload?.listings) || payload.count !== payload.listings.length ||
+            !Number.isFinite(Date.parse(payload.generated_at)) ||
+            new Set(payload.listings.map(row => row.id)).size !== payload.count ||
+            payload.listings.some(row => !Number.isSafeInteger(row?.id) || typeof row.title !== 'string' ||
+              (row.country != null && typeof row.country !== 'string') ||
+              (row.degree_note != null && typeof row.degree_note !== 'string') ||
+              (row.apply_url && !admissionsSafeUrl(row.apply_url)) ||
+              (row.source_url && !admissionsSafeUrl(row.source_url)) ||
+              ['disciplines', 'tools_required', 'tools_preferred'].some(key =>
+                row[key] != null && !Array.isArray(row[key])))) throw Error('Invalid listings');
+        const initial = listingsGeneratedAt === null;
+        listings = (payload.listings || []).map(enrichItem);
+        listingsGeneratedAt = payload.generated_at;
+        inventoryStatus = 'ready';
+        populateFilters();
+        if (initial) restoreSharedFilters();
         draw();
-      });
+        syncModalWithUrl();
+      } catch (_) {
+        inventoryStatus = 'unavailable';
+        if (listingsGeneratedAt === null) draw();
+        else toast('Refresh failed. Showing the previous snapshot.');
+      } finally {
+        refresh.disabled = false;
+        refresh.textContent = inventoryStatus === 'ready' ? 'Refresh listings' : 'Retry refresh';
+      }
+    }
+    $('#reload-listings').onclick = loadListings;
+    loadListings();
 
     // Refresh a page left open across UTC midnight, and after sleep/backgrounding.
     function deadlineRefreshDelay(now = Date.now()) {
@@ -3527,8 +3695,8 @@
     }
     let deadlineRefreshTimer;
     function refreshDeadlineViews() {
-      if (deadlineRenderDay !== null) draw();
-      else refreshDeadlineState();
+      const changed = refreshDeadlineState();
+      if (deadlineRenderDay !== null && (changed || deadlineRenderDay !== Math.floor(Date.now() / 86400000))) draw();
       refreshAdmissionsEvidence();
       if (typeof refreshOfficialCalls === 'function') refreshOfficialCalls();
       refreshHealthDisplay();
@@ -3553,7 +3721,8 @@
     });
     window.addEventListener('focus', refreshDeadlineViews);
     setInterval(() => {
-      if (deadlineRenderDay !== null && deadlineRenderDay !== Math.floor(Date.now() / 86400000)) {
+      if (deadlineRenderDay !== null && (deadlineRenderDay !== Math.floor(Date.now() / 86400000) ||
+          listings.some(item => item.days_left === 0 && item.deadline?.includes('T') && Date.parse(item.deadline) < Date.now()))) {
         refreshDeadlineViews();
       } else {
         refreshDeadlineState();
@@ -3635,7 +3804,7 @@
     }
 
     // Health Telemetry
-    fetch('data/health.json', { cache: 'no-store' })
+    fetch('data/health.json', { cache: 'no-cache' })
       .then(r => r.ok ? r.json() : Promise.reject())
       .then(data => {
         pipelineHealth = data;
@@ -3646,7 +3815,10 @@
           const li = document.createElement('li');
           const success = source.last_successful_at
             ? new Date(source.last_successful_at).toLocaleString() : 'unavailable in recorded history';
-          li.textContent = `${name}: ${source.status}${source.messages?.length ? ` · ${source.messages.join('; ')}` : ''} · last successful check: ${success}`;
+          const attempt = source.last_attempt_at ? new Date(source.last_attempt_at).toLocaleString() : 'unknown';
+          const latest = data.runs?.[0]?.source_stats;
+          const history = latest && !Object.hasOwn(latest, name) ? ' (earlier run)' : '';
+          li.textContent = `${name}${history}: ${source.status} · attempted ${attempt}${source.messages?.length ? ` · ${source.messages.join('; ')}` : ''} · last successful check: ${success}`;
           list.append(li);
         }
         $('#health-details').hidden = list.children.length === 0;

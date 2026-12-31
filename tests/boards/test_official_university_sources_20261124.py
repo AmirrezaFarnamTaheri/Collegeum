@@ -58,7 +58,7 @@ def config(profile):
 
 
 def detail(profile):
-    return (FIXTURES / f"{profile}_detail.html").read_text()
+    return (FIXTURES / f"{profile}_detail.html").read_text(encoding="utf-8")
 
 
 def pages(profile, *, one=False, target_url=None):
@@ -67,7 +67,7 @@ def pages(profile, *, one=False, target_url=None):
     names = {first: f"{profile}_listing", **EXTRA_PAGES.get(profile, {})}
     result = {}
     for url, name in names.items():
-        soup = BeautifulSoup((FIXTURES / f"{name}.html").read_text(), "lxml")
+        soup = BeautifulSoup((FIXTURES / f"{name}.html").read_text(encoding="utf-8"), "lxml")
         if one:
             # Keep real index structure and nonresearch cards on each page, but
             # leave only the reviewed target eligible for a detail request.
@@ -151,7 +151,7 @@ def test_matching_current_advert_passes_integrated_collection(profile, deadline,
 
 def test_health_economics_uses_actual_duties_despite_broad_medical_faculty_label():
     target = "https://vacancies.maastrichtuniversity.nl/job/Maastricht-Postdoctoraal-onderzoeker-gezondheidseconomie-en-health-technology-assessment/1375965757/"
-    body = (FIXTURES / "maastricht_hta_detail.html").read_text()
+    body = (FIXTURES / "maastricht_hta_detail.html").read_text(encoding="utf-8")
     run, http = collect_one("maastricht", body, target_url=target)
     assert len(http.detail_requests) == 1
     assert len(run.items) == 1 and not run.items[0].hints.get("reject")
@@ -320,7 +320,9 @@ def test_benefits_and_general_school_biography_do_not_qualify_advert(profile):
         <p><strong>What we offer</strong></p><p>Our school teaches economics, finance and public policy. Financial benefits are available.</p>
         <p>Application deadline: 10 January 2027</p>''', "lxml").body)
     else:
-        for node in soup.select(".vacancy-accordion:has(.accordion-title h2)"):
+        for node in soup.select(".vacancy-accordion"):
+            if not node.select_one(".accordion-title h2"):
+                continue
             heading = node.select_one("h2").get_text()
             node.clear()
             node.append(BeautifulSoup(f'<div class="accordion-title"><h2>{heading}</h2></div><p>Work with colleagues on routine research activities, communicate clearly and maintain careful documentation.</p>', "lxml").body)

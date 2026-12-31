@@ -29,7 +29,7 @@ _PROFILES = {
         "url": "https://jobs.esmt.berlin/de",
         "host": "jobs.esmt.berlin",
         "heading": "Jobs @ ESMT Berlin",
-        "cards": ".portlet.light.bordered:has(.portlet-title a.job-offer-content)",
+        "cards": ".portlet.light.bordered:has(a.job-offer-content)",
         "link": ".portlet-title a.job-offer-content[href]",
         "title": "h2",
     },
@@ -232,7 +232,7 @@ class OfficialResearchScraper(BaseScraper):
         deadline_text = None
         location = None
         if profile == "esmt":
-            root = _single(soup, "div.container:has(.header-picture h1)")
+            root = _single(soup, "div.container:has(.header-picture)")
             heading = _single(root, "h1")
             sections = root.select(".description-anchor-color")
             if len(sections) < 3:

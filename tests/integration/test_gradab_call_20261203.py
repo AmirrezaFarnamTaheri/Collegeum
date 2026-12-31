@@ -30,7 +30,7 @@ of severely disabled candidates)</li>
 
 
 def source():
-    data = json.loads(Path("config/official_phd_calls_sources.json").read_text())
+    data = json.loads(Path("config/official_phd_calls_sources.json").read_text(encoding="utf-8"))
     return next(s for s in data["sources"] if s["id"] == "iab-gradab-doctoral-scholarships")
 
 

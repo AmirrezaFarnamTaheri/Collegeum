@@ -51,7 +51,7 @@ def scraper(name, pages=None, **kwargs):
 def listing(name, key):
     s = scraper(name)
     posts = s.parse_postings(
-        [(cfg(name).opt("url"), (FIXTURES / f"{key}_listing.html").read_text())]
+        [(cfg(name).opt("url"), (FIXTURES / f"{key}_listing.html").read_text(encoding="utf-8"))]
     )
     return s, posts
 
@@ -75,7 +75,7 @@ def test_discovery_rejects_directory_links_conflicting_ids_and_foreign_hosts():
 def test_liser_details_exclude_institute_biography_from_subject_evidence():
     s, posts = listing("liser_luxembourg_jobs", "liser")
     p = next(p for p in posts if p.extra["official_requisition_id"] == "1379317755")
-    html = (FIXTURES / "liser_detail.html").read_text()
+    html = (FIXTURES / "liser_detail.html").read_text(encoding="utf-8")
     s.http.pages[p.extra["official_original_url"]] = html
     text = asyncio.run(s.fetch_detail(p))
     assert text and p.extra["official_detail_verified"]
@@ -100,7 +100,7 @@ def test_mismatched_title_or_redirect_cannot_verify_details():
 def test_vatt_empty_requires_same_employer_zero_total_and_notice():
     s, posts = listing("vatt_finland_jobs", "vatt")
     assert posts == [] and s.verified_empty_evidence
-    html = (FIXTURES / "vatt_listing.html").read_text()
+    html = (FIXTURES / "vatt_listing.html").read_text(encoding="utf-8")
     for wrong in [
         html.replace('"222"', '"223"'),
         html.replace('total="0"', 'total="2"'),
@@ -146,7 +146,7 @@ def test_rfberlin_and_mpidr_discover_real_jobs_only():
 
 def test_ifn_guidance_is_monitored_without_becoming_a_job_or_confirmed_zero():
     s = scraper("ifn_stockholm_research")
-    html = (FIXTURES / "ifn_listing.html").read_text()
+    html = (FIXTURES / "ifn_listing.html").read_text(encoding="utf-8")
     with pytest.raises(SourceSkipped, match="guidance"):
         s.parse_postings([(cfg(s.name).opt("url"), html)])
     assert not s.verified_empty_evidence
@@ -200,7 +200,7 @@ def test_rfberlin_doctoral_call_keeps_phases_and_application_requirements():
     post = next(p for p in posts if p.extra["official_requisition_id"] == "phd-27")
     s.http.pages[post.extra["official_original_url"]] = (
         FIXTURES / "rfberlin_phd_detail.html"
-    ).read_text()
+    ).read_text(encoding="utf-8")
     asyncio.run(s.fetch_detail(post))
     assert post.extra["official_detail_verified"]
     subject = post.extra["official_subject_text"]
@@ -214,7 +214,7 @@ def test_innovation_pdf_preserves_enrolment_and_separate_vacancy_identities(monk
     assert len(posts) == 2 and len({p.extra["official_requisition_id"] for p in posts}) == 2
     monkeypatch.setattr(
         "predoc_pipeline.utils.pdf.extract_pdf_text",
-        lambda data, max_chars: (FIXTURES / "mpi_innovation_detail.txt").read_text(),
+        lambda data, max_chars: (FIXTURES / "mpi_innovation_detail.txt").read_text(encoding="utf-8"),
     )
     original_request = s.http.request
 

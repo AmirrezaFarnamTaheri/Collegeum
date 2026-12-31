@@ -14,6 +14,9 @@ from urllib.parse import urlsplit
 import pytest
 
 DASHBOARD = Path(__file__).resolve().parents[2] / "docs" / "index.html"
+# Minimal public snapshots from 7c536576. Health and funding timestamps are
+# synthetic to keep the fixtures aligned with the December 3 browser clock.
+SNAPSHOTS = DASHBOARD.parents[1] / "tests" / "fixtures" / "dashboard"
 ARTIFACTS = DASHBOARD.parents[1] / "build" / "browser"
 
 
@@ -35,7 +38,9 @@ def browser_api():
 def chromium(browser_api):
     with browser_api.sync_playwright() as playwright:
         try:
-            browser = playwright.chromium.launch(headless=True)
+            browser = playwright.chromium.launch(
+                headless=True, executable_path=os.environ.get("COLLEGEUM_CHROMIUM_PATH"),
+            )
         except Exception as error:
             browser_unavailable(f"Chromium unavailable: {error}")
         try:
@@ -47,6 +52,12 @@ def chromium(browser_api):
 @pytest.fixture(scope="module")
 def dashboard_url():
     class QuietHandler(SimpleHTTPRequestHandler):
+        def translate_path(self, path):
+            local = Path(super().translate_path(path))
+            if local.parent == DASHBOARD.parent / "data":
+                return str(SNAPSHOTS / local.name)
+            return str(local)
+
         def log_message(self, *_):
             pass
 
@@ -221,7 +232,7 @@ def test_admissions_filters_keep_exemptions_funding_and_closed_calls_scoped(
     dashboard_page, browser_api, width,
 ):
     page, expect = dashboard_page, browser_api.expect
-    programmes = json.loads((DASHBOARD.parent / "data/phd_admissions.json").read_text())
+    programmes = json.loads((SNAPSHOTS / "phd_admissions.json").read_text(encoding="utf-8"))
     summary = page.locator("#phd-admissions-summary")
     expect(summary).to_contain_text(f"{len(programmes['programmes'])} programmes")
     page.locator("#phd-admissions-refine > summary").click()
@@ -284,7 +295,7 @@ def test_employer_dossiers_keep_official_proof_and_discovery_links_distinct(
     dashboard_page, browser_api, dashboard_url, width,
 ):
     page, expect = dashboard_page, browser_api.expect
-    records = json.loads((DASHBOARD.parent / "data/listings.json").read_text())["listings"]
+    records = json.loads((SNAPSHOTS / "listings.json").read_text(encoding="utf-8"))["listings"]
     for listing_id in (366, 219, 527, 395):
         record = next(item for item in records if item["id"] == listing_id)
         page.goto(dashboard_url + f"#listing-{listing_id}")

@@ -615,7 +615,9 @@ class Extractor:
                     self.limiter.record(tokens=tokens, day=day)
                     self.rotator.mark_success(current_key, tokens=tokens)
                     self._remember_backend(backend.name)
-                    return result
+                    from .evidence import grounded
+
+                    return grounded(result, text[: self.max_input_chars], source_url)
                 except (QuotaExceeded, RateLimited):
                     raise
                 except Exception as exc:

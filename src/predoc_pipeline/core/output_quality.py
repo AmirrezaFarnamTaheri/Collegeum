@@ -167,3 +167,20 @@ def authentication_page_text(text: object) -> bool:
         "verify you're human", "authentication required",
     )
     return sum(token in lowered for token in signals) >= 2
+
+
+# Display corrections only. Never change receipt keys or fuzzy-match employers.
+_INSTITUTIONS = {
+    "northwestern university - kellogg school of management":
+        "Northwestern University, Kellogg School of Management",
+    "aalto university": "Aalto University",
+    "new york university abu dhabi": "New York University Abu Dhabi",
+    "mit, sloan school of management": "MIT Sloan School of Management",
+    "king\u2019s college london": "King's College London",
+    "uit- the arctic university of norway": "UiT The Arctic University of Norway",
+    "uit, the arctic university of norway": "UiT The Arctic University of Norway",
+}
+
+
+def display_institution(name: str) -> str:
+    return _INSTITUTIONS.get((name or "").casefold(), name)

@@ -140,6 +140,6 @@ def test_non_console_file_and_capture_handlers_are_preserved(monkeypatch, tmp_pa
 
     assert file_handler in root.handlers
     assert capture_handler in root.handlers
-    assert file_path.read_text() == "keep other destinations\n"
+    assert file_path.read_text(encoding="utf-8") == "keep other destinations\n"
     assert capture.getvalue() == "keep other destinations\n"
     assert json.loads(console.getvalue())["event"] == "keep other destinations"

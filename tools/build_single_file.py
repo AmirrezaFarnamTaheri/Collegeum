@@ -44,6 +44,10 @@ INCLUDE_GLOBS = [
     "tests/**/*.py",
     "tests/fixtures/*.jsonl",
     "tests/fixtures/boards/**/*",
+    "config/*.csv",
+    "cloudflare/ingestion-watchdog/*",
+    "tests/fixtures/dashboard/*.json",
+    "tests/fixtures/admissions-20261204.json.gz",
     "config/*.toml",
     "config/*.json",
     "config/**/*.toml",
@@ -59,6 +63,8 @@ INCLUDE_GLOBS = [
     "docs/*.xsl",
     "docs/*.json",
     "docs/licenses/*.txt",
+    "docs/archive/*.txt",
+    "docs/RELEASE_CHECKS.md",
     # docs/data/*.json and docs/feed.xml are mutable publications; the
     # pull-request merge checkout can contain newer website state than this branch.
     # Only versioned source and reproducible fixtures belong in this artifact.
@@ -90,7 +96,7 @@ EXCLUDE_SUFFIXES = (".pyc", ".pyo")
 EXCLUDE_DIR_PARTS = {"__pycache__", ".git", ".pytest_cache", ".mypy_cache", ".ruff_cache"}
 TEXT_SUFFIXES = {
     '.py', '.toml', '.md', '.yml', '.html', '.svg', '.xsl',
-    '.json', '.mjs', '.jsonc', '.txt', '.xml', '.jsonl', '.lock', '.example',
+    '.json', '.mjs', '.jsonc', '.txt', '.xml', '.jsonl', '.csv', '.lock', '.example',
 }
 TEXT_NAMES = {'Makefile', '.gitignore', '.gitattributes', 'LICENSE'}
 

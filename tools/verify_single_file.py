@@ -13,6 +13,11 @@ from build_single_file import OUTPUT_PATH, build_manifest, collect_files
 
 def main() -> None:
     expected, digest = build_manifest(collect_files())
+    for pattern in ("config/*.csv", "cloudflare/ingestion-watchdog/*.mjs",
+                    "cloudflare/ingestion-watchdog/wrangler.jsonc"):
+        for path in OUTPUT_PATH.parent.glob(pattern):
+            if path.relative_to(OUTPUT_PATH.parent).as_posix() not in expected:
+                raise SystemExit(f"Missing distribution input {path.name}")
     artifact = runpy.run_path(str(OUTPUT_PATH))
     actual = artifact['_unpack']()
     artifact['_verify'](actual)

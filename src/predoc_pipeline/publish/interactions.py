@@ -318,7 +318,7 @@ def private_callback(
             return True
         if member is None and raw in (
             "sub:a:pause", "sub:a:resume", "sub:d:mode",
-            "sub:d:limit", "sub:d:quiet", "sub:d:zone",
+            "sub:d:limit", "sub:d:quiet", "sub:d:zone", "sub:d:remind",
         ):
             _reply_callback(bot, callback_id, "Choose a topic first.")
             _update_panel(bot, cq, *menu(None, "home"))
@@ -358,7 +358,7 @@ def private_callback(
                     store.set_language(user_id, raw[-2:])
                     mutation = True
                 target = "home"
-            elif raw in ("sub:d:mode", "sub:d:limit", "sub:d:quiet", "sub:d:zone"):
+            elif raw in ("sub:d:mode", "sub:d:limit", "sub:d:quiet", "sub:d:zone", "sub:d:remind"):
                 member = store.subscriber(user_id)
                 if not store.callback_seen(callback_id):
                     if raw == "sub:d:mode":
@@ -372,6 +372,9 @@ def private_callback(
                             (DAILY_LIMITS.index(old) + 1) % len(DAILY_LIMITS)
                         ]
                         store.set_delivery_preference(user_id, "daily_limit", next_limit)
+                    elif raw == "sub:d:remind" and member:
+                        store.set_delivery_preference(user_id, "reminders",
+                                                      not member.get("reminders"))
                     elif raw == "sub:d:quiet":
                         old = bool(member and member.get("quiet_hours"))
                         store.set_delivery_preference(user_id, "quiet_hours", not old)

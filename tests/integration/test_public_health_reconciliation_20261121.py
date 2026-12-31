@@ -232,7 +232,7 @@ def test_full_checkpoint_rewrites_only_health_not_delivery_journals(
     assert updated["status"] == "reconciled"
     assert journal.read_bytes() == journal_before
     assert source_path.read_bytes() == catalogue_before
-    saved = json.loads((root / "docs/data/health.json").read_text())
+    saved = json.loads((root / "docs/data/health.json").read_text(encoding="utf-8"))
     assert saved["status"] == "degraded"
     assert saved["last_run"]["run_id"] == "44915539651"
     assert saved["official_calls"]["document_only_indexes"] == 2
@@ -291,7 +291,7 @@ def test_postcheckpoint_detects_same_timestamp_content_tampering(
     assert checkpoint(
         root, expected_run_id="44915539651", now=NOW, write=True,
     )["status"] == "reconciled"
-    saved = json.loads((root / "docs/data/health.json").read_text())
+    saved = json.loads((root / "docs/data/health.json").read_text(encoding="utf-8"))
     assert set(saved["component_snapshots"]) == {
         "official_calls", "phd_admissions", "life_sciences", "career", "listings",
     }

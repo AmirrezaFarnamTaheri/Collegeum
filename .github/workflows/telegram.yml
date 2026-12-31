@@ -36,7 +36,7 @@ jobs:
       # ref: the branch, not the commit that triggered the run. A run that
       # waited in the queue behind the other workflow must start from the
       # newest data, not from the state before that run.
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           ref: ${{ github.ref_name }}
           fetch-depth: 1
@@ -75,7 +75,7 @@ jobs:
 
       - name: Checkout authoritative private state
         if: ${{ vars.PRIVATE_STATE_REPO != '' }}
-        uses: actions/checkout@v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           repository: ${{ vars.PRIVATE_STATE_REPO }}
           token: ${{ secrets.PRIVATE_STATE_TOKEN }}
@@ -86,7 +86,7 @@ jobs:
         if: ${{ vars.PRIVATE_STATE_REPO != '' }}
         run: python tools/private_state.py restore
 
-      - uses: actions/setup-python@v7
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
         with:
           python-version: "3.12"
 
@@ -147,7 +147,14 @@ jobs:
           fi
           if ! git diff --cached --quiet; then
             git commit -m "chore: checkpoint Telegram inbox and private intents [skip ci]"
-            if ! (git pull --rebase --autostash && git push); then
+            if ! (
+                for attempt in 1 2 3; do
+                  git pull --rebase --autostash || exit 1
+                  git push && exit 0
+                  sleep "$((attempt * 3))"
+                done
+                exit 1
+              ); then
               git rebase --abort 2>/dev/null || true
               echo "::error::Public exports could not be persisted; refusing to send"
               exit 1
@@ -185,7 +192,14 @@ jobs:
             if [ -e data/feedback.enc ]; then git add data/feedback.enc; fi
             if ! git diff --cached --quiet; then
               git commit -m "chore: record private delivery acknowledgements [skip ci]"
-              if ! (git pull --rebase --autostash && git push); then
+              if ! (
+                for attempt in 1 2 3; do
+                  git pull --rebase --autostash || exit 1
+                  git push && exit 0
+                  sleep "$((attempt * 3))"
+                done
+                exit 1
+              ); then
                 git rebase --abort 2>/dev/null || true
                 echo "::error::Cannot commit acknowledgement without conflicts"
                 exit 1

@@ -279,6 +279,9 @@ EXTRACTION_JSON_SCHEMA: dict[str, Any] = {
                 "(e.g. Python, Stata, R, SQL, Julia). Empty if none stated."
             ),
         },
+        "deadline_note": {"type": ["string", "null"]},
+        "degree_note": {"type": ["string", "null"]},
+        "visa_note": {"type": ["string", "null"]},
         "min_degree": {
             "type": ["string", "null"],
             "enum": ["bachelors", "masters", "phd", "unstated", None],
@@ -528,13 +531,18 @@ def parse_salary(
         }
         currencies.add(local_dollar.get((country or "").strip().lower(), "USD"))
     currency = next(iter(currencies)) if len(currencies) == 1 else None
+    # Payment frequency and extra salary installments do not specify a pay unit.
+    period_text = re.sub(
+        r"\b\d+(?:st|nd|rd|th)\s+month\b|\b\d+\s+times\s+(?:a|per)\s+year\b",
+        "", text, flags=re.I,
+    )
     periods = set()
     for pattern, name in [
         (r"\b(?:hour|hourly|hr)\b|p/h", "hour"),
-        (r"\b(?:month|monthly|mo|pcm|mois|monatlich|monat|mese|mensual)\b|p\.m\.", "month"),
+        (r"\b(?:month|monthly|mo|pcm|mois|mensuel|monatlich|monat|mese|mensual)\b|p\.m\.", "month"),
         (r"\b(?:year|yearly|yr|annum|annual|annually|pa)\b|p\.a\.", "year"),
     ]:
-        if re.search(pattern, text, re.I):
+        if re.search(pattern, period_text, re.I):
             periods.add(name)
     period = next(iter(periods)) if len(periods) == 1 else None
     if len(currencies) > 1 or len(periods) > 1:
@@ -560,9 +568,29 @@ def parse_salary(
     if currency and not anchored:
         return (None, None, currency, period)
     selected = [numbers[index]]
+    labelled = re.search(
+        r"\bmin(?:imum)?\s*[:=]?\s*[$€£]\s*([\d,.]+).*?"
+        r"\bmax(?:imum)?\s*[:=]?\s*[$€£]\s*([\d,.]+)", text, re.I,
+    )
+    if labelled:
+        try:
+            lo, hi = (_salary_number(part) for part in labelled.groups())
+        except ValueError:
+            return (None, None, currency, period)
+        if 0 < lo <= hi <= 2_000_000:
+            return (lo, hi, currency, period)
+        return (None, None, currency, period)
     # Accept an adjacent range endpoint, with a repeated currency marker.
     connector = r"\s*(?:-|–|—|to)\s*(?:" + marker + r"\s*)?"
-    if index > 0 and re.fullmatch(
+    if (
+        index + 1 in anchored
+        and re.fullmatch(
+            r"\s*€\s+et\s+", text[numbers[index].end() : numbers[index + 1].start()], re.I
+        )
+        and re.search(r"\bentre\s*$", text[: numbers[index].start()], re.I)
+    ):
+        selected.append(numbers[index + 1])
+    elif index > 0 and re.fullmatch(
         connector, text[numbers[index - 1].end():numbers[index].start()], re.I
     ):
         selected.insert(0, numbers[index - 1])

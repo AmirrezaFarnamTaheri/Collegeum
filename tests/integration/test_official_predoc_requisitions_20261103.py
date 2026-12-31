@@ -118,7 +118,7 @@ def test_registry_drift_fails_before_any_provider_requests(tmp_path: Path):
 def test_probe_workflow_is_main_only_and_makes_no_publication():
     workflow = (
         ROOT / ".github/workflows/verify-official-predoc-requisitions.yml"
-    ).read_text()
+    ).read_text(encoding="utf-8")
     assert "refs/heads/main" in workflow
     assert "tools/probe_official_predoc_requisitions.py" in workflow
     assert "contents: read" in workflow

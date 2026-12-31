@@ -117,7 +117,10 @@ def test_official_call_checkpoint_and_remote_outcome_after_confirmed_send(tmp_pa
         assert (namespace, key, operation, state, message_id) == (
             "calls", call_key(ROW), "initial", "confirmed", 777,
         )
-        assert json.loads(ledger.read_text())["deliveries"][key]["state"] == "confirmed"
+        assert (
+            json.loads(ledger.read_text(encoding="utf-8"))["deliveries"][key]["state"]
+            == "confirmed"
+        )
         trace.append("outcome")
 
     telegram.send_message.side_effect = send_message
@@ -144,8 +147,14 @@ def test_failed_durable_outcome_does_not_erase_local_confirmed_receipt(tmp_path)
             catalog, ledger, telegram, chat_id="@channel", enabled=True, now=NOW,
             reserve_intent=Mock(), record_outcome=unavailable,
         )
-    assert json.loads(ledger.read_text())["deliveries"][call_key(ROW)]["state"] == "confirmed"
-    assert json.loads(ledger.read_text())["deliveries"][call_key(ROW)]["message_id"] == 778
+    assert (
+        json.loads(ledger.read_text(encoding="utf-8"))["deliveries"][call_key(ROW)]["state"]
+        == "confirmed"
+    )
+    assert (
+        json.loads(ledger.read_text(encoding="utf-8"))["deliveries"][call_key(ROW)]["message_id"]
+        == 778
+    )
     assert publish_official_calls(
         catalog, ledger, telegram, chat_id="@channel", enabled=True, now=NOW,
         reserve_intent=Mock(), record_outcome=unavailable,
@@ -164,7 +173,10 @@ def test_uncertain_telegram_response_persists_remote_uncertain_outcome(tmp_path)
         reserve_intent=Mock(), record_outcome=lambda *args: outcomes.append(args),
     ) == 0
     assert outcomes == [("calls", call_key(ROW), "initial", "uncertain", None)]
-    assert json.loads(ledger.read_text())["deliveries"][call_key(ROW)]["state"] == "uncertain"
+    assert (
+        json.loads(ledger.read_text(encoding="utf-8"))["deliveries"][call_key(ROW)]["state"]
+        == "uncertain"
+    )
 
 
 def test_admissions_confirmation_has_durable_outcome_and_correct_operation(tmp_path):

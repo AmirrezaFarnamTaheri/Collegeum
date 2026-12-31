@@ -297,7 +297,7 @@ def test_full_conversation(settings):
     last = edits[-1]["reply_markup"]["inline_keyboard"]
     assert last[0][2]["text"] == "• 📝 1" and last[1][1]["text"] == "• ❌ 2"
     # ❌ also takes it off the public dashboard
-    dashboard = json.loads(Path(settings.dashboard_json).read_text())
+    dashboard = json.loads(Path(settings.dashboard_json).read_text(encoding="utf-8"))
     assert "Predoc in Macroeconomics" not in {r["title"] for r in dashboard["listings"]}
 
 

@@ -182,6 +182,12 @@ class XThreadJournal:
             raise ThreadStateError('No X segment submission to reject')
         return self._update(state, state.ids, False)
 
+    def resolved(self, key: str) -> bool:
+        """A missing journal cannot prove that a pending operation was resolved."""
+        with self._connection() as connection:
+            row = connection.execute('SELECT * FROM x_threads WHERE key=?', (key,)).fetchone()
+            return row is not None and not self._state(row).pending
+
     def resolve(self, key: str, *, post_id: str | None = None,
                 confirmed_not_created: bool = False) -> ThreadState:
         """Record an externally verified outcome; this does not query or write X."""

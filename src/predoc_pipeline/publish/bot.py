@@ -396,7 +396,9 @@ def telegram_sync(
                     "chat": (callback.get("message") or {}).get("chat"),
                 })
                 raw = str(callback.get("data") or "")
-                essential = raw in ("sub:p:stop", "sub:stop:yes", "sub:a:pause")
+                essential = raw in (
+                    "sub:p:stop", "sub:stop:yes", "sub:a:pause", "fav:delete:yes",
+                )
             else:
                 user_id = private_user_id(message)
                 raw = str(message.get("text") or "").strip().split(" ", 1)[0].lower()

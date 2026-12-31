@@ -142,7 +142,7 @@ def test_corrupt_or_unapproved_journal_never_gets_overwritten(tmp_path: Path):
     journal.write_text('{"unexpected":"schema"}')
     with pytest.raises(ValueError):
         record_review(journal, _result(), registry=REGISTRY, method="live_fetch")
-    assert journal.read_text() == '{"unexpected":"schema"}'
+    assert journal.read_text(encoding="utf-8") == '{"unexpected":"schema"}'
     journal.unlink()
     for changes in (
         {"status": "verified"}, {"official_url": PDF + "?changed=1"},

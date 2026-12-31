@@ -444,7 +444,7 @@ class OfficialUniversityScraper(BaseScraper):
             ids = [_text(n) for n in soup.select(".vacancy-header li.custom-filter04 .metadata-text, .vacancy-sticky li.custom-filter04 .metadata-text")]
             if not titles or any(normalize_title(t) != normalize_title(post.title) for t in titles) or not ids or set(ids) != {identity}:
                 raise ValueError("Official Amsterdam advert identity disagrees")
-            sections = soup.select(".vacancy-accordion:has(.accordion-title h2)")
+            sections = [n for n in soup.select(".vacancy-accordion") if n.select_one(".accordion-title h2")]
             subject_nodes = [n for n in sections if _text(_one(n, ".accordion-title h2")).casefold().rstrip("?:") in _AMSTERDAM_DUTIES | _AMSTERDAM_QUALIFICATIONS]
             section_labels = {_text(_one(n, ".accordion-title h2")).casefold().rstrip("?:") for n in subject_nodes}
             if not section_labels & _AMSTERDAM_DUTIES or not section_labels & _AMSTERDAM_QUALIFICATIONS:

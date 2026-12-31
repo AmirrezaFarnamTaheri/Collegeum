@@ -213,7 +213,7 @@ def test_checkpoint_identity_and_provenance_corruption_fails_without_overwrite(t
     path.write_text(original)
     with pytest.raises(ValueError):
         QueryLedger.load(path, "linkedin")
-    assert path.read_text() == original
+    assert path.read_text(encoding="utf-8") == original
 
 
 def test_canonical_query_spelling_and_stored_checkpoints_remain_compatible():

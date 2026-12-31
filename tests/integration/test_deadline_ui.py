@@ -62,7 +62,7 @@ const window = {addEventListener(name,fn) {handlers[name]=fn;}};
         pieces.append('function deadlineRefreshDelay' + page.split(
             'function deadlineRefreshDelay', 1)[1].split('function healthPresentation', 1)[0])
     result = subprocess.run(
-        [shutil.which('node'), '-e', setup + '\n'.join(pieces) + script],
+        [shutil.which('node'), '-'], input=setup + '\n'.join(pieces) + script,
         capture_output=True, check=True, text=True, encoding='utf-8',
         env={**os.environ, 'TZ': 'America/Los_Angeles'},
     )

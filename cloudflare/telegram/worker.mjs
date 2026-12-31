@@ -293,9 +293,10 @@ export class TelegramBot {
     return json({ok: true});
   }
 
-  async deliver(key,method,payload){
+  async deliver(key,method,payload,searchQuery=''){
     const checkpoint = await this.ctx.storage.get(key) || {};
-    const prepared={...checkpoint,stage:'prepared',at:Date.now(),method,payload};
+    const prepared={...checkpoint,stage:'prepared',at:Date.now(),method,payload,
+      ...(searchQuery ? {searchQuery} : {})};
     await this.ctx.storage.put(key,prepared);
     return this.sendPrepared(key,prepared);
   }
@@ -303,7 +304,18 @@ export class TelegramBot {
   async sendPrepared(key,prepared){
     if(prepared.retry_at>Date.now())throw Object.assign(new Error('retry later'),{retryable:true});
     await this.ctx.storage.put(key,{...prepared,stage:'sending'});
-    try{return await this.api(prepared.method,prepared.payload);}
+    try{
+      const result = await this.api(prepared.method,prepared.payload);
+      if (prepared.searchQuery && Number.isSafeInteger(result?.message_id)) {
+        await this.ctx.storage.transaction(async tx => {
+          const at = Date.now();
+          await tx.put(`search:${prepared.payload.chat_id}:${result.message_id}`,
+            {query:prepared.searchQuery,at});
+          await tx.put(key,{stage:'done',at});
+        });
+      }
+      return result;
+    }
     catch(error){
       if(error.retryable){
         await this.ctx.storage.put(key,{...prepared,retry_at:Date.now()+Math.max(1000,error.retryAfter*1000)});
@@ -355,8 +367,13 @@ export class TelegramBot {
       return json({error: 'unsupported subscriber protocol'}, 400);
     if (!subscribers || typeof subscribers !== 'object' || Array.isArray(subscribers) ||
         Object.keys(subscribers).length > 1000 || Object.entries(subscribers).some(([id, member]) =>
-          !/^[1-9]\d{0,15}$/.test(id) || !validPreferences(member)))
+          !/^[1-9]\d{0,15}$/.test(id) || !Number.isSafeInteger(Number(id)) || !validPreferences(member)))
       return json({error: 'invalid subscriber preferences'}, 400);
+    const blocks = payload.delivery_blocks ?? {};
+    if (typeof blocks !== 'object' || Array.isArray(blocks) ||
+        Object.entries(blocks).some(([id, token]) => !Object.hasOwn(subscribers,id) ||
+          !subscribers[id] || typeof token !== 'string' || !/^[a-f0-9]{32}$/.test(token)))
+      return json({error:'invalid delivery block'},400);
     const replaced = await this.ctx.storage.transaction(async tx => {
       const previous = await tx.get('snapshot_at');
       if (previous && Date.parse(previous) > Date.parse(payload.generated_at)) return false;
@@ -391,7 +408,32 @@ export class TelegramBot {
         for (const [id, member] of Object.entries(subscribers)) await tx.put(`subscriber:${id}`, member);
         await tx.put('subscribers_initialized', true);
       }
-      return true;
+      const profiles = {}, resumed = {};
+      for (const [key, member] of await tx.list({prefix:'subscriber:'})) {
+        const id = key.slice('subscriber:'.length);
+        // The next encrypted backup without this ID acknowledges the deletion.
+        // Until then the importer must receive an explicit null, never an omission.
+        if (member === null && payload.subscriber_protocol === 1 &&
+            payload.subscribers && !Object.hasOwn(subscribers,id)) {
+          await tx.delete(key);
+          continue;
+        }
+        const blockKey = `delivery_block:${id}`;
+        if (member && blocks[id]) {
+          if (await tx.get(blockKey) !== blocks[id]) {
+            // Apply each 403 once. Only the user's later Resume can unpause it.
+            member.paused = true;
+            await tx.put(key,member);
+            await tx.put(blockKey,blocks[id]);
+          } else if (!member.paused) resumed[id] = blocks[id];
+        }
+        profiles[id] = member;
+      }
+      if (payload.delivery_blocks) {
+        for (const key of (await tx.list({prefix:'delivery_block:'})).keys())
+          if (!blocks[key.slice('delivery_block:'.length)]) await tx.delete(key);
+      }
+      return {profiles,resumed};
     });
     if (!replaced) return json({error:'snapshot is older than the stored inventory'},409);
     this.cachedDataset = null;
@@ -403,8 +445,6 @@ export class TelegramBot {
     });
     const marks = Object.fromEntries([...(await this.ctx.storage.list({prefix: "mark:"}))]
       .map(([key, value]) => [key.slice(5), value]));
-    const profiles = Object.fromEntries([...(await this.ctx.storage.list({prefix: 'subscriber:'}))]
-      .map(([key, value]) => [key.slice('subscriber:'.length), value]));
     const favorites = {};
     for (const [key, value] of await this.ctx.storage.list({prefix:'favorite:'})) {
       const [, user, prefix] = key.split(':');
@@ -412,7 +452,7 @@ export class TelegramBot {
       (favorites[user] ||= {})[prefix] = value.saved_at;
     }
     return json({marks, favorites, snapshot_at: payload.generated_at,
-      subscriber_protocol: 1, subscribers: profiles});
+      subscriber_protocol: 1, subscribers: replaced.profiles, delivery_resumed: replaced.resumed});
   }
 
   async api(method, payload) {
@@ -692,7 +732,8 @@ export class TelegramBot {
         if (claim.favorite_mutation_applied) return;
         const all = await tx.list({prefix:`favorite:${id}:`});
         for (const key of all.keys()) await tx.delete(key);
-        await tx.put(`subscriber:${id}`,null);
+        if (await tx.get(`subscriber:${id}`)) await tx.put(`subscriber:${id}`,null);
+        await tx.delete(`delivery_block:${id}`);
         await tx.delete(`page_size:${id}`);
         await tx.delete(`match_window:${id}`);
         await tx.put(updateKey, {...claim, favorite_mutation_applied:true});
@@ -733,7 +774,19 @@ export class TelegramBot {
     kind = aliases[kind] || kind;
     const naturalQuestion = !word.startsWith('/') && kind !== 'ask' && !VIEWS.has(kind) && !['menu','help','more','tracking'].includes(kind);
     if (kind === 'forget') {
-      await this.ctx.storage.delete(`query:${message.chat.id}`);
+      await this.ctx.storage.transaction(async tx => {
+        const claim = await tx.get(updateKey) || {};
+        if (claim.forgotten) return;
+        // Fence the durable inbox too. A queued alarm or a slow provider may
+        // finish after this update, even after the Worker has restarted.
+        for (const [key, pending] of await tx.list({prefix:'update:'})) {
+          const request = pending.update?.message;
+          if (request?.chat?.id === message.chat.id && aiQuestion(request) !== null)
+            await tx.put(key, {...pending, contextCancelled:true});
+        }
+        await tx.delete(`query:${message.chat.id}`);
+        await tx.put(updateKey,{...claim,forgotten:true});
+      });
       await this.deliver(updateKey,'sendMessage', {chat_id:message.chat.id, text:'Your AI follow-up context is cleared. Rate limits still apply.'});
       return;
     }
@@ -756,10 +809,8 @@ export class TelegramBot {
     if (!VIEWS.has(kind) && !["menu", "help", "more", "tracking"].includes(kind)) kind = "help";
     const query = kind === "search" ? words.join(" ").slice(0, 160) : "";
     const content = await this.render(kind, 0, query, message.chat.id);
-    const result = await this.deliver(updateKey,"sendMessage", {chat_id: message.chat.id, ...content, parse_mode: "HTML",
-      link_preview_options: {is_disabled: true}});
-    if (kind === "search" && query && Number.isSafeInteger(result?.message_id))
-      await this.ctx.storage.put(`search:${message.chat.id}:${result.message_id}`, {query,at:Date.now()});
+    await this.deliver(updateKey,"sendMessage", {chat_id: message.chat.id, ...content, parse_mode: "HTML",
+      link_preview_options: {is_disabled: true}},query);
   }
 
   async callback(callback,updateKey) {

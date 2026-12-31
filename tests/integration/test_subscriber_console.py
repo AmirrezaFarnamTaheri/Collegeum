@@ -108,6 +108,90 @@ def test_command_storm_cannot_block_later_unsubscribe(tmp_path):
     assert load_chat_state(cfg.telegram_state_path)["offset"] == MAX_COMMANDS_PER_SYNC + 20
 
 
+def test_delete_confirmation_survives_polling_throttle(tmp_path):
+    from predoc_pipeline.publish.bot import MAX_COMMANDS_PER_SYNC
+
+    cfg = settings(tmp_path)
+    store = FeedbackStore.from_settings(cfg)
+    store.toggle_subscription(101, "topics", "predoc")
+    store.save()
+    updates = [
+        *[message(i, 101, "/settings") for i in range(1, MAX_COMMANDS_PER_SYNC + 2)],
+        message(MAX_COMMANDS_PER_SYNC + 2, 101, "/delete"),
+        tap(MAX_COMMANDS_PER_SYNC + 3, 101, "fav:delete:yes"),
+    ]
+    result = run(cfg, API(updates))
+    assert result["throttled"] > 0
+    assert result["failed"] == 0
+    assert FeedbackStore.from_settings(cfg).subscriber(101) is None
+
+
+def test_webhook_block_preserves_receipts_until_explicit_resume(tmp_path, monkeypatch):
+    from predoc_pipeline.publish.cloud import sync_cloud
+
+    cfg = settings(tmp_path)
+    cfg.telegram_webhook_enabled = True
+    cfg.telegram_worker_url = "https://example.org"
+    cfg.telegram_worker_sync_token = "test"
+    store = FeedbackStore.from_settings(cfg)
+    store.toggle_subscription(101, "topics", "predoc")
+    store.reserve_delivery(101, "academic:already")
+    store.finish_delivery(101, "academic:already", message_id=22)
+    store.reserve_delivery(101, "academic:new")
+    store.save()
+    batch = tmp_path / "batch.json"
+    batch.write_text(json.dumps([{"chat_id": "101", "key": "academic:new", "text": "Hi"}]),
+                     encoding="utf-8")
+    with httpx.Client(transport=httpx.MockTransport(lambda req: httpx.Response(403))) as client:
+        send_batch(cfg, path=batch, client=client, sleep=lambda _: None)
+    member = FeedbackStore.from_settings(cfg).subscriber(101)
+    token = member["delivery_block"]
+    assert member["deliveries"]["academic:new"]["status"] == 403
+    resume = False
+
+    def worker(request):
+        body = json.loads(request.content)
+        assert body["delivery_blocks"] == {"101": token}
+        return httpx.Response(200, json={
+            "subscriber_protocol": 1, "marks": {}, "subscribers": body["subscribers"],
+            "delivery_resumed": body["delivery_blocks"] if resume else {},
+        })
+
+    with httpx.Client(transport=httpx.MockTransport(worker)) as client:
+        sync_cloud(cfg, http_client=client)
+        monkeypatch.setattr("predoc_pipeline.publish.private_delivery.matching",
+                            lambda *_: [{"key": "academic:other"}])
+        assert plan_batch(cfg, path=batch) == 0
+        resume = True
+        sync_cloud(cfg, http_client=client)
+    member = FeedbackStore.from_settings(cfg).subscriber(101)
+    assert "delivery_block" not in member
+    assert member["deliveries"]["academic:already"]["message_id"] == 22
+
+
+def test_full_webhook_turnover_reclaims_slots_before_adding_members(tmp_path, monkeypatch):
+    from predoc_pipeline.publish import feedback
+    from predoc_pipeline.publish.cloud import sync_cloud
+
+    monkeypatch.setattr(feedback, "MAX_SUBSCRIBERS", 1)
+    cfg = settings(tmp_path)
+    cfg.telegram_worker_url = "https://example.org"
+    cfg.telegram_worker_sync_token = "test"
+    store = FeedbackStore.from_settings(cfg)
+    store.toggle_subscription(101, "topics", "predoc")
+    store.save()
+
+    def worker(request):
+        member = json.loads(request.content)["subscribers"]["101"]
+        return httpx.Response(200, json={
+            "subscriber_protocol": 1, "marks": {}, "subscribers": {"102": member, "101": None},
+        })
+
+    with httpx.Client(transport=httpx.MockTransport(worker)) as client:
+        sync_cloud(cfg, http_client=client)
+    assert list(FeedbackStore.from_settings(cfg).subscribers) == ["102"]
+
+
 def test_private_subscription_and_replay_isolation(tmp_path):
     cfg = settings(tmp_path)
     api = API([message(1, 101, "/start"), tap(2, 101, "sub:t:predoc"),
@@ -1685,3 +1769,43 @@ def test_subscription_home_does_not_claim_active_alerts_without_any_topic():
     paused, _ = menu({"topics": {"predoc": "2026-10-15T00:00:00Z"},
                       "scopes": {}, "paused": True})
     assert "🔔 Paused" in paused
+
+
+def test_saved_reminder_is_opt_in_and_checked_again_before_delivery(tmp_path):
+    from predoc_pipeline import state
+    from predoc_pipeline.core.urls import url_hash
+
+    cfg = settings(tmp_path)
+    now = datetime.now(UTC)
+    url = "https://example.edu/vacancy"
+    key = url_hash(url)
+    row = {
+        "id": 1, "url_hash": key, "title": "Predoctoral research assistant",
+        "source": "feeds", "source_url": url, "apply_url": url,
+        "institution": "University", "country": "France", "city": "Paris",
+        "first_seen_at": (now - timedelta(days=30)).isoformat(),
+        "published_at": (now - timedelta(days=29)).isoformat(),
+        "last_seen_at": now.isoformat(), "last_verified_at": now.isoformat(),
+        "status": "published", "summary": "Economics research assistant",
+        "deadline": (now + timedelta(hours=12)).isoformat(),
+        "closed_at": None, "expired_at": None, "missing_404_at": None,
+    }
+    state._write_lines([row], cfg.state_path)
+    store = FeedbackStore.from_settings(cfg)
+    store.set_topics_group(101, "academic", True)
+    store.add_favorite(101, key[:16])
+    store.save()
+    path = tmp_path / "reminders.json"
+    assert plan_batch(cfg, path=path) == 0
+    store.set_delivery_preference(101, "reminders", True)
+    store.save()
+    assert plan_batch(cfg, path=path) == 1
+    reserved = json.loads(path.read_text("utf8"))[0]["key"]
+    assert reserved.startswith("reminder:24h:")
+    row["deadline"] = (now + timedelta(days=7)).isoformat()
+    state._write_lines([row], cfg.state_path)
+    api = API()
+    with httpx.Client(transport=httpx.MockTransport(api.handler)) as client:
+        assert send_batch(cfg, path=path, client=client)["sent"] == 0
+    assert not api.sent()
+    assert reserved not in FeedbackStore.from_settings(cfg).subscriber(101)["deliveries"]

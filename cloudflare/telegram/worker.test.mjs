@@ -43,6 +43,90 @@ function bot() {
 }
 const snapshot = {listings: [record], marks: {}, generated_at: new Date().toISOString()};
 
+test('only active subscribers take slots and the next backup compacts deletions', async () => {
+  const instance = bot();
+  const seed = {...snapshot, subscriber_protocol:1, subscribers:{}};
+  await instance.fetch(post('/sync',seed));
+  const storage = instance.ctx.storage;
+  const message = {chat:{id:2000,type:'private'},from:{id:2000},message_id:1};
+  const tap = (id,data) => instance.fetch(post('/webhook',{update_id:id,
+    callback_query:{id:String(id),from:message.from,message,data}}));
+  await tap(11,'fav:delete:yes');
+  assert.equal(await storage.get('subscriber:2000'),undefined);
+  for (let id=1; id<=1000; id++) await storage.put('subscriber:'+id,null);
+  await tap(12,'sub:t:predoc');
+  assert.ok((await storage.get('subscriber:2000')).topics.predoc);
+  const restarted = new TelegramBot({storage},env);
+  const result = await (await restarted.fetch(post('/sync',seed))).json();
+  assert.deepEqual(Object.keys(result.subscribers),['2000']);
+  assert.equal((await storage.list({prefix:'subscriber:'})).size,1);
+});
+
+test('403 blocks survive sync retries until explicit resume of the same block', async () => {
+  const instance = bot();
+  const seed = {...snapshot, subscriber_protocol:1, subscribers:{}};
+  const sync = async payload => (await instance.fetch(post('/sync',payload))).json();
+  await sync(seed);
+  const message = {chat:{id:999,type:'private'},from:{id:999},message_id:1};
+  await instance.fetch(post('/webhook',{update_id:11,callback_query:{id:'11',from:message.from,
+    message,data:'sub:t:predoc'}}));
+  const payload = {...seed,subscribers:(await sync(seed)).subscribers,delivery_blocks:{999:'a'.repeat(32)}};
+  assert.equal((await sync(payload)).subscribers[999].paused,true);
+  assert.deepEqual((await sync(payload)).delivery_resumed,{});
+  await instance.fetch(post('/webhook',{update_id:12,message:{...message,text:'/resume'}}));
+  assert.deepEqual((await sync(payload)).delivery_resumed,payload.delivery_blocks);
+  assert.equal((await sync({...payload,delivery_blocks:{999:'b'.repeat(32)}})).subscribers[999].paused,true);
+});
+
+test('retrying a prepared search restores pagination by sent message ID', async () => {
+  const instance = bot();
+  await instance.fetch(post('/sync',snapshot));
+  instance.api = async () => {throw Object.assign(new Error('limited'),{retryable:true,retryAfter:1});};
+  await instance.fetch(post('/webhook',{update_id:99,message:{chat:{id:42},text:'/search economics'}}));
+  const storage = instance.ctx.storage;
+  const saved = await storage.get('update:99');
+  assert.equal(saved.stage,'prepared');
+  await storage.put('update:99',{...saved,retry_at:0});
+  instance.api = async () => ({message_id:21});
+  await instance.alarm();
+  assert.equal((await storage.get('search:42:21')).query,'economics');
+  assert.equal((await storage.get('update:99')).stage,'done');
+});
+
+test('forget fences both queued and in-flight context writes', async () => {
+  const instance = bot();
+  instance.env = {...env,OPENROUTER_API_KEY:'offline-key'};
+  await instance.fetch(post('/sync',snapshot));
+  const send = (id,text) => instance.fetch(post('/webhook',{update_id:id,message:{chat:{id:42},text}}));
+  let release, entered, calls=0;
+  const gate = new Promise(resolve => {release=resolve;});
+  const started = new Promise(resolve => {entered=resolve;});
+  const original = globalThis.fetch;
+  globalThis.fetch = async () => {
+    calls++;
+    entered();
+    await gate;
+    return Response.json({choices:[{message:{tool_calls:[{
+      function:{name:'query_database',arguments:'{"action":"count"}'}
+    }]}}]});
+  };
+  try {
+    await send(10,'/ask Count roles');
+    const slow = instance.alarm();
+    await started;
+    await send(11,'/ask Count open roles');
+    await send(12,'/forget');
+    release();
+    await slow;
+    await instance.alarm();
+    assert.equal(await instance.ctx.storage.get('query:42'),undefined);
+    assert.equal(calls,1);
+    await send(13,'/ask Count roles');
+    await instance.alarm();
+    assert.ok(await instance.ctx.storage.get('query:42'));
+  } finally {release();globalThis.fetch=original;}
+});
+
 test('subscriber preferences respond immediately and stale sync cannot undo unsubscribe', async () => {
   const instance = bot();
   const seed = {...snapshot, subscriber_protocol: 1, subscribers: {}};

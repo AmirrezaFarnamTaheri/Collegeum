@@ -70,7 +70,7 @@ def read_journal(path: str | Path) -> list[dict[str, Any]]:
     if not file.exists():
         return []
     out: list[dict[str, Any]] = []
-    for number, line in enumerate(file.read_text(encoding="utf-8").splitlines(), 1):
+    for number, line in enumerate(file.read_text(encoding="utf-8").split("\n"), 1):
         line = line.strip()
         if not line:
             continue
@@ -231,8 +231,14 @@ def _public_application_url(
 
 def _public_record(row: Any) -> dict[str, Any]:
     from .core.official_vacancy import load_official_evidence
+    from .core.output_quality import display_institution
 
     get = row.__getitem__ if hasattr(row, "keys") else row.get
+    apply_url = _public_application_url(get("apply_url"), get("source_url"))
+    alternatives = list(dict.fromkeys(
+        link for link in json.loads(get("alternate_sources") or "[]")
+        if isinstance(link, str) and link and link != apply_url
+    ))
     salary_raw = _row_value(row, "salary_raw")
     if salary_raw:
         salary_min, salary_max, salary_currency, salary_period = parse_salary(
@@ -262,25 +268,27 @@ def _public_record(row: Any) -> dict[str, Any]:
     return {
         "id": int(get("id")),
         "title": get("title"),
-        "institution": get("institution"),
+        "institution": display_institution(get("institution")),
         "principal_investigator": get("principal_investigator"),
         "country": get("country") or "",
         "city": get("city"),
         "is_remote": bool(get("is_remote")),
         "duration_years": get("duration_years"),
         "deadline": deadline,
+        "previous_deadline": _row_value(row, "previous_deadline"),
+        "deadline_changed_at": _row_value(row, "deadline_changed_at"),
         "days_left": days_left,
         "disciplines": json.loads(get("disciplines") or "[]"),
         "visa": get("visa_sponsorship_status"),
         "summary": get("summary") or "",
         "language": get("language") or "en",
-        "apply_url": _public_application_url(get("apply_url"), get("source_url")),
+        "apply_url": apply_url,
         "source_url": get("source_url"),
         "confidence": round(float(get("confidence") or 0), 3),
         "first_seen_at": get("first_seen_at"),
         "deadline_note": _row_value(row, "deadline_note"),
         "visa_note": _row_value(row, "visa_note"),
-        "alternate_sources": json.loads(get("alternate_sources") or "[]"),
+        "alternate_sources": alternatives,
         "salary_min": salary_min,
         "salary_max": salary_max,
         "salary_currency": salary_currency,
@@ -299,7 +307,9 @@ def _public_record(row: Any) -> dict[str, Any]:
 
 def _web_rows(db: Any, hidden: set[str], router: Any | None) -> list[Any]:
     """Active listings for the website: hidden ones out, Telegram-only ones out."""
-    return [
+    from .core.urls import inomics_vacancy_identity
+
+    rows = [
         row
         for row in db.active_listings()
         if row["url_hash"] not in hidden
@@ -311,6 +321,16 @@ def _web_rows(db: Any, hidden: set[str], router: Any | None) -> list[Any]:
         and not authentication_page_text(row["summary"])
         and (router is None or router.channel_for_row(row) == "web")
     ]
+    seen: set[str] = set()
+    visible = []
+    for row in rows:
+        key = inomics_vacancy_identity(row["apply_url"] or row["source_url"])
+        if key:
+            if key in seen:
+                continue
+            seen.add(key)
+        visible.append(row)
+    return visible
 
 
 def export_dashboard(
@@ -413,6 +433,9 @@ def export_health(
         return value if moment is not None and moment <= utcnow() else None
 
     previous_sources = previous.get("sources") or {}
+    historical = previous.get("historical_sources")
+    if isinstance(historical, dict) and isinstance(previous_sources, dict):
+        previous_sources = {**historical, **previous_sources}
     if isinstance(previous_sources, dict):
         for name, entry in sources.items():
             old = previous_sources.get(name)
@@ -430,7 +453,14 @@ def export_health(
         "runs": runs,
         "status": status,
         "source_summary": summary,
-        "sources": sources,
+        "sources": {
+            name: entry for name, entry in sources.items()
+            if name in latest.get("source_stats", {})
+        },
+        "historical_sources": {
+            name: entry for name, entry in sources.items()
+            if name not in latest.get("source_stats", {})
+        },
         "llm_usage": db.export_llm_usage(),
         "last_successful_run_at": last_success or previous_success(
             previous.get("last_successful_run_at")

@@ -118,7 +118,12 @@ def test_export_retry_restores_journal_on_fresh_runner(settings):
     fake = FakeTelegram([])
     summary = run_sync(settings, fake)
     assert summary['failed'] == 0
-    assert json.loads(Path(settings.telegram_state_path).read_text())['exports_pending'] is False
+    assert (
+        json.loads(Path(settings.telegram_state_path).read_text(encoding="utf-8"))[
+            "exports_pending"
+        ]
+        is False
+    )
     assert len(rows_of(settings)) == 5
 
 

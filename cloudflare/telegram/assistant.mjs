@@ -120,6 +120,8 @@ export async function reservePublic(instance, userId, owner, updateKey) {
 
 export async function ask(instance, question, userId, owner, admitted = false, updateKey) {
   const prepared=updateKey?await instance.ctx.storage.get(updateKey):null;
+  const cleared = 'Your earlier question was cancelled when you cleared your AI context.';
+  if(prepared?.contextCancelled)return cleared;
   if(prepared?.ai_result)return prepared.ai_result;
   if (!question.trim()) return '📚 Try /ask Which economics roles close this month?';
   if (question.length > 1000) return 'Please keep your database question under 1,000 characters.';
@@ -175,16 +177,22 @@ export async function ask(instance, question, userId, owner, admitted = false, u
     if (query.action === 'refuse') return refusal;
     const {rows,marks} = await instance.dataset(owner);
     const result = queryRecords(query,rows,owner ? marks : new Map(),owner);
-    await storage.put(`query:${userId}`,{query,at:now});
+    const answer=renderAnswer(query,result,await storage.get('snapshot_at'));
+    if (updateKey) {
+      const stored = await storage.transaction(async tx=>{
+        const claim=await tx.get(updateKey);
+        if (!claim || claim.contextCancelled) return false;
+        await tx.put(`query:${userId}`,{query,at:now});
+        await tx.put(updateKey,{...claim,ai_result:answer});
+        return true;
+      });
+      if (!stored) return cleared;
+    } else await storage.put(`query:${userId}`,{query,at:now});
     const histories = await storage.list({prefix:'query:'});
     if (histories.size > 500) {
       const oldest = [...histories].sort((a,b) => a[1].at - b[1].at).slice(0,histories.size-500);
       await storage.delete(oldest.map(([k]) => k));
     }
-    const answer=renderAnswer(query,result,await storage.get('snapshot_at'));
-    if(updateKey)await storage.transaction(async tx=>{
-      const claim=await tx.get(updateKey);await tx.put(updateKey,{...claim,ai_result:answer});
-    });
     return answer;
   } catch { return refusal; }
 }

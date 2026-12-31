@@ -151,7 +151,7 @@ def test_today_date_only_career_deadline_remains_eligible():
 
 
 def test_dashboard_labels_linkedin_discovery_as_unverified():
-    page = (Path(__file__).resolve().parents[2] / "docs/index.html").read_text()
+    page = (Path(__file__).resolve().parents[2] / "docs/index.html").read_text(encoding="utf-8")
     assert "LinkedIn source · Availability unverified" in page
 
 

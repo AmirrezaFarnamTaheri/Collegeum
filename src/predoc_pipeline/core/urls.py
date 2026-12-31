@@ -84,6 +84,25 @@ def _normalise_host(host: str, *, strip_www: bool = True) -> str:
     return host
 
 
+def inomics_vacancy_identity(url: str) -> str | None:
+    """An INOMICS job keeps its numeric ID when the title slug changes."""
+    try:
+        parts = urlsplit(url)
+        if (parts.scheme not in {"https", "http"} or parts.username is not None
+                or parts.port is not None
+                or parts.hostname not in {"inomics.com", "www.inomics.com"}):
+            return None
+        match = re.fullmatch(r"/job/[a-zA-Z0-9-]+-([0-9]{6,})/?", parts.path)
+        return f"inomics:job:{match[1]}" if match else None
+    except ValueError:
+        return None
+
+
+def publication_identity(url: str) -> str:
+    """Provider identities are separate from durable URL hashes and bookmarks."""
+    return inomics_vacancy_identity(url) or canonicalize_url(url)
+
+
 def euraxess_vacancy_identity(url: str) -> str | None:
     """Stable numeric identity; never use this rewritten URL for navigation."""
     if not isinstance(url, str) or not url or len(url) > 1024 or any(

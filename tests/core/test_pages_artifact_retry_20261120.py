@@ -9,7 +9,7 @@ def test_pages_deploy_retries_a_failed_metadata_lookup_once_after_delay():
     assert "steps.deployment.outcome == 'failure'" in workflow
     assert "sleep 20" in workflow
     assert "id: deployment_retry" in workflow
-    assert workflow.count("uses: actions/deploy-pages@v5") == 2
+    assert workflow.count("uses: actions/deploy-pages@") == 2
 
 
 def test_pages_retry_preserves_successful_deployment_url_and_security_guards():
@@ -22,3 +22,13 @@ def test_pages_retry_preserves_successful_deployment_url_and_security_guards():
     assert "contents: read" in workflow
     assert "pages: write" in workflow
     assert "id-token: write" in workflow
+
+
+def test_every_remote_action_uses_an_immutable_commit():
+    import re
+    from pathlib import Path
+
+    for path in Path(".github/workflows").glob("*.yml"):
+        for spec in re.findall(r"(?m)^\s*(?:- )?uses: (\S+)", path.read_text("utf8")):
+            if not spec.startswith("./"):
+                assert re.fullmatch(r"[\w./-]+@[0-9a-f]{40}", spec), (path, spec)

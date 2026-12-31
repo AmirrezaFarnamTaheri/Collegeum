@@ -154,7 +154,12 @@ def test_dangling_symlink_cannot_masquerade_as_missing_health_input(
     root = checkpoint_files
     target = root / file_path
     target.unlink()
-    target.symlink_to(root / "absent-institutional-file.json")
+    try:
+        target.symlink_to(root / "absent-institutional-file.json")
+    except OSError as exc:
+        if getattr(exc, "winerror", None) != 1314:
+            raise
+        pytest.skip("Windows symlink privilege unavailable")
     health = root / "docs/data/health.json"
     before = health.read_bytes()
     with pytest.raises(ValueError, match="Untrusted|symlink"):

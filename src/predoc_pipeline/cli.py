@@ -47,8 +47,8 @@ def _settings() -> Settings:
 
 @app.command()
 def run(
-    dry_run: bool = typer.Option(
-        False, help="Ingest and gate, but call no model and send nothing."
+    dry_run: bool | None = typer.Option(
+        None, help="Ingest and gate, but call no model and send nothing."
     ),
     only: str | None = typer.Option(
         None,
@@ -65,10 +65,16 @@ def run(
     from .pipeline import run as run_pipeline
 
     settings = _settings()
+    if not Path(settings.sources_config).is_file():
+        raise typer.BadParameter(
+            f"Missing registry {settings.sources_config}. Run from a checkout or unpack "
+            "the matching source distribution with its config directory."
+        )
     only_set = {s.strip() for s in only.split(",")} if only else None
     try:
         stats = run_pipeline(
-            settings, only_sources=only_set, dry_run=dry_run, limit=limit,
+            settings, only_sources=only_set, limit=limit,
+            dry_run=settings.dry_run if dry_run is None else dry_run,
             sync_telegram=sync_private,
         )
     except Exception as exc:  # pragma: no cover - top-level safety net

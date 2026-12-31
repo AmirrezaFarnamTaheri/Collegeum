@@ -105,7 +105,9 @@ def test_official_get_keys_form_reflects_requested_search_value():
 def test_official_form_field_probe_is_main_only_and_does_not_deploy():
     from pathlib import Path
     root = Path(__file__).resolve().parents[2]
-    workflow = (root / ".github/workflows/probe-euraxess-search-parameters.yml").read_text()
+    workflow = (root / ".github/workflows/probe-euraxess-search-parameters.yml").read_text(
+        encoding="utf-8"
+    )
     assert "refs/heads/main" in workflow
     assert "tools/probe_euraxess_query_parameters.py" in workflow
     assert "--output" in workflow

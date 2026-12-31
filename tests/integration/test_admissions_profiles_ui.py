@@ -284,7 +284,7 @@ assert.doesNotMatch(card, /<script>|<img|javascript:|Unsafe link/);
 """)
 
     def test_production_funding_is_not_carried_to_another_intake(self):
-        public = json.loads((ROOT / "docs/data/phd_admissions.json").read_text())
+        public = json.loads((ROOT / "docs/data/phd_admissions.json").read_text(encoding="utf-8"))
         run_admissions("phdAdmissions = " + json.dumps(public["programmes"]) + ";\n" + """
 const scoped = phdAdmissions.filter(programme => programme.admissions_profile?.claims?.some(
   item => item.field === 'funding.type' && item.scope?.intake === '2027'));

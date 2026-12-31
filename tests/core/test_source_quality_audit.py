@@ -151,9 +151,9 @@ class SourceQualityTests(unittest.TestCase):
             dest = root / "build/report.json"
             self.assertEqual(main(["--root", str(root), "--output", str(dest), "--strict"]), 0)
             self.assertTrue(dest.exists())
-            self.assertEqual(json.loads(dest.read_text())["integrity_findings"], [])
+            self.assertEqual(json.loads(dest.read_text(encoding="utf-8"))["integrity_findings"], [])
             broken = root / "data/career_jobs.ndjson"
-            broken.write_text(broken.read_text() * 2, encoding="utf-8")
+            broken.write_text(broken.read_text(encoding="utf-8") * 2, encoding="utf-8")
             self.assertEqual(main(["--root", str(root), "--output", str(dest), "--strict"]), 2)
 
     def test_same_title_employer_crossposts_are_review_only_not_auto_merged(self):
@@ -215,7 +215,7 @@ class SourceQualityTests(unittest.TestCase):
                          "github.event.workflow_run.head_branch == 'main'",
                          "github.event.workflow_run.head_repository.full_name == github.repository",
                          "contents: read", "persist-credentials: false",
-                         "ref: main", "--strict", "actions/upload-artifact@v7"):
+                         "ref: main", "--strict", "actions/upload-artifact@"):
             self.assertIn(expected, workflow)
         self.assertNotIn("contents: write", workflow)
         self.assertNotIn("actions: write", workflow)

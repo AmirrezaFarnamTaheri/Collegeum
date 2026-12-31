@@ -158,30 +158,6 @@
             }
           },
           {
-            "field": "tests.gre",
-            "value": "required",
-            "label": "In admission group 2, all applicants are required to have taken either the Graduate Management Admission Test (GMAT) or the Graduate Records Examination (GRE) .",
-            "scope": {},
-            "evidence": {
-              "url": "https://www.aalto.fi/en/study-options/aalto-doctoral-programme-in-business-economics-and-finance",
-              "excerpt": "In admission group 2, all applicants are required to have taken either the Graduate Management Admission Test (GMAT) or the Graduate Records Examination (GRE) .",
-              "checked_at": "2026-12-21T07:52:28Z",
-              "kind": "official_public"
-            }
-          },
-          {
-            "field": "tests.gmat",
-            "value": "required",
-            "label": "In admission group 2, all applicants are required to have taken either the Graduate Management Admission Test (GMAT) or the Graduate Records Examination (GRE) .",
-            "scope": {},
-            "evidence": {
-              "url": "https://www.aalto.fi/en/study-options/aalto-doctoral-programme-in-business-economics-and-finance",
-              "excerpt": "In admission group 2, all applicants are required to have taken either the Graduate Management Admission Test (GMAT) or the Graduate Records Examination (GRE) .",
-              "checked_at": "2026-12-21T07:52:28Z",
-              "kind": "official_public"
-            }
-          },
-          {
             "field": "eligibility.degree",
             "value": "master",
             "label": "*Applicants who have graduated with a Master's degree from Aalto University or Aalto’s predecessors are only required to submit their transcript of records, not their degree certificate.",
@@ -4177,18 +4153,6 @@
             "evidence": {
               "url": "https://www.lsu.edu/business/economics/phd-economics.php",
               "excerpt": "References: Three letters of recommendation should be submitted.",
-              "checked_at": "2026-12-27T10:20:16Z",
-              "kind": "official_public"
-            }
-          },
-          {
-            "field": "fees.waiver",
-            "value": "Application Fee: This fee is charged by the graduate school, and thus cannot be waived by the department.",
-            "label": "Application Fee: This fee is charged by the graduate school, and thus cannot be waived by the department.",
-            "scope": {},
-            "evidence": {
-              "url": "https://www.lsu.edu/business/economics/phd-economics.php",
-              "excerpt": "Application Fee: This fee is charged by the graduate school, and thus cannot be waived by the department.",
               "checked_at": "2026-12-27T10:20:16Z",
               "kind": "official_public"
             }
@@ -9840,18 +9804,6 @@
               "checked_at": "2026-12-27T19:52:17Z",
               "kind": "official_public"
             }
-          },
-          {
-            "field": "fees.waiver",
-            "value": "This application fee cannot be waived.",
-            "label": "This application fee cannot be waived.",
-            "scope": {},
-            "evidence": {
-              "url": "https://www.uoguelph.ca/programs/lang/phd-economics",
-              "excerpt": "This application fee cannot be waived.",
-              "checked_at": "2026-12-27T19:52:17Z",
-              "kind": "official_public"
-            }
           }
         ],
         "deadlines": [],
@@ -11527,18 +11479,6 @@
             }
           },
           {
-            "field": "tests.gre",
-            "value": "not_required",
-            "label": "The GRE cannot be waived.",
-            "scope": {},
-            "evidence": {
-              "url": "https://business.unl.edu/graduate-programs/phd-programs/phd-economics/",
-              "excerpt": "The GRE cannot be waived.",
-              "checked_at": "2026-12-27T20:59:57Z",
-              "kind": "official_public"
-            }
-          },
-          {
             "field": "tests.english",
             "value": "required",
             "label": "The minimum TOEFL score required is 550 (paper version), 213 (computer-based test) or 80 (iBT test) or 6.5 on the IELTS.",
@@ -11570,18 +11510,6 @@
             "evidence": {
               "url": "https://business.unl.edu/graduate-programs/phd-programs/phd-economics/",
               "excerpt": "Assistantships provide a full tuition waiver, stipend for up to four years and medical insurance.",
-              "checked_at": "2026-12-27T20:59:57Z",
-              "kind": "official_public"
-            }
-          },
-          {
-            "field": "fees.waiver",
-            "value": "The application fee cannot be waived.",
-            "label": "The application fee cannot be waived.",
-            "scope": {},
-            "evidence": {
-              "url": "https://business.unl.edu/graduate-programs/phd-programs/phd-economics/",
-              "excerpt": "The application fee cannot be waived.",
               "checked_at": "2026-12-27T20:59:57Z",
               "kind": "official_public"
             }
@@ -13044,18 +12972,6 @@
             "evidence": {
               "url": "https://haslam.utk.edu/economics/phd/",
               "excerpt": "Therefore, all information submitted with the application – including three recommendation letters, completed coursework, research interests, research experience, GRE scores, writing skills and programming ability – carry significant weight in admission decisions.",
-              "checked_at": "2026-12-28T00:59:22Z",
-              "kind": "official_public"
-            }
-          },
-          {
-            "field": "eligibility.degree",
-            "value": "master",
-            "label": "Master’s Degree Not required",
-            "scope": {},
-            "evidence": {
-              "url": "https://haslam.utk.edu/economics/phd/",
-              "excerpt": "Master’s Degree Not required",
               "checked_at": "2026-12-28T00:59:22Z",
               "kind": "official_public"
             }

@@ -944,6 +944,12 @@ def _publish_to_x(
         return cast(str, tweet_id)
     except Exception as exc:
         stats.errors += 1
+        retry = "deferred"
+        if getattr(exc, "uncertain", False):
+            retry = "uncertain"
+        elif getattr(exc, "permanent", False):
+            retry = "permanent"
+        db.record_x_attempt(listing_id, retry, getattr(exc, "reset_ts", None))
         db.log_dlq(
             run_id=stats.run_id,
             stage="publish_x",
@@ -972,10 +978,25 @@ def _retry_x_publications(
     """Recover independent X delivery without changing website publication history."""
     if x_client is None or settings.x_retry_limit == 0:
         return
+    from .core.urls import inomics_vacancy_identity
+
     candidates = []
-    for row in reversed(db.active_listings()):
+    active = db.active_listings()
+    posted = {inomics_vacancy_identity(row["apply_url"]) for row in db.published_listings()
+              if row["x_post_id"]}
+    for row in sorted(active, key=lambda r: (
+        r["x_last_attempt_at"] or "", r["first_seen_at"], r["id"],
+    )):
         lid = int(row["id"])
         if lid in skip or row["x_post_id"] or row["url_hash"] in feedback.hidden:
+            continue
+        if (
+            row["x_retry_state"] == "permanent"
+            or (row["x_retry_after"] or 0) > utcnow().timestamp()
+        ):
+            continue
+        key = inomics_vacancy_identity(row["apply_url"])
+        if key and key in posted:
             continue
         if policy.check_stored(row):
             continue
@@ -984,6 +1005,13 @@ def _retry_x_publications(
             continue
         if router.channel_for(listing) is not Channel.WEB:
             continue
+        if row["x_retry_state"] == "uncertain":
+            resolved = getattr(x_client, "listing_resolved", None)
+            if not resolved or resolved(listing) is not True:
+                continue
+        if key:
+            posted.add(key)
+        db.record_x_attempt(lid, "checking")
         candidates.append((lid, listing))
         if len(candidates) >= settings.x_retry_limit:
             break
@@ -996,7 +1024,7 @@ def _group_broadcast_candidates(
     listings: list[tuple[int, PredocListing]], db: Database,
 ) -> tuple[list[tuple[int, PredocListing]], dict[int, list[int]]]:
     """Group connected URL aliases before considering any send or receipt."""
-    from .core.urls import canonicalize_url
+    from .core.urls import publication_identity as canonicalize_url
 
     message_by_url: dict[str, int] = {}
     uncertain_urls: set[str] = set()
@@ -1166,7 +1194,26 @@ def _broadcast(
     status_of = feedback.status if feedback is not None else (lambda _h: None)
     send_kw: dict[str, Any] = {"sleep": sleep} if sleep else {}
 
-    kept, aliases = _group_broadcast_candidates(listings, db)
+    # A later observation may close or correct an earlier acceptance. Never
+    # transfer a successful page check to a different application URL.
+    pending = {int(row["id"]): row for row in db.pending_listings()}
+    refreshed = []
+    for lid, candidate in listings:
+        row = pending.get(lid)
+        if row is None or row["apply_url"] != candidate.apply_url:
+            continue
+        refreshed.append((lid, _listing_from_row(row)))
+    kept, aliases = _group_broadcast_candidates(refreshed, db)
+
+    def still_eligible(lid: int) -> bool:
+        for member in (lid, *aliases.get(lid, [])):
+            latest = db.listing(member)
+            if latest is None or dict(latest) != dict(pending[member]):
+                return False
+            deadline = parse_datetime(latest["deadline"])
+            if deadline and deadline < utcnow():
+                return False
+        return True
 
     def record_delivery(
         listing_id: int, status: str, message_id: int | None = None,
@@ -1196,6 +1243,8 @@ def _broadcast(
     # is live once it is marked published. X is best effort: a failed post is
     # logged to the dead-letter table and does not hold the listing back.
     for listing_id, listing in web:
+        if not still_eligible(listing_id):
+            continue
         x_post_id = _publish_to_x(x_client, listing_id, listing, db, stats) if x_client else None
         record_delivery(listing_id, "published", x_post_id=x_post_id)
         stats.published += 1
@@ -1217,6 +1266,8 @@ def _broadcast(
     hashes = {lid: url_hash(listing.apply_url) for lid, listing in listings}
 
     for listing_id, listing in listings:
+        if not still_eligible(listing_id):
+            continue
         if reserve_intent is not None:
             try:
                 operation = _vacancy_intent_operation(db, listing_id)
@@ -1235,6 +1286,8 @@ def _broadcast(
             feedback=include_feedback,
             status=status_of(hashes[listing_id]) if include_feedback else None,
         )
+        if not still_eligible(listing_id):
+            continue
         try:
             # Fail visibly instead of silently publishing a card with missing
             # actions after Telegram rejects its keyboard.
@@ -1455,10 +1508,12 @@ def _recover_pending(
     Do not turn temporary preference exclusions into permanent closure. Once
     preferences relax, the original pending record can be reconsidered.
     """
-    accepted_ids = {lid for lid, _ in accepted}
-    for row in db.pending_listings():
-        listing_id = int(row["id"])
-        if listing_id in accepted_ids or row["url_hash"] in hidden:
+    current = dict(accepted)
+    pending = {int(row["id"]): row for row in db.pending_listings()}
+    recovered = []
+    for listing_id in dict.fromkeys([*current, *pending]):
+        row = pending.get(listing_id)
+        if row is None or row["url_hash"] in hidden or url_hash(row["apply_url"]) in hidden:
             continue
         reason = policy.check_stored(row)
         if reason:
@@ -1467,9 +1522,13 @@ def _recover_pending(
             stats.gate_reasons[key] = stats.gate_reasons.get(key, 0) + 1
             log.info("pending_filtered_by_current_policy", listing_id=listing_id, reason=reason)
             continue
-        accepted.append((listing_id, _listing_from_row(row)))
-    return [(lid, listing) for lid, listing in accepted
-            if url_hash(listing.apply_url) not in hidden]
+        listing = _listing_from_row(row)
+        fresh = current.get(listing_id)
+        if (fresh and fresh.apply_url == listing.apply_url
+                and fresh.__dict__.get("_page_read")):
+            listing.__dict__["_page_read"] = True
+        recovered.append((listing_id, listing))
+    return recovered
 
 
 def _verify_before_sending(
@@ -1627,7 +1686,7 @@ def run(
     settings: Settings | None = None,
     *,
     only_sources: set[str] | None = None,
-    dry_run: bool = False,
+    dry_run: bool | None = None,
     limit: int | None = None,
     board_transport: Any = None,
     telegram_client: Any = None,
@@ -1639,6 +1698,7 @@ def run(
     ``board_transport`` / ``telegram_client`` let tests replace the network.
     """
     settings = settings or Settings()
+    dry_run = settings.dry_run if dry_run is None else dry_run
     stats = RunStats(run_id=_run_id())
     log.info("run_start", run_id=stats.run_id, dry_run=dry_run)
 
@@ -1661,8 +1721,13 @@ def run(
             except Exception as exc:  # never let the chat side stop the run
                 log.warning("telegram_sync_failed", error=str(exc))
 
-    init_db(settings.db_path)
-    db = Database(settings.db_path)
+    # Simulations rebuild committed state in an isolated database. Provider
+    # access restrictions and cooldowns still apply during discovery.
+    if dry_run:
+        db = Database(":memory:")
+    else:
+        init_db(settings.db_path)
+        db = Database(settings.db_path)
     run_row = db.start_run(stats.run_id)
     source_stats: dict[str, Any] = {}
     state_ready = False  # never overwrite the committed journal from an unrestored DB
@@ -1830,7 +1895,18 @@ def run(
             sent_now: set[int] = set()
             with build_extractor(settings, store=db, prefs=prefs) as extractor:
                 is_heuristic = isinstance(extractor, HeuristicExtractor)
-                policy = Policy(prefs, trust_model_fields=not is_heuristic)
+                decision_inputs = {
+                    key: getattr(settings, key) for key in type(settings).model_fields
+                    if key.endswith("_model") or key in {
+                        "extraction_backend", "confidence_threshold", "model_confidence_weight",
+                        "llm_max_input_chars",
+                    }
+                }
+                decision_inputs["extractor"] = type(extractor).__name__
+                decision_inputs["evidence_revision"] = "2026-12-31"
+                policy = Policy(
+                    prefs, trust_model_fields=not is_heuristic, extraction=decision_inputs,
+                )
                 if is_heuristic or settings.extraction_concurrency <= 1:
                     for item in items:
                         try:
@@ -2132,7 +2208,7 @@ def run(
         raise
     finally:
         db.finish_run(run_row, {**stats.as_dict(), "outcome": stats.outcome}, source_stats)
-        if state_ready and stats.outcome != "dry-run":
+        if state_ready and not dry_run:
             # Also after a crash: whatever was sent must be in the committed
             # journal, or the next run (fresh database) would send it again.
             try:
@@ -2140,7 +2216,7 @@ def run(
                 state.write_seen(db, settings.seen_state_path)
             except Exception:  # pragma: no cover
                 log.exception("journal_write_failed")
-        if stats.outcome != "dry-run":
+        if not dry_run:
             # After finish_run, so the run history includes this run.
             try:
                 state.export_health(

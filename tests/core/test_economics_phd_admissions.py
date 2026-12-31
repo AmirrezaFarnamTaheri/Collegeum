@@ -295,7 +295,7 @@ class EconomicsPhDAdmissionsTests(unittest.TestCase):
             official_details={}, investigated_urls=[],
         )
         validate_catalogues(self.seeds, old)
-        updated = refresh(self.seeds, old, now=now, batch_size=25,
+        updated = refresh(self.seeds, old, now=now, batch_size=25, selected_indices=[],
                           fetcher=lambda url, now: {"status": "no_explicit_deadline"})
         changed = updated["programmes"][index]
         self.assertEqual(changed["status"], "stale")

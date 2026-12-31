@@ -271,7 +271,7 @@ def test_document_review_is_not_a_production_catalogue_or_telegram_trigger(tmp_p
     assert row["status"] != "verified"
     assert row["official_url"] == PDF
     assert row["evidence_url"] == PDF
-    assert Path(report).read_text().startswith("{")
+    assert Path(report).read_text(encoding="utf-8").startswith("{")
 
 
 def test_approved_pdf_registry_rejects_unreviewed_offhost_and_duplicate_entries():

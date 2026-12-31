@@ -161,7 +161,7 @@ def test_corrupt_or_unrecognized_checkpoint_fails_closed(tmp_path, bad: str) -> 
     path.write_text(bad)
     with pytest.raises(ValueError):
         QueryLedger.load(path, "econ")
-    assert path.read_text() == bad
+    assert path.read_text(encoding="utf-8") == bad
 
 
 def test_full_replay_buffer_stops_before_advancing_cursor() -> None:
@@ -187,7 +187,7 @@ def test_timestamps_and_replay_are_utc_serializable(tmp_path) -> None:
     ledger.accept_page(B, [_card("4980000011")], now=START)
     path = tmp_path / "state.json"
     ledger.save(path)
-    parsed = json.loads(path.read_text())
+    parsed = json.loads(path.read_text(encoding="utf-8"))
     assert parsed["version"] == 1
     assert parsed["source"] == "econ"
     assert parsed["spool"]["4980000011"]["card"]["id"] == "4980000011"
