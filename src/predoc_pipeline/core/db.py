@@ -104,6 +104,8 @@ CREATE TABLE IF NOT EXISTS listings (
   closed_at                 TEXT,
   last_checked_at           TEXT,
   last_verified_at          TEXT,
+  deferred_reason           TEXT,
+  deferred_at               TEXT,
   missing_404_at            TEXT,
   missing_404_observations  INTEGER NOT NULL DEFAULT 0,
   department                TEXT,
@@ -261,6 +263,8 @@ _ADDED_COLUMNS: tuple[tuple[str, str, str], ...] = (
     ("listings", "closed_at", "TEXT"),
     ("listings", "last_checked_at", "TEXT"),
     ("listings", "last_verified_at", "TEXT"),
+    ("listings", "deferred_reason", "TEXT"),
+    ("listings", "deferred_at", "TEXT"),
     ("listings", "department", "TEXT"),
     ("listings", "fields", "TEXT"),
     ("listings", "x_post_id", "TEXT"),
@@ -1012,6 +1016,15 @@ class Database:
                 (listing_id,),
             )
 
+    def defer_pending(self, listing_id: int, reason: str) -> None:
+        """A blocked provider is not evidence that the advert closed."""
+        with self.transaction():
+            self.conn.execute(
+                "UPDATE listings SET deferred_reason=?, deferred_at=? "
+                "WHERE id=? AND status='pending' AND closed_at IS NULL",
+                (reason, now(), listing_id),
+            )
+
     def mark_checked(self, listing_id: int) -> None:
         with self.transaction():
             self.conn.execute(
@@ -1411,12 +1424,15 @@ class Database:
                 "x_post_id", "published_at", "expired_at", "closed_at",
                 "x_last_attempt_at", "x_retry_state", "x_retry_after",
                 "closed_reason", "first_seen_at", "last_seen_at",
-                "last_checked_at", "last_verified_at",
+                "last_checked_at", "last_verified_at", "deferred_at", "deferred_reason",
                 "missing_404_at", "missing_404_observations",
             }
             for field, value in incoming.items():
                 if field not in protected:
                     updates[field] = value
+        if (incoming.get("deferred_at") or "") > (existing["deferred_at"] or ""):
+            updates["deferred_at"] = incoming["deferred_at"]
+            updates["deferred_reason"] = incoming.get("deferred_reason")
         if (incoming.get("x_last_attempt_at") or "") > (existing["x_last_attempt_at"] or ""):
             for field in ("x_last_attempt_at", "x_retry_state", "x_retry_after"):
                 updates[field] = incoming.get(field)

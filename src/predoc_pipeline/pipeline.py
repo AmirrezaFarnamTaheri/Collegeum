@@ -1581,6 +1581,7 @@ def _verify_before_sending(
         if lid in skipped_provider:
             # Never authorize a new send from an intentionally unverified
             # access-restricted provider URL. Preserve pending/receipt state.
+            db.defer_pending(lid, "provider_access")
             log.warning("delivery_deferred_provider_access", listing_id=lid)
             continue
         reason = verdicts.get(lid)
@@ -1589,6 +1590,7 @@ def _verify_before_sending(
                 db.mark_closed(lid, "confirmed HTTP 404 on separate days")
                 stats.closed_before_send += 1
             else:
+                db.defer_pending(lid, "unconfirmed_404")
                 log.warning("delivery_deferred_unconfirmed_404", listing_id=lid)
             continue
         if reason:

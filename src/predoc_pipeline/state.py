@@ -286,6 +286,7 @@ def _public_record(row: Any) -> dict[str, Any]:
         "source_url": get("source_url"),
         "confidence": round(float(get("confidence") or 0), 3),
         "first_seen_at": get("first_seen_at"),
+        "last_verified_at": _row_value(row, "last_verified_at"),
         "deadline_note": _row_value(row, "deadline_note"),
         "visa_note": _row_value(row, "visa_note"),
         "alternate_sources": alternatives,

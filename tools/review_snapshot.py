@@ -8,7 +8,9 @@ from collections import Counter
 from datetime import datetime
 from pathlib import Path
 
+from predoc_pipeline.boards.config import load_preferences
 from predoc_pipeline.core.urls import publication_identity
+from predoc_pipeline.routing import Router
 from predoc_pipeline.state import read_journal
 
 OUTPUT = Path("build/review")
@@ -44,7 +46,15 @@ def main():
     runs = health["runs"]
     starts = sorted(datetime.fromisoformat(r["started_at"]) for r in runs)
     counts = Counter(r["outcome"] for r in runs)
+    router = Router(load_preferences("config/preferences.toml"))
+    publications = [r for r in records if (r.get("published_at") or "") >= "2026-11-01"]
+    for row in publications:
+        row["current_route"] = router.channel_for_row(row).value
     stats = {
+        "current_route_by_telegram_receipt": dict(Counter(
+            r["current_route"] + ("_with_id" if r["telegram_message_id"] else "_no_id")
+            for r in publications
+        )),
         "as_of": health["generated_at"], "outcomes": dict(counts),
         "gaps_over_8h": sum((b - a).total_seconds() > 28800
                             for a, b in zip(starts, starts[1:], strict=False)),
@@ -68,16 +78,46 @@ def main():
          sample(rejected, lambda r: r["url_hash"]))
     _csv("independent.csv", ["official_url", "provider_id", "published_at", "discovered_at",
                              "deadline", *label], [])
-    _csv("pending.csv", ["id", "source", "first_seen_at", "last_verified_at", "deadline"],
-         [r for r in records if r["status"] == "pending" and not r["closed_at"]])
+    pending = []
+    observed = datetime.fromisoformat(health["generated_at"])
+    for row in records:
+        if row["status"] != "pending" or row["closed_at"]:
+            continue
+        age = observed - datetime.fromisoformat(row["first_seen_at"])
+        pending.append({
+            **row, "age_days": str(max(0, age.days)),
+            "next_action": ("Match a permitted employer advert" if row["source"] == "linkedin"
+                            else "Check source policy and verify the advert"),
+        })
+    _csv("pending.csv", ["id", "source", "first_seen_at", "age_days", "last_verified_at",
+                         "deadline", "deferred_at", "deferred_reason", "next_action"], pending)
+    _csv("undated.csv", ["id", "institution", "apply_url", "first_seen_at", "last_verified_at"],
+         [r for r in public if not r["deadline"]])
     _csv("sources.csv", ["source", "status", "last_attempt_at", "last_successful_at"],
          [{"source": k, **v} for k, v in health["sources"].items()
           if v["status"] in {"failed", "partial"}])
-    _csv("receipts.csv", ["id", "source", "published_at", "telegram_delivery_state",
-                          "telegram_receipt", "x_receipt", "intended_route", "reviewed"],
-         [{**r, "telegram_receipt": str(bool(r["telegram_message_id"])),
-           "x_receipt": str(bool(r["x_post_id"]))}
-          for r in records if (r.get("published_at") or "") >= "2026-11-01"])
+    _csv(
+        "receipts.csv",
+        [
+            "id",
+            "source",
+            "published_at",
+            "telegram_delivery_state",
+            "telegram_receipt",
+            "x_receipt",
+            "current_route",
+            "historical_route",
+            "reviewed",
+        ],
+        [
+            {
+                **r,
+                "telegram_receipt": str(bool(r["telegram_message_id"])),
+                "x_receipt": str(bool(r["x_post_id"])),
+            }
+            for r in publications
+        ],
+    )
 
 
 if __name__ == "__main__":

@@ -1,9 +1,42 @@
 # Collegeum release checks
 
-This change set tracks the December 31 review. Keep deployment and live messaging separate from offline verification.
+The December 31 review covered the publication pipeline, admissions, delivery, operations, dashboard and distribution. The implementation starts at d7610e34 in [PR 274](https://github.com/AmirrezaFarnamTaheri/Collegeum/pull/274). The snapshot below uses ingestion run 52997893831. No provider, deployment or direct message is required to reproduce the offline checks.
 
-- [ ] Verify publication safety, checkpoint recovery and delivery suppression.
-- [ ] Verify deterministic tests against pinned examples and current data separately.
-- [ ] Check admission claims, vacancy evidence and public reporting.
-- [ ] Validate dashboard behavior, calendar output, deployment inputs and release archives.
-- [ ] Record any remaining operational checks and deferred capabilities.
+## Release sequence
+
+1. Check both Python versions, browser tests, Worker dry builds, distribution and publication audit on the PR head. Compare new publication warnings with the reviewed history. Late state IDs 1, 21 and 27 and 32 exact unlinked decision hashes are grandfathered. Never replay a historical record from a missing ID alone.
+2. Before enabling new subscriber preferences, deploy the compatible Worker through the existing operator workflow and verify that the private backup and authoritative subscriber counts agree. Exercise opt-in, unsubscribe, deletion, quiet hours, pause, a blocked account and explicit resume with a consenting test account. Inspect a changed or withdrawn deadline between reservation and submission.
+3. If persistence fails after a send, stop further delivery and retain the runner checkpoint. Reconcile remote IDs and each unresolved intent against the destination. Compare the public delivery journal artifact with the current main checkout. Restore only confirmed facts and keep ambiguous sends held. The artifact contains only journals already destined for public Git. It cannot recover private subscriber state or cover termination before upload.
+4. Stage Pages with the workflow checks. Confirm the deployed JSON and RSS match the staging output. Subscribe to deadlines.ics and verify corrections, withdrawals and refresh behavior in a real client. The feed covers a conservative subset of date-only programme applications. A changed record alone does not establish an official extension.
+5. Confirm scheduled ingestion, source recovery and the independent heartbeat on subsequent runs. Do not mark an unavailable source healthy or close an advert solely because of age.
+
+## Implementation and outstanding evidence
+
+| Review IDs | State | Implementation and next check |
+| --- | --- | --- |
+| P01–P04, P06–P11 | Implemented offline | CLI and direct-run dry mode, isolated SQLite, eligibility reload, URL identity, cache replacement, recovery ordering, policy fingerprints and Unicode journal boundaries. Exercise provider cooldowns on a controlled run. |
+| P05, P12 | Partial | Bounded Git retries and public receipt checkpoint. Strict audit rejects new history violations. Competing-writer and mid-send crash drills, restricted backup configuration and legacy adjudication remain open. |
+| A01–A03, A07–A08, A11–A12, M01–M03, N01 | Implemented offline | Removed seven unsupported claims, including three fee-waiver misclassifications. Corrected four pay periods and three upper bounds. Removed 83 self links. Normalized six sets of institution variants. Check refreshed data and Reading fee support after deployment. |
+| A04–A06, R07 | Partial | HEC Paris has historical manual evidence in this checkout. Preserve its observation date. Refresh expired claims from permitted primary sources. The stored audit confirmed 48 of 463 dates. A missing date can be correct. |
+| A09–A10, M04–M06, M19 | Partial | Detail view records the last readable advert. Undated and pending queues distinguish missing evidence from closure. Future deferrals record blocked access or a first 404. Verify 14 pending LinkedIn records against permitted employer pages and compare requisitions before resolving possible mirrors. |
+| T01–T09 | Implemented offline | Live profile counting, durable block and resume, current activation checkout, reviewed mirrors, search replay, deletion, forget fencing, X settings and retry rotation. Production migration, credential rotation and remote acknowledgement behavior remain unverified. |
+| O01–O03, O06, O09 | Implemented offline | Increased bounded raw heartbeat input, staged reconciliation and checks, historical source separation and collector extras. Validate the first deployed observer and Pages build. |
+| O04–O05, O07–O08, M07–M09 | Partial | Thirty partial runs, 13 gaps over eight hours, 11 failed and seven partial checks at the snapshot. Fifteen sources had at least three consecutive degraded checks. Review transport, policy, empty results and parser failures separately. Verify real recovery, IEB documents, life-sciences detail results and funding diversity before expansion. |
+| U01–U11, M12 | Implemented offline | Sector, field search, focus, collapsed panels, slash input, rendering, labels, rolling dates, reset, fetch errors and mobile layout. Recheck keyboard and screen-reader behavior after hosting. |
+| Q01–Q10, Q13 | Implemented offline | Fixed browser and admissions inputs, valid pagination fixture, clock, stdin, UTF-8 and platform checks, release inventory and missing-registry error. Wheel users need the matching configuration directory. |
+| Q11–Q12, M10 | Partial | Gate examples increased from 37 to 47 including 17 board examples. Shared fixtures, smaller evidence checks and browser caching are in place. Inline dashboard separation, compact health delivery and broader contract coverage remain. |
+| M13, M15–M16, M18, M25 | Implemented offline | Archived the one-use dispatcher, pinned remote actions, refreshed audited dependencies, stopped tracking empty feedback and corrected site configuration commentary. |
+| M11, M14, M17, M20–M24, M26 | Open decisions and operations | Confirm contact and license intent, account model access, private-state migration, retention and data branch ownership. Audit remaining diagnostic handlers and probe consumers. Keep independent dependency PR and issue triage separate. |
+| R01, R05, R09–R10, R19 | Implemented offline | Previous deadline and observation time, display aliases, local self-assessment and a deliberate issue draft. No CV or grade storage. |
+| R02–R03, R12–R13, R16, R18 | Partial | Sampling queues, exact model quotations and link checks, date-only calendar, optional saved academic reminders and shareable filters. Full per-field provenance, independent labels, timed subscription checks, bot search storage, eligibility sources and confirmed change alerts remain. |
+| R04, R06, R08, R11, R14–R15, R17, R20–R23 | Deferred | Keep the parked capabilities deferred. Expand sources after recovery. Keep measuring current delivery without a new reporting service. |
+
+## Offline review protocol
+
+Run `python -m tools.review_snapshot` from the project environment. It creates CSVs under `build/review` without overwriting annotations. Archive that directory before another run. Use the same frozen checkout for each reviewer.
+
+- **Published sample.** Review 150 distinct routes for the configured research audiences. Collapse confirmed cross-posts by official requisition, replace duplicates using the same sample order and record unresolved examples separately. At least 147 correct out of 150 meets 98% observed precision. For the 96 dated listings in this snapshot, a target below 0.5% wrong dates permits zero errors.
+- **Rejected sample.** Match 150 hashed decisions to permitted source captures. Record missing captures as unavailable. Review without looking at the original decision reason. A second reviewer resolves disputed labels.
+- **Independent recall.** Before collection, fix the study window to the next seven complete UTC days. Enumerate eligible economics research positions on the official Chicago BFI, Duke and Amsterdam pages daily. Record source URLs, provider IDs and first observations independently. Count discoveries within 48 hours and report the denominator and unresolved cases. Rejected decisions alone cannot estimate recall.
+- **Initial screen.** Reviewed the first twelve sampled titles and summaries. IDs 251 and 140 need audience adjudication. ID 140 contains navigation text. ID 98 needs a closer industrial-policy scope check. This screen establishes neither current availability nor measured precision.
+- **Delivery.** Of 287 publications since November 1, current routing assigns 197 without a Telegram ID to web and three to Telegram. IDs 495 and 502 subsequently closed. ID 430 needs an employer and location check. Another 18 web-routed records have Telegram IDs. Reconstruct the historical routing configuration before deciding whether any receipt was missed.

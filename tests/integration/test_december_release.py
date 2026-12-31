@@ -128,3 +128,12 @@ def test_model_requires_quotes_and_literal_destination():
     assert result.salary_raw is result.min_degree is None
     assert grounded(raw, "Apply today", source).deadline is None
     assert grounded(raw, quote.replace("15", "25"), source).deadline is None
+
+
+def test_rotating_provider_recovery_resets_failure_streak():
+    from tools.audit_source_quality import recurring_degradation
+
+    runs = [{"source_stats": {"board:a": {"status": status}}}
+            for status in ("failed", "skipped", "partial", "failed", "successful", "failed")]
+    assert recurring_degradation(runs) == {"board:a": 3}
+    assert recurring_degradation(runs[1:]) == {}

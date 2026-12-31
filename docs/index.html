@@ -2723,6 +2723,8 @@
       const gridData = [
         ['Location', place + (item.is_remote ? ' (Remote option)' : '')],
         ['Deadline', b.label + (item.deadline ? ` (${formatDate(item.deadline)})` : '')],
+        ['Last readable advert', item.last_verified_at ? formatDate(item.last_verified_at) : 'No successful check recorded'],
+        ...(!item.deadline ? [['Availability', 'Unconfirmed. Check the employer page before applying.']] : []),
         ...(item.previous_deadline && item.deadline_changed_at
           ? [['Previous deadline', formatDate(item.previous_deadline)],
              ['Change recorded', formatDate(item.deadline_changed_at)]] : []),

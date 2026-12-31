@@ -161,7 +161,8 @@
    "start_term": "8 March 2027",
    "start_date": "2027-03-08",
    "kind": "postdoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-29T22:07:19Z"
   },
   {
    "id": 620,
@@ -201,7 +202,8 @@
    "start_term": "22 December 2026",
    "start_date": "2026-12-22",
    "kind": "research",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-29T12:27:50Z"
   },
   {
    "id": 617,
@@ -245,7 +247,8 @@
    "start_term": "1 April 2027",
    "start_date": "2027-04-01",
    "kind": "postdoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-28T19:01:38Z"
   },
   {
    "id": 613,
@@ -324,7 +327,8 @@
    "start_term": "October 1, 2027 or earlier",
    "start_date": null,
    "kind": "phd",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-31T06:20:50Z"
   },
   {
    "id": 610,
@@ -363,7 +367,8 @@
    "start_term": "August 2027",
    "start_date": "2027-08-01",
    "kind": "phd",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-30T22:09:27Z"
   },
   {
    "id": 609,
@@ -401,7 +406,8 @@
    "start_term": null,
    "start_date": null,
    "kind": "postdoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-30T22:09:27Z"
   },
   {
    "id": 607,
@@ -440,7 +446,8 @@
    "start_term": null,
    "start_date": null,
    "kind": "postdoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-30T22:09:27Z"
   },
   {
    "id": 605,
@@ -480,7 +487,8 @@
    "start_term": "August 2027",
    "start_date": "2027-08-01",
    "kind": "phd",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-30T22:09:27Z"
   },
   {
    "id": 604,
@@ -524,7 +532,8 @@
    "start_term": null,
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-30T16:15:54Z"
   },
   {
    "id": 603,
@@ -567,7 +576,8 @@
    "start_term": null,
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-30T16:15:54Z"
   },
   {
    "id": 600,
@@ -609,7 +619,8 @@
    "start_term": "December 2026",
    "start_date": "2026-12-01",
    "kind": "postdoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-30T06:11:58Z"
   },
   {
    "id": 599,
@@ -647,7 +658,8 @@
    "start_term": "August 30, 2027",
    "start_date": "2027-08-30",
    "kind": "phd",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-30T06:11:58Z"
   },
   {
    "id": 598,
@@ -689,7 +701,8 @@
    "start_term": "1 March 2027 (earliest) to 1 April 2027 (latest)",
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-29T22:07:19Z"
   },
   {
    "id": 594,
@@ -731,7 +744,8 @@
    "start_term": null,
    "start_date": null,
    "kind": "postdoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-29T12:27:50Z"
   },
   {
    "id": 593,
@@ -771,7 +785,8 @@
    "start_term": "August 2027",
    "start_date": "2027-08-01",
    "kind": "research",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-29T12:27:50Z"
   },
   {
    "id": 592,
@@ -813,7 +828,8 @@
    "start_term": "Spring/Summer 2027",
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-28T19:01:38Z"
   },
   {
    "id": 591,
@@ -851,7 +867,8 @@
    "start_term": "August or September 2027",
    "start_date": null,
    "kind": "postdoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-28T19:01:38Z"
   },
   {
    "id": 590,
@@ -889,7 +906,8 @@
    "start_term": "September 1, 2027",
    "start_date": "2027-09-01",
    "kind": "phd",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-31T06:20:50Z"
   },
   {
    "id": 589,
@@ -927,7 +945,8 @@
    "start_term": "September 1, 2027",
    "start_date": "2027-09-01",
    "kind": "phd",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-31T06:20:50Z"
   },
   {
    "id": 588,
@@ -967,7 +986,8 @@
    "start_term": "1 September 2027",
    "start_date": "2027-09-01",
    "kind": "postdoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-31T06:20:50Z"
   },
   {
    "id": 587,
@@ -1005,7 +1025,8 @@
    "start_term": "September 1, 2027",
    "start_date": "2027-09-01",
    "kind": "phd",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-31T06:20:50Z"
   },
   {
    "id": 586,
@@ -1043,7 +1064,8 @@
    "start_term": "September 1, 2027",
    "start_date": "2027-09-01",
    "kind": "phd",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-31T06:20:50Z"
   },
   {
    "id": 585,
@@ -1083,7 +1105,8 @@
    "start_term": "Summer 2027",
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-30T16:15:54Z"
   },
   {
    "id": 582,
@@ -1123,7 +1146,8 @@
    "start_term": "no earlier than September 2027",
    "start_date": "2027-09-01",
    "kind": "postdoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-30T06:11:58Z"
   },
   {
    "id": 581,
@@ -1163,7 +1187,8 @@
    "start_term": null,
    "start_date": null,
    "kind": "postdoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-30T06:11:58Z"
   },
   {
    "id": 580,
@@ -1206,7 +1231,8 @@
    "start_term": "September 2027",
    "start_date": "2027-09-01",
    "kind": "postdoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-29T22:07:19Z"
   },
   {
    "id": 579,
@@ -1244,7 +1270,8 @@
    "start_term": "1 May 2027",
    "start_date": "2027-05-01",
    "kind": "postdoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-28T19:01:38Z"
   },
   {
    "id": 576,
@@ -1284,7 +1311,8 @@
    "start_term": "Spring 2026",
    "start_date": null,
    "kind": "research",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-30T16:15:54Z"
   },
   {
    "id": 574,
@@ -1322,7 +1350,8 @@
    "start_term": "August 30, 2027",
    "start_date": "2027-08-30",
    "kind": "phd",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-30T06:11:58Z"
   },
   {
    "id": 575,
@@ -1360,7 +1389,8 @@
    "start_term": null,
    "start_date": null,
    "kind": "postdoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-30T06:11:58Z"
   },
   {
    "id": 573,
@@ -1400,7 +1430,8 @@
    "start_term": "April 2027",
    "start_date": "2027-04-01",
    "kind": "postdoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-30T06:11:58Z"
   },
   {
    "id": 572,
@@ -1478,7 +1509,8 @@
    "start_term": "Summer 2027",
    "start_date": null,
    "kind": "research",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-30T06:11:58Z"
   },
   {
    "id": 570,
@@ -1556,7 +1588,8 @@
    "start_term": null,
    "start_date": null,
    "kind": "phd",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-29T22:07:19Z"
   },
   {
    "id": 564,
@@ -1600,7 +1633,8 @@
    "start_term": "July 1, 2027",
    "start_date": "2027-07-01",
    "kind": "predoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-26T05:48:05Z"
   },
   {
    "id": 563,
@@ -1638,7 +1672,8 @@
    "start_term": null,
    "start_date": null,
    "kind": "postdoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-28T19:01:38Z"
   },
   {
    "id": 562,
@@ -1678,7 +1713,8 @@
    "start_term": "September 1, 2027",
    "start_date": "2027-09-01",
    "kind": "postdoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-31T06:20:50Z"
   },
   {
    "id": 559,
@@ -1716,7 +1752,8 @@
    "start_term": "between March – September 2027",
    "start_date": null,
    "kind": "postdoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-31T06:20:50Z"
   },
   {
    "id": 557,
@@ -1756,7 +1793,8 @@
    "start_term": null,
    "start_date": null,
    "kind": "postdoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-30T06:11:58Z"
   },
   {
    "id": 556,
@@ -1796,7 +1834,8 @@
    "start_term": "January 1, 2027",
    "start_date": "2027-01-01",
    "kind": "phd",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-30T06:11:58Z"
   },
   {
    "id": 554,
@@ -1839,7 +1878,8 @@
    "start_term": "August 1",
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-30T06:11:58Z"
   },
   {
    "id": 553,
@@ -1877,7 +1917,8 @@
    "start_term": "September 1, 2027",
    "start_date": "2027-09-01",
    "kind": "phd",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-30T06:11:58Z"
   },
   {
    "id": 552,
@@ -1922,7 +1963,8 @@
    "start_term": "August 2027",
    "start_date": "2027-08-01",
    "kind": "predoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-30T06:11:58Z"
   },
   {
    "id": 549,
@@ -1960,7 +2002,8 @@
    "start_term": null,
    "start_date": null,
    "kind": "phd",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-30T06:11:58Z"
   },
   {
    "id": 547,
@@ -1998,7 +2041,8 @@
    "start_term": "2027-09-01",
    "start_date": "2027-09-01",
    "kind": "phd",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-28T19:01:38Z"
   },
   {
    "id": 546,
@@ -2037,7 +2081,8 @@
    "start_term": "2027",
    "start_date": null,
    "kind": "phd",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-30T06:11:58Z"
   },
   {
    "id": 545,
@@ -2077,7 +2122,8 @@
    "start_term": null,
    "start_date": null,
    "kind": "phd",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-30T06:11:58Z"
   },
   {
    "id": 543,
@@ -2157,7 +2203,8 @@
    "start_term": "2027-2028 academic year",
    "start_date": null,
    "kind": "postdoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-29T22:07:19Z"
   },
   {
    "id": 541,
@@ -2234,7 +2281,8 @@
    "start_term": null,
    "start_date": null,
    "kind": "phd",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-29T12:27:50Z"
   },
   {
    "id": 535,
@@ -2279,7 +2327,8 @@
    "start_term": "Immediate",
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-29T12:27:50Z"
   },
   {
    "id": 534,
@@ -2319,7 +2368,8 @@
    "start_term": "1 August 2027",
    "start_date": "2027-08-01",
    "kind": "research",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-31T06:20:50Z"
   },
   {
    "id": 533,
@@ -2361,7 +2411,8 @@
    "start_term": null,
    "start_date": null,
    "kind": "research",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-31T06:20:50Z"
   },
   {
    "id": 530,
@@ -2407,7 +2458,8 @@
    "start_term": "September 2027",
    "start_date": "2027-09-01",
    "kind": "predoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-30T16:15:54Z"
   },
   {
    "id": 529,
@@ -2446,7 +2498,8 @@
    "start_term": null,
    "start_date": null,
    "kind": "phd",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-30T06:11:58Z"
   },
   {
    "id": 528,
@@ -2485,7 +2538,8 @@
    "start_term": "2026-12-01",
    "start_date": "2026-12-01",
    "kind": "postdoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-30T06:11:58Z"
   },
   {
    "id": 525,
@@ -2524,7 +2578,8 @@
    "start_term": "summer or fall of 2027",
    "start_date": null,
    "kind": "phd",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-30T06:11:58Z"
   },
   {
    "id": 526,
@@ -2567,7 +2622,8 @@
    "start_term": "As soon as possible",
    "start_date": null,
    "kind": "phd",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-30T06:11:58Z"
   },
   {
    "id": 524,
@@ -2607,7 +2663,8 @@
    "start_term": null,
    "start_date": null,
    "kind": "postdoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-30T06:11:58Z"
   },
   {
    "id": 521,
@@ -2646,7 +2703,8 @@
    "start_term": null,
    "start_date": null,
    "kind": "postdoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-30T06:11:58Z"
   },
   {
    "id": 517,
@@ -2691,7 +2749,8 @@
    "start_term": "15 February 2027",
    "start_date": "2027-02-15",
    "kind": "predoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-30T06:11:58Z"
   },
   {
    "id": 516,
@@ -2731,7 +2790,8 @@
    "start_term": "16 August 2027",
    "start_date": "2027-08-16",
    "kind": "phd",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-30T06:11:58Z"
   },
   {
    "id": 513,
@@ -2769,7 +2829,8 @@
    "start_term": null,
    "start_date": null,
    "kind": "phd",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-29T22:07:19Z"
   },
   {
    "id": 512,
@@ -2809,7 +2870,8 @@
    "start_term": "2027-06-01",
    "start_date": "2027-06-01",
    "kind": "predoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-29T22:07:19Z"
   },
   {
    "id": 511,
@@ -2850,7 +2912,8 @@
    "start_term": null,
    "start_date": null,
    "kind": "postdoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-29T22:07:19Z"
   },
   {
    "id": 507,
@@ -2888,7 +2951,8 @@
    "start_term": null,
    "start_date": null,
    "kind": "phd",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-29T22:07:19Z"
   },
   {
    "id": 508,
@@ -2928,7 +2992,8 @@
    "start_term": "2027-04-01 or as per agreement",
    "start_date": null,
    "kind": "postdoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-29T22:07:19Z"
   },
   {
    "id": 506,
@@ -2968,7 +3033,8 @@
    "start_term": null,
    "start_date": null,
    "kind": "phd",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-29T12:27:50Z"
   },
   {
    "id": 494,
@@ -3009,7 +3075,8 @@
    "start_term": "September 1st 2027",
    "start_date": null,
    "kind": "postdoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-30T06:11:58Z"
   },
   {
    "id": 488,
@@ -3048,7 +3115,8 @@
    "start_term": "July 2027",
    "start_date": "2027-07-01",
    "kind": "postdoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-30T06:11:58Z"
   },
   {
    "id": 477,
@@ -3088,7 +3156,8 @@
    "start_term": "September 1st 2027",
    "start_date": "2027-09-01",
    "kind": "postdoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-29T22:07:19Z"
   },
   {
    "id": 476,
@@ -3132,7 +3201,8 @@
    "start_term": "on or soon after July 1, 2027",
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-29T12:27:50Z"
   },
   {
    "id": 475,
@@ -3170,7 +3240,8 @@
    "start_term": null,
    "start_date": null,
    "kind": "postdoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-29T12:27:50Z"
   },
   {
    "id": 473,
@@ -3208,7 +3279,8 @@
    "start_term": null,
    "start_date": null,
    "kind": "postdoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-29T12:27:50Z"
   },
   {
    "id": 472,
@@ -3246,7 +3318,8 @@
    "start_term": null,
    "start_date": null,
    "kind": "phd",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-29T12:27:50Z"
   },
   {
    "id": 471,
@@ -3284,7 +3357,8 @@
    "start_term": null,
    "start_date": null,
    "kind": "postdoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-30T16:15:54Z"
   },
   {
    "id": 470,
@@ -3323,7 +3397,8 @@
    "start_term": "2027",
    "start_date": null,
    "kind": "phd",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-11-29T01:18:00Z"
   },
   {
    "id": 469,
@@ -3362,7 +3437,8 @@
    "start_term": "1 August 2027",
    "start_date": "2027-08-01",
    "kind": "postdoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-30T16:15:54Z"
   },
   {
    "id": 468,
@@ -3404,7 +3480,8 @@
    "start_term": "September 2027",
    "start_date": "2027-09-01",
    "kind": "postdoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-30T16:15:54Z"
   },
   {
    "id": 467,
@@ -3444,7 +3521,8 @@
    "start_term": "Fall 2027",
    "start_date": null,
    "kind": "postdoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-30T16:15:54Z"
   },
   {
    "id": 462,
@@ -3521,7 +3599,8 @@
    "start_term": "2027-2028 academic year",
    "start_date": null,
    "kind": "postdoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-29T22:07:19Z"
   },
   {
    "id": 458,
@@ -3561,7 +3640,8 @@
    "start_term": "2027-2028 academic year",
    "start_date": null,
    "kind": "postdoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-29T22:07:19Z"
   },
   {
    "id": 456,
@@ -3600,7 +3680,8 @@
    "start_term": "2027-2028 academic year",
    "start_date": null,
    "kind": "postdoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-29T22:07:19Z"
   },
   {
    "id": 454,
@@ -3682,7 +3763,8 @@
    "start_term": null,
    "start_date": null,
    "kind": "research",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-11-30T08:04:08Z"
   },
   {
    "id": 444,
@@ -3886,7 +3968,8 @@
    "start_term": null,
    "start_date": null,
    "kind": "postdoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-31T06:20:50Z"
   },
   {
    "id": 429,
@@ -4085,7 +4168,8 @@
    "start_term": null,
    "start_date": null,
    "kind": "postdoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-30T16:15:54Z"
   },
   {
    "id": 414,
@@ -4135,7 +4219,8 @@
    "start_term": null,
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-30T06:11:58Z"
   },
   {
    "id": 413,
@@ -4179,7 +4264,8 @@
    "start_term": "2027-07-01",
    "start_date": "2027-07-01",
    "kind": "predoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-30T06:11:58Z"
   },
   {
    "id": 412,
@@ -4223,7 +4309,8 @@
    "start_term": "2027-07-01",
    "start_date": "2027-07-01",
    "kind": "predoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-30T06:11:58Z"
   },
   {
    "id": 411,
@@ -4271,7 +4358,8 @@
    "start_term": "Summer 2027",
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-30T06:11:58Z"
   },
   {
    "id": 408,
@@ -4348,7 +4436,8 @@
    "start_term": null,
    "start_date": null,
    "kind": "postdoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-31T06:20:50Z"
   },
   {
    "id": 403,
@@ -4388,7 +4477,8 @@
    "start_term": null,
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-05T07:42:28Z"
   },
   {
    "id": 396,
@@ -4493,7 +4583,8 @@
     "verified_at": "2026-12-03T17:10:23Z"
    },
    "kind": "phd",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-30T06:11:58Z"
   },
   {
    "id": 393,
@@ -4610,7 +4701,8 @@
    "start_term": null,
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-31T06:20:50Z"
   },
   {
    "id": 386,
@@ -4731,7 +4823,8 @@
    "start_term": null,
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-30T06:11:58Z"
   },
   {
    "id": 379,
@@ -5549,7 +5642,8 @@
    "start_term": null,
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-16T14:35:52Z"
   },
   {
    "id": 308,
@@ -5589,7 +5683,8 @@
    "start_term": null,
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-29T12:27:50Z"
   },
   {
    "id": 305,
@@ -5632,7 +5727,8 @@
    "start_term": null,
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-29T12:27:50Z"
   },
   {
    "id": 304,
@@ -5672,7 +5768,8 @@
    "start_term": "July 1, 2027",
    "start_date": "2027-07-01",
    "kind": "predoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-29T12:27:50Z"
   },
   {
    "id": 303,
@@ -5756,7 +5853,8 @@
    "start_term": "early 2027",
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-29T12:27:50Z"
   },
   {
    "id": 299,
@@ -5801,7 +5899,8 @@
    "start_term": "Summer 2027",
    "start_date": null,
    "kind": "predoc",
-   "sector": "institutional"
+   "sector": "institutional",
+   "last_verified_at": "2026-12-29T12:27:50Z"
   },
   {
    "id": 298,
@@ -5841,7 +5940,8 @@
    "start_term": null,
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-29T12:27:50Z"
   },
   {
    "id": 297,
@@ -5880,7 +5980,8 @@
    "start_term": "June 2, 2027",
    "start_date": "2027-06-02",
    "kind": "predoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-23T00:30:10Z"
   },
   {
    "id": 296,
@@ -5921,7 +6022,8 @@
    "start_term": null,
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-29T12:27:50Z"
   },
   {
    "id": 292,
@@ -5959,7 +6061,8 @@
    "start_term": null,
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-31T06:20:50Z"
   },
   {
    "id": 291,
@@ -6036,7 +6139,8 @@
    "start_term": "Summer 2027",
    "start_date": null,
    "kind": "postdoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-31T06:20:50Z"
   },
   {
    "id": 284,
@@ -6075,7 +6179,8 @@
    "start_term": null,
    "start_date": null,
    "kind": "phd",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-31T06:20:50Z"
   },
   {
    "id": 275,
@@ -6240,7 +6345,8 @@
    "start_term": "Summer 2027",
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-29T22:07:19Z"
   },
   {
    "id": 266,
@@ -6320,7 +6426,8 @@
    "start_term": null,
    "start_date": null,
    "kind": "postdoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-29T12:27:50Z"
   },
   {
    "id": 264,
@@ -6400,7 +6507,8 @@
    "start_term": "1 May 2027",
    "start_date": "2027-05-01",
    "kind": "postdoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-31T06:20:50Z"
   },
   {
    "id": 254,
@@ -6477,7 +6585,8 @@
    "start_term": "1 March 2027",
    "start_date": "2027-03-01",
    "kind": "phd",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-11-27T10:11:43Z"
   },
   {
    "id": 243,
@@ -6520,7 +6629,8 @@
    "start_term": null,
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-29T22:07:19Z"
   },
   {
    "id": 242,
@@ -6755,7 +6865,8 @@
    "start_term": null,
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-31T06:20:50Z"
   },
   {
    "id": 222,
@@ -6865,7 +6976,8 @@
     "verified_at": "2026-12-03T17:10:23Z"
    },
    "kind": "phd",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-29T22:07:19Z"
   },
   {
    "id": 216,
@@ -6909,7 +7021,8 @@
    "start_term": "as soon as possible",
    "start_date": null,
    "kind": "postdoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-30T16:15:54Z"
   },
   {
    "id": 212,
@@ -6948,7 +7061,8 @@
    "start_term": null,
    "start_date": null,
    "kind": "postdoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-29T22:07:19Z"
   },
   {
    "id": 206,
@@ -7033,7 +7147,8 @@
    "start_term": "1 July 2027",
    "start_date": "2027-07-01",
    "kind": "predoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-29T12:27:50Z"
   },
   {
    "id": 204,
@@ -7071,7 +7186,8 @@
    "start_term": "1 June 2027",
    "start_date": "2027-06-01",
    "kind": "predoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-10T00:20:51Z"
   },
   {
    "id": 202,
@@ -7149,7 +7265,8 @@
    "start_term": null,
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-30T16:15:54Z"
   },
   {
    "id": 172,
@@ -7364,7 +7481,8 @@
    "start_term": "September 1, 2027",
    "start_date": "2027-09-01",
    "kind": "postdoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-29T22:07:19Z"
   },
   {
    "id": 139,
@@ -7408,7 +7526,8 @@
    "start_term": "February 2027 or by agreement",
    "start_date": null,
    "kind": "phd",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-26T14:20:55Z"
   },
   {
    "id": 129,
@@ -7452,7 +7571,8 @@
    "start_term": "September 1, 2027",
    "start_date": "2027-09-01",
    "kind": "postdoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-29T22:07:19Z"
   },
   {
    "id": 127,
@@ -7498,7 +7618,8 @@
    "start_term": null,
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-29T22:07:19Z"
   },
   {
    "id": 126,
@@ -7543,7 +7664,8 @@
    "start_term": null,
    "start_date": null,
    "kind": "research",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-11-24T03:02:57Z"
   },
   {
    "id": 123,
@@ -7586,7 +7708,8 @@
    "start_term": null,
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-29T22:07:19Z"
   },
   {
    "id": 116,
@@ -7628,7 +7751,8 @@
    "start_term": null,
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-29T22:07:19Z"
   },
   {
    "id": 114,
@@ -7671,7 +7795,8 @@
    "start_term": "2026–2027 academic year",
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-20T04:52:10Z"
   },
   {
    "id": 112,
@@ -7754,7 +7879,8 @@
    "start_term": null,
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-23T10:17:12Z"
   },
   {
    "id": 111,
@@ -7840,7 +7966,8 @@
    "start_term": null,
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-29T22:07:19Z"
   },
   {
    "id": 106,
@@ -8010,7 +8137,8 @@
    "start_term": "Summer 2027",
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-29T22:07:19Z"
   },
   {
    "id": 98,
@@ -8178,7 +8306,8 @@
    "start_term": null,
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-29T22:07:19Z"
   },
   {
    "id": 90,
@@ -8309,7 +8438,8 @@
    "start_term": "Summer 2027",
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-29T22:07:19Z"
   },
   {
    "id": 87,
@@ -8389,7 +8519,8 @@
    "start_term": null,
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-29T22:07:19Z"
   },
   {
    "id": 82,
@@ -8507,7 +8638,8 @@
    "start_term": null,
    "start_date": null,
    "kind": "research",
-   "sector": "institutional"
+   "sector": "institutional",
+   "last_verified_at": "2026-12-29T22:07:19Z"
   },
   {
    "id": 72,
@@ -8546,7 +8678,8 @@
    "start_term": null,
    "start_date": null,
    "kind": "postdoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-23T10:17:12Z"
   },
   {
    "id": 63,
@@ -8586,7 +8719,8 @@
    "start_term": null,
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-29T22:07:19Z"
   },
   {
    "id": 58,
@@ -8745,7 +8879,8 @@
    "start_term": "2027-06-15",
    "start_date": "2027-06-15",
    "kind": "predoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-31T06:20:50Z"
   },
   {
    "id": 32,
@@ -8827,7 +8962,8 @@
    "start_term": "2027-03-01/2027-09-15",
    "start_date": "2027-03-01",
    "kind": "predoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-08T21:37:18Z"
   },
   {
    "id": 26,
@@ -8909,7 +9045,8 @@
    "start_term": null,
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-31T06:20:50Z"
   },
   {
    "id": 20,
@@ -9151,7 +9288,8 @@
    "start_term": null,
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-31T06:20:50Z"
   },
   {
    "id": 13,
@@ -9191,7 +9329,8 @@
    "start_term": null,
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-31T06:20:50Z"
   },
   {
    "id": 11,
@@ -9237,7 +9376,8 @@
    "start_term": "May–July 2027",
    "start_date": "2027-05-01",
    "kind": "predoc",
-   "sector": "academic"
+   "sector": "academic",
+   "last_verified_at": "2026-12-31T06:20:50Z"
   },
   {
    "id": 10,
