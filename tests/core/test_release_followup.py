@@ -92,3 +92,16 @@ class FollowupTests(unittest.TestCase):
 
         report = recheck(rows, interrupted, now)
         self.assertEqual(report["claims"][0]["page_result"], "unavailable:IncompleteRead")
+
+    def test_field_queue_uses_claim_clock_and_keeps_scope(self):
+        from tools.recheck_admissions_claims import review_queue
+
+        now = datetime(2026, 12, 31, tzinfo=UTC)
+        claims = [{"field": "tests.gre", "scope": {"intake": str(day)}, "evidence": {
+            "checked_at": f"2026-12-{day}T00:00:00Z", "url": "https://example.edu",
+        }} for day in (30, 20, 17, 15)]
+        queue = review_queue([{"programme_id": "p", "admissions_profile": {
+            "claims": claims,
+        }}], now)
+        self.assertEqual([(r["scope"]["intake"], r["status"]) for r in queue],
+                         [("15", "expired"), ("17", "due_soon"), ("20", "due_soon")])

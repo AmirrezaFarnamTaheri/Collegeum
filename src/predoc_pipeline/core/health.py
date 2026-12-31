@@ -54,6 +54,10 @@ def public_failure(message: Any) -> str:
         return "Advert start date has passed; current recruitment unconfirmed"
     if "official advert detail unverified" in lowered:
         return "Advert detail could not be corroborated; candidate deferred"
+    if "access_interstitial" in lowered or "access challenge" in lowered:
+        return "Provider returned an access challenge"
+    if "all connection attempts failed" in lowered or "connecterror" in lowered:
+        return "All connection attempts failed"
     if "timed out" in lowered or "timeout" in lowered:
         return "Request timed out"
     if "robots" in lowered:

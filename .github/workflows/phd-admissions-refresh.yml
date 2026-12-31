@@ -154,3 +154,11 @@ jobs:
           done
           echo "Main advanced during admissions review; push not applied" >&2
           exit 1
+      - name: Identify expired admissions facts and those due within three days
+        run: python3 -S -m tools.recheck_admissions_claims --queue > admission-review.json
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: admission-review
+          path: admission-review.json
+          retention-days: 7
+          if-no-files-found: error

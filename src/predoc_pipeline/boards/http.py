@@ -208,8 +208,8 @@ class HttpClient:
                 await asyncio.sleep(delay)
                 if not fixed_user_agent:
                     headers["User-Agent"] = random.choice(self.user_agents)
-        raise FetchError(str(last_exc) if last_exc else f"failed: {url}",
-                         status=getattr(last_exc, "status", None))
+        detail = (str(last_exc) or type(last_exc).__name__) if last_exc else f"failed: {url}"
+        raise FetchError(detail, status=getattr(last_exc, "status", None))
 
     async def get_text(self, url: str, **kw: Any) -> str:
         return (await self.request("GET", url, **kw)).text
