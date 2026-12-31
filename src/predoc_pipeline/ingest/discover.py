@@ -12,7 +12,7 @@ import logging
 import re
 from dataclasses import dataclass
 from html.parser import HTMLParser
-from urllib.parse import urljoin
+from urllib.parse import urldefrag, urljoin, urlsplit
 
 __all__ = ["DiscoveredFeed", "discover_in_html", "CONVENTIONAL_PATHS"]
 
@@ -49,11 +49,11 @@ class _LinkFinder(HTMLParser):
             return
         attributes = {k.lower(): (v or "") for k, v in attrs}
         rel = attributes.get("rel", "").lower()
-        mime = attributes.get("type", "").lower()
+        mime = attributes.get("type", "").partition(";")[0].strip().lower()
         href = attributes.get("href", "")
         if not href:
             return
-        if tag == "link" and "alternate" in rel and mime in _FEED_TYPES:
+        if tag == "link" and "alternate" in rel.split() and mime in _FEED_TYPES:
             self.found.append(
                 DiscoveredFeed(url=href, title=attributes.get("title", ""), mime=mime)
             )
@@ -72,12 +72,18 @@ def discover_in_html(html: str, base_url: str) -> list[DiscoveredFeed]:
         return []
     seen: set[str] = set()
     out: list[DiscoveredFeed] = []
-    for item in parser.found:
-        absolute = urljoin(base_url, item.url)
+    # Prefer the declared title and MIME even if an anchor appears first.
+    for item in sorted(parser.found, key=lambda feed: feed.method != "autodiscovery"):
+        try:
+            absolute = urldefrag(urljoin(base_url, item.url)).url
+            parts = urlsplit(absolute)
+            if (parts.scheme not in {"http", "https"} or not parts.hostname
+                    or parts.username is not None or parts.password is not None):
+                continue
+        except ValueError:
+            continue
         if absolute in seen:
             continue
         seen.add(absolute)
         out.append(DiscoveredFeed(absolute, item.title, item.mime, item.method))
-    # Declared feeds first: an <a href> guess is far weaker evidence.
-    out.sort(key=lambda f: 0 if f.method == "autodiscovery" else 1)
     return out

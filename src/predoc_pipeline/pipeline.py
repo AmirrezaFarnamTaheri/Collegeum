@@ -986,11 +986,11 @@ def _retry_x_publications(
     """Recover independent X delivery without changing website publication history."""
     if x_client is None or settings.x_retry_limit == 0:
         return
-    from .core.urls import inomics_vacancy_identity
+    from .core.urls import provider_vacancy_identity
 
     candidates = []
     active = db.active_listings()
-    posted = {inomics_vacancy_identity(row["apply_url"]) for row in db.published_listings()
+    posted = {provider_vacancy_identity(row["apply_url"]) for row in db.published_listings()
               if row["x_post_id"]}
     for row in sorted(active, key=lambda r: (
         r["x_last_attempt_at"] or "", r["first_seen_at"], r["id"],
@@ -1003,7 +1003,7 @@ def _retry_x_publications(
             or (row["x_retry_after"] or 0) > utcnow().timestamp()
         ):
             continue
-        key = inomics_vacancy_identity(row["apply_url"])
+        key = provider_vacancy_identity(row["apply_url"])
         if key and key in posted:
             continue
         if policy.check_stored(row):
@@ -1528,6 +1528,7 @@ def _recover_pending(
             stats.not_wanted += 1
             key = f"pending:{reason}"
             stats.gate_reasons[key] = stats.gate_reasons.get(key, 0) + 1
+            db.defer_pending(listing_id, "current_policy")
             log.info("pending_filtered_by_current_policy", listing_id=listing_id, reason=reason)
             continue
         listing = _listing_from_row(row)
@@ -1613,6 +1614,7 @@ def _verify_before_sending(
             if stored is not None and (stored["missing_404_observations"] or 0):
                 # Network failure does not disprove the prior 404. Do not
                 # publish until availability is actually re-established.
+                db.defer_pending(lid, "unverified_availability")
                 log.warning("delivery_deferred_unverified_availability", listing_id=lid)
                 continue
         if lid in todo:

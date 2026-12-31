@@ -98,9 +98,29 @@ def inomics_vacancy_identity(url: str) -> str | None:
         return None
 
 
+def provider_vacancy_identity(url: str) -> str | None:
+    """Match only provider-owned routes with explicit stable vacancy identifiers."""
+    key = inomics_vacancy_identity(url) or euraxess_vacancy_identity(url)
+    if key:
+        return key
+    try:
+        parts = urlsplit(url)
+        if (parts.scheme != "https" or parts.username is not None
+                or parts.port not in (None, 443) or parts.hostname not in {
+                    "boards.greenhouse.io", "job-boards.greenhouse.io",
+                } or parts.fragment or any(ord(char) <= 32 for char in url)):
+            return None
+        match = re.fullmatch(r"/([A-Za-z0-9_-]+)/jobs/([0-9]+)/?", parts.path)
+        if match:
+            return f"greenhouse:{match[1]}:{match[2]}"
+    except ValueError:
+        return None
+    return None
+
+
 def publication_identity(url: str) -> str:
     """Provider identities are separate from durable URL hashes and bookmarks."""
-    return inomics_vacancy_identity(url) or canonicalize_url(url)
+    return provider_vacancy_identity(url) or canonicalize_url(url)
 
 
 def euraxess_vacancy_identity(url: str) -> str | None:

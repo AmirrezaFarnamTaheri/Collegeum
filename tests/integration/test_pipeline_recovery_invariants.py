@@ -212,6 +212,8 @@ def test_single_board_http_404_holds_pending_without_claiming_permanent_closure(
         with patch("predoc_pipeline.boards.collector.check_links", return_value={}):
             assert pipeline._verify_before_sending(candidates, prefs, db, stats) == []
 
+        assert db.listing(42)["deferred_reason"] == "unverified_availability"
+
         def now_open(items, _http, **kwargs):
             kwargs["verified_open"].update(items)
             return {}

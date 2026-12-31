@@ -230,3 +230,40 @@ def test_replay_explicit_employer_address_on_equal_timestamp():
         db.import_rows([row])
         db.import_rows([{**row, "country": "United States"}])
         assert db.listing(366)["country"] == "United States"
+
+
+def test_declared_feed_wins_over_anchor_and_malformed_links_are_ignored():
+    from predoc_pipeline.ingest.discover import discover_in_html
+
+    feeds = discover_in_html("""
+        <a href="/feed#section">RSS</a>
+        <a href="https://[bad/feed">broken</a>
+        <link rel="alternate" type="application/rss+xml" href="javascript:feed">
+        <link rel="notalternate" type="application/rss+xml" href="/other">
+        <link rel="alternate" type="application/rss+xml; charset=utf-8"
+              href="/feed" title="Vacancies">
+        """, "https://example.edu/jobs")
+    assert [(feed.url, feed.title) for feed in feeds] == [
+        ("https://example.edu/feed", "Vacancies"),
+    ]
+
+
+def test_module_cli_initializes_and_lists_configured_sources(tmp_path):
+    import os
+    import subprocess
+    import sys
+    from pathlib import Path
+
+    root = Path(__file__).resolve().parents[2]
+    env = {**os.environ, "PYTHONPATH": str(root / "src"), "PYTHONUTF8": "1",
+           "DB_PATH": str(tmp_path / "test.db")}
+
+    def run(*args):
+        return subprocess.run(
+            [sys.executable, "-m", "predoc_pipeline", *args], cwd=tmp_path, env=env,
+            capture_output=True, encoding="utf8", check=True, timeout=60,
+        ).stdout
+
+    assert "initialised database" in run("init")
+    assert "listings=0" in run("stats")
+    assert "duke_jobs" in run("sources", "list", "--config", str(root / "config/sources.toml"))
