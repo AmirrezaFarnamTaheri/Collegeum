@@ -84,6 +84,10 @@ def main():
         if row["status"] != "pending" or row["closed_at"]:
             continue
         age = observed - datetime.fromisoformat(row["first_seen_at"])
+        # A later verified read resolves the deferral; its old reason is history.
+        reason = row.get("deferred_reason")
+        if (row.get("last_verified_at") or "") > (row.get("deferred_at") or ""):
+            reason = None
         pending.append({
             **row, "age_days": str(max(0, age.days)),
             "next_action": {
@@ -91,7 +95,7 @@ def main():
                 "unconfirmed_404": "Recheck the original advert after the hold",
                 "unverified_availability": "Confirm availability before publication",
                 "provider_access": "Match a permitted employer advert",
-            }.get(row.get("deferred_reason"), "Check source policy and verify the advert"),
+            }.get(reason, "Check source policy and verify the advert"),
         })
     _csv("pending.csv", ["id", "source", "institution", "title", "apply_url",
                          "first_seen_at", "age_days", "last_verified_at",

@@ -37,8 +37,13 @@ def test_admissions_contradictions():
     profile = extract_profile(parser, evidence_url="https://example.edu/", now=NOW,
                               date_pattern=re.compile("never"), parse_date=lambda x: None,
                               programme_pattern=re.compile("Economics PhD"))
-    assert [(c["field"], c["value"]) for c in profile["claims"]] == [("tests.gre", "required")]
-    claim = profile["claims"][0]
+    # The choice is shown as one prerequisite, never as two required tests.
+    assert [(c["field"], c["value"]) for c in profile["claims"]] == [
+        ("eligibility.prerequisites", "GRE or GMAT required (either one)"),
+        ("tests.gre", "required"),
+    ]
+    claim = profile["claims"][1]
+    profile["claims"] = [claim]
     profile["claims"].append({**claim, "value": "not_required"})
     remove_contradictions(profile)
     assert profile["claims"] == [claim]

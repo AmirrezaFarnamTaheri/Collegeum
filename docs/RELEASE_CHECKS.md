@@ -12,6 +12,8 @@ To reproduce the Pages check, copy the dashboard and data to the staging directo
 
 Run `python -m tools.recheck_admissions_claims` for the manual evidence queue. The read-only check compared 51 claims across 22 URLs. Seven claim rows had a verified page deadline, 35 lacked an explicit date and nine were unavailable under the robots checks. None yielded an exact claim, scope and source match. These results do not invalidate or renew the historical evidence.
 
+A later review fixed event or workshop dates taking a deadline label, "GRE or GMAT" and waiver or master's wording, transport failure categories, Greenhouse identity parsing and resolved deferrals in review queues. Tor Vergata's stored 2027-01-28 date was a workshop date and is now recorded as having no explicit deadline, leaving one fewer verified date than the figures above.
+
 ## Operations and issue triage
 
 - **Admissions (A05).** The route selector distinguishes 14 known routes and 449 unknowns in the December snapshot. Run `python -S -m tools.recheck_admissions_claims --queue` for the offline field queue. Scheduled refreshes upload the queue as a seven-day artifact. Recheck expired claims first and review upcoming expirations within three days. A page refresh alone cannot renew a claim.
@@ -19,7 +21,7 @@ Run `python -m tools.recheck_admissions_claims` for the manual evidence queue. T
 - **Sources (#32, #80, #150).** [Run 52997893831](https://github.com/AmirrezaFarnamTaheri/Collegeum/actions/runs/52997893831) encountered access challenges at jobs_ac_uk, mit_blueprint and bde_spain, HTTP 403 at piie and connection failure at gothenburg_jobs. Keep blocked results unverified. Obtain approval before activating EconJobMarket public ads.
 - **Coverage (#56, #183).** Check the existing feeds and verify individual scholarship documents before expanding. Do not equate an index response with a confirmed call.
 - **Private delivery (#144, #155).** Keep these issues open through the backup, consenting-account and receipt checks below.
-- **Maintenance (M11, M14, M23, M24, M26).** The dashboard uses the package author address. Four historical one-off probes are retained in `archive/workflows`. Active probes with registry or test consumers remain available. The [GNU AGPL v3 text](https://www.gnu.org/licenses/agpl-3.0.txt) matches the declared AGPL-3.0-or-later project license. The example model matches the runtime default. Account availability is unverified. The setup-uv pin incorporates the version proposed by #273.
+- **Maintenance (M11, M14, M23, M24, M26).** The dashboard uses the package author address. Nine historical one-off probes are retained in `archive/workflows`. Active probes with registry or test consumers remain available. The [GNU AGPL v3 text](https://www.gnu.org/licenses/agpl-3.0.txt) matches the declared AGPL-3.0-or-later project license. The example model matches the runtime default, moved off the retired Claude 3.5 Haiku to `claude-haiku-4-5-20251001`. Account availability is unverified. The setup-uv pin incorporates the version proposed by #273.
 
 ## Release sequence
 

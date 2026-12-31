@@ -89,7 +89,7 @@ USER_AGENT = "CollegeumAdmissionsMonitor/1.0 (+https://github.com/AmirrezaFarnam
 CHECK_INTERVAL = timedelta(days=11)
 # Bump only when official HTML interpretation changes. Readable negatives
 # checked with an older revision receive one safe early recheck.
-EXTRACTOR_REVISION = "2026-12-04-admissions-v31"
+EXTRACTOR_REVISION = "2027-01-01-admissions-v32"
 EXPIRY = timedelta(days=14)
 MAX_HTML_BYTES = 1024 * 1024
 MAX_ROBOTS_BYTES = 256 * 1024
@@ -127,6 +127,42 @@ ANCILLARY = re.compile(
     r"mentoring|mentorship|mba|undergraduate|workshop|orientation)\b",
     re.I,
 )
+
+# A date in any common spelling, with or without its year.
+_MONTH = (r"(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)"
+          r"(?:uary|ruary|ch|il|e|y|ust|t|tember|ober|ember)?\b\.?")
+_ANY_DATE = re.compile(
+    rf"\b(?:\d{{1,2}}(?:st|nd|rd|th)?\s+{_MONTH}(?:\s*,?\s*20\d{{2}})?|"
+    rf"{_MONTH}\s+\d{{1,2}}(?:st|nd|rd|th)?\b(?:\s*,?\s*20\d{{2}})?|"
+    r"20\d{2}-\d{2}-\d{2}|\d{1,2}[./]\d{1,2}[./]20\d{2})", re.I,
+)
+_EVENT = re.compile(
+    r"\b(?:workshop|seminar|conference|interviews?|results?|notification|decisions?|"
+    r"exam(?:ination)?|enrol\w*|starts?|begins?|orientation)\b", re.I,
+)
+_DATE_JOIN = re.compile(
+    r"(?:\s|[-,;:–—~～]|\b(?:to|until|till|through|at|cet|cest|utc)\b|\d{1,2}[:.]\d{2})*", re.I,
+)
+_SAME_LABEL = re.compile(
+    r"\b(?:rounds?|deadlines?|applications?|apply|clos\w+|extended|final|second|third|"
+    r"phase|call|intake|session)\b", re.I,
+)
+
+
+def _label_spent(gap: str) -> bool:
+    """The deadline label already belongs to an earlier date in ``gap``.
+
+    A following date keeps the label only as the end of a range, a later round
+    or an extension; a workshop or other event date never takes it over.
+    """
+    earlier = list(_ANY_DATE.finditer(gap))
+    if not earlier:
+        return False
+    between = re.sub(r"\([^()]{0,30}\)", " ", gap[earlier[-1].end():])
+    if _EVENT.search(between):
+        return True
+    return not (_DATE_JOIN.fullmatch(between) or _SAME_LABEL.search(between))
+
 
 STATUSES = {
     "unverified", "verified", "no_explicit_deadline", "ambiguous_deadline",
@@ -1876,6 +1912,8 @@ def collect_official_deadline(
             and ANCILLARY.search(gap) is None
         )
         if len(gap) > 65 and not long_form:
+            continue
+        if _label_spent(gap):
             continue
         # A test or supporting-document cutoff is not the application cutoff.
         qualifier = before[max(0, deadline.start() - 38):deadline.end()]

@@ -1,30 +1,30 @@
 {
   "kind": "economics_phd_admissions_coverage_audit",
-  "audited_at": "2026-12-31T21:03:15Z",
+  "audited_at": "2026-12-31T21:32:02Z",
   "catalogue_generated_at": "2026-12-31T21:03:13Z",
   "scope": "stored_evidence_only_no_network",
   "metadata_issues": [],
   "unexpected_observations": [],
   "summary": {
     "total_programmes": 463,
-    "current_confirmed_deadlines": 48,
-    "remaining_programmes": 415,
+    "current_confirmed_deadlines": 47,
+    "remaining_programmes": 416,
     "all_programmes_have_current_deadlines": false,
     "programmes_with_reviewed_sources": 320,
     "reviewed_source_count": 814,
     "status_counts": {
       "ambiguous_deadline": 1,
       "fetch_failed": 39,
-      "no_explicit_deadline": 271,
+      "no_explicit_deadline": 272,
       "robots_disallowed": 3,
       "robots_unavailable": 101,
-      "verified": 48
+      "verified": 47
     },
     "reason_counts": {
       "ambiguous_deadline": 1,
-      "current_deadline": 48,
+      "current_deadline": 47,
       "fetch_failed": 39,
-      "no_explicit_deadline": 271,
+      "no_explicit_deadline": 272,
       "robots_disallowed": 3,
       "robots_unavailable": 101
     }
@@ -4943,16 +4943,18 @@
       "programme_id": "it-tor-vergata-university-of-rome-economics-phd",
       "country_code": "IT",
       "official_programme_url": "https://economia.uniroma2.it/phd/ef/",
-      "status": "verified",
-      "current_deadline_confirmed": true,
-      "reason": "current_deadline",
-      "issues": [],
-      "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
+      "status": "no_explicit_deadline",
+      "current_deadline_confirmed": false,
+      "reason": "no_explicit_deadline",
+      "issues": [
+        "no_explicit_deadline"
+      ],
+      "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
       "checked_at": "2026-12-27T16:11:13Z",
       "next_scheduled_check_due_at": "2027-01-07T16:11:13Z",
-      "deadline_iso": "2027-01-28",
-      "evidence_url": "https://economia.uniroma2.it/phd/ef/",
-      "evidence_excerpt": "s - La riconfigurazione del sistema produttivo italiano: sfide e opportunità Deadline: December 21, 2026 Workshop: January 28, 2027 Prof. Giancarlo Spa",
+      "deadline_iso": null,
+      "evidence_url": null,
+      "evidence_excerpt": null,
       "reviewed_source_count": 2,
       "investigated_urls": [
         "https://economia.uniroma2.it/phd/ef/",
