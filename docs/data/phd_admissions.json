@@ -1,7 +1,7 @@
 {
   "kind": "economics_phd_admissions_observations",
   "scope": "official_programme_sources_only",
-  "generated_at": "2026-12-31T17:12:33Z",
+  "generated_at": "2026-12-31T19:30:04Z",
   "source": {
     "name": "Economics PhD App Deadlines",
     "author": "Paul L. Tran",
@@ -1287,7 +1287,7 @@
       "official_programme_url": "https://www.cmu.edu/tepper/programs/phd/admissions/index.html",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-21T10:38:55Z",
+      "checked_at": "2026-12-31T19:30:04Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -1442,7 +1442,7 @@
       "official_programme_url": "https://admission.econ.cuhk.edu.hk/pg/phd-economics/",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-21T10:38:55Z",
+      "checked_at": "2026-12-31T19:30:04Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -1496,7 +1496,7 @@
       "official_programme_url": "https://brc.christuniversity.in/courses/ODYz",
       "programme_structure_hint": null,
       "status": "robots_unavailable",
-      "checked_at": "2026-12-20T18:49:16Z",
+      "checked_at": "2026-12-31T19:30:04Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -1740,7 +1740,7 @@
       "official_programme_url": "https://www.concordia.ca/academics/graduate/economics-phd.html?share=1",
       "programme_structure_hint": null,
       "status": "robots_unavailable",
-      "checked_at": "2026-12-20T18:49:16Z",
+      "checked_at": "2026-12-31T19:30:04Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -2005,7 +2005,7 @@
       "official_programme_url": "https://www.lebow.drexel.edu/admissions/doctorate/admission-standards",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-21T10:38:55Z",
+      "checked_at": "2026-12-31T19:30:04Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -2408,7 +2408,7 @@
       "official_programme_url": "https://www.epge.fgv.br/en/graduate/doctorate-and-masters-in-economics/admission",
       "programme_structure_hint": null,
       "status": "robots_unavailable",
-      "checked_at": "2026-12-20T18:49:16Z",
+      "checked_at": "2026-12-31T19:30:04Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -3319,7 +3319,7 @@
       "official_programme_url": "https://gs.hkbu.edu.hk/programmes/doctor-of-philosophy-department-of-accountancy-economics-and-finance",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-21T10:38:55Z",
+      "checked_at": "2026-12-31T19:30:04Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -3506,7 +3506,7 @@
       "official_programme_url": "https://phdeconomia.itam.mx/es/node/19661",
       "programme_structure_hint": null,
       "status": "robots_unavailable",
-      "checked_at": "2026-12-20T18:49:16Z",
+      "checked_at": "2026-12-31T19:30:04Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -3871,7 +3871,7 @@
       "official_programme_url": "https://www.econ.kyushu-u.ac.jp/english/pa_index/pa_7/",
       "programme_structure_hint": "PhD only",
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-21T10:38:55Z",
+      "checked_at": "2026-12-31T19:30:04Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -4327,7 +4327,7 @@
       "official_programme_url": "https://economics.mit.edu/academic-programs/phd-program/admissions",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-21T07:52:28Z",
+      "checked_at": "2026-12-31T19:30:04Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -4447,7 +4447,7 @@
       "official_programme_url": "https://applygrad.mcmaster.ca/portal/start_your_app?cmd=get_results&selectedterm=sept",
       "programme_structure_hint": "PhD only",
       "status": "verified",
-      "checked_at": "2026-12-20T18:49:16Z",
+      "checked_at": "2026-12-31T19:30:04Z",
       "deadline_iso": "2027-01-31",
       "evidence_url": "https://applygrad.mcmaster.ca/portal/start_your_app?cmd=get_results&selectedterm=sept",
       "evidence_excerpt": "Economics PhD — Domestic Close Date: 01/31/2027; International Close Date: 01/31/2027 [official application table]",
@@ -4711,7 +4711,7 @@
       "official_programme_url": "https://econ.ntu.edu.tw/en/archives/9373",
       "programme_structure_hint": "PhD only",
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-21T10:38:55Z",
+      "checked_at": "2026-12-31T19:30:04Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -4883,7 +4883,7 @@
       "official_programme_url": "https://www.nhh.no/en/study-programmes/phd-programme-at-nhh/",
       "programme_structure_hint": "PhD only",
       "status": "verified",
-      "checked_at": "2026-12-20T18:49:16Z",
+      "checked_at": "2026-12-31T19:30:04Z",
       "deadline_iso": "2027-01-15",
       "evidence_url": "https://www.nhh.no/en/study-programmes/phd-programme-at-nhh/vacant-phd-positions/",
       "evidence_excerpt": "NHH Economics PhD application: our next deadline is 15 January 2027",
@@ -4979,7 +4979,7 @@
       "official_programme_url": "https://www.niu.edu/clas/econ/graduate/admissions.shtml",
       "programme_structure_hint": null,
       "status": "robots_unavailable",
-      "checked_at": "2026-12-20T18:49:16Z",
+      "checked_at": "2026-12-31T19:30:04Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -5102,7 +5102,7 @@
       "official_programme_url": "https://www.novasbe.unl.pt/en/programs/apply/phds/admission",
       "programme_structure_hint": null,
       "status": "robots_unavailable",
-      "checked_at": "2026-12-20T18:49:16Z",
+      "checked_at": "2026-12-31T19:30:04Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -5211,7 +5211,7 @@
       "official_programme_url": "https://www.econ.osaka-u.ac.jp/en/en-graduate/en-g-notice/",
       "programme_structure_hint": "PhD only",
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-21T10:38:55Z",
+      "checked_at": "2026-12-31T19:30:04Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -5271,7 +5271,7 @@
       "official_programme_url": "https://ecole-doctorale.dauphine.psl.eu/en/training/applications-and-admissions",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-21T00:23:12Z",
+      "checked_at": "2026-12-31T19:30:04Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -5499,7 +5499,7 @@
       "official_programme_url": "https://posgrado.pucp.edu.pe/doctorados/doctorado-economia/admision/",
       "programme_structure_hint": "PhD only",
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-21T00:23:12Z",
+      "checked_at": "2026-12-31T19:30:04Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -5529,7 +5529,7 @@
       "official_programme_url": "https://www.econ.puc-rio.br/en/graduate/phd/",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-21T10:38:55Z",
+      "checked_at": "2026-12-31T19:30:04Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -6305,7 +6305,7 @@
       "official_programme_url": "https://economics.stanford.edu/graduate/applying-stanford",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-21T07:52:28Z",
+      "checked_at": "2026-12-31T19:30:04Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -6391,7 +6391,7 @@
       "official_programme_url": "https://www.su.se/english/divisions/department-of-economics/education/courses-and-programmes/applying-to-the-phd-programme-in-economics",
       "programme_structure_hint": "PhD only",
       "status": "verified",
-      "checked_at": "2026-12-20T18:49:16Z",
+      "checked_at": "2026-12-31T19:30:04Z",
       "deadline_iso": "2027-01-31",
       "evidence_url": "https://www.su.se/english/divisions/department-of-economics/education/courses-and-programmes/applying-to-the-phd-programme-in-economics",
       "evidence_excerpt": "ics Start / Education / Courses and programmes Applications for entry in 2027 open on 1 December 2026 and close on 31 January 2027. Find out more here",
@@ -6400,7 +6400,7 @@
           "value": "No tuition fees",
           "evidence_url": "https://www.su.se/english/divisions/department-of-economics/education/courses-and-programmes/applying-to-the-phd-programme-in-economics",
           "evidence_excerpt": "The department provides four years of full-time financing and there are no tuition fees.",
-          "checked_at": "2026-12-20T18:49:16Z"
+          "checked_at": "2026-12-31T19:30:04Z"
         }
       },
       "investigated_urls": [
@@ -6423,7 +6423,7 @@
             "evidence": {
               "url": "https://www.su.se/english/divisions/department-of-economics/education/courses-and-programmes/applying-to-the-phd-programme-in-economics",
               "excerpt": "You must have at least 90 ECTS credits (three semesters full-time study) in economics, or equivalent knowledge.",
-              "checked_at": "2026-12-20T18:49:16Z",
+              "checked_at": "2026-12-31T19:30:04Z",
               "kind": "official_public"
             }
           },
@@ -6435,7 +6435,7 @@
             "evidence": {
               "url": "https://www.su.se/english/divisions/department-of-economics/education/courses-and-programmes/applying-to-the-phd-programme-in-economics",
               "excerpt": "You must have written a thesis, an essay or the equivalent, on BA or MA level in economics, amounting to at least 15 ECTS credits.",
-              "checked_at": "2026-12-20T18:49:16Z",
+              "checked_at": "2026-12-31T19:30:04Z",
               "kind": "official_public"
             }
           },
@@ -6447,7 +6447,7 @@
             "evidence": {
               "url": "https://www.su.se/english/divisions/department-of-economics/education/courses-and-programmes/applying-to-the-phd-programme-in-economics",
               "excerpt": "We recommend you to take the Test of English as a Foreign Language (TOEFL) or the International English Language Testing System (IELTS).",
-              "checked_at": "2026-12-20T18:49:16Z",
+              "checked_at": "2026-12-31T19:30:04Z",
               "kind": "official_public"
             }
           },
@@ -6459,7 +6459,7 @@
             "evidence": {
               "url": "https://www.su.se/english/divisions/department-of-economics/education/courses-and-programmes/applying-to-the-phd-programme-in-economics",
               "excerpt": "We recommend you to take the Test of English as a Foreign Language (TOEFL) or the International English Language Testing System (IELTS).",
-              "checked_at": "2026-12-20T18:49:16Z",
+              "checked_at": "2026-12-31T19:30:04Z",
               "kind": "official_public"
             }
           },
@@ -6471,7 +6471,7 @@
             "evidence": {
               "url": "https://www.su.se/english/divisions/department-of-economics/education/courses-and-programmes/applying-to-the-phd-programme-in-economics",
               "excerpt": "The department provides four years of full-time financing and there are no tuition fees.",
-              "checked_at": "2026-12-20T18:49:16Z",
+              "checked_at": "2026-12-31T19:30:04Z",
               "kind": "official_public"
             }
           },
@@ -6483,7 +6483,7 @@
             "evidence": {
               "url": "https://www.su.se/english/divisions/department-of-economics/education/courses-and-programmes/applying-to-the-phd-programme-in-economics",
               "excerpt": "The entrance salary is approximately 26,600 SEK per month net of tax (2026) and then follows the wage ladder set by negotiations between the employer and the union.",
-              "checked_at": "2026-12-20T18:49:16Z",
+              "checked_at": "2026-12-31T19:30:04Z",
               "kind": "official_public"
             }
           }
@@ -6498,7 +6498,7 @@
             "evidence": {
               "url": "https://www.su.se/english/divisions/department-of-economics/education/courses-and-programmes/applying-to-the-phd-programme-in-economics",
               "excerpt": "Application deadline is 31 January 2027.",
-              "checked_at": "2026-12-20T18:49:16Z",
+              "checked_at": "2026-12-31T19:30:04Z",
               "kind": "official_public"
             }
           }
@@ -6512,16 +6512,14 @@
       "country_code": "KR",
       "official_programme_url": "https://ecostat.skku.edu/eng_ecostat/admnissions/graduate.do",
       "programme_structure_hint": null,
-      "status": "no_explicit_deadline",
-      "checked_at": "2026-12-21T00:23:12Z",
+      "status": "robots_unavailable",
+      "checked_at": "2026-12-31T19:30:04Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
       "extractor_revision": "2026-12-04-admissions-v31",
       "official_details": {},
-      "investigated_urls": [
-        "https://ecostat.skku.edu/eng_ecostat/admnissions/graduate.do"
-      ],
+      "investigated_urls": [],
       "programme_id": "kr-sungkyunkwan-university-economics-phd",
       "programme_name": "Economics PhD",
       "application_route_id": "kr-sungkyunkwan-university-economics-phd",
@@ -6962,7 +6960,7 @@
       "official_programme_url": "https://www.tcd.ie/economics/programmes/postgraduate/phd-in-economics-/admission-requirements/",
       "programme_structure_hint": "PhD only",
       "status": "verified",
-      "checked_at": "2026-12-20T18:49:16Z",
+      "checked_at": "2026-12-31T19:30:04Z",
       "deadline_iso": "2027-03-31",
       "evidence_url": "https://www.tcd.ie/economics/programmes/postgraduate/phd-in-economics-/admission-requirements/",
       "evidence_excerpt": "Economics: Deadline for PhD applications : 31 March 2027",
@@ -6971,7 +6969,7 @@
           "value": "Ireland",
           "evidence_url": "https://www.tcd.ie/economics/programmes/postgraduate/phd-in-economics-/admission-requirements/",
           "evidence_excerpt": "Trinity College Dublin, The University of Dublin. College Green, Dublin 2, Ireland T: +353 1 896 1000",
-          "checked_at": "2026-12-20T18:49:16Z"
+          "checked_at": "2026-12-31T19:30:04Z"
         }
       },
       "investigated_urls": [
@@ -8810,18 +8808,11 @@
       "official_programme_url": "https://cgs.uni-koeln.de/en/economics/phd-programme/application",
       "programme_structure_hint": "MSc + PhD",
       "status": "verified",
-      "checked_at": "2026-12-20T18:49:16Z",
+      "checked_at": "2026-12-31T19:30:04Z",
       "deadline_iso": "2027-03-15",
       "evidence_url": "https://cgs.uni-koeln.de/en/economics/phd-programme/application",
       "evidence_excerpt": "Economics PhD-stage application cutoff: until March 15th, 2027",
-      "official_details": {
-        "tests": {
-          "value": "GRE/GMAT: recommended, not mandatory",
-          "evidence_url": "https://cgs.uni-koeln.de/en/economics/ewi-fellowship",
-          "evidence_excerpt": "Applicants may submit a copy of their GMAT or GRE test results as part of the online application to strengthen their application. Submission of these test results is recommended but not mandatory.",
-          "checked_at": "2026-12-20T18:49:16Z"
-        }
-      },
+      "official_details": {},
       "investigated_urls": [
         "https://cgs.uni-koeln.de/en/economics/phd-programme/application",
         "https://cgs.uni-koeln.de/en/general-information/interested-candidates/application-information",
@@ -9077,7 +9068,7 @@
       "official_programme_url": "https://study.ed.ac.uk/programmes/postgraduate-research/278-economics",
       "programme_structure_hint": "PhD only",
       "status": "verified",
-      "checked_at": "2026-12-20T18:49:16Z",
+      "checked_at": "2026-12-31T19:30:04Z",
       "deadline_iso": "2027-08-01",
       "evidence_url": "https://study.ed.ac.uk/programmes/postgraduate-research/278-economics",
       "evidence_excerpt": "Economics PhD application deadline (table): 1 August 2027",
@@ -9104,7 +9095,7 @@
             "evidence": {
               "url": "https://study.ed.ac.uk/programmes/postgraduate-research/278-economics",
               "excerpt": "Application fee",
-              "checked_at": "2026-12-20T18:49:16Z",
+              "checked_at": "2026-12-31T19:30:04Z",
               "kind": "official_public"
             }
           },
@@ -9116,7 +9107,7 @@
             "evidence": {
               "url": "https://study.ed.ac.uk/programmes/postgraduate-research/278-economics",
               "excerpt": "University of Edinburgh Scholarship Search",
-              "checked_at": "2026-12-20T18:49:16Z",
+              "checked_at": "2026-12-31T19:30:04Z",
               "kind": "official_public"
             }
           }
