@@ -50,8 +50,8 @@ def test_missing_or_conflicting_round_deadlines_remain_unconfirmed():
 
 
 def test_opt_in_full_recovery_also_checks_due_unresolved_access_failures():
-    seeds = json.loads((ROOT / "config/phd_admissions_seeds.json").read_text())
-    public = json.loads((ROOT / "docs/data/phd_admissions.json").read_text())
+    seeds = json.loads((ROOT / "config/phd_admissions_seeds.json").read_text(encoding="utf-8"))
+    public = json.loads((ROOT / "docs/data/phd_admissions.json").read_text(encoding="utf-8"))
     recent = NOW.isoformat()
     old = (NOW - timedelta(days=12)).isoformat()
     for row in public["programmes"]:

@@ -8,7 +8,7 @@ from tests.integration.test_phd_admissions_ui import ROOT, run_admissions
 
 
 def run_funding(assertions: str) -> None:
-    page = (ROOT / "docs/index.html").read_text()
+    page = (ROOT / "docs/index.html").read_text(encoding="utf-8")
     source = "// Official funding calls are not vacancies" + page.split(
         "// Official funding calls are not vacancies", 1,
     )[1].split("    fetch('data/official_phd_calls.json'", 1)[0]

@@ -166,7 +166,7 @@ def test_multiple_posts_with_independent_receipts_and_no_duplicate_on_rerun(tmp_
     telegram.send_message.side_effect = [231, 232]
     assert publish_official_calls(catalog, ledger, telegram, chat_id="@channel",
                                   enabled=True, now=NOW) == 2
-    receipts = json.loads(ledger.read_text())["deliveries"]
+    receipts = json.loads(ledger.read_text(encoding="utf-8"))["deliveries"]
     assert set(receipt["message_id"] for receipt in receipts.values()) == {231, 232}
     assert telegram.send_message.call_count == 2
     assert publish_official_calls(catalog, ledger, telegram, chat_id="@channel",
@@ -185,7 +185,7 @@ def test_uncertain_delivery_remains_held_in_ledger(tmp_path):
     telegram.send_message.side_effect = None
     assert publish_official_calls(catalog, ledger, telegram, chat_id="@channel",
                                   enabled=True, now=NOW) == 0
-    assert next(iter(json.loads(ledger.read_text())["deliveries"].values()))[
+    assert next(iter(json.loads(ledger.read_text(encoding="utf-8"))["deliveries"].values()))[
         "state"] == "uncertain"
 
 

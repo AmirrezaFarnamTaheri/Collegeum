@@ -1,0 +1,34 @@
+{
+  "kind": "official_phd_call_observations",
+  "version": 1,
+  "generated_at": "2026-12-04T18:12:21Z",
+  "sources": [],
+  "calls": [
+    {
+      "source_id": "reading-home-phd-bursaries",
+      "posting_group": null,
+      "posting_group_expected": null,
+      "eligibility_scope": "home_only",
+      "eligibility_evidence_excerpt": "bursaries are open to Home students only",
+      "funding_scope": "home_rate_tuition",
+      "funding_evidence_excerpt": "PhD tuition fees at the Home rate",
+      "institution": "University of Reading",
+      "country_code": "UK",
+      "official_url": "https://www.reading.ac.uk/doctoral-researcher-college/funding/phd-studentships/uor-phd-bursaries",
+      "title": "University of Reading PhD Bursaries",
+      "status": "verified",
+      "kind": "phd_bursary",
+      "subject_scope": "multidisciplinary",
+      "intake_year": 2027,
+      "deadline_iso": "2027-04-30",
+      "deadline_kind": "funding",
+      "deadline_exception": null,
+      "recommended_admission_iso": null,
+      "evidence_url": "https://www.reading.ac.uk/doctoral-researcher-college/funding/phd-studentships/uor-phd-bursaries",
+      "evidence_excerpt": "requires applicants to submit a 300-word case for support. Deadline for applications The deadline by which to apply is 30th April 2027 . Applicants for the bursary need to ha",
+      "location_evidence": "UK: official national institutional domain reading.ac.uk",
+      "location_evidence_url": "https://www.reading.ac.uk/doctoral-researcher-college/funding/phd-studentships/uor-phd-bursaries",
+      "checked_at": "2026-12-03T17:00:00Z"
+    }
+  ]
+}

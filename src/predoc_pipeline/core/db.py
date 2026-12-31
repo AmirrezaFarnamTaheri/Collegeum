@@ -31,13 +31,13 @@ import sqlite3
 import threading
 from collections.abc import Iterator, Sequence
 from contextlib import closing, contextmanager
-from datetime import datetime, timedelta
+from datetime import UTC, datetime, timedelta
 from pathlib import Path
 from typing import Any, cast
 
 from .health import source_status
 from .timeparse import format_ts
-from .urls import canonicalize_url, is_linkedin_provider_url
+from .urls import inomics_vacancy_identity, is_linkedin_provider_url, publication_identity
 
 _log = logging.getLogger(__name__)
 
@@ -51,7 +51,7 @@ __all__ = [
     "Database",
 ]
 
-SCHEMA_VERSION = 12
+SCHEMA_VERSION = 13
 
 _SCHEMA = """
 CREATE TABLE IF NOT EXISTS meta (
@@ -73,6 +73,11 @@ CREATE TABLE IF NOT EXISTS listings (
   is_remote                 INTEGER NOT NULL DEFAULT 0,
   duration_years            REAL,
   deadline                  TEXT,
+  previous_deadline         TEXT,
+  deadline_changed_at       TEXT,
+  x_last_attempt_at         TEXT,
+  x_retry_after             INTEGER,
+  x_retry_state             TEXT,
   disciplines               TEXT    NOT NULL DEFAULT '[]',
   visa_sponsorship_status   TEXT    NOT NULL DEFAULT 'unknown',
   summary                   TEXT    NOT NULL DEFAULT '',
@@ -99,6 +104,8 @@ CREATE TABLE IF NOT EXISTS listings (
   closed_at                 TEXT,
   last_checked_at           TEXT,
   last_verified_at          TEXT,
+  deferred_reason           TEXT,
+  deferred_at               TEXT,
   missing_404_at            TEXT,
   missing_404_observations  INTEGER NOT NULL DEFAULT 0,
   department                TEXT,
@@ -209,6 +216,7 @@ def connect(db_path: str | Path) -> sqlite3.Connection:
     path.parent.mkdir(parents=True, exist_ok=True)
     conn = sqlite3.connect(str(path), timeout=30.0, isolation_level=None, check_same_thread=False)
     conn.row_factory = sqlite3.Row
+    conn.create_function("publication_identity", 1, publication_identity, deterministic=True)
     conn.execute("PRAGMA journal_mode=WAL")
     conn.execute("PRAGMA synchronous=NORMAL")
     conn.execute("PRAGMA foreign_keys=ON")
@@ -245,11 +253,18 @@ def transaction(conn: sqlite3.Connection) -> Iterator[sqlite3.Connection]:
 #: touch an existing table, so a database from an older version gets them here.
 _ADDED_COLUMNS: tuple[tuple[str, str, str], ...] = (
     ("listings", "deadline_note", "TEXT"),
+    ("listings", "previous_deadline", "TEXT"),
+    ("listings", "deadline_changed_at", "TEXT"),
+    ("listings", "x_last_attempt_at", "TEXT"),
+    ("listings", "x_retry_after", "INTEGER"),
+    ("listings", "x_retry_state", "TEXT"),
     ("listings", "visa_note", "TEXT"),
     ("listings", "closed_reason", "TEXT"),
     ("listings", "closed_at", "TEXT"),
     ("listings", "last_checked_at", "TEXT"),
     ("listings", "last_verified_at", "TEXT"),
+    ("listings", "deferred_reason", "TEXT"),
+    ("listings", "deferred_at", "TEXT"),
     ("listings", "department", "TEXT"),
     ("listings", "fields", "TEXT"),
     ("listings", "x_post_id", "TEXT"),
@@ -292,14 +307,18 @@ def _migrate(conn: sqlite3.Connection) -> None:
 def init(db_path: str | Path) -> None:
     """Create or migrate the schema. Idempotent."""
     with closing(connect(db_path)) as conn:
-        conn.executescript(_SCHEMA)
-        _migrate(conn)
-        with transaction(conn):
-            conn.execute(
-                "INSERT INTO meta(key, value) VALUES('schema_version', ?) "
-                "ON CONFLICT(key) DO UPDATE SET value=excluded.value",
-                (str(SCHEMA_VERSION),),
-            )
+        _initialize(conn)
+
+
+def _initialize(conn: sqlite3.Connection) -> None:
+    conn.executescript(_SCHEMA)
+    _migrate(conn)
+    with transaction(conn):
+        conn.execute(
+            "INSERT INTO meta(key, value) VALUES('schema_version', ?) "
+            "ON CONFLICT(key) DO UPDATE SET value=excluded.value",
+            (str(SCHEMA_VERSION),),
+        )
 
 
 class Database:
@@ -313,6 +332,8 @@ class Database:
     def __init__(self, db_path: str | Path) -> None:
         self.path = str(db_path)
         self.conn = connect(db_path)
+        if self.path == ":memory:":
+            _initialize(self.conn)
         self._lock = threading.RLock()
 
     def __enter__(self) -> Database:
@@ -422,9 +443,20 @@ class Database:
         ).fetchone()
         if row is not None:
             return cast(sqlite3.Row | None, row)
+        key = publication_identity(url)
+        if not key:
+            return None
+        if inomics_vacancy_identity(url):
+            row = self.conn.execute(
+                "SELECT * FROM listings WHERE publication_identity(apply_url)=? "
+                "OR publication_identity(source_url)=? ORDER BY id DESC LIMIT 1", (key, key),
+            ).fetchone()
+            if row is not None:
+                return cast(sqlite3.Row, row)
         return cast(sqlite3.Row | None, self.conn.execute(
-            "SELECT * FROM listings WHERE alternate_sources LIKE ?",
-            (f'%"{url}"%',),
+            "SELECT * FROM listings WHERE EXISTS "
+            "(SELECT 1 FROM json_each(NULLIF(listings.alternate_sources, '')) "
+            "WHERE type='text' AND publication_identity(value)=?)", (key,),
         ).fetchone())
 
     def listing_by_identity(self, institution: str, title: str) -> sqlite3.Row | None:
@@ -554,6 +586,8 @@ class Database:
         official = load_official_evidence(stored["official_evidence"])
         if official:
             values = {key: value for key, value in values.items() if key not in official["facts"]}
+        values = dict(values)
+        self._remember_deadline(stored, values)
         columns = sorted(values)
         assignments = [f"{column}=?" for column in columns] + ["last_seen_at=?"]
         with self.transaction():
@@ -563,6 +597,12 @@ class Database:
             )
             if result.rowcount != 1:
                 raise ValueError(f"listing {listing_id} does not exist")
+
+    @staticmethod
+    def _remember_deadline(stored: sqlite3.Row, updates: dict[str, Any]) -> None:
+        if ("deadline" in updates and stored["deadline"]
+                and stored["deadline"] != updates["deadline"]):
+            updates.update(previous_deadline=stored["deadline"], deadline_changed_at=now())
 
     def apply_official_evidence(self, listing_id: int, evidence: dict[str, Any]) -> None:
         """Apply matched employer facts without changing bookmarks or deliveries."""
@@ -578,6 +618,7 @@ class Database:
             if selected == load_official_evidence(stored["official_evidence"]):
                 return  # replaying weaker/identical proof is not a new observation
             updates = sql_facts(selected)
+            self._remember_deadline(stored, updates)
             updates["official_evidence"] = json.dumps(selected, ensure_ascii=False)
             urls = json.loads(stored["alternate_sources"] or "[]")
             urls.extend([stored["apply_url"], stored["source_url"], selected["source_url"]])
@@ -614,10 +655,13 @@ class Database:
         if not columns:
             return
         assignments = ", ".join(f"{column}=NULL" for column in sorted(columns))
+        if "deadline" in columns and stored is not None and stored["deadline"]:
+            assignments += ", previous_deadline=deadline, deadline_changed_at=?"
         with self.transaction():
             result = self.conn.execute(
                 f"UPDATE listings SET {assignments}, last_seen_at=? WHERE id=?",
-                (now(), listing_id),
+                (now(), now(), listing_id) if "deadline_changed_at" in assignments
+                else (now(), listing_id),
             )
             if result.rowcount != 1:
                 raise ValueError(f"listing {listing_id} does not exist")
@@ -720,10 +764,22 @@ class Database:
                     (new_state, message_id, revision, candidate["id"]),
                 )
 
+    def record_x_attempt(
+        self, listing_id: int, state: str, retry_after: int | None = None,
+    ) -> None:
+        """Rotate deferred verifications and persist provider holds across runs."""
+        with self.transaction():
+            self.conn.execute(
+                "UPDATE listings SET x_last_attempt_at=?, x_retry_state=?, "
+                "x_retry_after=? WHERE id=? AND x_post_id IS NULL",
+                (datetime.now(UTC).isoformat(), state, retry_after, listing_id),
+            )
+
     def mark_x_published(self, listing_id: int, x_post_id: str | None) -> None:
         with self.transaction():
             self.conn.execute(
-                "UPDATE listings SET x_post_id=? WHERE id=?",
+                "UPDATE listings SET x_post_id=?, x_retry_state=NULL, "
+                "x_retry_after=NULL WHERE id=?",
                 (str(x_post_id) if x_post_id else None, listing_id),
             )
 
@@ -799,12 +855,12 @@ class Database:
     def add_alternate_source(self, listing_id: int, source_url: str) -> None:
         with self.transaction():
             row = self.conn.execute(
-                "SELECT alternate_sources FROM listings WHERE id=?", (listing_id,)
+                "SELECT alternate_sources, apply_url FROM listings WHERE id=?", (listing_id,)
             ).fetchone()
             if row is None:
                 return
             sources = json.loads(row["alternate_sources"] or "[]")
-            if source_url and source_url not in sources:
+            if source_url and source_url != row["apply_url"] and source_url not in sources:
                 sources.append(source_url)
                 self.conn.execute(
                     "UPDATE listings SET alternate_sources=?, last_seen_at=? WHERE id=?",
@@ -885,7 +941,7 @@ class Database:
         by_url: dict[str, list[sqlite3.Row]] = {}
         for row in rows:
             for value in (row["apply_url"], row["source_url"]):
-                if key := canonicalize_url(value or ""):
+                if key := publication_identity(value or ""):
                     by_url.setdefault(key, []).append(row)
         remaining = {row["id"] for row in rows}
         groups: list[list[sqlite3.Row]] = []
@@ -898,7 +954,7 @@ class Database:
             while pending:
                 current = pending.pop()
                 for value in (current["apply_url"], current["source_url"]):
-                    for candidate in by_url.pop(canonicalize_url(value or ""), []):
+                    for candidate in by_url.pop(publication_identity(value or ""), []):
                         if candidate["id"] in remaining:
                             remaining.remove(candidate["id"])
                             members.append(candidate)
@@ -960,6 +1016,15 @@ class Database:
                 (listing_id,),
             )
 
+    def defer_pending(self, listing_id: int, reason: str) -> None:
+        """A blocked provider is not evidence that the advert closed."""
+        with self.transaction():
+            self.conn.execute(
+                "UPDATE listings SET deferred_reason=?, deferred_at=? "
+                "WHERE id=? AND status='pending' AND closed_at IS NULL",
+                (reason, now(), listing_id),
+            )
+
     def mark_checked(self, listing_id: int) -> None:
         with self.transaction():
             self.conn.execute(
@@ -975,7 +1040,8 @@ class Database:
         with self.transaction():
             timestamp = now()
             self.conn.execute(
-                "UPDATE listings SET last_checked_at=?, last_verified_at=? WHERE id=?",
+                "UPDATE listings SET last_checked_at=?, last_verified_at=?, "
+                "missing_404_at=NULL, missing_404_observations=0 WHERE id=?",
                 (timestamp, timestamp, listing_id),
             )
 
@@ -1101,15 +1167,18 @@ class Database:
         status: int,
         body: bytes | None = None,
     ) -> None:
+        if status == 304:
+            # No new representation. Keep the validator/body pair intact.
+            return
+        if body is None:
+            etag = last_modified = None
         with self.transaction():
             self.conn.execute(
                 "INSERT INTO http_cache(url_hash, url, etag, last_modified, body_hash, "
                 "body, fetched_at, status) VALUES(?,?,?,?,?,?,?,?) "
                 "ON CONFLICT(url_hash) DO UPDATE SET "
-                "  etag=COALESCE(excluded.etag, http_cache.etag),"
-                "  last_modified=COALESCE(excluded.last_modified, http_cache.last_modified),"
-                "  body_hash=COALESCE(excluded.body_hash, http_cache.body_hash),"
-                "  body=COALESCE(excluded.body, http_cache.body),"
+                "  etag=excluded.etag, last_modified=excluded.last_modified,"
+                "  body_hash=excluded.body_hash, body=excluded.body,"
                 "  fetched_at=excluded.fetched_at, status=excluded.status",
                 (url_hash, url, etag, last_modified, body_hash, body, now(), status),
             )
@@ -1353,25 +1422,37 @@ class Database:
                 "telegram_delivery_revision", "telegram_delivery_state",
                 "telegram_delivery_state_revision",
                 "x_post_id", "published_at", "expired_at", "closed_at",
+                "x_last_attempt_at", "x_retry_state", "x_retry_after",
                 "closed_reason", "first_seen_at", "last_seen_at",
-                "last_checked_at", "last_verified_at",
+                "last_checked_at", "last_verified_at", "deferred_at", "deferred_reason",
                 "missing_404_at", "missing_404_observations",
             }
             for field, value in incoming.items():
                 if field not in protected:
                     updates[field] = value
+        if (incoming.get("deferred_at") or "") > (existing["deferred_at"] or ""):
+            updates["deferred_at"] = incoming["deferred_at"]
+            updates["deferred_reason"] = incoming.get("deferred_reason")
+        if (incoming.get("x_last_attempt_at") or "") > (existing["x_last_attempt_at"] or ""):
+            for field in ("x_last_attempt_at", "x_retry_state", "x_retry_after"):
+                updates[field] = incoming.get(field)
+        if updates.get("x_post_id"):
+            updates.update(x_retry_state=None, x_retry_after=None)
         if updates["closed_at"] == incoming.get("closed_at"):
             updates["closed_reason"] = incoming.get("closed_reason") or existing["closed_reason"]
         else:
             updates["closed_reason"] = existing["closed_reason"] or incoming.get("closed_reason")
 
-        # Retain the latest independent HTTP 404 observation and its count.
+        # A later verified read invalidates earlier missing-page evidence.
         if (incoming.get("missing_404_at") or "") > (existing["missing_404_at"] or ""):
             updates["missing_404_at"] = incoming["missing_404_at"]
             updates["missing_404_observations"] = incoming.get("missing_404_observations") or 0
         else:
             updates["missing_404_at"] = existing["missing_404_at"]
             updates["missing_404_observations"] = existing["missing_404_observations"]
+        if (updates["missing_404_at"] and updates["last_verified_at"]
+                and updates["last_verified_at"] > updates["missing_404_at"]):
+            updates.update(missing_404_at=None, missing_404_observations=0)
 
         from .official_vacancy import preferred_official_evidence, sql_facts
 
@@ -1454,7 +1535,8 @@ class Database:
         return inserted
 
     # -- committed state for tables other than listings -----------------------
-    _SEEN_EXPORT = ("url_hash", "source", "decision", "reason", "content_hash", "first_seen_at")
+    _SEEN_EXPORT = ("url_hash", "source", "decision", "reason", "content_hash",
+                    "first_seen_at", "last_seen_at")
 
     def export_seen(self) -> list[dict[str, Any]]:
         """Export judgments with listing URL keys for durable recovery links."""
@@ -1479,22 +1561,49 @@ class Database:
                         raise ValueError("seen record references a missing listing")
                     listing_id = listing["id"]
                 first = record.get("first_seen_at") or now()
-                cur = self.conn.execute(
-                    "INSERT OR IGNORE INTO seen_items(url_hash, source, decision, reason, "
+                last = record.get("last_seen_at") or first
+                prior = self.seen(record["url_hash"])
+                chosen = record
+                if prior is not None:
+                    old = dict(prior)
+                    if last < old["last_seen_at"] or (
+                        last == old["last_seen_at"] and old["listing_id"] is not None
+                    ):
+                        chosen = old
+                    if (record["decision"] == old["decision"] == "extract_error"
+                            and record.get("content_hash") == old["content_hash"]):
+                        # For one unchanged document a stale, lower retry count
+                        # must never reopen the extraction budget.
+                        def attempts(item: dict[str, Any]) -> int:
+                            parts = (item.get("reason") or "").split("|")
+                            if (
+                                len(parts) == 3
+                                and parts[0] == "extract-retry-v1"
+                                and parts[1].isdecimal()
+                            ):
+                                return int(parts[1])
+                            return 0
+
+                        if attempts(record) != attempts(old):
+                            chosen = max((old, record), key=attempts)
+                    if chosen is old:
+                        listing_id = old["listing_id"] or listing_id
+                    elif not listing_id and chosen["decision"] == old["decision"]:
+                        listing_id = old["listing_id"]
+                    first = min(first, old["first_seen_at"])
+                    last = max(last, old["last_seen_at"])
+                self.conn.execute(
+                    "INSERT INTO seen_items(url_hash, source, decision, reason, "
                     "content_hash, first_seen_at, last_seen_at, listing_id) "
-                    "VALUES(?,?,?,?,?,?,?,?)",
-                    (
-                        record["url_hash"],
-                        record.get("source") or "",
-                        record["decision"],
-                        (record.get("reason") or "")[:200],
-                        record.get("content_hash") or "",
-                        first,
-                        first,
-                        listing_id,
-                    ),
+                    "VALUES(?,?,?,?,?,?,?,?) ON CONFLICT(url_hash) DO UPDATE SET "
+                    "source=excluded.source, decision=excluded.decision, reason=excluded.reason, "
+                    "content_hash=excluded.content_hash, first_seen_at=excluded.first_seen_at, "
+                    "last_seen_at=excluded.last_seen_at, listing_id=excluded.listing_id",
+                    (record["url_hash"], chosen.get("source") or "", chosen["decision"],
+                     (chosen.get("reason") or "")[:200], chosen.get("content_hash") or "",
+                     first, last, listing_id),
                 )
-                inserted += cur.rowcount or 0
+                inserted += int(prior is None)
         return inserted
 
     def import_runs(self, runs: Sequence[dict[str, Any]]) -> int:

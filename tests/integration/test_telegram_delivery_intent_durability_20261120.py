@@ -114,7 +114,9 @@ def test_call_reservation_happens_before_telegram_send(tmp_path: Path):
     def reserve(namespace, key, operation):
         assert namespace == "calls" and len(key) == 32 and operation == "initial"
         sequence.append("durable")
-        assert json.loads(ledger.read_text())["deliveries"][key]["state"] == "pending"
+        assert (
+            json.loads(ledger.read_text(encoding="utf-8"))["deliveries"][key]["state"] == "pending"
+        )
 
     telegram = Mock()
     telegram.send_message.side_effect = lambda **kwargs: (
@@ -139,7 +141,7 @@ def test_failed_remote_reservation_aborts_call_before_telegram(tmp_path: Path):
         publish_official_calls(catalog, ledger, telegram, chat_id="@channel",
                                enabled=True, now=NOW, reserve_intent=fail)
     telegram.send_message.assert_not_called()
-    assert next(iter(json.loads(ledger.read_text())["deliveries"].values()))[
+    assert next(iter(json.loads(ledger.read_text(encoding="utf-8"))["deliveries"].values()))[
         "state"] == "pending"
 
 
@@ -156,7 +158,7 @@ def test_admissions_reservation_before_send_and_fails_closed(tmp_path: Path):
         assert namespace == "admissions"
         assert operation == "initial" and len(key) == 32
         sequence.append("durable")
-        assert next(iter(json.loads(ledger.read_text())["deliveries"].values()))[
+        assert next(iter(json.loads(ledger.read_text(encoding="utf-8"))["deliveries"].values()))[
             "state"] == "pending"
     assert publish_official_admissions(catalog, ledger, telegram, chat_id="@channel",
                                        enabled=True, now=NOW, reserve_intent=reserve) == 1
@@ -324,7 +326,7 @@ def test_definite_telegram_rejection_retains_durable_intent_for_review(
         enabled=True, now=NOW,
         reserve_intent=lambda ns, key, op: accepted_reservations.append(op),
     ) == 0
-    state = next(iter(json.loads(ledger.read_text())["deliveries"].values()))
+    state = next(iter(json.loads(ledger.read_text(encoding="utf-8"))["deliveries"].values()))
     assert state["state"] == "retry_held"
     assert accepted_reservations == ["initial"]
     telegram.send_message.side_effect = None
@@ -359,7 +361,7 @@ def test_admissions_authorized_reissue_rate_limit_does_not_loop_dispatch(
         catalog, ledger, telegram, chat_id="@channel", enabled=True, now=NOW,
         reserve_intent=lambda ns, key, op: reservations.append(op),
     ) == 0
-    status = json.loads(ledger.read_text())["deliveries"][key]
+    status = json.loads(ledger.read_text(encoding="utf-8"))["deliveries"][key]
     assert status["state"] == "retry_held"
     assert status["replaces_message_id"] == 701
     assert reservations == ["reissue:701:2026-11-20T07:15:00Z"]

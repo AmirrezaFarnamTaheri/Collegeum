@@ -47,7 +47,7 @@ def test_migration_is_explicit_idempotent_and_receipt_preserving(tmp_path):
     assert repaired["applied"]
     assert (tmp_path / repaired["backup"]).read_bytes() == raw
 
-    records = [json.loads(line) for line in path.read_text().splitlines()]
+    records = [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines()]
     assert records[0]["closed_at"] is None
     assert records[0]["closed_reason"] is None
     assert records[0]["telegram_message_id"] == 33
@@ -72,7 +72,7 @@ def test_malformed_journal_aborts_without_creating_any_backup(tmp_path):
 
 def test_audit_prefix_without_closed_at_is_not_modified(tmp_path):
     path, _raw = _prepare(tmp_path)
-    records = [json.loads(line) for line in path.read_text().splitlines()]
+    records = [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines()]
     records[0]["closed_at"] = None
     path.write_text("".join(json.dumps(row) + "\n" for row in records))
     before = path.read_bytes()

@@ -1,0 +1,139 @@
+import re
+from datetime import UTC, datetime
+from types import SimpleNamespace
+from unittest.mock import Mock
+
+import pytest
+from typer.testing import CliRunner
+
+from predoc_pipeline import cli, pipeline, state
+from predoc_pipeline.core.db import Database
+from predoc_pipeline.core.urls import publication_identity, url_hash
+from predoc_pipeline.models import parse_salary
+from tools.phd_admissions_profiles import extract_profile, remove_contradictions
+from tools.programme_calendar import render
+
+NOW = datetime(2026, 12, 31, tzinfo=UTC)
+
+
+@pytest.mark.parametrize(("env", "args", "expected"), [
+    ("true", [], True), ("false", ["--dry-run"], True), ("false", [], False),
+])
+def test_cli_mode(monkeypatch, env, args, expected):
+    run = Mock(return_value=pipeline.RunStats(outcome="dry-run"))
+    monkeypatch.setattr(cli, "configure_logging", lambda: None)
+    monkeypatch.setattr(pipeline, "run", run)
+    result = CliRunner().invoke(cli.app, ["run", *args], env={"DRY_RUN": env})
+    assert result.exit_code == 0, (result.output, result.exception)
+    assert run.call_args.kwargs["dry_run"] is expected
+
+
+def test_admissions_contradictions():
+    blocks = ["Economics PhD", "Either GMAT or GRE is required.", "The GRE cannot be waived.",
+              "Master's Degree Not required", "The application fee cannot be waived."]
+    parser = SimpleNamespace(headings=blocks[:1], tagged_blocks=[
+        ("h1" if i == 0 else "p", value) for i, value in enumerate(blocks)
+    ])
+    profile = extract_profile(parser, evidence_url="https://example.edu/", now=NOW,
+                              date_pattern=re.compile("never"), parse_date=lambda x: None,
+                              programme_pattern=re.compile("Economics PhD"))
+    assert [(c["field"], c["value"]) for c in profile["claims"]] == [("tests.gre", "required")]
+    claim = profile["claims"][0]
+    profile["claims"].append({**claim, "value": "not_required"})
+    remove_contradictions(profile)
+    assert profile["claims"] == [claim]
+
+
+def test_calendar_revisions_and_withdrawals():
+    row = {"programme_id": "one", "application_route_id": "shared"}
+    public = {"programmes": [row, {**row, "programme_id": "two"}]}
+    item = {"programme_id": "one", "current_deadline_confirmed": True,
+            "institution": "École,\r\nBEGIN:BAD" * 8, "checked_at": NOW.isoformat(),
+            "evidence_url": "https://example.edu/", "deadline_iso": "2027-01-02",
+            "evidence_excerpt": "Application deadline 2 January 2027."}
+    report = {"programmes": [item, {**item, "programme_id": "two"}]}
+    first = render(public, report, NOW)
+    assert all(len(line) <= 75 for line in first.split(b"\r\n"))
+    assert b"\r\nBEGIN:BAD" not in first
+    assert first.count(b"BEGIN:VEVENT") == 1
+    for day in ("2027-01-04", "2027-01-01"):
+        for record in report["programmes"]:
+            record["deadline_iso"] = day
+        updated = render(public, report, NOW)
+        assert re.findall(b"UID:.*", first) == re.findall(b"UID:.*", updated)
+        assert day.replace("-", "").encode() in updated
+    row["admissions_profile"] = {"deadlines": [{"kind": "documents"}]}
+    assert b"VEVENT" not in render(public, report, NOW)
+    for record in report["programmes"]:
+        record["current_deadline_confirmed"] = False
+    assert b"VEVENT" not in render(public, report, NOW)
+
+
+def test_literal_alternate_and_journal(tmp_path):
+    with Database(":memory:") as db:
+        url = "https://example.org/1"
+        lid = db.insert_listing({"url_hash": url_hash(url), "apply_url": url,
+                                 "title": "Economics", "institution": "University",
+                                 "source_url": url, "source": "feeds"})
+        db.refresh_listing_facts(lid, {"deadline": "2027-01-03T00:00:00Z"})
+        db.refresh_listing_facts(lid, {"deadline": "2027-01-04T00:00:00Z"})
+        assert db.listing(lid)["previous_deadline"] == "2027-01-03T00:00:00Z"
+        assert db.listing(lid)["deadline_changed_at"]
+        db.add_alternate_source(lid, url)
+        assert (
+            not db.listing(lid)["alternate_sources"] or db.listing(lid)["alternate_sources"] == "[]"
+        )
+        db.add_alternate_source(lid, "https://example.org/a_b")
+        assert db.listing_by_url("https://example.org/a_b")["id"] == lid
+        assert db.listing_by_url("https://example.org/a%b") is None
+        assert db.listing_by_url("https://example.org/aXb") is None
+        for tag, body in [("etag", b"old"), (None, None)]:
+            db.http_cache_put("key", url, etag=tag, last_modified=None,
+                              body_hash=tag, status=200, body=body)
+        assert db.http_cache_get("key")["body"] is None
+        assert db.http_cache_get("key")["etag"] is None
+    path = tmp_path / "example.ndjson"
+    rows = [{"text": "first\u2028second\u0085third"}]
+    state._write_lines(rows, path)
+    assert state.read_journal(path) == rows
+    assert publication_identity("https://inomics.com/job/old-1234567") == publication_identity(
+        "https://inomics.com/job/new-1234567"
+    )
+
+
+def test_salary_period_and_range():
+    assert parse_salary("€65,000 - €95,000 (including 13th month and double holiday pay)") == (
+        65000, 95000, "EUR", None,
+    )
+    assert parse_salary("EUR 5,079.50 (14 times a year)")[3] is None
+    assert parse_salary("Minimum: £38,000 maximum: £47,000 per year") == (
+        38000, 47000, "GBP", "year",
+    )
+
+
+def test_model_requires_quotes_and_literal_destination():
+    from predoc_pipeline.extract.evidence import grounded
+    from predoc_pipeline.models import ExtractionResult
+
+    quote = "Application deadline 15 January 2027."
+    source = "https://example.edu/vacancy"
+    raw = ExtractionResult(
+        is_vacancy=True, confidence=0.9, deadline="2027-01-15", deadline_note=quote,
+        min_degree="masters", degree_note="A masters degree is required.",
+        salary_raw="EUR 9000", application_url="https://example.edu/apply",
+    )
+    result = grounded(raw, quote + " https://example.edu/apply-elsewhere", source)
+    assert result.deadline == "2027-01-15"
+    assert result.application_url is None
+    assert result.salary_raw is result.min_degree is None
+    assert grounded(raw, "Apply today", source).deadline is None
+    assert grounded(raw, quote.replace("15", "25"), source).deadline is None
+
+
+def test_rotating_provider_recovery_resets_failure_streak():
+    from tools.audit_source_quality import recurring_degradation
+
+    runs = [{"source_stats": {"board:a": {"status": status}}}
+            for status in ("failed", "skipped", "partial", "failed", "successful", "failed")]
+    assert recurring_degradation(runs) == {"board:a": 3}
+    assert recurring_degradation(runs[1:]) == {}

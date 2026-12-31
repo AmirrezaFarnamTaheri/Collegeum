@@ -1,6 +1,7 @@
 """Reviewed admissions inventory: public scope, closed calls, and receipt continuity."""
 from __future__ import annotations
 
+import gzip
 import json
 import unittest
 from datetime import UTC, datetime
@@ -22,7 +23,9 @@ NOW = datetime(2026, 12, 3, 18, tzinfo=UTC)
 class ReviewedInventoryTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.catalogue = json.loads((ROOT / "docs/data/phd_admissions.json").read_text())
+        cls.catalogue = json.loads(gzip.decompress(
+            (ROOT / "tests/fixtures/admissions-20261204.json.gz").read_bytes()
+        ))
         cls.rows = {row["programme_id"]: row for row in cls.catalogue["programmes"]}
         cls.names = {row["institution"]: row for row in cls.rows.values()}
 
@@ -103,7 +106,9 @@ class ReviewedInventoryTests(unittest.TestCase):
         nhh = self.names["NHH Norwegian School of Economics"]
         self.assertFalse(any(c["field"].endswith(".exemption")
                              for c in nhh["admissions_profile"]["claims"]))
-        feed = json.loads((ROOT / "docs/data/admissions_community_reports.json").read_text())
+        feed = json.loads(
+            (ROOT / "docs/data/admissions_community_reports.json").read_text(encoding="utf-8")
+        )
         validate_community_reports(feed, set(self.rows))
         self.assertEqual(feed["reports"], [])
 

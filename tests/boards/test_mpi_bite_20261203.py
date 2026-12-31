@@ -39,7 +39,7 @@ class Http:
             data = json.loads(
                 Path(
                     f"tests/fixtures/boards/institutes_20261203/{self.profile}_api.json"
-                ).read_text()
+                ).read_text(encoding="utf-8")
             )
             if self.total is not None:
                 data["page"]["total"] = self.total
@@ -51,7 +51,7 @@ class Http:
         else:
             text = Path(
                 f"tests/fixtures/boards/institutes_20261203/{self.profile}_detail.html"
-            ).read_text()
+            ).read_text(encoding="utf-8")
         return httpx.Response(200, text=text, request=httpx.Request(method, url))
 
 
@@ -87,7 +87,7 @@ def test_mpi_zero_count_is_explicit_and_repeated_pages_fail():
 def test_other_employer_host_is_rejected_even_with_matching_id():
     s = BiteJobsScraper(cfg("mpi_behavioral_economics"), Http("behavioral"))
     data = json.loads(
-        Path("tests/fixtures/boards/institutes_20261203/behavioral_api.json").read_text()
+        Path("tests/fixtures/boards/institutes_20261203/behavioral_api.json").read_text(encoding="utf-8")
     )
     data["jobPostings"][0]["url"] = data["jobPostings"][0]["url"].replace(
         "career.coll.mpg.de", "evil.example"

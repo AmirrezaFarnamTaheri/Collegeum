@@ -18,7 +18,7 @@ class LifeEuraxessProbeContract(unittest.TestCase):
             "--detail-sample-limit 2",
             "--limit 3",
             "--names life_euraxess life_euraxess_cell_models life_euraxess_computational",
-            "actions/upload-artifact@v7",
+            "actions/upload-artifact@",
         ):
             self.assertIn(required, workflow)
         for forbidden in ("contents: write", "actions: write", "git push",

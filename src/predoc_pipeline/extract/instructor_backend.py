@@ -86,7 +86,9 @@ class InstructorExtractor:
             self.limiter.record(error=True, day=day)
             raise
         self.limiter.record(day=day)
-        return result
+        from .evidence import grounded
+
+        return grounded(result, text[: self.max_input_chars], source_url)
 
     def close(self) -> None:
         self._genai.close()

@@ -332,6 +332,44 @@ def _career_deadline_not_passed(value: Any, now: datetime) -> bool:
     return parsed is not None and parsed >= now
 
 
+def saved_deadlines(
+    member: dict[str, Any], academic: list[Any], saved: list[str], hidden: set[str],
+    current: datetime,
+) -> list[dict[str, str]]:
+    """One explicit opt-in per subscriber, deduplicated by deadline revision."""
+    if not member.get("reminders") or not saved or member.get("paused"):
+        return []
+    from collections import Counter
+
+    prefixes = Counter(row["url_hash"][:16] for row in academic)
+    jobs = []
+    for row in academic:
+        identity = row["url_hash"]
+        prefix = identity[:16]
+        if (prefix not in saved or prefixes[prefix] != 1 or identity in hidden
+                or row["status"] != "published" or row["closed_at"] or row["expired_at"]
+                or excluded_by_audit(identity) or suppressed_public_alias(identity)
+                or application_url_issue(row["apply_url"]) is not None
+                or authentication_page_text(row["summary"])):
+            continue
+        deadline = parse_datetime(row["deadline"])
+        verified = parse_datetime(row["last_verified_at"])
+        if (not deadline or not current < deadline <= current + timedelta(days=1)
+                or not verified or not current - timedelta(days=14) <= verified <= current
+                or row["missing_404_at"]):
+            continue
+        stamp = deadline.astimezone(UTC).isoformat()
+        revision = dict(row).get("deadline_changed_at") or ""
+        jobs.append({
+            "key": f"reminder:24h:{identity}:{stamp}:{revision}",
+            "category": Router.kind_for_row(row), "scope": "",
+            "title": row["title"], "employer": row["institution"],
+            "location": ", ".join(x for x in (row["city"], row["country"]) if x),
+            "url": row["apply_url"], "reminder": stamp,
+        })
+    return sorted(jobs, key=lambda job: job["reminder"])
+
+
 def matching(member: dict[str, Any], academic: list[sqlite3.Row],
              careers: list[dict[str, str]], *, preview: bool = False,
              lookback_days: int = 14,
@@ -436,6 +474,9 @@ def render_alert(job: dict[str, str], lang: str = "en") -> str:
         f"📌 {escape(scope)}",
         ("منبع: " if fa else "via ") + escape(job.get("source", "Collegeum")[:60]),
     ]
+    if job.get("reminder"):
+        label = "مهلت ذخیره شده" if fa else "Saved deadline"
+        parts.insert(0, f"⏰ {label} · {escape(job['reminder'])}")
     url = job.get("url", "")
     try:
         parsed = urlsplit(url)

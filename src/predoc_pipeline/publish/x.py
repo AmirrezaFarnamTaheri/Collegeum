@@ -382,6 +382,11 @@ class XClient:
                          reset_ts=getattr(error, 'reset_ts', None), uncertain=uncertain,
                          created_ids=ids, next_index=len(ids), thread_key=key) from error
 
+    def listing_resolved(self, listing: PredocListing) -> bool:
+        key = f'single-listing:{url_hash(listing.apply_url or listing.source_url)}'
+        scoped = sha256(f'{self.publication_scope}\0{key}'.encode()).hexdigest()
+        return self.thread_journal.resolved(scoped)
+
     def post_listing(self, listing: PredocListing, as_thread: bool = False) -> str:
         """Format and post an academic listing to X. Returns the primary tweet ID."""
         if as_thread:

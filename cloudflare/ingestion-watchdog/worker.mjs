@@ -51,6 +51,8 @@ async function github(fetchImpl, token, path, {method = 'GET', body} = {}) {
     Accept: 'application/vnd.github+json', Authorization: 'Bearer ' + token,
     'X-GitHub-Api-Version': '2022-11-28',
   }};
+  const raw = path === '/contents/docs/data/health.json?ref=main';
+  if (raw) options.headers.Accept = 'application/vnd.github.raw+json';
   if (body !== undefined) {
     options.headers['Content-Type'] = 'application/json';
     options.body = JSON.stringify(body);
@@ -68,27 +70,25 @@ async function github(fetchImpl, token, path, {method = 'GET', body} = {}) {
   }
   if (method === 'POST') return null;
   try {
+    if (raw) {
+      const reader = response.body.getReader();
+      const decoder = new TextDecoder('utf-8', {fatal:true});
+      let total = 0, text = '';
+      for (;;) {
+        const {value, done} = await reader.read();
+        if (done) break;
+        total += value.byteLength;
+        if (total > 8 * 1024 * 1024) {
+          await reader.cancel();
+          throw new Error('Oversized health snapshot');
+        }
+        text += decoder.decode(value, {stream:true});
+      }
+      return JSON.parse(text + decoder.decode());
+    }
     return await response.json();
   } catch {
     throw new Error('External GitHub JSON invalid');
-  }
-}
-
-function decodeHealth(file) {
-  if (!file || file.type !== 'file' || file.path !== 'docs/data/health.json' ||
-      file.encoding !== 'base64' || typeof file.content !== 'string' ||
-      file.content.length > 512_000) {
-    throw new Error('External health response invalid');
-  }
-  try {
-    const bytes = Uint8Array.from(atob(file.content.replace(/\s/g, '')), c => c.charCodeAt(0));
-    const health = JSON.parse(new TextDecoder().decode(bytes));
-    if (!health || Array.isArray(health) || typeof health !== 'object') {
-      throw new Error('not an object');
-    }
-    return health;
-  } catch {
-    throw new Error('External health response invalid');
   }
 }
 
@@ -101,8 +101,8 @@ export async function checkAndRecover(env, {fetchImpl = fetch, nowMs = Date.now(
     throw new Error('External ingestion observer not configured');
   }
   const token = env.GITHUB_TOKEN;
-  const health = decodeHealth(await github(
-    fetchImpl, token, '/contents/docs/data/health.json?ref=main'));
+  const health = await github(
+    fetchImpl, token, '/contents/docs/data/health.json?ref=main');
   const initial = decide(health, null, nowMs);
   if (initial.reason !== 'untrusted-run-history') {
     return {...initial, action: 'none'};

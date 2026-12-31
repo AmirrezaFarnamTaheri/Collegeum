@@ -134,7 +134,7 @@ def settings(tmp_path, monkeypatch):
                 "TELEGRAM_ADMIN_CHAT_ID", "EXTRACTION_BACKEND", "SITE_URL"):
         monkeypatch.delenv(var, raising=False)
     (tmp_path / "sources.toml").write_text(SOURCES)
-    prefs = (ROOT / "config" / "preferences.toml").read_text()
+    prefs = (ROOT / "config" / "preferences.toml").read_text(encoding="utf-8")
     # tests must not wait for politeness delays
     prefs = prefs.replace("default_min_interval = 1.5", "default_min_interval = 0")
     prefs = prefs.replace("max_retries = 3", "max_retries = 0")
@@ -241,11 +241,11 @@ def test_full_run_then_nothing_is_sent_twice(settings):
         ucl = next(r for r in db.published_listings() if "Finance" in r["title"])
         assert "bit.ly" not in ucl["apply_url"] or ucl["apply_url"] == ucl["source_url"]
 
-    dashboard = json.loads(Path(settings.dashboard_json).read_text())
+    dashboard = json.loads(Path(settings.dashboard_json).read_text(encoding="utf-8"))
     # All 4 published fixtures are non-US predoc positions (Stockholm, UPF, UCL, UBC).
     # Under the routing rules, they go to Telegram only; the web dashboard is empty.
     assert dashboard["count"] == 0
-    health = json.loads(Path(settings.health_json).read_text())
+    health = json.loads(Path(settings.health_json).read_text(encoding="utf-8"))
     last = health["runs"][0]["source_stats"]
     assert last["board:broken"]["ok"] is False and last["board:predoc_org"]["raw"] == 6
 
@@ -313,7 +313,7 @@ def test_filled_positions_leave_the_dashboard_on_recheck(settings):
         else:
             PAGES[su["apply_url"]] = original
     assert stats.closed_found >= 1
-    dashboard = json.loads(Path(settings.dashboard_json).read_text())
+    dashboard = json.loads(Path(settings.dashboard_json).read_text(encoding="utf-8"))
     assert all("Stockholm" not in r["institution"] for r in dashboard["listings"])
 
 

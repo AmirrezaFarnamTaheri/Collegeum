@@ -104,8 +104,8 @@ const recentlyDiscovered = (value, days, now) => {
 // Previous/Next on academic detail cards; never invent career feedback receipts.
 export function browseMatchingListings(rows, careerInventory, marks, member,
     days, sort = 'recent', now = Date.now()) {
-  const academic = rows.filter(r => matchesPreferences(r, member) &&
-    openAcademicListing(r, now) && !['invalid', 'applied'].includes(marks?.get(r.url_hash)) &&
+  const academic = rows.filter(r => visibleAcademicMatch(r, member, now) &&
+    !['invalid', 'applied'].includes(marks?.get(r.url_hash)) &&
     recentlyDiscovered(r.first_seen_at || r.published_at, days, now) &&
     safeApplicationUrl(r.apply_url));
   const careers = careerInventory.filter(r =>
@@ -123,7 +123,7 @@ export function browseMatchingListings(rows, careerInventory, marks, member,
 }
 const fresh = () => ({topics: {}, scopes: {}, academic_regions: {},
   paused: false, language: 'en',
-  delivery_mode: 'instant', daily_limit: 6, quiet_hours: false, timezone: 'UTC'});
+  delivery_mode: 'instant', daily_limit: 6, quiet_hours: false, reminders: false, timezone: 'UTC'});
 
 export function validPreferences(value) {
   if (value === null) return true;
@@ -136,6 +136,7 @@ export function validPreferences(value) {
     if (Object.entries(value[field]).some(([key, at]) => !allowed.includes(key) ||
       typeof at !== 'string' || !Number.isFinite(Date.parse(at)))) return false;
   }
+  if (value.reminders !== undefined && typeof value.reminders !== 'boolean') return false;
   return typeof value.paused === 'boolean' && ['en', 'fa'].includes(value.language) &&
     ['instant', 'digest'].includes(value.delivery_mode) && LIMITS.includes(value.daily_limit) &&
     typeof value.quiet_hours === 'boolean' && ZONES.includes(value.timezone);
@@ -307,6 +308,8 @@ export function panel(member, page = 'home', size = 4, windowDays = DEFAULT_LOOK
       [button(tr('🎯 Daily limit: ', '🎯 سقف روزانه: ') + m.daily_limit, 'sub:d:limit')],
       [button(tr('🌙 Quiet hours: ', '🌙 ساعات آرام: ') +
         (m.quiet_hours ? tr('On', 'روشن') : tr('Off', 'خاموش')), 'sub:d:quiet')],
+      [button(tr('Saved deadlines (24h): ', 'یادآوری ۲۴ ساعت آخر: ') +
+        (m.reminders ? tr('On', 'روشن') : tr('Off', 'خاموش')), 'sub:d:remind')],
       [button(tr('🕓 Time zone: ', '🕓 منطقه زمانی: ') + m.timezone, 'sub:d:zone')],
       [button(m.paused ? tr('▶ Resume alerts', '▶ ازسرگیری اعلان‌ها') :
         tr('⏸ Pause alerts', '⏸ توقف اعلان‌ها'),
@@ -525,13 +528,15 @@ export async function subscriberUpdate(bot, message, callback, key) {
       m.paused = parts[2] === 'pause'; changed = true; target = 'delivery';
     } else if (parts[1] === 'd' && old) {
       const fields = {mode: ['delivery_mode', ['instant', 'digest']], limit: ['daily_limit', LIMITS],
-        zone: ['timezone', ZONES], quiet: ['quiet_hours', [false, true]]};
+        zone: ['timezone', ZONES], quiet: ['quiet_hours', [false, true]],
+        remind: ['reminders', [false, true]]};
       if (!fields[parts[2]]) return 'home';
       const [field, options] = fields[parts[2]];
-      m[field] = options[(options.indexOf(m[field]) + 1) % options.length];
+      m[field] = options[(options.indexOf(m[field] ?? false) + 1) % options.length];
       target = 'delivery'; changed = true;
     } else if (raw === 'sub:stop:yes') {
-      await tx.put(`subscriber:${id}`, null);
+      if (old) await tx.put(`subscriber:${id}`, null);
+      await tx.delete(`delivery_block:${id}`);
       await tx.delete(`page_size:${id}`);
       await tx.delete(`match_window:${id}`);
     } else if (parts.length === 3 && parts[1] === 'w' &&
@@ -544,7 +549,7 @@ export async function subscriberUpdate(bot, message, callback, key) {
     } else return 'home';
     if (changed) {
       const members = await tx.list({prefix: 'subscriber:'});
-      if (!members.has(`subscriber:${id}`) && members.size >= 1000) return 'full';
+      if (!old && [...members.values()].filter(Boolean).length >= 1000) return 'full';
       await tx.put(`subscriber:${id}`, m);
     }
     await tx.put(key, {...claim, subscriber_applied: true, subscriber_page: target});

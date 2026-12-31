@@ -91,7 +91,7 @@ _PROFILES: dict[str, dict[str, str]] = {
     "wifo": {
         "url": "https://www.wifo.ac.at/en/latest-news/career/",
         "marker": "Current vacancies",
-        "cards": 'h5:has(a[href*="/en/news/"]), article:has(h5 > a[href*="/en/news/"])',
+        "cards": 'h5:has(a[href*="/en/news/"]), article:has(h5)',
         "link": "a[href]",
         "title": "h5",
         "body": ".text.content-area",

@@ -40,7 +40,7 @@ jobs:
       # ref: the branch, not the commit that triggered the run. A run that
       # waited in the queue behind the other workflow must start from the
       # newest data, not from the state before that run.
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           ref: ${{ github.ref_name }}
           fetch-depth: 1
@@ -62,7 +62,7 @@ jobs:
 
       - name: Checkout authoritative private state
         if: ${{ vars.PRIVATE_STATE_REPO != '' }}
-        uses: actions/checkout@v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           repository: ${{ vars.PRIVATE_STATE_REPO }}
           token: ${{ secrets.PRIVATE_STATE_TOKEN }}
@@ -73,7 +73,7 @@ jobs:
         if: ${{ vars.PRIVATE_STATE_REPO != '' }}
         run: python tools/private_state.py restore
 
-      - uses: actions/setup-python@v7
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
         with:
           python-version: "3.12"
 
@@ -83,9 +83,17 @@ jobs:
           enable-cache: true
 
       - name: Install locked pipeline dependencies
+        env:
+          BOARDS: ${{ vars.ENABLE_JOBSPY }}
+          SOCIAL: ${{ vars.ENABLE_TWITTER }}
+          INSTRUCTOR: ${{ vars.EXTRACTION_BACKEND }}
         run: |
           uv lock --check
-          uv sync --locked --extra portals
+          extras=()
+          if [[ "$BOARDS" == true ]]; then extras+=(--extra boards); fi
+          if [[ "$SOCIAL" == true ]]; then extras+=(--extra social); fi
+          if [[ "$INSTRUCTOR" == instructor ]]; then extras+=(--extra llm-instructor); fi
+          uv sync --locked --extra portals "${extras[@]}"
 
       # Restores the SQLite cache from data/listings.ndjson + data/seen.ndjson
       # (the committed state) when it is absent, so a fresh runner never
@@ -136,8 +144,7 @@ jobs:
           CUSTOM_LLM_API_KEY: ${{ secrets.CUSTOM_LLM_API_KEY }}
           CUSTOM_LLM_BASE_URL: ${{ vars.CUSTOM_LLM_BASE_URL || secrets.CUSTOM_LLM_BASE_URL }}
           EXTRACTION_BACKEND: ${{ vars.EXTRACTION_BACKEND || 'auto' }}
-          # Explicitly scoped to Collegeum. The legacy SITE_URL repository
-          # variable still points at /predoc-not-org and corrupts RSS links.
+          # Explicitly scoped to Collegeum.
           # Set COLLEGEUM_SITE_URL only when using a verified custom domain.
           SITE_URL: ${{ vars.COLLEGEUM_SITE_URL || 'https://amirrezafarnamtaheri.github.io/Collegeum/' }}
           ENABLE_JOBSPY: ${{ vars.ENABLE_JOBSPY || 'false' }}
@@ -145,6 +152,8 @@ jobs:
           TWSCRAPE_ACCOUNTS: ${{ secrets.TWSCRAPE_ACCOUNTS }}
           X_BROADCAST_ENABLED: ${{ vars.X_BROADCAST_ENABLED || 'true' }}
           X_CONSUMER_KEY: ${{ secrets.X_CONSUMER_KEY }}
+          X_PUBLICATION_SCOPE: ${{ vars.X_PUBLICATION_SCOPE }}
+          X_RETRY_LIMIT: ${{ vars.X_RETRY_LIMIT || '20' }}
           X_CONSUMER_SECRET: ${{ secrets.X_CONSUMER_SECRET }}
           X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
           X_ACCESS_TOKEN_SECRET: ${{ secrets.X_ACCESS_TOKEN_SECRET }}
@@ -177,6 +186,22 @@ jobs:
       # data/predocs.db is gitignored (see state.py): only text state is
       # committed. `git pull --rebase` first, in case you edited a file on
       # GitHub while the run was going.
+      # Only journals already designated for public Git publication are eligible.
+      # Never include user marks, subscriber state, credentials or application logs.
+      - name: Checkpoint public delivery journals before Git reconciliation
+        if: ${{ always() && steps.pipeline.outcome != 'skipped' && github.event.inputs.dry_run != 'true' }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: public-delivery-journals-${{ github.run_id }}-${{ github.run_attempt }}
+          retention-days: 7
+          if-no-files-found: error
+          path: |
+            data/listings.ndjson
+            data/seen.ndjson
+            data/x_threads.ndjson
+            data/phd_admissions_telegram.json
+            data/official_phd_calls_telegram.json
+
       - name: Commit updated state
         if: ${{ always() && steps.pipeline.outcome != 'skipped' && github.event.inputs.dry_run != 'true' }}
         env:
@@ -204,28 +229,32 @@ jobs:
           fi
           if ! git diff --cached --quiet; then
             git commit -m "chore: update listings [skip ci]"
-            if ! git pull --rebase --autostash; then
-              git rebase --abort 2>/dev/null || true
-              echo "::error::Cannot rebase pipeline journals without conflicts"
-              exit 1
-            fi
-            # Independent admissions/call refreshes may have committed a newer
-            # catalogue while this ingestion ran. Recompute only public health
-            # from the FINAL rebased state before committing its receipt state.
-            # Failure must never discard already-reserved Telegram intents.
-            if PYTHONPATH=src python3 -m tools.reconcile_public_health \
-                 --expected-run-id "$GITHUB_RUN_ID" --write; then
-              git add docs/data/health.json
-              if ! git diff --cached --quiet; then
-                git commit --amend --no-edit
+            for attempt in 1 2 3; do
+              if ! git pull --rebase --autostash; then
+                git rebase --abort 2>/dev/null || true
+                echo "::error::Cannot rebase pipeline journals without conflicts"
+                exit 1
               fi
-            else
-              echo "::warning title=Health reconciliation incomplete::The next audit will flag the health checkpoint, but durable receipts will still be pushed."
-            fi
-            if ! git push; then
-              echo "::error::Cannot persist pipeline journals without conflicts"
-              exit 1
-            fi
+              # Independent admissions/call refreshes may have committed a newer
+              # catalogue while this ingestion ran. Recompute only public health
+              # from the FINAL rebased state before committing its receipt state.
+              # Failure must never discard already-reserved Telegram intents.
+              if PYTHONPATH=src python3 -m tools.reconcile_public_health \
+                   --expected-run-id "$GITHUB_RUN_ID" --write; then
+                git add docs/data/health.json
+                if ! git diff --cached --quiet; then
+                  git commit --amend --no-edit
+                fi
+              else
+                echo "::warning title=Health reconciliation incomplete::The next audit will flag the health checkpoint, but durable receipts will still be pushed."
+              fi
+              if git push; then break; fi
+              if [ "$attempt" = 3 ]; then
+                echo "::error::Cannot persist pipeline journals without conflicts"
+                exit 1
+              fi
+              sleep "$((attempt * 3))"
+            done
           fi
 
       - name: Commit private pipeline state
@@ -256,6 +285,8 @@ jobs:
           outcome = str(last.get("outcome", "unknown"))
           failed = int(sources.get("failed", 0))
           errors = int(last.get("source_errors", 0))
+          print("Collection outcomes", {key: last.get(key) for key in
+                ("ingested", "already_seen", "gated", "duplicates", "published", "gate_reasons")})
           note = (
               f"Pipeline application outcome: **{outcome}**. "
               f"Failed source checks: **{failed}**. "
@@ -269,7 +300,7 @@ jobs:
 
       - name: Preserve output audit report
         if: always()
-        uses: actions/upload-artifact@v7
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
           name: output-audit-${{ github.run_id }}
           path: build/output-audit.json
@@ -278,7 +309,7 @@ jobs:
 
       - name: Preserve quarantined career journals
         if: always()
-        uses: actions/upload-artifact@v7
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
           name: career-quarantine-${{ github.run_id }}
           path: data/career_jobs.ndjson.corrupt-*
@@ -287,7 +318,7 @@ jobs:
 
       - name: Upload dead-letter queue
         if: always()
-        uses: actions/upload-artifact@v7
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
           name: dlq-${{ github.run_id }}
           path: |

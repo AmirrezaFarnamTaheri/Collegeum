@@ -110,7 +110,7 @@ def test_raw_questions_and_keys_are_not_saved_in_follow_up_state(tmp_path):
             lambda r: response({'action': 'count'}))) as client:
         ask_database('private question text', [row()], store, settings,
                      user_id=42, owner=True, client=client)
-    saved = (tmp_path / 'feedback.json').read_text()
+    saved = (tmp_path / 'feedback.json').read_text(encoding="utf-8")
     assert 'private question text' not in saved and 'offline-test-key' not in saved
 
 

@@ -41,6 +41,30 @@ def _scope(text: str) -> dict[str, Any]:
     return scope
 
 
+def remove_contradictions(profile: dict[str, Any]) -> None:
+    """Drop unsupported legacy claims without changing the observation clock."""
+    def supported(claim):
+        field = claim["field"]
+        excerpt = claim["evidence"]["excerpt"]
+        if field in {"tests.gre", "tests.gmat"} and re.search(
+            r"\b(?:GRE|GMAT)\b.*?\bor\b.*?\b(?:GMAT|GRE)\b", excerpt, re.I,
+        ):
+            return False
+        if field == "eligibility.degree" and claim["value"] == "master" and re.search(
+            r"\b(?:not required|no master|not mandatory)\b", excerpt, re.I,
+        ):
+            return False
+        if field == "fees.waiver" or (
+            field.startswith("tests.") and claim["value"] == "not_required"
+        ):
+            return not re.search(r"\b(?:cannot|can not|can't|will not) be waived\b",
+                                 excerpt, re.I)
+        return True
+
+    if "claims" in profile:
+        profile["claims"] = [c for c in profile["claims"] if supported(c)]
+
+
 def extract_profile(parser, *, evidence_url: str, now: datetime,
                     date_pattern, parse_date, programme_pattern) -> dict[str, Any]:
     profile = empty_profile()
@@ -100,6 +124,15 @@ def extract_profile(parser, *, evidence_url: str, now: datetime,
                      if test == "english" else rf"\b{test}\b")
             if not re.search(token, block, re.I):
                 continue
+            if test in {"gre", "gmat"} and re.search(
+                r"\b(?:GRE|GMAT)\b.*?\bor\b.*?\b(?:GMAT|GRE)\b", block, re.I,
+            ):
+                # A choice cannot be represented as two unconditional requirements.
+                continue
+            if re.search(r"\b(?:cannot|can not|can't|will not)\s+be\s+waived\b", block, re.I):
+                if not conditional:
+                    add(f"tests.{test}", "required", block, scope)
+                continue
             exempt = re.search(r"\b(?:exempt|waiv\w*|not\s+(?:required|mandatory))\b",
                                block, re.I)
             if conditional and exempt:
@@ -154,7 +187,10 @@ def extract_profile(parser, *, evidence_url: str, now: datetime,
             add("references.count", number, block, scope)
         if re.search(r"\bmaster[’']?s?\s+degree\b", block, re.I) and re.search(
             r"\b(?:must|required|requirement|applicants?\s+(?:should|need))\b", block, re.I,
-        ):
+        ) and not re.search(
+                r"\b(?:not|no|unless|exempt|exceptions?|waived|applicants?\s+who)\b",
+                block, re.I,
+            ):
             add("eligibility.degree", "master", block, scope)
         credits = re.search(r"\b(\d{2,3})\s+ECTS\b", block, re.I)
         if credits and re.search(r"\b(?:required|at\s+least|minimum|must)\b", block, re.I):
@@ -211,6 +247,7 @@ def extract_profile(parser, *, evidence_url: str, now: datetime,
                     "evidence": evidence(block)}
             if item not in profile["deadlines"] and len(profile["deadlines"]) < 16:
                 profile["deadlines"].append(item)
+    remove_contradictions(profile)
     return profile
 
 

@@ -325,7 +325,7 @@ class PoliteClient:
             return FetchResult(url=url, status=0, error=f"transport: {type(exc).__name__}")
 
         if response.status_code == 304:
-            if cached is None or cached["body"] is None:
+            if not headers or cached is None or cached["body"] is None:
                 # 304 with no replayable body cannot count as a successful
                 # collection; the original content might never be processed.
                 return FetchResult(url=url, status=0, error="304 without cached body")

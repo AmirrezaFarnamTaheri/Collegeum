@@ -156,7 +156,7 @@ def test_group_intents_are_all_reserved_before_the_one_telegram_send(tmp_path):
     )
     assert count == 1
     assert telegram.send_message.call_count == 1
-    assert len(json.loads(ledger.read_text())["deliveries"]) == 3
+    assert len(json.loads(ledger.read_text(encoding="utf-8"))["deliveries"]) == 3
 
 
 def test_one_uncertain_group_send_holds_every_member_and_never_retries(tmp_path):
@@ -169,7 +169,7 @@ def test_one_uncertain_group_send_holds_every_member_and_never_retries(tmp_path)
     count, _, ledger, source = _publish(tmp_path, rows, telegram=telegram)
     assert count == 0
     assert telegram.send_message.call_count == 1
-    receipts = json.loads(ledger.read_text())["deliveries"]
+    receipts = json.loads(ledger.read_text(encoding="utf-8"))["deliveries"]
     assert {item["state"] for item in receipts.values()} == {"uncertain"}
     telegram.send_message.side_effect = None
     assert publish_official_calls(
@@ -344,12 +344,12 @@ def test_completed_declared_group_emits_exactly_one_digest(tmp_path):
     count, telegram, ledger, _ = _publish(tmp_path, rows)
     assert count == 1
     assert telegram.send_message.call_count == 1
-    assert len(json.loads(ledger.read_text())["deliveries"]) == 5
+    assert len(json.loads(ledger.read_text(encoding="utf-8"))["deliveries"]) == 5
 
 
 def test_validated_henley_registry_explicitly_declares_group_membership():
     from pathlib import Path
-    config = json.loads(Path("config/official_phd_calls_sources.json").read_text())
+    config = json.loads(Path("config/official_phd_calls_sources.json").read_text(encoding="utf-8"))
     henley = [item for item in config["sources"] if item["id"].startswith("henley-")]
     assert len(henley) == 5
     assert {row["posting_group_expected"] for row in henley} == {5}
@@ -503,7 +503,7 @@ def test_partial_group_reservation_failure_holds_every_member(tmp_path):
     with pytest.raises(OSError):
         _publish(tmp_path, rows, telegram=telegram, reserve_intent=reserve)
     telegram.send_message.assert_not_called()
-    ledger = json.loads((tmp_path / "receipts.json").read_text())
+    ledger = json.loads((tmp_path / "receipts.json").read_text(encoding="utf-8"))
     assert len(ledger["deliveries"]) == 3
     assert {entry["state"] for entry in ledger["deliveries"].values()} == {"pending"}
 
@@ -708,7 +708,7 @@ def test_telegram_error_attempts_are_bounded_even_when_none_succeed(tmp_path):
     assert count == 0
     # max_messages=2 must limit actual Telegram API requests, not just successes.
     assert telegram.send_message.call_count == 2
-    assert len(json.loads(ledger.read_text())["deliveries"]) == 2
+    assert len(json.loads(ledger.read_text(encoding="utf-8"))["deliveries"]) == 2
 
 
 def test_zero_new_index_links_are_visible_despite_prior_call_rechecks():
@@ -807,7 +807,7 @@ def test_telegram_rate_limited_batch_stops_after_first_rejection(tmp_path):
     assert result == 0
     assert telegram.send_message.call_count == 1
     # The rejected attempt remains reserved, and the other calls stay untouched.
-    assert len(json.loads(ledger.read_text())["deliveries"]) == 1
+    assert len(json.loads(ledger.read_text(encoding="utf-8"))["deliveries"]) == 1
 
 
 def test_invalid_official_call_catalogue_never_reports_healthy(tmp_path):

@@ -27,7 +27,7 @@ def test_original_programme_preserves_legacy_receipt_but_sibling_is_independent(
         path, receipts, telegram, chat_id="test", enabled=True, now=NOW,
     ) == 1
     assert telegram.send_message.call_count == 1
-    journal = json.loads(receipts.read_text())
+    journal = json.loads(receipts.read_text(encoding="utf-8"))
     assert journal["deliveries"][original["legacy_delivery_key"]] == old_receipt
     assert publish_official_admissions(
         path, receipts, telegram, chat_id="test", enabled=True, now=NOW,
@@ -48,6 +48,6 @@ def test_reissue_can_select_one_explicit_programme_without_touching_its_sibling(
     authorize_reissue(path, institution=first["institution"], country_code="DE",
                       programme_id="economics", original_message_id=23,
                       deleted_confirmed=True, now=NOW)
-    deliveries = json.loads(path.read_text())["deliveries"]
+    deliveries = json.loads(path.read_text(encoding="utf-8"))["deliveries"]
     assert deliveries[first_key]["state"] == "reissue_authorized"
     assert deliveries[second_key] == second_receipt

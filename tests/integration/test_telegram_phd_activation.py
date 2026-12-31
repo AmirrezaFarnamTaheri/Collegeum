@@ -71,6 +71,6 @@ def test_enabled_phd_backfill_uses_existing_predoc_channel_without_bot_username(
 def test_existing_channel_scheduled_rollout_has_bounded_opt_out_default():
     workflow = (
         Path(__file__).resolve().parents[2] / ".github/workflows/pipeline.yml"
-    ).read_text()
+    ).read_text(encoding="utf-8")
     assert "vars.TELEGRAM_NON_US_ECON_PHD_ENABLED || 'true'" in workflow
     assert "vars.TELEGRAM_NON_US_ECON_PHD_BACKFILL_LIMIT || '6'" in workflow

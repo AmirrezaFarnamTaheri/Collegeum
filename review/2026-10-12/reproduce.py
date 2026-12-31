@@ -1,11 +1,10 @@
 """Offline review reproductions. All state is temporary; no real API calls."""
 
-import json
 import asyncio
+import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
-from unittest.mock import patch
-from unittest.mock import AsyncMock
+from unittest.mock import AsyncMock, patch
 
 import httpx
 
@@ -38,14 +37,22 @@ def record(**extra):
 
 def settings(root):
     return Settings(
-        _env_file=None, db_path=str(root / "cache.db"), state_path=str(root / "listings.ndjson"),
-        seen_state_path=str(root / "seen.ndjson"), dashboard_json=str(root / "listings.json"),
-        health_json=str(root / "health.json"), feed_path=str(root / "feed.xml"),
-        dlq_path=str(root / "dlq.json"), feedback_path=str(root / "feedback.json"),
+        _env_file=None,
+        db_path=str(root / "cache.db"),
+        state_path=str(root / "listings.ndjson"),
+        seen_state_path=str(root / "seen.ndjson"),
+        dashboard_json=str(root / "listings.json"),
+        health_json=str(root / "health.json"),
+        feed_path=str(root / "feed.xml"),
+        dlq_path=str(root / "dlq.json"),
+        feedback_path=str(root / "feedback.json"),
         telegram_state_path=str(root / "telegram.json"),
-        preferences_config=str(root / "preferences.toml"), sources_config=str(root / "sources.toml"),
-        extraction_backend="heuristic", telegram_bot_token="offline-test-token",
-        telegram_public_channel_id="123", x_broadcast_enabled=False,
+        preferences_config=str(root / "preferences.toml"),
+        sources_config=str(root / "sources.toml"),
+        extraction_backend="heuristic",
+        telegram_bot_token="offline-test-token",
+        telegram_public_channel_id="123",
+        x_broadcast_enabled=False,
         empty_run_alert_threshold=999,
     )
 
@@ -158,9 +165,12 @@ def unchanged_feed(root):
     from predoc_pipeline.ingest.sources import Source
 
     init(root / "feed.db")
-    xml = '<rss version="2.0"><channel><title>Jobs</title><item><title>Economics RA</title>' \
-          '<link>https://example.org/job/one</link><description>Hiring economics researcher</description>' \
-          '</item></channel></rss>'
+    xml = (
+        '<rss version="2.0"><channel><title>Jobs</title><item><title>Economics RA</title>'
+        "<link>https://example.org/job/one</link>"
+        "<description>Hiring economics researcher</description>"
+        "</item></channel></rss>"
+    )
     with Database(root / "feed.db") as db, \
             httpx.Client(transport=httpx.MockTransport(
                 lambda request: httpx.Response(200, text=xml))) as client:
@@ -175,11 +185,12 @@ def unchanged_feed(root):
 
 
 def early_board_dedupe(root):
+    from datetime import date
+
     from predoc_pipeline.boards import collector
     from predoc_pipeline.boards.config import SourceConfig
     from predoc_pipeline.boards.models import JobPostSchema
     from predoc_pipeline.boards.scrapers.link_scan import LinkScanScraper
-    from datetime import date
 
     prefs = Preferences()
     prefs.enrich.fetch_details = False

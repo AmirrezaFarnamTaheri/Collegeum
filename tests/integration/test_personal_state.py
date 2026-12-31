@@ -134,13 +134,15 @@ def test_transient_failure_keeps_update_pending_then_retries(settings):
     down = OutageTelegram([msg(77, "/positions")], fail_sends=True)
     summary = run_sync(settings, down)
     assert summary["failed"] == 1 and summary["commands"] == 0 and summary["received"] == 1
-    state = json.loads(Path(settings.telegram_state_path).read_text())
+    state = json.loads(Path(settings.telegram_state_path).read_text(encoding="utf-8"))
     assert "offset" not in state or state["offset"] <= 77  # update 77 not acknowledged
     up = OutageTelegram([msg(77, "/positions")], fail_sends=False)
     summary = run_sync(settings, up)
     assert summary["commands"] == 1 and summary["failed"] == 0
     assert up.sent()
-    assert json.loads(Path(settings.telegram_state_path).read_text())["offset"] == 78
+    assert (
+        json.loads(Path(settings.telegram_state_path).read_text(encoding="utf-8"))["offset"] == 78
+    )
 
 
 def test_outage_does_not_skip_later_updates_or_reapply_earlier_taps(settings):
@@ -152,7 +154,7 @@ def test_outage_does_not_skip_later_updates_or_reapply_earlier_taps(settings):
     run_sync(settings, OutageTelegram(updates, fail_sends=True))
     store = FeedbackStore(settings.feedback_path)
     assert store.status(lse) == "valid"  # tap 1 applied, tap 3 not yet reached
-    assert json.loads(Path(settings.telegram_state_path).read_text())["offset"] == 2
+    assert json.loads(Path(settings.telegram_state_path).read_text(encoding="utf-8"))["offset"] == 2
     run_sync(settings, OutageTelegram(updates, fail_sends=False))
     assert FeedbackStore(settings.feedback_path).status(lse) == "applied"  # no double toggle
 
@@ -168,7 +170,9 @@ def test_permanent_rejection_is_dropped_not_retried_forever(settings):
 
     summary = run_sync(settings, Rejecting([msg(9, "/positions")]))
     assert summary["dropped"] == 1 and summary["failed"] == 0
-    assert json.loads(Path(settings.telegram_state_path).read_text())["offset"] == 10
+    assert (
+        json.loads(Path(settings.telegram_state_path).read_text(encoding="utf-8"))["offset"] == 10
+    )
 
 
 # --- F67: marks are not stored in plaintext when a key is configured ----------

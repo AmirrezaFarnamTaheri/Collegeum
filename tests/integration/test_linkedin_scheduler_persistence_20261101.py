@@ -26,7 +26,7 @@ def test_source_ledger_paths_are_separate_and_in_one_workflow_commit() -> None:
     assert econ.opt("cooldown_hours") == life.opt("cooldown_hours") == 48
     assert 1 <= life.opt("time_budget_seconds") < econ.opt("time_budget_seconds") <= 600
     assert life.opt("emit_per_run") <= 180
-    workflow = (ROOT / ".github/workflows/pipeline.yml").read_text()
+    workflow = (ROOT / ".github/workflows/pipeline.yml").read_text(encoding="utf-8")
     stage = workflow[
         workflow.index("Commit updated state"):
         workflow.index("Commit private pipeline state")
@@ -63,7 +63,7 @@ def test_preserve_individual_employer_url_identities_and_delivery_receipts() -> 
     # regenerate historical source journals or Telegram acknowledgements.
     main_records = ROOT / "data/listings.ndjson"
     assert main_records.exists()
-    workflow = (ROOT / ".github/workflows/pipeline.yml").read_text()
+    workflow = (ROOT / ".github/workflows/pipeline.yml").read_text(encoding="utf-8")
     assert "data/telegram_state.json" in workflow
     assert "data/seen.ndjson" in workflow
 
@@ -97,7 +97,7 @@ def test_life_journal_ack_only_releases_saved_not_unverified_candidates(
     registry.write_text(
         '[[board]]\nname="life_linkedin"\ntype="linkedin"\n'
         'enabled=true\nrequire_deadline=true\n'
-        f'checkpoint_path="{saved}"\nmax_replay_items=1500\n',
+        f'checkpoint_path="{saved.as_posix()}"\nmax_replay_items=1500\n',
         encoding="utf-8",
     )
 
@@ -112,8 +112,10 @@ def test_life_journal_ack_only_releases_saved_not_unverified_candidates(
 
     async def discover(_path, _http, *, selected_names, **_extra):
         assert selected_names == {"life_linkedin"}
-        return [post("5980000000", date(2026, 12, 15)),
-                post("5980000001", None)], []
+        return [
+            post("5980000000", date.today().replace(year=date.today().year + 1, month=12, day=15)),
+            post("5980000001", None),
+        ], []
 
     monkeypatch.setattr(life_sciences, "discover", discover)
     journal = tmp_path / "career.ndjson"
@@ -169,15 +171,35 @@ def test_life_hard_rejections_release_spool_without_losing_missing_deadline(
     async def discover(_path, _http, *, selected_names, **_kwargs):
         assert selected_names == {"life_linkedin"}
         return [
-            post(ids[0], "PhD in Epigenetics", "Basel, Switzerland", "Switzerland",
-                 date(2026, 12, 15)),
+            post(
+                ids[0],
+                "PhD in Epigenetics",
+                "Basel, Switzerland",
+                "Switzerland",
+                date.today().replace(year=date.today().year + 1, month=12, day=15),
+            ),
             post(ids[1], "PhD in Epigenetics", "Basel, Switzerland", "Switzerland", None),
-            post(ids[2], "PhD in Economics", "Basel, Switzerland", "Switzerland",
-                 date(2026, 12, 15)),
-            post(ids[3], "Postdoctoral Fellow in Epigenetics",
-                 "Basel, Switzerland", "Switzerland", date(2026, 12, 15)),
-            post(ids[4], "PhD in Epigenetics", "Boston, United States",
-                 "United States", date(2026, 12, 15)),
+            post(
+                ids[2],
+                "PhD in Economics",
+                "Basel, Switzerland",
+                "Switzerland",
+                date.today().replace(year=date.today().year + 1, month=12, day=15),
+            ),
+            post(
+                ids[3],
+                "Postdoctoral Fellow in Epigenetics",
+                "Basel, Switzerland",
+                "Switzerland",
+                date.today().replace(year=date.today().year + 1, month=12, day=15),
+            ),
+            post(
+                ids[4],
+                "PhD in Epigenetics",
+                "Boston, United States",
+                "United States",
+                date.today().replace(year=date.today().year + 1, month=12, day=15),
+            ),
         ], []
 
     monkeypatch.setattr(life_sciences, "discover", discover)

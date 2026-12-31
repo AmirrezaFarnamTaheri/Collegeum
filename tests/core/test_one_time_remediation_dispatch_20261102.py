@@ -7,7 +7,7 @@ from pathlib import Path
 from textwrap import dedent
 
 WORKFLOW = Path(
-    ".github/workflows/one-time-remediation-dispatch-20261102.yml"
+    "docs/archive/one-time-remediation-dispatch-20261102.yml.txt"
 )
 
 

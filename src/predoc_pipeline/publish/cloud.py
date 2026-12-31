@@ -17,26 +17,32 @@ from ..settings import Settings
 from .feedback import STATUS_BY_CODE, FeedbackStore
 
 PREFERENCE_FIELDS = ('topics', 'scopes', 'paused', 'language', 'delivery_mode',
-                     'daily_limit', 'quiet_hours', 'timezone', 'academic_regions')
+                     'daily_limit', 'quiet_hours', 'timezone', 'academic_regions',
+                     'reminders')
 
 
 def _validate_subscribers(profiles: object) -> dict[str, Any]:
     from .feedback import DAILY_LIMITS, DELIVERY_ZONES, MAX_SUBSCRIBERS
     from .subscriptions import ACADEMIC_REGIONS, CAREER_SCOPES, TOPICS
 
-    if not isinstance(profiles, dict) or len(profiles) > MAX_SUBSCRIBERS:
+    # One full group can unsubscribe while another takes all its slots.
+    if (not isinstance(profiles, dict) or len(profiles) > 2 * MAX_SUBSCRIBERS
+            or sum(v is not None for v in profiles.values()) > MAX_SUBSCRIBERS
+            or sum(v is None for v in profiles.values()) > MAX_SUBSCRIBERS):
         raise ValueError('Invalid webhook subscriber response')
     for identifier, member in profiles.items():
         if (not isinstance(identifier, str) or not identifier.isascii()
-                or not identifier.isdecimal() or not 0 < int(identifier) <= 2**53 - 1):
+                or not identifier.isdecimal() or identifier.startswith('0')
+                or not 0 < int(identifier) <= 2**53 - 1):
             raise ValueError('Invalid webhook subscriber identity')
         if member is None:
             continue
-        required = set(PREFERENCE_FIELDS) - {'academic_regions'}
+        required = set(PREFERENCE_FIELDS) - {'academic_regions', 'reminders'}
         if (not isinstance(member, dict) or not required.issubset(member)
                 or set(member) - set(PREFERENCE_FIELDS)):
             raise ValueError('Invalid webhook subscriber preferences')
         member.setdefault('academic_regions', {})
+        member.setdefault('reminders', False)
         for field, allowed in (('topics', TOPICS), ('scopes', CAREER_SCOPES),
                                ('academic_regions', (*ACADEMIC_REGIONS, 'all'))):
             choices = member[field]
@@ -51,6 +57,7 @@ def _validate_subscribers(profiles: object) -> dict[str, Any]:
                 or type(member['daily_limit']) is not int
                 or member['daily_limit'] not in DAILY_LIMITS
                 or type(member['quiet_hours']) is not bool
+                or type(member['reminders']) is not bool
                 or member['timezone'] not in DELIVERY_ZONES):
             raise ValueError('Invalid webhook delivery preferences')
     return profiles
@@ -102,7 +109,7 @@ def sync_cloud(
     # New selections are enabled only after the compatible Worker is deployed.
     profiles = {identifier: {
         field: member[field] for field in PREFERENCE_FIELDS
-        if field != 'academic_regions' or member.get('academic_regions')
+        if field not in ('academic_regions', 'reminders') or member.get(field)
     } for identifier, member in store.subscribers.items()}
     from ..ingest.career import load_career
 
@@ -111,7 +118,13 @@ def sync_cloud(
 
     source_status = {lang: sources_panel(settings.career_health_path, lang=lang)[0]
                      for lang in ('en', 'fa')}
+    blocks = {
+        identifier: member["delivery_block"]
+        for identifier, member in store.subscribers.items()
+        if member.get("delivery_block")
+    }
     payload = {'generated_at': format_ts(), 'listings': records, 'marks': store.marks,
+               'delivery_blocks': blocks,
                'favorites': store.data['favorites'],
                'subscriber_protocol': 1, 'subscribers': profiles, 'career_listings': careers,
                'source_status': source_status}
@@ -133,6 +146,13 @@ def sync_cloud(
     if data.get('subscriber_protocol') != 1:
         raise ValueError('Deploy a subscriber-capable Worker before enabling webhook mode')
     incoming = _validate_subscribers(data.get('subscribers'))
+    resumed = data.get('delivery_resumed', {})
+    if not isinstance(resumed, dict) or any(
+        identifier not in blocks or blocks[identifier] != token
+        or not incoming.get(identifier) or incoming[identifier]['paused']
+        for identifier, token in resumed.items()
+    ):
+        raise ValueError('Invalid webhook delivery acknowledgement')
     remote_favorites = data.get('favorites')
     if remote_favorites is None and not store.data['favorites']:
         # Staged deployments: existing Worker versions have no favorites yet.
@@ -170,12 +190,17 @@ def sync_cloud(
         store.data['favorites'] = remote_favorites
         store.mark_dirty()
     changed = 0
+    # Reclaim capacity before creating any new profiles, regardless of key order.
     for identifier, preferences in incoming.items():
         if preferences is None:
             store.remove_subscriber(int(identifier))
-        else:
+    for identifier, preferences in incoming.items():
+        if preferences is not None:
             existed = identifier in store.subscribers
             member = store._member(int(identifier))
+            if identifier in resumed:
+                del member['delivery_block']
+                store.mark_dirty()
             if not existed or any(
                 member[field] != preferences[field] for field in PREFERENCE_FIELDS
             ):

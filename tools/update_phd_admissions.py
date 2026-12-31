@@ -42,6 +42,7 @@ if __package__:
         labelled_application_deadline,
         merge_profiles,
         refresh_profile,
+        remove_contradictions,
     )
     from .phd_admissions_reviewed import collect_deadline as reviewed_deadline
     from .phd_admissions_tohoku import collect_deadline as tohoku_deadline
@@ -64,6 +65,7 @@ else:
         labelled_application_deadline,
         merge_profiles,
         refresh_profile,
+        remove_contradictions,
     )
     from phd_admissions_reviewed import collect_deadline as reviewed_deadline
     from phd_admissions_tohoku import collect_deadline as tohoku_deadline
@@ -2930,6 +2932,8 @@ def refresh(seeds: dict, public: dict, *, now: datetime, batch_size: int,
     result = dict(public)
     result["generated_at"] = stamp
     result["programmes"] = programmes
+    for row in programmes:
+        remove_contradictions(row.get("admissions_profile") or {})
     validate_catalogues(seeds, result)
     return result
 

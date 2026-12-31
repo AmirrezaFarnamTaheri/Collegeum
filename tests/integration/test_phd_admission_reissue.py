@@ -59,7 +59,7 @@ def test_confirmed_message_is_unchanged_until_deletion_is_explicit(tmp_path):
             receipts, institution="Berlin School of Economics", country_code="DE",
             original_message_id=128, deleted_confirmed=True, now=now,
         )
-    assert json.loads(receipts.read_text()) == original
+    assert json.loads(receipts.read_text(encoding="utf-8")) == original
     assert publish_official_admissions(
         catalog, receipts, bot, chat_id="@channel", enabled=True, now=now,
     ) == 0
@@ -69,7 +69,7 @@ def test_confirmed_message_is_unchanged_until_deletion_is_explicit(tmp_path):
         receipts, institution="Berlin School of Economics", country_code="DE",
         original_message_id=129, deleted_confirmed=True, now=now,
     )
-    pending = json.loads(receipts.read_text())["deliveries"][key]
+    pending = json.loads(receipts.read_text(encoding="utf-8"))["deliveries"][key]
     assert pending["state"] == "reissue_authorized"
     assert pending["prior_message_id"] == 129
     with pytest.raises(ValueError):
@@ -80,7 +80,7 @@ def test_confirmed_message_is_unchanged_until_deletion_is_explicit(tmp_path):
     assert publish_official_admissions(
         catalog, receipts, bot, chat_id="@channel", enabled=True, now=now,
     ) == 1
-    restored = json.loads(receipts.read_text())["deliveries"][key]
+    restored = json.loads(receipts.read_text(encoding="utf-8"))["deliveries"][key]
     assert restored["state"] == "confirmed"
     assert restored["message_id"] == 200
     assert restored["replaces_message_id"] == 129
@@ -135,7 +135,7 @@ def test_429_does_not_erase_old_message_identity_during_reissue(tmp_path):
     assert publish_official_admissions(
         catalogue, ledger_path, bot, chat_id="@channel", enabled=True, now=now,
     ) == 0
-    restored = json.loads(ledger_path.read_text())["deliveries"][key]
+    restored = json.loads(ledger_path.read_text(encoding="utf-8"))["deliveries"][key]
     assert restored["state"] == "reissue_authorized"
     assert restored["prior_message_id"] == 128
     assert restored["history"][0]["message_id"] == 128

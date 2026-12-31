@@ -190,7 +190,7 @@ def test_uncertain_telegram_submission_is_held_and_never_blindly_retried(tmp_pat
     assert publish_official_admissions(
         catalog, receipt, telegram, chat_id="@channel", enabled=True, now=NOW,
     ) == 0
-    entries = json.loads(receipt.read_text())["deliveries"]
+    entries = json.loads(receipt.read_text(encoding="utf-8"))["deliveries"]
     assert next(iter(entries.values()))["state"] == "uncertain"
     telegram.send_message.side_effect = None
     assert publish_official_admissions(

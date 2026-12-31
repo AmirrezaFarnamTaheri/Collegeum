@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import json
 import os
+import secrets
 import time
 from collections.abc import Callable
 from datetime import UTC, datetime
@@ -22,7 +23,7 @@ from ..core.textproc import telegram_visible_length
 from ..ingest.career import load_career
 from ..settings import Settings
 from .feedback import FeedbackStore
-from .subscriptions import MAX_PER_USER, MAX_TOTAL, matching, render_alert
+from .subscriptions import MAX_PER_USER, MAX_TOTAL, matching, render_alert, saved_deadlines
 from .telegram import TelegramClient, TelegramError
 
 DEFAULT_BATCH = Path("data/.private_delivery_batch.json")
@@ -111,7 +112,7 @@ def plan_batch(
             if len(batch) >= MAX_TOTAL:
                 break
             member = store.subscriber(user_id)
-            if member is None or member.get("paused"):
+            if member is None or member.get("paused") or member.get("delivery_block"):
                 continue
             local = _local_time(member, current)
             if member.get("quiet_hours") and (local.hour >= 22 or local.hour < 8):
@@ -119,8 +120,14 @@ def plan_batch(
             quota = member.get("daily_limit", 6) - _used_today(member, current)
             if quota <= 0:
                 continue
+            due = saved_deadlines(member, academic, store.favorites(int(user_id)),
+                                  store.hidden, current)
+            reminding = {job["url"] for job in due}
             candidates = [
-                job for job in matching(member, academic, careers)
+                job for job in due + [
+                    item for item in matching(member, academic, careers)
+                    if item.get("url") not in reminding
+                ]
                 if job["key"] not in member["deliveries"]
             ]
             if member.get("delivery_mode") == "digest":
@@ -217,7 +224,19 @@ def send_batch(
                 and member["deliveries"][key].get("state") == "sending"
                 for key in keys
             )
-            if not active or member.get("paused") or store.data["ops"]["paused"]:
+            reserved = {key for key in keys if key.startswith("reminder:")}
+            if reserved:
+                current = datetime.now(UTC)
+                local = _local_time(member, current)
+                valid = saved_deadlines(
+                    member, state.read_journal(settings.state_path),
+                    store.favorites(int(chat_id)), store.hidden, current,
+                )
+                active = active and reserved <= {job["key"] for job in valid}
+                if member.get("quiet_hours") and not 8 <= local.hour < 22:
+                    active = False
+            if (not active or member.get("paused") or member.get("delivery_block")
+                    or store.data["ops"]["paused"]):
                 for key in keys:
                     if member["deliveries"].get(key, {}).get("state") == "sending":
                         store.cancel_delivery(int(chat_id), key)
@@ -249,7 +268,14 @@ def send_batch(
             except TelegramError as exc:
                 if exc.permanent and exc.status in (400, 403):
                     if exc.status == 403:
-                        store.remove_subscriber(int(chat_id))
+                        if settings.telegram_webhook_enabled:
+                            # The Worker owns opt-in state. Keep receipts and suppress
+                            # new deliveries until it confirms an explicit resume.
+                            member["delivery_block"] = secrets.token_hex(16)
+                            for key in keys:
+                                store.reject_delivery(int(chat_id), key, status=403)
+                        else:
+                            store.remove_subscriber(int(chat_id))
                         counts["unsubscribed"] += 1
                     else:
                         for key in keys:

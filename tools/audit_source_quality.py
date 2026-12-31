@@ -218,6 +218,22 @@ def _counts(items: Any) -> dict[str, int]:
     return numbers
 
 
+def recurring_degradation(runs: list[dict[str, Any]]) -> dict[str, int]:
+    """Count consecutive degraded checks newest first, ignoring rotation gaps."""
+    counts: Counter[str] = Counter()
+    stopped: set[str] = set()
+    for run in runs[:30]:
+        for name, result in (run.get("source_stats") or {}).items():
+            if name in stopped or not isinstance(result, dict):
+                continue
+            status = result.get("status")
+            if status in {"failed", "partial"}:
+                counts[name] += 1
+            elif status in {"successful", "empty"}:
+                stopped.add(name)
+    return dict(sorted((k, v) for k, v in counts.items() if v >= 3))
+
+
 def audit(root: Path, *, now: datetime | None = None,
           expected_run_id: str = "") -> dict[str, Any]:
     """Return safe aggregate facts plus explicit structural/operational findings.
@@ -429,6 +445,7 @@ def audit(root: Path, *, now: datetime | None = None,
             "possible_crosspost_rows": sum(len(ids) for ids in crossposts),
             "possible_crosspost_id_groups": crossposts[:25],
         },
+        "degraded_three_or_more_checks": recurring_degradation(health.get("runs") or []),
         "integrity_findings": sorted(findings),
         "operational_observations": sorted(observations),
         "limitations": [
@@ -461,6 +478,9 @@ def main(argv: list[str] | None = None) -> int:
         args.output.parent.mkdir(parents=True, exist_ok=True)
         args.output.write_text(report, encoding="utf-8")
     print(report, end="")
+    repeated = len(result["degraded_three_or_more_checks"])
+    if repeated:
+        print(f"::warning::{repeated} sources degraded on at least three consecutive checks")
     if result["integrity_findings"] and args.strict:
         print("::error::Source-quality structural integrity findings require investigation")
         return 2

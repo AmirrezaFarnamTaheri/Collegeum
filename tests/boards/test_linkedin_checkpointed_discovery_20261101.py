@@ -136,7 +136,7 @@ def test_replay_stable_jobs_across_queries_and_fail_closed_corrupt_checkpoint(tm
         pass
     else:
         raise AssertionError("Corrupt checkpoint must not be overwritten")
-    assert (tmp_path / "search.json").read_text() == "{"
+    assert (tmp_path / "search.json").read_text(encoding="utf-8") == "{"
 
 
 

@@ -181,7 +181,12 @@ class ResearchAdvertReviewTests(unittest.TestCase):
             outside = Path(folder) / "outside"
             outside.write_bytes(content)
             capture.unlink()
-            capture.symlink_to(outside)
+            try:
+                capture.symlink_to(outside)
+            except OSError as exc:
+                if getattr(exc, "winerror", None) != 1314:
+                    raise
+                self.skipTest("Windows symlink privilege unavailable")
             result = audit_review(document, now=NOW, capture_dir=capture_dir)
             self.assertIn("missing_raw_capture", result["observations"][0]["issues"])
 

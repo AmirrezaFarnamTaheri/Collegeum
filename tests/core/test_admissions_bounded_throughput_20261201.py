@@ -15,8 +15,8 @@ STAMP = NOW.isoformat().replace("+00:00", "Z")
 
 
 def catalogues():
-    seeds = json.loads((ROOT / "config/phd_admissions_seeds.json").read_text())
-    public = json.loads((ROOT / "docs/data/phd_admissions.json").read_text())
+    seeds = json.loads((ROOT / "config/phd_admissions_seeds.json").read_text(encoding="utf-8"))
+    public = json.loads((ROOT / "docs/data/phd_admissions.json").read_text(encoding="utf-8"))
     for row in public["programmes"]:
         row.update(
             status="robots_unavailable", checked_at=STAMP,
@@ -119,6 +119,8 @@ class BoundedThroughputTests(unittest.TestCase):
                 refresh(seeds, public, now=NOW, batch_size=4, workers=workers)
 
     def test_full_workflow_opts_into_bounded_parallel_recovery(self):
-        workflow = (ROOT / ".github/workflows/phd-admissions-refresh.yml").read_text()
+        workflow = (ROOT / ".github/workflows/phd-admissions-refresh.yml").read_text(
+            encoding="utf-8"
+        )
         self.assertIn("--workers 4", workflow)
         self.assertIn("--include-due-unresolved", workflow)

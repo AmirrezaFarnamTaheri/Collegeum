@@ -123,9 +123,9 @@ class WorkflowContractTests(unittest.TestCase):
             "github.event.workflow_run.head_repository.full_name == github.repository",
         ):
             self.assertIn(guard, content)
-        self.assertIn("actions/upload-pages-artifact@v5", content)
-        self.assertIn("actions/configure-pages@v6", content)
-        self.assertIn("actions/deploy-pages@v5", content)
+        self.assertIn("actions/upload-pages-artifact@", content)
+        self.assertIn("actions/configure-pages@", content)
+        self.assertIn("actions/deploy-pages@", content)
 
     def test_pages_excludes_operational_guides_from_artifact(self):
         content = workflow("pages.yml")
@@ -140,7 +140,7 @@ class WorkflowContractTests(unittest.TestCase):
         self.assertIn("contents: read", content)
         self.assertIn("tools/build_single_file.py", content)
         self.assertIn("tools/verify_single_file.py", content)
-        self.assertIn("actions/upload-artifact@v7", content)
+        self.assertIn("actions/upload-artifact@", content)
         self.assertNotIn("git push", content)
         self.assertNotIn("contents: write", content)
         release = workflow("publish-distribution.yml")

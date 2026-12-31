@@ -45,7 +45,7 @@ def config(profile):
 
 
 def page(profile, *, one=False, job_url=None):
-    html = (FIXTURES / f"{profile}_listing.html").read_text()
+    html = (FIXTURES / f"{profile}_listing.html").read_text(encoding="utf-8")
     if not one:
         return html
     soup = BeautifulSoup(html, "lxml")
@@ -57,7 +57,7 @@ def page(profile, *, one=False, job_url=None):
 
 
 def detail(profile):
-    return (FIXTURES / f"{profile}_detail.html").read_text()
+    return (FIXTURES / f"{profile}_detail.html").read_text(encoding="utf-8")
 
 
 class PageHttp:
@@ -145,7 +145,7 @@ def test_wu_employer_branding_is_absent_from_subject_evidence():
 
 
 def test_wu_german_application_deadline_is_bound_to_explicit_full_year_and_requisition():
-    body = (FIXTURES / "wu_german_detail.html").read_text()
+    body = (FIXTURES / "wu_german_detail.html").read_text(encoding="utf-8")
     url = "https://jobs.wu.ac.at/Universitaetsassistentin-prae-doc-de-j2950.html"
     run, _ = collect_one("wu", body, job_url=url)
     assert len(run.items) == 1 and run.rejected == {}
@@ -155,7 +155,7 @@ def test_wu_german_application_deadline_is_bound_to_explicit_full_year_and_requi
 
 @pytest.mark.parametrize("change", ["missing_year", "wrong_id", "conflict", "partial_second"])
 def test_wu_german_partial_conflicting_or_mismatched_application_dates_defer(change):
-    body = (FIXTURES / "wu_german_detail.html").read_text()
+    body = (FIXTURES / "wu_german_detail.html").read_text(encoding="utf-8")
     url = "https://jobs.wu.ac.at/Universitaetsassistentin-prae-doc-de-j2950.html"
     if change == "missing_year":
         body = body.replace("25.11.2026", "25.11.")
@@ -399,7 +399,7 @@ def test_conflicting_duplicate_requisition_is_not_arbitrarily_selected():
 
 
 def test_new_unreviewed_pagination_is_reported_as_partial():
-    html = page("isb") + '<a rel="next" href="?page=2">Next</a>'
+    html = page("isb").replace('</main>', '<a rel="next" href="?page=2">Next</a></main>')
     result = discover("isb", html)
     assert len(result.posts) == 13 and not result.ok
     assert result.failure_stage == "limit"

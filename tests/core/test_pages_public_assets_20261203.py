@@ -23,7 +23,7 @@ class PagesPublicAssetsTests(unittest.TestCase):
         script = textwrap.dedent(stage.split("run: |\n", 1)[1])
         with tempfile.TemporaryDirectory() as directory:
             workspace = Path(directory)
-            (workspace / "docs").symlink_to(ROOT / "docs", target_is_directory=True)
+            shutil.copytree(ROOT / "docs", workspace / "docs")
             result = subprocess.run(
                 ["bash", "-c", script], cwd=workspace,
                 capture_output=True, text=True, timeout=30, check=False,
