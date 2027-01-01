@@ -38,7 +38,8 @@ class WorkflowContractTests(unittest.TestCase):
         # Publication runs may not poll private updates; the dedicated
         # telegram-sync job alone checkpoints subscriber update offsets.
         self.assertIn("run $FLAG --no-private-sync", pipeline)
-        self.assertIn("timeout-minutes: 120", pipeline)
+        self.assertIn("timeout-minutes: 60", pipeline)
+        self.assertIn("timeout --signal=INT --kill-after=2m 40m", pipeline)
         self.assertIn("github.event.inputs.dry_run != 'true'", pipeline)
         self.assertIn(
             "vars.ENABLE_TELEGRAM_SYNC == 'true'", workflow("telegram.yml"),

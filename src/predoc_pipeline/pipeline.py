@@ -31,12 +31,17 @@ reconciliation; inserting first does not establish exactly-once delivery.
 
 from __future__ import annotations
 
+import faulthandler
 import hashlib
 import json
 import os
 import re
+import sys
 import uuid
-from collections.abc import Callable
+from collections.abc import Callable, Iterator
+from concurrent.futures import Future, ThreadPoolExecutor, as_completed
+from concurrent.futures import TimeoutError as FutureTimeout
+from contextlib import contextmanager
 from dataclasses import asdict, dataclass, field
 from datetime import datetime, timedelta
 from pathlib import Path
@@ -49,6 +54,7 @@ from .core.db import Database
 from .core.db import init as init_db
 from .core.dedupe import Deduplicator
 from .core.health import public_failure, source_error_count, source_status, source_summary
+from .core.hygiene import repair_listings
 from .core.output_quality import application_url_issue, authentication_page_text
 from .core.ratelimit import QuotaExceeded
 from .core.textproc import truncate
@@ -105,6 +111,7 @@ class RunStats:
     sources: dict[str, int] = field(default_factory=dict)
     llm_calls: int = 0
     quota_stopped: bool = False
+    stalled: bool = False  # an extraction batch was abandoned
     expired: int = 0
     not_wanted: int = 0  # failed config/preferences.toml (region, field, employer...)
     closed_before_send: int = 0  # link dead / "position filled" when checked just before sending
@@ -262,6 +269,35 @@ def _listing_from_row(row: Any) -> PredocListing:
         start_term=_get("start_term"),
         start_date=_get("start_date"),
     )
+
+
+# Each request is already bounded; a batch that outlives this has stalled.
+EXTRACTION_BATCH_SECONDS = 600.0
+
+
+@contextmanager
+def _extraction_pool(workers: int, stats: RunStats) -> Iterator[ThreadPoolExecutor]:
+    """A thread pool that does not wait for workers once the batch has stalled."""
+    pool = ThreadPoolExecutor(max_workers=workers)
+    try:
+        yield pool
+    finally:
+        pool.shutdown(wait=not stats.stalled, cancel_futures=stats.stalled)
+
+
+def _finished_in_time(futures: list[Future[Any]], stats: RunStats) -> Iterator[Future[Any]]:
+    """Yield finished extractions; give up on a stalled batch and say where it hung.
+
+    Unfinished items are not marked as seen, so the next run retries them.
+    """
+    try:
+        yield from as_completed(futures, timeout=EXTRACTION_BATCH_SECONDS)
+    except FutureTimeout:
+        stats.stalled = True
+        stats.errors += 1
+        stats.outcome = "partial"
+        log.error("extraction_stalled", unfinished=sum(not f.done() for f in futures))
+        faulthandler.dump_traceback(file=sys.__stderr__, all_threads=True)
 
 
 def _merge_hints(result: ExtractionResult, hints: dict[str, Any]) -> ExtractionResult:
@@ -1951,13 +1987,13 @@ def run(
                         if listing is not None:
                             accepted.append((listing.__dict__["_listing_id"], listing))
                 else:
-                    from concurrent.futures import ThreadPoolExecutor, as_completed
-
                     def _do_extract(
                         raw_item: RawItem, gate_score: float, gate_lang: str, skey: str, dig: str
                     ) -> tuple[
                         RawItem, float, str, str, str, ExtractionResult | None, Exception | None,
                     ]:
+                        log.info("extract_started", source=raw_item.source,
+                                 url=raw_item.source_url)
                         try:
                             res = extractor.extract(
                                 text=raw_item.text,
@@ -1974,7 +2010,7 @@ def run(
                     stop_pipeline = False
                     submitted_this_run: set[tuple[str, str]] = set()
 
-                    while not stop_pipeline:
+                    while not stop_pipeline and not stats.stalled:
                         to_submit: list[tuple[RawItem, float, str, str, str]] = []
                         while len(to_submit) < batch_size:
                             try:
@@ -1997,12 +2033,12 @@ def run(
                             break
 
                         workers = min(len(to_submit), settings.extraction_concurrency)
-                        with ThreadPoolExecutor(max_workers=workers) as pool:
+                        with _extraction_pool(workers, stats) as pool:
                             futures = [
                                 pool.submit(_do_extract, it, score, lang, skey, dig)
                                 for it, score, lang, skey, dig in to_submit
                             ]
-                            for fut in as_completed(futures):
+                            for fut in _finished_in_time(futures, stats):
                                 if fut.cancelled():
                                     continue
                                 it, score, lang, skey, dig, result, extraction_error = fut.result()
@@ -2169,6 +2205,7 @@ def run(
         _refilter_published(db, policy, feedback, stats, skip=sent_now)
         _recheck_published(db, prefs, stats, board_transport)
         stats.expired = db.expire_past_deadline(grace_days=settings.expiry_grace_days)
+        log.info("stored_listings_repaired", **repair_listings(db))
         db.prune()
 
         dlq_rows = [dict(row) for row in db.dlq_for_run(stats.run_id)]
