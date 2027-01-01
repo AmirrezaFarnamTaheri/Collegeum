@@ -1,7 +1,7 @@
 {
   "kind": "economics_phd_admissions_observations",
   "scope": "official_programme_sources_only",
-  "generated_at": "2027-01-01T09:41:02Z",
+  "generated_at": "2027-01-01T11:08:50Z",
   "source": {
     "name": "Economics PhD App Deadlines",
     "author": "Paul L. Tran",
@@ -1362,7 +1362,7 @@
       "official_programme_url": "https://www.ceu.edu/admissions/doctoral#doctoral-degree-deadlines",
       "programme_structure_hint": "PhD only",
       "status": "verified",
-      "checked_at": "2026-12-21T10:38:55Z",
+      "checked_at": "2027-01-01T11:08:50Z",
       "deadline_iso": "2027-01-15",
       "evidence_url": "https://www.ceu.edu/admissions/doctoral#doctoral-degree-deadlines",
       "evidence_excerpt": "CEU doctoral applications (Economics included): Deadline: January 15, 2027",
@@ -1371,7 +1371,7 @@
           "value": "Austria",
           "evidence_url": "https://www.ceu.edu/contact",
           "evidence_excerpt": "Central European University Quellenstraße 51 1100 Wien Austria",
-          "checked_at": "2026-12-21T10:38:55Z"
+          "checked_at": "2027-01-01T11:08:50Z"
         }
       },
       "investigated_urls": [
@@ -1400,7 +1400,7 @@
       "official_programme_url": "https://ies.fsv.cuni.cz/en/admissions/admissions/doctoral-degree-economics-and-finance",
       "programme_structure_hint": "PhD only",
       "status": "verified",
-      "checked_at": "2026-12-21T10:38:55Z",
+      "checked_at": "2027-01-01T11:08:50Z",
       "deadline_iso": "2027-04-30",
       "evidence_url": "https://ies.fsv.cuni.cz/en/admissions/admissions/doctoral-degree-economics-and-finance",
       "evidence_excerpt": "admission proces will open as of this day and will last to 30 April 2027",
@@ -1933,7 +1933,7 @@
       "official_programme_url": "https://www.diw.de/de/diw_01.c.799242.de/application.html",
       "programme_structure_hint": "PhD only",
       "status": "verified",
-      "checked_at": "2026-12-21T10:38:55Z",
+      "checked_at": "2027-01-01T11:08:50Z",
       "deadline_iso": "2027-01-15",
       "evidence_url": "https://www.diw.de/de/diw_01.c.799242.de/application.html",
       "evidence_excerpt": "DIW economics doctoral programme: Deadline for applications: 15 January 2027",
@@ -2502,7 +2502,7 @@
       "official_programme_url": "https://www.fordham.edu/graduate-school-of-arts-and-sciences/admissions/how-to-apply/application-deadlines/",
       "programme_structure_hint": null,
       "status": "verified",
-      "checked_at": "2026-12-21T10:38:55Z",
+      "checked_at": "2027-01-01T11:08:50Z",
       "deadline_iso": "2027-01-08",
       "evidence_url": "https://www.fordham.edu/graduate-school-of-arts-and-sciences/admissions/how-to-apply/application-deadlines/",
       "evidence_excerpt": "Economics * English History Philosophy Theology January 8, 2027",
@@ -10691,10 +10691,10 @@
       "official_programme_url": "https://www.manchester.ac.uk/study/postgraduate-research/programmes/list/02976/phd-economics/",
       "programme_structure_hint": "MSc + PhD",
       "status": "verified",
-      "checked_at": "2026-12-21T10:38:55Z",
+      "checked_at": "2027-01-01T11:08:50Z",
       "deadline_iso": "2027-06-30",
       "evidence_url": "https://www.manchester.ac.uk/study/postgraduate-research/programmes/list/02976/phd-economics/",
-      "evidence_excerpt": "ne below to be considered. You will not be able to apply after this deadline has passed. For September 2027 entry: 30 June 2027 It should be noted",
+      "evidence_excerpt": "ne below to be considered. You will not be able to apply after this deadline has passed. For September 2027 entry: 30 June 2027 It should be noted that the deadlines for",
       "official_details": {},
       "investigated_urls": [
         "https://www.manchester.ac.uk/study/postgraduate-research/programmes/list/02976/phd-economics/",
@@ -10718,7 +10718,7 @@
             "evidence": {
               "url": "https://www.manchester.ac.uk/study/postgraduate-research/programmes/list/02976/phd-economics/",
               "excerpt": "All applicants must provide evidence of English language proficiency:",
-              "checked_at": "2026-12-21T10:38:55Z",
+              "checked_at": "2027-01-01T11:08:50Z",
               "kind": "official_public"
             }
           },
@@ -10730,7 +10730,7 @@
             "evidence": {
               "url": "https://www.manchester.ac.uk/study/postgraduate-research/programmes/list/02976/phd-economics/",
               "excerpt": "You must nominate two academic referees (including one from your most recent institution).",
-              "checked_at": "2026-12-21T10:38:55Z",
+              "checked_at": "2027-01-01T11:08:50Z",
               "kind": "official_public"
             }
           },
@@ -10742,7 +10742,7 @@
             "evidence": {
               "url": "https://www.manchester.ac.uk/study/postgraduate-research/programmes/list/02976/phd-economics/#application-and-selection",
               "excerpt": "All applicants must provide evidence of English language proficiency:",
-              "checked_at": "2026-12-21T10:38:55Z",
+              "checked_at": "2027-01-01T11:08:50Z",
               "kind": "official_public"
             }
           },
@@ -10754,7 +10754,7 @@
             "evidence": {
               "url": "https://www.manchester.ac.uk/study/postgraduate-research/programmes/list/02976/phd-economics/#application-and-selection",
               "excerpt": "You must nominate two academic referees (including one from your most recent institution).",
-              "checked_at": "2026-12-21T10:38:55Z",
+              "checked_at": "2027-01-01T11:08:50Z",
               "kind": "official_public"
             }
           }
@@ -11787,10 +11787,10 @@
       "official_programme_url": "https://socialsciences.uoregon.edu/economics/apply/graduate-admissions",
       "programme_structure_hint": null,
       "status": "verified",
-      "checked_at": "2026-12-21T10:38:55Z",
+      "checked_at": "2027-01-01T11:08:50Z",
       "deadline_iso": "2027-05-01",
       "evidence_url": "https://socialsciences.uoregon.edu/economics/apply/graduate-admissions",
-      "evidence_excerpt": "ly Asked Questions Doctoral Program Frequently Asked Questions Master of Economics Fall 2027 application deadline: May 1, 2027. Priority applicati",
+      "evidence_excerpt": "ly Asked Questions Doctoral Program Frequently Asked Questions Master of Economics Fall 2027 application deadline: May 1, 2027. Priority application deadline: January 1",
       "official_details": {},
       "investigated_urls": [
         "https://socialsciences.uoregon.edu/economics/apply/graduate-admissions",
@@ -13185,10 +13185,10 @@
       "official_programme_url": "https://www.economics.utoronto.ca/index.php/index/graduate/phd",
       "programme_structure_hint": "Master's + PhD",
       "status": "verified",
-      "checked_at": "2026-12-21T10:38:55Z",
+      "checked_at": "2027-01-01T11:08:50Z",
       "deadline_iso": "2027-01-15",
       "evidence_url": "https://www.economics.utoronto.ca/programs/graduate/phd",
-      "evidence_excerpt": "ines Once the university's online application form has been completed and the application fee paid (final deadline January 15, 2027), applicants will r",
+      "evidence_excerpt": "ines Once the university's online application form has been completed and the application fee paid (final deadline January 15, 2027), applicants will receive an email messag",
       "official_details": {},
       "investigated_urls": [
         "https://www.economics.utoronto.ca/programs/graduate/phd",
@@ -13538,16 +13538,16 @@
       "official_programme_url": "https://warwick.ac.uk/study/postgraduate/courses/mres-phd-economics",
       "programme_structure_hint": "MRes + PhD",
       "status": "verified",
-      "checked_at": "2026-12-21T10:38:55Z",
+      "checked_at": "2027-01-01T11:08:50Z",
       "deadline_iso": "2027-01-15",
       "evidence_url": "https://warwick.ac.uk/study/postgraduate/courses/mres-phd-economics/",
-      "evidence_excerpt": "plication support Application deadlines Applications for 2027 entry will open on 1 November 2026 and will close on 15 January 2027. Please do not writ",
+      "evidence_excerpt": "plication support Application deadlines Applications for 2027 entry will open on 1 November 2026 and will close on 15 January 2027. Please do not write to members of the fa",
       "official_details": {
         "entry_requirement": {
           "value": "First Class undergraduate degree (or equivalent) in a related subject and/or Distinction at Master’s level.",
           "evidence_url": "https://warwick.ac.uk/study/postgraduate/courses/mres-phd-economics/",
           "evidence_excerpt": "Entry requirements First Class undergraduate degree (or equivalent) in a related subject and/or Distinction at Master’s level.",
-          "checked_at": "2026-12-21T10:38:55Z"
+          "checked_at": "2027-01-01T11:08:50Z"
         }
       },
       "investigated_urls": [
@@ -13572,7 +13572,7 @@
             "evidence": {
               "url": "https://warwick.ac.uk/study/postgraduate/courses/mres-phd-economics/",
               "excerpt": "A GRE score is required as part of your application.",
-              "checked_at": "2026-12-21T10:38:55Z",
+              "checked_at": "2027-01-01T11:08:50Z",
               "kind": "official_public"
             }
           },
@@ -13584,7 +13584,7 @@
             "evidence": {
               "url": "https://warwick.ac.uk/study/postgraduate/courses/mres-phd-economics/",
               "excerpt": "The majority of students offered a place on the programme will also be offered a Departmental Scholarship consisting of a fee waiver and a maintenance award.",
-              "checked_at": "2026-12-21T10:38:55Z",
+              "checked_at": "2027-01-01T11:08:50Z",
               "kind": "official_public"
             }
           }
