@@ -269,7 +269,7 @@ test('My matches groups sorting and page size while history remains in settings'
     assert.ok(choices.some(b => b.callback_data === 'sub:p:history'),
       'saved default remains configurable behind the range panel');
     assert.ok(rows.flat().some(b => b.callback_data === 'sub:p:subscriptions'));
-    assert.ok(rows.flat().some(b => b.callback_data === 'view|tracking|0'));
+    assert.ok(rows.flat().some(b => b.callback_data === 'view|valid|0'));
     const settings = panel({...member, language}, 'browse');
     assert.ok(settings.reply_markup.inline_keyboard.flat().some(b =>
       b.callback_data === 'sub:p:history'), 'saved range remains accessible via Browsing');

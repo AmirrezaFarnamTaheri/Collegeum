@@ -612,7 +612,7 @@ test('owner home groups subscriptions, matches and a separate tracking section',
   const home = instance.calls.find(call => call.method === 'sendMessage').payload;
   assert.equal(home.reply_markup.inline_keyboard.length, 4);
   const actions = home.reply_markup.inline_keyboard.flat().map(button => button.callback_data);
-  assert.ok(actions.includes('view|tracking|0'));
+  assert.ok(actions.includes('view|valid|0') && actions.includes('view|applied|0'));
   assert.ok(actions.includes('sub:p:latest'));
   assert.ok(actions.includes('sub:p:more'));
   assert.ok(!actions.includes('view|hidden|0'));
@@ -885,7 +885,7 @@ test('twelve-item unified My matches keeps inline controls and Telegram message 
   assert.ok(rows.flat().every(b => b.callback_data !== 'sub:p:history'),
     'Save preferred range is no longer a shortcut on My matches');
   assert.ok(rows.flat().some(b => b.callback_data === 'sub:p:subscriptions'));
-  assert.ok(rows.flat().some(b => b.callback_data === 'view|tracking|0'));
+  assert.ok(rows.flat().some(b => b.callback_data === 'view|valid|0'));
 });
 
 
@@ -978,7 +978,7 @@ test('owner home preserves the match-history preference shared with subscriber s
   const content = await instance.render('menu', 0, '', 42);
   assert.match(content.text, /90 days/);
   assert.ok(content.reply_markup.inline_keyboard.flat().some(
-    button => button.callback_data === 'view|tracking|0'));
+    button => button.callback_data === 'view|valid|0'));
 });
 
 test('academic Closing and unified My matches retain a deadline through its date', async () => {
