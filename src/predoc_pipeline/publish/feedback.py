@@ -158,7 +158,8 @@ def _validate_feedback(path: Path, data: dict[str, Any]) -> dict[str, Any]:
             if not all(isinstance(k, str) and isinstance(v, str)
                        for k, v in member[field].items()):
                 raise _corrupt(path, f"subscriber {chat_id}: invalid {field}")
-        from .subscriptions import ACADEMIC_REGIONS
+        from .subscriptions import ACADEMIC_REGIONS, upgrade_regions
+        upgrade_regions(member["academic_regions"])
         if any(region not in ACADEMIC_REGIONS and region != "all"
                for region in member["academic_regions"]):
             raise _corrupt(path, f"subscriber {chat_id}: invalid academic regions")

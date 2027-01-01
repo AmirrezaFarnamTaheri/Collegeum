@@ -12,7 +12,7 @@ My matches is the canonical listings view: `/positions`, `/jobs`, `/list` and
 filters and pagination. It uses selected academic and Life Sciences roles, and
 selected career roles *plus* their Iran/remote market scopes. Career markets do not filter academic
 positions. Academic roles have a separate **Academic → Regions** multi-select
-(🌍 Worldwide by default; North America, Latin America, Europe including the UK,
+(🌍 Worldwide by default; United States, Canada, Latin America, Europe including the UK,
 Middle East, Asia, Oceania, Africa, and Other/unspecified). Only the record's
 known country is used; unclassified countries are not silently guessed.
 An empty legacy region selection means Worldwide and preserves every existing

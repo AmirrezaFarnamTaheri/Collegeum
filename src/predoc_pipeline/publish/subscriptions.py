@@ -35,24 +35,26 @@ CAREER_TOPICS = frozenset(
 )
 CAREER_SCOPES = {"iran": "🇮🇷 Iran-based jobs", "remote": "🌍 Worldwide-remote jobs"}
 ACADEMIC_REGIONS = frozenset((
-    "north_america",
+    "united_states",
+    "canada",
     "latin_america",
     "europe",
     "middle_east",
     "asia",
     "oceania",
     "africa",
+    "unknown",
 ))
 ACADEMIC_TOPICS = frozenset(("predoc", "phd", "postdoc", "research"))
 _ACADEMIC_COUNTRY_REGIONS = {
-    "us": "north_america",
-    "usa": "north_america",
-    "unitedstates": "north_america",
-    "unitedstatesofamerica": "north_america",
-    "america": "north_america",
-    "canada": "north_america",
-    "ca": "north_america",
-    "can": "north_america",
+    "us": "united_states",
+    "usa": "united_states",
+    "unitedstates": "united_states",
+    "unitedstatesofamerica": "united_states",
+    "america": "united_states",
+    "canada": "canada",
+    "ca": "canada",
+    "can": "canada",
     "mexico": "latin_america",
     "mx": "latin_america",
     "brazil": "latin_america",
@@ -211,6 +213,15 @@ _ACADEMIC_COUNTRY_REGIONS = {
     "egypt": "africa",
 }
 
+def upgrade_regions(regions: Any) -> Any:
+    """Split a stored "north_america" choice into both countries, keeping its date."""
+    if isinstance(regions, dict) and "north_america" in regions:
+        at = regions.pop("north_america")
+        regions.setdefault("united_states", at)
+        regions.setdefault("canada", at)
+    return regions
+
+
 def academic_region(country: str | None) -> str:
     """Map a verified country name or code to a broad region; never infer from city."""
     import unicodedata
@@ -286,7 +297,7 @@ def eligible(member: dict[str, Any], category: str, scope: str,
             return False
         choice_at = max(choice_at, scope_at)
     if category in ACADEMIC_TOPICS:
-        regions = member.get("academic_regions") or {}
+        regions = upgrade_regions(dict(member.get("academic_regions") or {}))
         if regions:
             region = "all" if "all" in regions else academic_region(country)
             region_at = _instant(regions.get(region, ""))

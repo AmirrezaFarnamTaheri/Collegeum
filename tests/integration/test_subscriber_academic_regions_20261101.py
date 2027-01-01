@@ -14,8 +14,8 @@ def _ts(days: int = 1) -> str:
 
 
 @pytest.mark.parametrize(('country', 'expected'), [
-    ('Germany', 'europe'), ('UK', 'europe'), ('United States', 'north_america'),
-    ('Canada', 'north_america'), ('Mexico', 'latin_america'),
+    ('Germany', 'europe'), ('UK', 'europe'), ('United States', 'united_states'),
+    ('Canada', 'canada'), ('Mexico', 'latin_america'),
     ('Iran', 'middle_east'), ('India', 'asia'), ('Australia', 'oceania'),
     ('South Africa', 'africa'), ('', 'unknown'),
 ])
@@ -109,3 +109,11 @@ def test_encrypted_store_reset_to_worldwide_keeps_fresh_opt_in_timestamp(tmp_pat
     assert set(current['academic_regions']) == {'all'}
     assert not eligible(current, "predoc", "", _ts(1), country="Germany")
     assert not current['deliveries']  # Regional toggles never create delivery receipts.
+
+
+def test_stored_north_america_choice_splits_into_both_countries():
+    from predoc_pipeline.publish.subscriptions import upgrade_regions
+
+    at = "2026-10-30T00:00:00Z"
+    assert upgrade_regions({"north_america": at}) == {"united_states": at, "canada": at}
+    assert upgrade_regions({"europe": at}) == {"europe": at}

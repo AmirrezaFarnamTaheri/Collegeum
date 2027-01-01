@@ -28,6 +28,9 @@ _GENERIC_ROOTS = frozenset({
 # fellowship programme but is not a vacancy-specific application.
 # Do not reject all `/about/` paths: many official jobs use them.
 _NON_ACTIONABLE_PROGRAM_PAGES = frozenset({
+    # PIIE staff directory, collected as a vacancy titled "Experts".
+    ("www.piie.com", "/experts"),
+    ("piie.com", "/experts"),
     # Employer's Board of Governors internship FAQ / programme description
     # is not a named opening; historical listing #201 must remain journal-only.
     ("www.federalreserve.gov", "/careers-internships.htm"),

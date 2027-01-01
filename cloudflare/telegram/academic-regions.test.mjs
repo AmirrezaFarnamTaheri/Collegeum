@@ -1,7 +1,8 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
+import {upgradeRegions} from "./academic-regions.mjs";
 import {ACADEMIC_REGIONS, academicRegion, panel, matchesPreferences, validPreferences,
-  subscriberUpdate} from './subscribers.mjs';
+  subscriberUpdate, countByRegion, daysLeftNote} from './subscribers.mjs';
 
 const fresh = () => ({topics: {predoc: '2026-10-20T00:00:00Z',
   data_analyst: '2026-10-20T00:00:00Z'},
@@ -39,8 +40,8 @@ test('academic screen supports multi-select regions and an explicit worldwide re
 test('region classifier distinguishes common academic-country aliases and unknowns', () => {
   for (const [country, region] of [
     ['Germany', 'europe'], ['United Kingdom', 'europe'], ['UK', 'europe'],
-    ['CH', 'europe'], ['Canada', 'north_america'], ['United States', 'north_america'],
-    ['US', 'north_america'], ['Brazil', 'latin_america'], ['Mexico', 'latin_america'],
+    ['CH', 'europe'], ['Canada', 'canada'], ['United States', 'united_states'],
+    ['US', 'united_states'], ['Brazil', 'latin_america'], ['Mexico', 'latin_america'],
     ['Iran', 'middle_east'], ['United Arab Emirates', 'middle_east'],
     ['India', 'asia'], ['Japan', 'asia'], ['Australia', 'oceania'],
     ['South Africa', 'africa'], ['', 'unknown'], ['Unspecified', 'unknown'],
@@ -78,17 +79,20 @@ test('region toggles save without editing career markets; legacy market callback
     list: async ({prefix} = {}) => new Map([...values].filter(([k]) => !prefix || k.startsWith(prefix))),
     transaction: async fn => fn(storage)};
   const bot = {ctx: {storage}, env: {OWNER_IDS: ''}, api: async () => {},
+    dataset: async () => ({rows: [{kind: 'predoc', country: 'Netherlands'}], marks: {}}),
     deliver: async (_key, _method, content) => messages.push(content)};
   const msg = {chat: {id: 42, type: 'private'}, message_id: 12};
   const tap = async (data, key) => {
     await subscriberUpdate(bot, msg, {id: key, data}, key);
     return messages.at(-1);
   };
-  await tap('sub:r:europe', 'eu');
+  const regionScreen = await tap('sub:r:europe', 'eu');
+  assert.ok(regionScreen.reply_markup.inline_keyboard.flat()
+    .some(b => b.text === '☑ Europe (incl. UK) (1)'));
   assert.deepEqual(Object.keys(values.get('subscriber:42').academic_regions), ['europe']);
   assert.deepEqual(Object.keys(values.get('subscriber:42').scopes), ['iran']);
-  await tap('sub:r:north_america', 'na');
-  assert.ok(values.get('subscriber:42').academic_regions.north_america);
+  await tap('sub:r:canada', 'na');
+  assert.ok(values.get('subscriber:42').academic_regions.canada);
   await tap('sub:g:remote', 'remote');
   assert.ok(values.get('subscriber:42').scopes.remote);
   assert.ok(callbacks(messages.at(-1)).includes('sub:t:data_analyst'));
@@ -104,4 +108,26 @@ test('region toggles save without editing career markets; legacy market callback
   assert.ok(values.get('subscriber:42').academic_regions.all,
     'removing the last regional filter also records a Worldwide timestamp');
   assert.equal(validPreferences(values.get('subscriber:42')), true);
+});
+
+test('a stored North America choice becomes both countries with its date', () => {
+  const at = '2026-10-30T00:00:00Z';
+  const old = {...fresh(), topics: {predoc: at}, academic_regions: {north_america: at}};
+  assert.equal(validPreferences(structuredClone(old)), true);
+  for (const country of ['Canada', 'United States'])
+    assert.equal(matchesPreferences({kind: 'predoc', country}, old), true, country);
+  assert.equal(matchesPreferences({kind: 'predoc', country: 'Germany'}, old), false);
+  assert.deepEqual(upgradeRegions({north_america: at}), {united_states: at, canada: at});
+});
+
+test('region counts skip closed rows and deadlines show days left', () => {
+  const now = Date.parse('2027-01-01T12:00:00Z');
+  const rows = [{kind: 'predoc', country: 'Canada'}, {kind: 'predoc', country: 'US'},
+    {kind: 'predoc', country: 'US', deadline: '2026-12-01'}, {kind: 'phd', country: 'US'}];
+  assert.deepEqual(countByRegion(rows, {topics: {predoc: 'x'}}, now),
+    {canada: 1, united_states: 1});
+  assert.equal(daysLeftNote('2027-01-05', now, false), ' · ⏳ 4 days left');
+  assert.equal(daysLeftNote('2027-01-01', now, false), ' · ⏳ closes today');
+  assert.equal(daysLeftNote('2027-03-01', now, false), '');
+  assert.equal(daysLeftNote(null, now, false), '');
 });

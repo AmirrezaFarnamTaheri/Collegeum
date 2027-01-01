@@ -1,5 +1,5 @@
 /** Private preferences. Delivery receipts remain in the encrypted Python journal. */
-import {ACADEMIC_REGIONS, REGION_LABELS, academicRegion} from './academic-regions.mjs';
+import {ACADEMIC_REGIONS, REGION_LABELS, academicRegion, upgradeRegions} from './academic-regions.mjs';
 export {ACADEMIC_REGIONS, academicRegion} from './academic-regions.mjs';
 export const TOPICS = ['predoc', 'phd', 'postdoc', 'research', 'life_sciences_phd',
   'data_scientist', 'data_analyst', 'econ_consulting', 'research_analyst'];
@@ -45,7 +45,7 @@ const lookbackChoices = (days, fa, setting = false, sort = 'recent') => [[7, 14]
 export const matchesPreferences = (row, member) => {
   if (!member || !((row.category || row.kind) in member.topics)) return false;
   if (row.scope && !(row.scope in member.scopes)) return false;
-  const regions = member.academic_regions || {};
+  const regions = upgradeRegions(member.academic_regions || {});
   if (ACADEMIC.includes(row.kind || row.category) && Object.keys(regions).length)
     return 'all' in regions || academicRegion(row.country) in regions;
   return true;
@@ -125,6 +125,29 @@ const fresh = () => ({topics: {}, scopes: {}, academic_regions: {},
   paused: false, language: 'en',
   delivery_mode: 'instant', daily_limit: 6, quiet_hours: false, reminders: false, change_alerts: false, timezone: 'UTC'});
 
+/** Open academic positions per region, for the chosen roles (all four if none). */
+export function countByRegion(rows, member, now = Date.now()) {
+  const chosen = ACADEMIC.filter(key => key in (member?.topics || {}));
+  const roles = chosen.length ? chosen : ACADEMIC;
+  const counts = {};
+  for (const row of rows) {
+    if (!roles.includes(row.kind) || !openAcademicListing(row, now)) continue;
+    const region = academicRegion(row.country);
+    counts[region] = (counts[region] || 0) + 1;
+  }
+  return counts;
+}
+
+/** " · ⏳ 3 days left" for a stated deadline within two weeks, else "". */
+export function daysLeftNote(deadline, now, fa) {
+  const due = Date.parse(String(deadline || '').slice(0, 10));
+  if (!Number.isFinite(due)) return '';
+  const days = Math.round((due - Date.parse(new Date(now).toISOString().slice(0, 10))) / 86400000);
+  if (days < 0 || days > 14) return '';
+  if (days === 0) return fa ? ' · ⏳ امروز' : ' · ⏳ closes today';
+  return fa ? ` · ⏳ ${days} روز مانده` : ` · ⏳ ${days} ${days === 1 ? 'day' : 'days'} left`;
+}
+
 export function validPreferences(value) {
   if (value === null) return true;
   if (!value || typeof value !== 'object' || Array.isArray(value)) return false;
@@ -133,7 +156,8 @@ export function validPreferences(value) {
     ['academic_regions', [...ACADEMIC_REGIONS, 'all']]]) {
     if (field === 'academic_regions' && value[field] === undefined) continue;
     if (!value[field] || typeof value[field] !== 'object' || Array.isArray(value[field])) return false;
-    if (Object.entries(value[field]).some(([key, at]) => !allowed.includes(key) ||
+    const choices = field === 'academic_regions' ? upgradeRegions(value[field]) : value[field];
+    if (Object.entries(choices).some(([key, at]) => !allowed.includes(key) ||
       typeof at !== 'string' || !Number.isFinite(Date.parse(at)))) return false;
   }
   if (value.change_alerts !== undefined && typeof value.change_alerts !== 'boolean') return false;
@@ -143,9 +167,10 @@ export function validPreferences(value) {
     typeof value.quiet_hours === 'boolean' && ZONES.includes(value.timezone);
 }
 
-export function panel(member, page = 'home', size = 4, windowDays = DEFAULT_LOOKBACK) {
+export function panel(member, page = 'home', size = 4, windowDays = DEFAULT_LOOKBACK,
+  regionCounts = null) {
   const m = member || fresh(), fa = m.language === 'fa';
-  const academicRegions = m.academic_regions || {};
+  const academicRegions = upgradeRegions(m.academic_regions || {});
   const regionNames = Object.keys(academicRegions).filter(region => region !== 'all')
     .map(region => REGION_LABELS[fa ? 'fa' : 'en'][region]);
   const regionSummary = regionNames.length ? regionNames.join(', ') :
@@ -211,18 +236,21 @@ export function panel(member, page = 'home', size = 4, windowDays = DEFAULT_LOOK
     text = tr(
       '🌍 <b>Academic regions</b>\n<i>Choose where to look for academic roles.</i>\n\n' +
       '<b>Current:</b> ' + escape(regionSummary) + '\n' +
-      `${count ? count + ' of 8 regions selected' : 'Worldwide · all locations'}\n\n` +
+      `${count ? count + ' of ${ACADEMIC_REGIONS.length} regions selected' : 'Worldwide · all locations'}\n\n` +
+      'Numbers are open positions for your academic roles. ' +
       'Unknown countries appear under Other / unspecified. Changing filters does not resend old alerts.',
       '🌍 <b>مناطق دانشگاهی</b>\n<i>مناطق موردنظر برای موقعیت‌های دانشگاهی را انتخاب کنید.</i>\n\n' +
       '<b>انتخاب فعلی:</b> ' + escape(regionSummary) + '\n' +
-      `${count ? count + ' منطقه از ۸ منطقه' : 'همه جهان · تمام مکان‌ها'}\n\n` +
+      `${count ? count + ' منطقه از ${ACADEMIC_REGIONS.length} منطقه' : 'همه جهان · تمام مکان‌ها'}\n\n` +
+      'عددها فرصت‌های باز برای نقش‌های دانشگاهی شما هستند. ' +
       'کشور نامشخص در گزینه «سایر» است. تغییر فیلتر پیام‌های قبلی را دوباره ارسال نمی‌کند.'
     );
     rows = [];
     for (let i = 0; i < ACADEMIC_REGIONS.length; i += 2) {
       rows.push(ACADEMIC_REGIONS.slice(i, i + 2).map(region =>
         button((region in academicRegions ? '☑ ' : '☐ ') +
-          REGION_LABELS[fa ? 'fa' : 'en'][region], `sub:r:${region}`)));
+          REGION_LABELS[fa ? 'fa' : 'en'][region] +
+          (regionCounts ? ` (${regionCounts[region] || 0})` : ''), `sub:r:${region}`)));
     }
     rows.push([button(`${count ? '☐' : '☑'} ${tr('Worldwide · all regions', 'همه جهان · تمام مناطق')}`,
       'sub:r:all')]);
@@ -503,9 +531,10 @@ export async function subscriberUpdate(bot, message, callback, key) {
       target = field === 'scopes' ? 'careers' : option === 'life_sciences_phd' ? 'life_sciences' : ACADEMIC.includes(option) ? 'academic' : 'careers';
       changed = true;
     } else if (parts.length === 3 && parts[1] === 'r' &&
-      (ACADEMIC_REGIONS.includes(parts[2]) || parts[2] === 'all')) {
-      m.academic_regions ||= {};
-      const region = parts[2];
+      (ACADEMIC_REGIONS.includes(parts[2]) || ['all', 'north_america'].includes(parts[2]))) {
+      m.academic_regions = upgradeRegions(m.academic_regions || {});
+      // A button on an older message still says North America.
+      const region = parts[2] === 'north_america' ? 'united_states' : parts[2];
       const selected = Object.keys(m.academic_regions).filter(name => name !== 'all');
       if (region === 'all') {
         // A deliberate reset to Worldwide must not make older excluded records
@@ -561,7 +590,13 @@ export async function subscriberUpdate(bot, message, callback, key) {
   const member = await bot.ctx.storage.get(`subscriber:${id}`);
   const size = pageSize(await bot.ctx.storage.get(`page_size:${id}`));
   const windowDays = selectedWindow(await bot.ctx.storage.get(`match_window:${id}`));
-  let content = panel(member, page, size, windowDays);
+  let regionCounts = null;
+  if (page === 'academic_regions') {
+    const owner = (bot.env?.OWNER_IDS || '').split(',').map(s => s.trim()).includes(id);
+    const {rows} = await bot.dataset(owner);
+    regionCounts = countByRegion(rows, member);
+  }
+  let content = panel(member, page, size, windowDays, regionCounts);
   if (page === 'full') content.text = 'Subscriptions are full. Please try again later.';
   if (page === 'sources') {
     const fa = member?.language === 'fa';
@@ -639,7 +674,7 @@ export async function subscriberUpdate(bot, message, callback, key) {
       `${current * size + index + 1}. ${r.category === 'life_sciences_phd' ? '🧬' : r.category ? '💼' : '🎓'} <a href="${escape(safeApplicationUrl(r.apply_url))}">${escape(String(r.title || 'Opportunity').slice(0, limits.title))}</a>\n` +
       '🏛 ' + escape(String(r.institution || 'Employer unknown').slice(0, limits.institution)) +
       (r.country ? ` · ${escape(String(r.country).slice(0, limits.country))}` : '') +
-      (r.deadline ? `\n${fa ? 'مهلت' : 'Deadline'}: ${escape(String(r.deadline).slice(0, 10))}` : '') +
+      (r.deadline ? `\n${fa ? 'مهلت' : 'Deadline'}: ${escape(String(r.deadline).slice(0, 10))}${daysLeftNote(r.deadline, now, fa)}` : '') +
       (r.category && r.availability !== 'active'
         ? (fa ? '\nℹ️ وضعیت پذیرش تأیید نشده است.' : '\nℹ️ Availability unverified.') : '') +
       (r.category === 'life_sciences_phd'
