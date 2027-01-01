@@ -1,7 +1,7 @@
 {
   "kind": "economics_phd_admissions_coverage_audit",
-  "audited_at": "2027-01-01T12:08:14Z",
-  "catalogue_generated_at": "2027-01-01T11:08:50Z",
+  "audited_at": "2027-01-01T13:26:14Z",
+  "catalogue_generated_at": "2027-01-01T13:25:41Z",
   "scope": "stored_evidence_only_no_network",
   "metadata_issues": [],
   "unexpected_observations": [],
@@ -10,23 +10,23 @@
     "current_confirmed_deadlines": 47,
     "remaining_programmes": 416,
     "all_programmes_have_current_deadlines": false,
-    "programmes_with_reviewed_sources": 321,
-    "reviewed_source_count": 817,
+    "programmes_with_reviewed_sources": 320,
+    "reviewed_source_count": 816,
     "status_counts": {
       "ambiguous_deadline": 1,
       "fetch_failed": 39,
-      "no_explicit_deadline": 273,
+      "no_explicit_deadline": 272,
       "robots_disallowed": 3,
-      "robots_unavailable": 100,
+      "robots_unavailable": 101,
       "verified": 47
     },
     "reason_counts": {
       "ambiguous_deadline": 1,
       "current_deadline": 47,
       "fetch_failed": 39,
-      "no_explicit_deadline": 273,
+      "no_explicit_deadline": 272,
       "robots_disallowed": 3,
-      "robots_unavailable": 100
+      "robots_unavailable": 101
     }
   },
   "programmes": [
@@ -63,8 +63,8 @@
       "reason": "current_deadline",
       "issues": [],
       "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-12-26T14:09:06Z",
-      "next_scheduled_check_due_at": "2027-01-06T14:09:06Z",
+      "checked_at": "2027-01-01T13:25:41Z",
+      "next_scheduled_check_due_at": "2027-01-12T13:25:41Z",
       "deadline_iso": "2027-02-01",
       "evidence_url": "https://studerende.au.dk/en/studies/subject-portals/business-administration/currently/events/event/artikel/information-meeting-about-the-phd-programme-in-economics-2",
       "evidence_excerpt": "Next application deadline for PhD: 1 February 2027 .",
@@ -72,7 +72,7 @@
       "investigated_urls": [
         "https://studerende.au.dk/en/studies/subject-portals/business-administration/currently/events/event/artikel/information-meeting-about-the-phd-programme-in-economics-2"
       ],
-      "extractor_revision": "2026-12-04-admissions-v31"
+      "extractor_revision": "2027-01-01-admissions-v32"
     },
     {
       "institution": "Aix-Marseille School of Economics",
@@ -128,8 +128,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-27T00:45:44Z",
-      "next_scheduled_check_due_at": "2027-01-07T00:45:44Z",
+      "checked_at": "2027-01-01T13:25:41Z",
+      "next_scheduled_check_due_at": "2027-01-12T13:25:41Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -137,7 +137,7 @@
       "investigated_urls": [
         "https://wpcarey.asu.edu/economics-degrees/phd-admissions"
       ],
-      "extractor_revision": "2026-12-04-admissions-v31"
+      "extractor_revision": "2027-01-01-admissions-v32"
     },
     {
       "institution": "Aston University",
@@ -1984,8 +1984,8 @@
       "reason": "current_deadline",
       "issues": [],
       "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-12-23T07:49:46Z",
-      "next_scheduled_check_due_at": "2027-01-03T07:49:46Z",
+      "checked_at": "2027-01-01T13:25:41Z",
+      "next_scheduled_check_due_at": "2027-01-12T13:25:41Z",
       "deadline_iso": "2027-01-08",
       "evidence_url": "https://www.hanken.fi/en/apply/application/phd-programme/application-step-step",
       "evidence_excerpt": "Application closes – 8 January 2027 at 23:59 (UTC+2)",
@@ -1995,7 +1995,7 @@
         "https://www.hanken.fi/en/apply/application/phd-programme/application-step-step",
         "https://www.hanken.fi/en/apply/programmes/phd-programme"
       ],
-      "extractor_revision": "2026-12-04-admissions-v31"
+      "extractor_revision": "2027-01-01-admissions-v32"
     },
     {
       "institution": "Hanyang University (Sustainable Development and Economics)",
@@ -2095,8 +2095,8 @@
       "reason": "current_deadline",
       "issues": [],
       "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-12-21T18:12:40Z",
-      "next_scheduled_check_due_at": "2027-01-01T18:12:40Z",
+      "checked_at": "2027-01-01T13:25:41Z",
+      "next_scheduled_check_due_at": "2027-01-12T13:25:41Z",
       "deadline_iso": "2027-01-04",
       "evidence_url": "https://www.hec.edu/en/phd-program/admissions",
       "evidence_excerpt": "Round I: Final deadline: January 4, 2027 midnight",
@@ -2105,7 +2105,7 @@
         "https://www.hec.edu/en/phd-program/admissions",
         "https://www.hec.edu/fr/grande-ecole-masters/doubles-diplomes/master-management-business-law-hec-paris-1/admission"
       ],
-      "extractor_revision": "2026-12-04-admissions-v31"
+      "extractor_revision": "2027-01-01-admissions-v32"
     },
     {
       "institution": "Heinrich Heine University Düsseldorf",
@@ -2119,8 +2119,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-26T14:09:06Z",
-      "next_scheduled_check_due_at": "2027-01-06T14:09:06Z",
+      "checked_at": "2027-01-01T13:25:41Z",
+      "next_scheduled_check_due_at": "2027-01-12T13:25:41Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -2130,7 +2130,7 @@
         "https://www.wiwi.hhu.de/en/research/promotion-an-der-wirtschaftswissenschaftlichen-fakultaet-neu",
         "https://www.wiwi.hhu.de/en/research/promotion-an-der-wirtschaftswissenschaftlichen-fakultaet-neu/bewerbung-zur-promotion"
       ],
-      "extractor_revision": "2026-12-04-admissions-v31"
+      "extractor_revision": "2027-01-01-admissions-v32"
     },
     {
       "institution": "Heriot-Watt University",
@@ -2522,8 +2522,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-26T14:09:06Z",
-      "next_scheduled_check_due_at": "2027-01-06T14:09:06Z",
+      "checked_at": "2027-01-01T13:25:41Z",
+      "next_scheduled_check_due_at": "2027-01-12T13:25:41Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -2533,7 +2533,7 @@
         "https://www.keio.ac.jp/en/admissions/grad/doctoral/gsecon/",
         "https://www.keio.ac.jp/ja/admissions/grad/doctoral/gsecon/"
       ],
-      "extractor_revision": "2026-12-04-admissions-v31"
+      "extractor_revision": "2027-01-01-admissions-v32"
     },
     {
       "institution": "King's College London",
@@ -2638,8 +2638,8 @@
       "reason": "current_deadline",
       "issues": [],
       "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-12-26T14:09:06Z",
-      "next_scheduled_check_due_at": "2027-01-06T14:09:06Z",
+      "checked_at": "2027-01-01T13:25:41Z",
+      "next_scheduled_check_due_at": "2027-01-12T13:25:41Z",
       "deadline_iso": "2027-03-11",
       "evidence_url": "https://www.econ.kyoto-u.ac.jp/kueac/application/doctoral/",
       "evidence_excerpt": "March 1 (9am/Mon) ～March 11 (1pm/Thurs) 2027 “Strict Deadline” — Submission of Application Documents and Examination Fee Payment (via Online Application System)",
@@ -2649,7 +2649,7 @@
         "https://www.econ.kyoto-u.ac.jp/kueac/application/doctoral/",
         "https://www.econ.kyoto-u.ac.jp/kueac/application/doctoral/fyi-2017-doctor/"
       ],
-      "extractor_revision": "2026-12-04-admissions-v31"
+      "extractor_revision": "2027-01-01-admissions-v32"
     },
     {
       "institution": "Kyung Hee University",
@@ -2751,8 +2751,8 @@
       "reason": "current_deadline",
       "issues": [],
       "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-12-23T07:49:46Z",
-      "next_scheduled_check_due_at": "2027-01-03T07:49:46Z",
+      "checked_at": "2027-01-01T13:25:41Z",
+      "next_scheduled_check_due_at": "2027-01-12T13:25:41Z",
       "deadline_iso": "2027-01-15",
       "evidence_url": "https://www.ln.edu.hk/rpg/admission/application-for-admission",
       "evidence_excerpt": "Direct Admissions Main Round: 1 September 2026 to 15 January 2027 (Hong Kong Time 11:59 p.m.)",
@@ -2762,7 +2762,7 @@
         "https://www.ln.edu.hk/rpg/admission/list-of-programmes",
         "https://www.ln.edu.hk/rpg/admission/list-of-programmes/collaborative-programmes/Double-PhD-Degree-Programme-in-Economics-with-Shandong-University"
       ],
-      "extractor_revision": "2026-12-04-admissions-v31"
+      "extractor_revision": "2027-01-01-admissions-v32"
     },
     {
       "institution": "Linnaeus University",
@@ -2795,8 +2795,8 @@
       "reason": "current_deadline",
       "issues": [],
       "next_action": "Keep the scheduled official-source recheck before the evidence expires.",
-      "checked_at": "2026-12-26T14:09:06Z",
-      "next_scheduled_check_due_at": "2027-01-06T14:09:06Z",
+      "checked_at": "2027-01-01T13:25:41Z",
+      "next_scheduled_check_due_at": "2027-01-12T13:25:41Z",
       "deadline_iso": "2027-01-31",
       "evidence_url": "https://www.econ.lmu.de/en/faculty/mgse/program-application/",
       "evidence_excerpt": "MGSE doctoral application deadline: January 31, 2027",
@@ -2805,7 +2805,7 @@
         "https://www.econ.lmu.de/de/fakultaet/mgse/program-application/",
         "https://www.econ.lmu.de/en/faculty/mgse/program-application/"
       ],
-      "extractor_revision": "2026-12-04-admissions-v31"
+      "extractor_revision": "2027-01-01-admissions-v32"
     },
     {
       "institution": "London Business School",
@@ -2965,8 +2965,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-26T14:09:06Z",
-      "next_scheduled_check_due_at": "2027-01-06T14:09:06Z",
+      "checked_at": "2027-01-01T13:25:41Z",
+      "next_scheduled_check_due_at": "2027-01-12T13:25:41Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -2976,7 +2976,7 @@
         "https://www.maastrichtuniversity.nl/study/admission-enrolment/collegegeld/tuition-fees-when-starting-your-studies-february",
         "https://www.maastrichtuniversity.nl/study/admission-enrolment/tuition-fees/additional-tuition-fee-regulations-students-specific"
       ],
-      "extractor_revision": "2026-12-04-admissions-v31"
+      "extractor_revision": "2027-01-01-admissions-v32"
     },
     {
       "institution": "Macquarie University",
@@ -3180,8 +3180,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-26T14:09:06Z",
-      "next_scheduled_check_due_at": "2027-01-06T14:09:06Z",
+      "checked_at": "2027-01-01T13:25:41Z",
+      "next_scheduled_check_due_at": "2027-01-12T13:25:41Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -3189,7 +3189,7 @@
       "investigated_urls": [
         "https://program.metu.edu.tr/en/economics-doctorate-program"
       ],
-      "extractor_revision": "2026-12-04-admissions-v31"
+      "extractor_revision": "2027-01-01-admissions-v32"
     },
     {
       "institution": "Monash University",
@@ -3673,8 +3673,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-26T14:09:06Z",
-      "next_scheduled_check_due_at": "2027-01-06T14:09:06Z",
+      "checked_at": "2027-01-01T13:25:41Z",
+      "next_scheduled_check_due_at": "2027-01-12T13:25:41Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -3685,7 +3685,7 @@
         "https://www.stern.nyu.edu/programs-admissions/phd/academics/degree-requirements",
         "https://www.stern.nyu.edu/programs-admissions/phd/admissions/how-to-apply"
       ],
-      "extractor_revision": "2026-12-04-admissions-v31"
+      "extractor_revision": "2027-01-01-admissions-v32"
     },
     {
       "institution": "Ohio State University",
@@ -3931,8 +3931,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-26T14:09:06Z",
-      "next_scheduled_check_due_at": "2027-01-06T14:09:06Z",
+      "checked_at": "2027-01-01T13:25:41Z",
+      "next_scheduled_check_due_at": "2027-01-12T13:25:41Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -3942,7 +3942,7 @@
         "https://doctorados.uc.cl/en/admissions/tuition-fees/",
         "https://doctorados.uc.cl/en/programa/doctoral-program-in-economics/"
       ],
-      "extractor_revision": "2026-12-04-admissions-v31"
+      "extractor_revision": "2027-01-01-admissions-v32"
     },
     {
       "institution": "Pontifical Catholic University of Peru",
@@ -4420,8 +4420,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-23T07:49:46Z",
-      "next_scheduled_check_due_at": "2027-01-03T07:49:46Z",
+      "checked_at": "2027-01-01T13:25:41Z",
+      "next_scheduled_check_due_at": "2027-01-12T13:25:41Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -4429,7 +4429,7 @@
       "investigated_urls": [
         "https://econ.snu.ac.kr/graduate/requirements"
       ],
-      "extractor_revision": "2026-12-04-admissions-v31"
+      "extractor_revision": "2027-01-01-admissions-v32"
     },
     {
       "institution": "SGH Warsaw School of Economics",
@@ -6098,8 +6098,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-23T10:05:54Z",
-      "next_scheduled_check_due_at": "2027-01-03T10:05:54Z",
+      "checked_at": "2027-01-01T13:25:41Z",
+      "next_scheduled_check_due_at": "2027-01-12T13:25:41Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -6108,7 +6108,7 @@
         "https://economicas.uba.ar/alumnos/inscripciones/",
         "https://www.economicas.uba.ar/doctorado/"
       ],
-      "extractor_revision": "2026-12-04-admissions-v31"
+      "extractor_revision": "2027-01-01-admissions-v32"
     },
     {
       "institution": "University of Calgary",
@@ -6238,8 +6238,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-26T14:09:06Z",
-      "next_scheduled_check_due_at": "2027-01-06T14:09:06Z",
+      "checked_at": "2027-01-01T13:25:41Z",
+      "next_scheduled_check_due_at": "2027-01-12T13:25:41Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -6247,7 +6247,7 @@
       "investigated_urls": [
         "https://commerce.uct.ac.za/school-economics/programmes-postgraduate/phd-economics-coursework-and-dissertation"
       ],
-      "extractor_revision": "2026-12-04-admissions-v31"
+      "extractor_revision": "2027-01-01-admissions-v32"
     },
     {
       "institution": "University of Carlos III of Madrid",
@@ -6904,23 +6904,21 @@
       "programme_id": "se-university-of-gothenburg-economics-phd",
       "country_code": "SE",
       "official_programme_url": "https://www.gu.se/en/school-business-economics-law/economics/doctoral-studies/admission-and-general-information",
-      "status": "no_explicit_deadline",
+      "status": "robots_unavailable",
       "current_deadline_confirmed": false,
-      "reason": "no_explicit_deadline",
+      "reason": "robots_unavailable",
       "issues": [
-        "no_explicit_deadline"
+        "robots_unavailable"
       ],
-      "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-23T10:05:54Z",
-      "next_scheduled_check_due_at": "2027-01-03T10:05:54Z",
+      "next_action": "Retry under the normal check cadence or verify an alternative official source; do not assume permission when robots instructions are unavailable.",
+      "checked_at": "2027-01-01T13:25:41Z",
+      "next_scheduled_check_due_at": "2027-01-12T13:25:41Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "reviewed_source_count": 1,
-      "investigated_urls": [
-        "https://www.gu.se/en/economics/doctoral-studies/application-and-admission"
-      ],
-      "extractor_revision": "2026-12-04-admissions-v31"
+      "reviewed_source_count": 0,
+      "investigated_urls": [],
+      "extractor_revision": "2027-01-01-admissions-v32"
     },
     {
       "institution": "University of Granada",
@@ -7139,8 +7137,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-23T10:05:54Z",
-      "next_scheduled_check_due_at": "2027-01-03T10:05:54Z",
+      "checked_at": "2027-01-01T13:25:41Z",
+      "next_scheduled_check_due_at": "2027-01-12T13:25:41Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -7150,7 +7148,7 @@
         "https://fbeo.fbe.hku.hk/phd/admissions/admission-application-and-tuition-fee",
         "https://fbeo.fbe.hku.hk/phd/programmes/fields-of-study"
       ],
-      "extractor_revision": "2026-12-04-admissions-v31"
+      "extractor_revision": "2027-01-01-admissions-v32"
     },
     {
       "institution": "University of Houston",
@@ -7716,8 +7714,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-23T10:05:54Z",
-      "next_scheduled_check_due_at": "2027-01-03T10:05:54Z",
+      "checked_at": "2027-01-01T13:25:41Z",
+      "next_scheduled_check_due_at": "2027-01-12T13:25:41Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -7726,7 +7724,7 @@
         "https://fpe.um.edu.my/doctor-of-philosophy-by-research",
         "https://fpe.um.edu.my/research-funding-amp-ethics"
       ],
-      "extractor_revision": "2026-12-04-admissions-v31"
+      "extractor_revision": "2027-01-01-admissions-v32"
     },
     {
       "institution": "University of Manchester",
@@ -10509,8 +10507,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-25T20:37:49Z",
-      "next_scheduled_check_due_at": "2027-01-05T20:37:49Z",
+      "checked_at": "2027-01-01T13:25:41Z",
+      "next_scheduled_check_due_at": "2027-01-12T13:25:41Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -10519,7 +10517,7 @@
         "https://www.iwh-halle.de/en/doctoral-programme/admission/how-to-apply",
         "https://www.iwh-halle.de/en/doctoral-programme/admission/open-calls-for-phd-intake"
       ],
-      "extractor_revision": "2026-12-04-admissions-v31"
+      "extractor_revision": "2027-01-01-admissions-v32"
     },
     {
       "institution": "Institute for Employment Research (IAB) / FAU",
@@ -10533,8 +10531,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-25T20:37:49Z",
-      "next_scheduled_check_due_at": "2027-01-05T20:37:49Z",
+      "checked_at": "2027-01-01T13:25:41Z",
+      "next_scheduled_check_due_at": "2027-01-12T13:25:41Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -10543,7 +10541,7 @@
         "https://iab.de/en/career/information-for-applicants/",
         "https://iab.de/en/gradab/application/"
       ],
-      "extractor_revision": "2026-12-04-admissions-v31"
+      "extractor_revision": "2027-01-01-admissions-v32"
     },
     {
       "institution": "Kiel Institute for the World Economy",
@@ -10557,8 +10555,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-25T20:37:49Z",
-      "next_scheduled_check_due_at": "2027-01-05T20:37:49Z",
+      "checked_at": "2027-01-01T13:25:41Z",
+      "next_scheduled_check_due_at": "2027-01-12T13:25:41Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -10568,7 +10566,7 @@
         "https://www.kielinstitut.de/de/veranstaltungen/individual-asp-courses/",
         "https://www.kielinstitut.de/institute/advanced-studies-program/how-to-apply/"
       ],
-      "extractor_revision": "2026-12-04-admissions-v31"
+      "extractor_revision": "2027-01-01-admissions-v32"
     },
     {
       "institution": "Ruhr Graduate School in Economics",
@@ -10582,8 +10580,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-25T20:37:49Z",
-      "next_scheduled_check_due_at": "2027-01-05T20:37:49Z",
+      "checked_at": "2027-01-01T13:25:41Z",
+      "next_scheduled_check_due_at": "2027-01-12T13:25:41Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -10592,7 +10590,7 @@
         "https://www.rgs-econ.org/",
         "https://www.rgs-econ.org/application"
       ],
-      "extractor_revision": "2026-12-04-admissions-v31"
+      "extractor_revision": "2027-01-01-admissions-v32"
     },
     {
       "institution": "RFBerlin",
@@ -10606,8 +10604,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-25T20:37:49Z",
-      "next_scheduled_check_due_at": "2027-01-05T20:37:49Z",
+      "checked_at": "2027-01-01T13:25:41Z",
+      "next_scheduled_check_due_at": "2027-01-12T13:25:41Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -10616,7 +10614,7 @@
         "https://www.rfberlin.com/contact/",
         "https://www.rfberlin.com/job/phd-27/"
       ],
-      "extractor_revision": "2026-12-04-admissions-v31"
+      "extractor_revision": "2027-01-01-admissions-v32"
     },
     {
       "institution": "Max Planck Institute for the Study of Societies",
@@ -10651,8 +10649,8 @@
         "no_explicit_deadline"
       ],
       "next_action": "Review the current official admissions route for an explicit year and application cutoff; if none is published, retain the unconfirmed result.",
-      "checked_at": "2026-12-25T20:37:49Z",
-      "next_scheduled_check_due_at": "2027-01-05T20:37:49Z",
+      "checked_at": "2027-01-01T13:25:41Z",
+      "next_scheduled_check_due_at": "2027-01-12T13:25:41Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -10661,7 +10659,7 @@
         "https://www.econ.mpg.de/419085/application",
         "https://www.econ.mpg.de/419085/application?print=yes"
       ],
-      "extractor_revision": "2026-12-04-admissions-v31"
+      "extractor_revision": "2027-01-01-admissions-v32"
     },
     {
       "institution": "Max Planck Institute for Demographic Research",
