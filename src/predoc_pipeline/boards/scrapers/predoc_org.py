@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import re
 from typing import Any
+from urllib.parse import urldefrag
 
 from bs4 import BeautifulSoup, Tag
 from bs4.element import NavigableString
@@ -78,7 +79,8 @@ def parse_labeled_block(text: str) -> dict[str, str]:
     return {k: v for k, v in out.items() if not k.startswith("_")}
 
 
-def _block_text(heading: Tag) -> str:
+def _own_text(heading: Tag) -> str:
+    """Text between this heading and the next one."""
     parts: list[str] = []
     for sib in heading.next_siblings:
         if isinstance(sib, NavigableString):
@@ -90,7 +92,11 @@ def _block_text(heading: Tag) -> str:
         if sib.name in _HEADINGS or sib.find(_HEADINGS):
             break
         parts.append(sib.get_text(" ", strip=True))
-    text = " \n ".join(parts)
+    return " \n ".join(parts)
+
+
+def _block_text(heading: Tag) -> str:
+    text = _own_text(heading)
     if not _LABEL_RX.search(text) and heading.parent is not None:
         text = heading.parent.get_text(" ", strip=True)
     return text
@@ -115,12 +121,33 @@ class PredocOrgScraper(BaseScraper):
                     continue
                 title = clean_ws(a.get_text(" "))
                 href = str(a["href"])
-                if len(title) < 5 or href.startswith(("#", "mailto:", "javascript:")):
+                # Some cards take applications by email and link nowhere
+                # ("#", or the site editor's "http://#").
+                unlinked = href in {"#", "http://#", "https://#"} or href.startswith("mailto:")
+                if len(title) < 5 or (not unlinked and href.startswith(("#", "javascript:"))):
                     continue
                 # Cards repeat the title as an "apply" button; drop it so it doesn't leak into values.
                 info = parse_labeled_block(_block_text(h).replace(title, " "))
                 if not ({"institution", "deadline", "review", "fields"} & info.keys()):
                     continue  # not a listing (nav heading, blog post, ...)
+                if unlinked:
+                    # A heading with no labels of its own would otherwise borrow
+                    # a neighbouring card's through the shared-parent fallback.
+                    if h.parent is None or (len(h.parent.find_all(_HEADINGS)) > 1
+                                            and not _LABEL_RX.search(_own_text(h))):
+                        continue
+                    # Require a real card, then point at the board itself. The
+                    # query keeps each such opening's identity distinct.
+                    if "institution" not in info or "deadline" not in info:
+                        continue
+                    key = f"{info['institution']} {title}".lower()
+                    slug = re.sub(r"[^a-z0-9]+", "-", key).strip("-")
+                    # Prefer the card's own document link (a job description).
+                    linked = (str(x["href"]) for x in h.parent.find_all("a", href=True))
+                    href = next(
+                        (x for x in linked if x.startswith("https://") and x != "https://#"),
+                        f"{urldefrag(base)[0]}?opening={slug}",
+                    )
                 deadline_raw = info.get("deadline")
                 date_fields = info.get("date_fields", "").splitlines()
                 cutoff_fields = info.get("cutoff_fields", "").splitlines()

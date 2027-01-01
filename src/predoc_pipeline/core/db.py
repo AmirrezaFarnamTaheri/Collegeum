@@ -932,12 +932,24 @@ class Database:
         ).fetchall()
 
     def active_listings(self) -> list[sqlite3.Row]:
-        """Published, deadline not passed, not found filled/closed."""
+        """Published, deadline not passed, not found filled/closed.
+
+        LinkedIn pages are never rechecked, so an undated LinkedIn advert that
+        no source has reported for 60 days is left out of the open view. The row
+        is not changed: it returns as soon as a source reports it again.
+        """
+        stale = "strftime('%Y-%m-%dT%H:%M:%SZ', 'now', '-60 days')"
         return self.conn.execute(
             "SELECT * FROM listings WHERE status='published' AND expired_at IS NULL "
             "AND closed_at IS NULL "
             "AND (deadline IS NULL OR deadline = '' OR "
             "     deadline >= strftime('%Y-%m-%dT%H:%M:%SZ', 'now')) "
+            "AND NOT (COALESCE(deadline, '') = '' "
+            "AND COALESCE(apply_url, '') LIKE '%linkedin.com/%' "
+            f"AND last_seen_at < {stale} "
+            "AND NOT EXISTS (SELECT 1 FROM seen_items s "
+            "WHERE (s.listing_id = listings.id OR s.url_hash = listings.url_hash) "
+            f"AND s.last_seen_at >= {stale})) "
             "ORDER BY first_seen_at DESC"
         ).fetchall()
 
