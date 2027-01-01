@@ -1,7 +1,8 @@
 /** Owner-only webhook bot. The Durable Object serializes updates and syncs. */
 import {ask, reservePublic} from './assistant.mjs';
 import {subscriberCommand, subscriberUpdate, validPreferences,
-  openAcademicListing, visibleAcademicMatch, browseMatchingListings, pageSize, panel} from './subscribers.mjs';
+  openAcademicListing, visibleAcademicMatch, browseMatchingListings, pageSize, panel,
+  homeShortcuts} from './subscribers.mjs';
 const HASH = /^[a-f0-9]{64}$/;
 const FAVORITE_PREFIX = /^[a-f0-9]{16}$/;
 const FAVORITE_LIMIT = 200;
@@ -42,12 +43,18 @@ const moreMenu = () => ({inline_keyboard: [
 ]});
 // One selection path for academic listing screens and detail Previous/Next.
 // Tracking mirrors remain available in Saved/Applied/Hidden even if closed.
-const ownerAcademicRows = (kind, rows, marks, member, now, query = "") => {
+const PAST_VIEWS = new Set(["applied", "hidden"]);
+const TRACKED = [["valid", "✅ Saved"], ["applied", "📝 Applied"], ["hidden", "🙈 Hidden"]];
+const MARK_TOASTS = {valid: '✅ Saved', invalid: '❌ Hidden', applied: '📝 Marked applied'};
+const hiddenNote = count => count ? `\n<i>${count} past deadline or closed hidden</i>` : '';
+const pastToggle = (hide, data) => ({text: `${hide ? '☑' : '☐'} Hide past deadline`, callback_data: data});
+const ownerAcademicRows = (kind, rows, marks, member, now, query = "", hidePast = false) => {
   const available = rows.filter(r => !["invalid", "applied"].includes(marks.get(r.url_hash)) &&
     visibleAcademicMatch(r, member, now));
   let selected = ["valid", "applied", "hidden"].includes(kind)
     ? rows.filter(r => marks.get(r.url_hash) === (kind === "hidden" ? "invalid" : kind) &&
-      (kind !== "valid" || openAcademicListing(r, now)))
+      (kind !== "valid" || openAcademicListing(r, now)) &&
+      (!hidePast || !PAST_VIEWS.has(kind) || openAcademicListing(r, now)))
     : available;
   if (kind === "closing")
     selected = selected.filter(r => r.deadline && Date.parse(r.deadline) <= now + 7 * 86400000);
@@ -519,7 +526,7 @@ export class TelegramBot {
       const defaultWindow = chatId === null ? null :
         await this.ctx.storage.get(`match_window:${chatId}`);
       const content = panel(member, 'home', size, defaultWindow);
-      content.reply_markup.inline_keyboard.push([nav('📌 Saved & applications', 'tracking')]);
+      content.reply_markup.inline_keyboard.push(...homeShortcuts(true, member?.language === 'fa'));
       return content;
     }
     if (kind === "tracking") return {text: '📌 <b>Saved & applications</b>\n<i>Your academic application tracker</i>\n\n' +
@@ -537,9 +544,14 @@ export class TelegramBot {
       '🔎 <code>/search economics London</code>: all words must match.\n\n' +
       'Save a query with <code>/savesearch name economics London</code>. Use /searches to manage it.\n' +
       '✅ Save · ❌ Hide · 📝 Applied. Tap again to undo.\n' +
+      'Applied, Hidden and /favorites have a Hide past deadline switch.\n' +
       '/positions shows My matches across selected academic and career roles.\n' +
       'Replies use the latest uploaded snapshot. Check the original advert before applying.', reply_markup: menu()};
-    const selected = ownerAcademicRows(kind, rows, marks, member, now, query);
+    const hidePast = PAST_VIEWS.has(kind) && chatId !== null &&
+      Boolean(await this.ctx.storage.get(`hide_past:${chatId}`));
+    const selected = ownerAcademicRows(kind, rows, marks, member, now, query, hidePast);
+    const hiddenCount = hidePast
+      ? ownerAcademicRows(kind, rows, marks, member, now, query).length - selected.length : 0;
     const count = Math.max(1, Math.ceil(selected.length / size));
     page = Math.min(Math.max(0, page), count - 1);
     const chunk = selected.slice(page * size, page * size + size);
@@ -553,28 +565,31 @@ export class TelegramBot {
       `⏳ ${esc(r.deadline ? r.deadline.slice(0, 10) : r.deadline_note?.slice(0, limits.deadline) || "Deadline unstated")} · <a href="${esc(safeUrl(r.apply_url))}">Open advert</a>`);
     const buttons = chunk.map((r, i) => [
       {text: `↗ ${page * size + i + 1} Details`, callback_data: `detail|${r.url_hash.slice(0, 16)}|${kind}|${page}`},
-      ...this.feedback(r, marks.get(r.url_hash), page * size + i + 1, `${kind}|${page}`),
+      ...this.feedback(r, marks.get(r.url_hash), page * size + i + 1, `${kind}|${page}`, 'qf'),
     ]);
     const navigation = [];
     if (page) navigation.push(nav("← Previous", kind, page - 1));
     navigation.push(nav("⌂ Home", "menu"));
     if (page + 1 < count) navigation.push(nav("Next →", kind, page + 1));
     buttons.push(navigation);
-    buttons.push([{text: 'Edit subscriptions', callback_data: 'sub:p:subscriptions'},
-      {text: `Page size: ${size}`, callback_data: 'sub:p:display'}]);
+    if (PAST_VIEWS.has(kind)) buttons.push([pastToggle(hidePast, `past|${hidePast ? 0 : 1}|${kind}`)]);
+    if (TRACKED.some(([view]) => view === kind))
+      buttons.push(TRACKED.map(([view, label]) => nav(`${view === kind ? '• ' : ''}${label}`, view)));
+    else buttons.push([{text: 'Edit subscriptions', callback_data: 'sub:p:subscriptions'}]);
     return {text: `<b>${esc(labels[kind])} · ${selected.length}</b>\n\n` +
       (blocks.join("\n\n") || (kind === 'valid' ? 'No saved positions yet. Open a position and tap Save.' :
         kind === 'search' ? 'No matches. Try fewer words or a different location.' :
           'No matches in this view. Review your subscriptions or check again later.')) +
-      (count > 1 ? `\n\nPage ${page + 1} of ${count}` : '') +
+      (count > 1 ? `\n\nPage ${page + 1} of ${count}` : '') + hiddenNote(hiddenCount) +
       '\n\n<i>Snapshot only: current availability is not independently verified.</i>',
       reply_markup: {inline_keyboard: buttons}};
   }
 
-  feedback(row, status, number = "", origin = "") {
+  // "qf" taps come from a list and redraw it; "fb" taps redraw the detail card.
+  feedback(row, status, number = "", origin = "", verb = "fb") {
     return [["v", "valid", "✅"], ["x", "invalid", "❌"], ["a", "applied", "📝"]].map(([code, st, icon]) =>
       ({text: `${st === status ? "• " : ""}${icon} ${number || ({valid: "Save", invalid: "Hide", applied: "Applied"})[st]}`,
-        callback_data: `fb|${code}|${row.url_hash.slice(0, 16)}${origin ? `|${origin}` : ""}`}));
+        callback_data: `${verb}|${code}|${row.url_hash.slice(0, 16)}${origin ? `|${origin}` : ""}`}));
   }
 
   async postingNavigation(row, origin, message) {
@@ -604,8 +619,9 @@ export class TelegramBot {
       withCurrentMarks.set(row.url_hash, {
         valid: 'valid', applied: 'applied', hidden: 'invalid',
       }[source] || null);
-      currentRows = ownerAcademicRows(source, rows, originalMarks, member, now, query);
-      rowsWithCurrent = ownerAcademicRows(source, rows, withCurrentMarks, member, now, query);
+      const hidePast = Boolean(await this.ctx.storage.get(`hide_past:${message.chat.id}`));
+      currentRows = ownerAcademicRows(source, rows, originalMarks, member, now, query, hidePast);
+      rowsWithCurrent = ownerAcademicRows(source, rows, withCurrentMarks, member, now, query, hidePast);
     } else return [];
     const isAcademic = r => !r.category && HASH.test(String(r.url_hash || ''));
     const index = rowsWithCurrent.findIndex(r => r.url_hash === row.url_hash && isAcademic(r));
@@ -652,14 +668,28 @@ export class TelegramBot {
   async favoriteRows(user, page = 0) {
     const values = [...(await this.ctx.storage.list({prefix:`favorite:${user}:`}))];
     values.sort((a,b) => (b[1]?.saved_at || '').localeCompare(a[1]?.saved_at || ''));
-    const count = Math.max(1, Math.ceil(values.length / 5));
+    const hidePast = Boolean(await this.ctx.storage.get(`hide_past:${user}`));
+    const listingFor = async key => {
+      const candidates = [...(await this.ctx.storage.list({prefix:`listing:${key.split(':').at(-1)}`})).values()];
+      return candidates.length === 1 ? candidates[0] : null;
+    };
+    let visible = values;
+    if (hidePast) {
+      const now = Date.now();
+      visible = [];
+      for (const entry of values) {
+        const listing = await listingFor(entry[0]);
+        // A bookmark missing from the snapshot has no known deadline: keep it.
+        if (!listing || openAcademicListing(listing, now)) visible.push(entry);
+      }
+    }
+    const count = Math.max(1, Math.ceil(visible.length / 5));
     const actual = Math.min(page, count - 1);
     const entries = [];
     const buttons = [];
-    for (const [key] of values.slice(actual * 5, actual * 5 + 5)) {
+    for (const [key] of visible.slice(actual * 5, actual * 5 + 5)) {
       const prefix = key.split(':').at(-1);
-      const candidates = [...(await this.ctx.storage.list({prefix:`listing:${prefix}`})).values()];
-      const listing = candidates.length === 1 ? candidates[0] : null;
+      const listing = await listingFor(key);
       const n = actual * 5 + entries.length + 1;
       entries.push(listing
         ? `<b>${n}. ${esc(listing.title.slice(0, 150))}</b>\n🏛 ${esc(listing.institution.slice(0, 100))}\n${listing.closed_at || listing.expired_at ? '⚠️ Known closed/expired.' : 'ℹ️ Current availability is not independently verified.'}`
@@ -676,7 +706,11 @@ export class TelegramBot {
     if (actual) navs.push({text:'← Previous',callback_data:`fav:page:${actual-1}`});
     if (actual + 1 < count) navs.push({text:'Next →',callback_data:`fav:page:${actual+1}`});
     if (navs.length) buttons.push(navs);
-    return {text:`🔖 <b>My favorites · ${values.length}</b>\n\n${entries.join('\n\n') || 'No saved positions yet. Use 🔖 Save in bot on a channel post.'}`,
+    buttons.push([{text:'⌂ Home',callback_data:'sub:p:home'}]);
+    if (values.length) buttons.push([pastToggle(hidePast, `fav:past:${hidePast ? 0 : 1}`)]);
+    const empty = values.length ? 'All your favorites are past their deadline or closed.'
+      : 'No saved positions yet. Use 🔖 Save in bot on a channel post.';
+    return {text:`🔖 <b>My favorites · ${visible.length}</b>\n\n${entries.join('\n\n') || empty}${hiddenNote(values.length - visible.length)}`,
       parse_mode:'HTML', reply_markup:{inline_keyboard:buttons}};
   }
 
@@ -727,7 +761,11 @@ export class TelegramBot {
     }
     const id = message.chat.id;
     if (parts[0] !== 'fav' || ![3, 4].includes(parts.length)) return;
-    if (parts[1] === 'remove') {
+    if (parts[1] === 'past') {
+      // The tap carries the wanted value, so a retried update cannot flip it back.
+      if (parts.length !== 3 || !/^[01]$/.test(parts[2])) return;
+      await this.ctx.storage.put(`hide_past:${id}`, parts[2] === '1');
+    } else if (parts[1] === 'remove') {
       if (!FAVORITE_PREFIX.test(parts[2]) ||
           (parts.length === 4 && !/^\d{1,3}$/.test(parts[3]))) return;
       await this.ctx.storage.transaction(async tx => {
@@ -746,6 +784,7 @@ export class TelegramBot {
         if (await tx.get(`subscriber:${id}`)) await tx.put(`subscriber:${id}`,null);
         await tx.delete(`delivery_block:${id}`);
         await tx.delete(`page_size:${id}`);
+        await tx.delete(`hide_past:${id}`);
         await tx.delete(`match_window:${id}`);
         const epochKey = `search_epoch:${id}`;
         await tx.put(epochKey, (await tx.get(epochKey) || 0) + 1);
@@ -887,7 +926,14 @@ export class TelegramBot {
       const page = Math.min(Number(parts[2]), 499);
       return subscriberUpdate(this, message, {...callback, data: `sub:p:latest:${page}`}, updateKey);
     }
-    try { await this.api("answerCallbackQuery", {callback_query_id: callback.id}); } catch { /* stale toast */ }
+    const quick = parts[0] === "qf" && parts.length === 5 && VIEWS.has(parts[3]) &&
+      /^\d{1,3}$/.test(parts[4]);
+    const answer = async text => {
+      try { await this.api("answerCallbackQuery", {callback_query_id: callback.id, ...(text ? {text} : {})}); }
+      catch { /* stale toast */ }
+    };
+    // A list tap is answered after the mark is stored, so the toast is true.
+    if (!quick) await answer();
     let content;
     if (parts[0] === "view" && parts.length === 3 && /^\d{1,6}$/.test(parts[2])) {
       const kind = parts[1];
@@ -895,12 +941,17 @@ export class TelegramBot {
       const storedSearch=kind==='search'?await this.ctx.storage.get(`search:${message.chat.id}:${message.message_id}`):null;
       const query=typeof storedSearch==='string'?storedSearch:storedSearch?.query||'';
       content = await this.render(kind, Number(parts[2]), query, message.chat.id);
-    } else if ((parts[0] === "fb" && [3, 5].includes(parts.length)) ||
+    } else if (parts[0] === "past" && parts.length === 3 && /^[01]$/.test(parts[1]) &&
+               PAST_VIEWS.has(parts[2])) {
+      await this.ctx.storage.put(`hide_past:${message.chat.id}`, parts[1] === "1");
+      content = await this.render(parts[2], 0, "", message.chat.id);
+    } else if (quick || (parts[0] === "fb" && [3, 5].includes(parts.length)) ||
                (parts[0] === "detail" && [2, 4].includes(parts.length))) {
-      const prefix = parts[0] === "fb" ? parts[2] : parts[1];
+      const marking = quick || parts[0] === "fb";
+      const prefix = marking ? parts[2] : parts[1];
       if (!/^[a-f0-9]{16}$/.test(prefix)) return;
       // Navigation context lives in callback data, not in subscriber preferences.
-      const origin = parts.slice(parts[0] === "fb" ? 3 : 2);
+      const origin = parts.slice(marking ? 3 : 2);
       let back = {text: "← My matches", callback_data: "sub:p:latest"};
       if (origin.length === 2) {
         const [source, index] = origin;
@@ -915,9 +966,12 @@ export class TelegramBot {
       }
       const context = origin.length ? `${origin[0]}|${origin[1]}` : "";
       const matches = [...(await this.ctx.storage.list({prefix: `listing:${prefix}`})).values()];
-      if (matches.length !== 1) return;
+      if (matches.length !== 1) {
+        if (quick) await answer('This listing is no longer available. Open the list again.');
+        return;
+      }
       const row = matches[0];
-      if (parts[0] === "fb") {
+      if (marking) {
         const status = ({v: "valid", x: "invalid", a: "applied"})[parts[1]];
         if (!status) return;
         await this.ctx.storage.transaction(async tx => {
@@ -928,6 +982,17 @@ export class TelegramBot {
             at: new Date().toISOString(), title: row.title, institution: row.institution, url: row.apply_url});
           await tx.put(updateKey,{...claim,feedback_applied:true});
         });
+      }
+      if (quick) {
+        const stored = (await this.ctx.storage.get(`mark:${row.url_hash}`))?.status;
+        await answer(MARK_TOASTS[stored] || 'Mark removed');
+        const search = parts[3] === 'search'
+          ? await this.ctx.storage.get(`search:${message.chat.id}:${message.message_id}`) : null;
+        const query = typeof search === 'string' ? search : search?.query || '';
+        content = await this.render(parts[3], Number(parts[4]), query, message.chat.id);
+        await this.deliver(updateKey,"editMessageText", {chat_id: message.chat.id, message_id: message.message_id,
+          ...content, parse_mode: "HTML", link_preview_options: {is_disabled: true}});
+        return;
       }
       const mark = await this.ctx.storage.get(`mark:${row.url_hash}`);
       const neighboring = await this.postingNavigation(row, origin, message);

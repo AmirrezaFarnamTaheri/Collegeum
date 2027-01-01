@@ -167,6 +167,14 @@ export function validPreferences(value) {
     typeof value.quiet_hours === 'boolean' && ZONES.includes(value.timezone);
 }
 
+/** One-tap shortcuts to tracked lists; only owners have Saved/Applied marks. */
+export function homeShortcuts(owner, fa) {
+  const favorites = {text: fa ? '🔖 نشان‌شده‌ها' : '🔖 Favorites', callback_data: 'fav:page:0'};
+  return owner ? [[{text: fa ? '✅ ذخیره‌شده' : '✅ Saved', callback_data: 'view|valid|0'},
+    {text: fa ? '📝 درخواست‌ها' : '📝 Applied', callback_data: 'view|applied|0'}, favorites]]
+    : [[favorites]];
+}
+
 export function panel(member, page = 'home', size = 4, windowDays = DEFAULT_LOOKBACK,
   regionCounts = null) {
   const m = member || fresh(), fa = m.language === 'fa';
@@ -719,11 +727,10 @@ export async function subscriberUpdate(bot, message, callback, key) {
         [button(fa ? 'اشتراک‌ها' : 'Edit subscriptions', 'sub:p:subscriptions'),
           button(fa ? 'خانه' : 'Home', 'sub:p:home')]]}};
   }
-  if (['home', 'latest'].includes(page) &&
-      (bot.env?.OWNER_IDS || '').split(',').map(s => s.trim()).includes(id))
-    content.reply_markup.inline_keyboard.push([{text:
-      member?.language === 'fa' ? '📌 ذخیره‌شده و درخواست‌ها' : '📌 Saved & applications',
-      callback_data: 'view|tracking|0'}]);
+  if (['home', 'latest'].includes(page))
+    content.reply_markup.inline_keyboard.push(...homeShortcuts(
+      (bot.env?.OWNER_IDS || '').split(',').map(s => s.trim()).includes(id),
+      member?.language === 'fa'));
   if (callback) {
     try { await bot.api('answerCallbackQuery', {callback_query_id: callback.id}); } catch { /* expired tap */ }
   }
