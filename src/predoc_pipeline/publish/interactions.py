@@ -341,6 +341,8 @@ def private_callback(
             elif raw.startswith("sub:r:"):
                 from .subscriptions import ACADEMIC_REGIONS
                 region = raw.removeprefix("sub:r:")
+                if region == "north_america":  # button from an older message
+                    region = "united_states"
                 if region not in ACADEMIC_REGIONS and region != "all":
                     _reply_callback(bot, callback_id, "Invalid region")
                     return True

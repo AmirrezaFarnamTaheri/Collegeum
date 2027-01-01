@@ -2,18 +2,18 @@
  * A missing/ambiguous country is explicitly "unknown", never inferred.
  */
 export const ACADEMIC_REGIONS = Object.freeze([
-  'north_america', 'latin_america', 'europe', 'middle_east',
+  'united_states', 'canada', 'latin_america', 'europe', 'middle_east',
   'asia', 'oceania', 'africa', 'unknown',
 ]);
 export const REGION_LABELS = Object.freeze({
   en: {
-    north_america: 'North America', latin_america: 'Latin America',
+    united_states: 'United States', canada: 'Canada', latin_america: 'Latin America',
     europe: 'Europe (incl. UK)', middle_east: 'Middle East',
     asia: 'Asia', oceania: 'Oceania', africa: 'Africa',
     unknown: 'Other / unspecified',
   },
   fa: {
-    north_america: 'آمریکای شمالی', latin_america: 'آمریکای لاتین',
+    united_states: 'آمریکا', canada: 'کانادا', latin_america: 'آمریکای لاتین',
     europe: 'اروپا (شامل بریتانیا)', middle_east: 'خاورمیانه',
     asia: 'آسیا', oceania: 'اقیانوسیه', africa: 'آفریقا',
     unknown: 'سایر / مکان نامشخص',
@@ -22,8 +22,9 @@ export const REGION_LABELS = Object.freeze({
 const normalize = value => String(value || '').normalize('NFKD').toLowerCase()
   .replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]/g, '');
 const NAMES = {
-  north_america: ['US', 'USA', 'United States', 'United States of America',
-    'America', 'Canada', 'CA', 'CAN'],
+  united_states: ['US', 'USA', 'United States', 'United States of America',
+    'America'],
+  canada: ['Canada', 'CA', 'CAN'],
   latin_america: ['Mexico', 'MX', 'Brazil', 'BR', 'Argentina', 'Chile', 'Colombia',
     'Peru', 'Costa Rica', 'Ecuador', 'Uruguay', 'Paraguay', 'Venezuela',
     'Bolivia', 'Panama', 'Guatemala', 'Cuba', 'Dominican Republic'],
@@ -55,3 +56,10 @@ const countries = new Map();
 for (const [region, names] of Object.entries(NAMES))
   for (const name of names) countries.set(normalize(name), region);
 export const academicRegion = country => countries.get(normalize(country)) || 'unknown';
+
+// Earlier profiles stored one "north_america" choice; keep it as both countries.
+export function upgradeRegions(regions) {
+  if (!regions || !('north_america' in regions)) return regions;
+  const {north_america: at, ...rest} = regions;
+  return {united_states: at, canada: at, ...rest};
+}

@@ -23,7 +23,7 @@ PREFERENCE_FIELDS = ('topics', 'scopes', 'paused', 'language', 'delivery_mode',
 
 def _validate_subscribers(profiles: object) -> dict[str, Any]:
     from .feedback import DAILY_LIMITS, DELIVERY_ZONES, MAX_SUBSCRIBERS
-    from .subscriptions import ACADEMIC_REGIONS, CAREER_SCOPES, TOPICS
+    from .subscriptions import ACADEMIC_REGIONS, CAREER_SCOPES, TOPICS, upgrade_regions
 
     # One full group can unsubscribe while another takes all its slots.
     if (not isinstance(profiles, dict) or len(profiles) > 2 * MAX_SUBSCRIBERS
@@ -41,7 +41,7 @@ def _validate_subscribers(profiles: object) -> dict[str, Any]:
         if (not isinstance(member, dict) or not required.issubset(member)
                 or set(member) - set(PREFERENCE_FIELDS)):
             raise ValueError('Invalid webhook subscriber preferences')
-        member.setdefault('academic_regions', {})
+        upgrade_regions(member.setdefault('academic_regions', {}))
         member.setdefault('reminders', False)
         member.setdefault('change_alerts', False)
         for field, allowed in (('topics', TOPICS), ('scopes', CAREER_SCOPES),

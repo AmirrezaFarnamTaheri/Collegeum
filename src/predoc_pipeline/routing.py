@@ -5,9 +5,9 @@ also send vetted non-US PhD vacancies to the EXISTING Predoc Telegram channel,
 without removing their original web/X publication or resetting any receipts.
 
 * ``web``: the website and X. US positions; doctoral, postdoctoral, and
-  PhD-qualified staff research positions; institutional employers configured
-  for the website.
-* ``telegram``: non-US predoctoral roles at eligible academic employers,
+  PhD-qualified staff research positions; predocs with no detectable location
+  at institutional employers configured for the website.
+* ``telegram``: non-US predoctoral roles at any employer,
   plus explicitly vetted non-US doctoral research in economics and adjacent
   computational, demographic and quantitative human/social sciences.
 
@@ -249,7 +249,8 @@ class Router:
         min_degree: str | None = None,
         degree_note: str | None = None,
     ) -> Channel:
-        if self.region(country or "", city, institution) in self.cfg.web_regions:
+        region = self.region(country or "", city, institution)
+        if region in self.cfg.web_regions:
             return Channel.WEB
         kind = self.position_kind(
             title, summary, min_degree=min_degree, degree_note=degree_note,
@@ -258,7 +259,9 @@ class Router:
         # doctoral publishing is handled separately by destinations().
         if kind != "predoc" or kind in self.cfg.web_position_kinds:
             return Channel.WEB
-        if self._web_employer(institution):
+        # A predoc known to be abroad is Telegram-only whoever the employer is;
+        # the institutional allow-list only decides unplaced adverts.
+        if region is None and self._web_employer(institution):
             return Channel.WEB
         return Channel.TELEGRAM
 

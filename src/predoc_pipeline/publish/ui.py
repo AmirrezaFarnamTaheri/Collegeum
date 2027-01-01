@@ -21,13 +21,15 @@ LIFE_SCIENCES = "life_sciences_phd"
 CAREERS = ("data_scientist", "data_analyst", "econ_consulting", "research_analyst")
 REGION_LABELS = {
     "en": {
-        "north_america": "North America", "latin_america": "Latin America",
+        "united_states": "United States", "canada": "Canada",
+        "latin_america": "Latin America",
         "europe": "Europe (incl. UK)", "middle_east": "Middle East",
         "asia": "Asia", "oceania": "Oceania", "africa": "Africa",
         "unknown": "Other / unspecified",
     },
     "fa": {
-        "north_america": "آمریکای شمالی", "latin_america": "آمریکای لاتین",
+        "united_states": "آمریکا", "canada": "کانادا",
+        "latin_america": "آمریکای لاتین",
         "europe": "اروپا (شامل بریتانیا)", "middle_east": "خاورمیانه",
         "asia": "آسیا", "oceania": "اقیانوسیه", "africa": "آفریقا",
         "unknown": "سایر / مکان نامشخص",
@@ -191,7 +193,7 @@ def menu(
         ]
     elif page == "academic_regions":
         ordered = [
-            "north_america", "latin_america", "europe", "middle_east",
+            "united_states", "canada", "latin_america", "europe", "middle_east",
             "asia", "oceania", "africa", "unknown",
         ]
         for offset in range(0, len(ordered), 2):

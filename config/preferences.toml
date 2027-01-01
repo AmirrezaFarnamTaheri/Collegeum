@@ -144,13 +144,12 @@ drop_expired = true
 max_age_days = 120           # ignore postings older than this (when a post date is known)
 
 [routing]
-# Website and X: a listing goes there when ANY of these holds. Everything else
-# (pre-doctoral roles outside the US at universities and research institutes)
-# goes to Telegram only.
+# Website and X: US positions and doctoral, postdoctoral or research roles. Predocs
+# known to be outside the US go to Telegram only, whoever the employer is.
 web_regions = ["US"]
 web_position_kinds = ["phd", "postdoc", "research"]
-# Central banks, international organizations, banks, consultancies. Employers that
-# match none of the academic lists above (companies) also go to the website.
+# Central banks, international organizations, banks, consultancies: these put a
+# predoc with no detectable location on the website.
 web_employer_patterns = [
   "central bank", "reserve bank", "federal reserve", "monetary authority",
   '\bbanks?\b', "banque", "banca", "banco",
