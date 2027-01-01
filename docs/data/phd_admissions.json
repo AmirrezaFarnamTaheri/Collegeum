@@ -1,7 +1,7 @@
 {
   "kind": "economics_phd_admissions_observations",
   "scope": "official_programme_sources_only",
-  "generated_at": "2027-01-01T18:22:23Z",
+  "generated_at": "2027-01-01T21:43:04Z",
   "source": {
     "name": "Economics PhD App Deadlines",
     "author": "Paul L. Tran",
@@ -4111,7 +4111,7 @@
       "official_programme_url": "https://www.lsu.edu/business/economics/phd-economics.php",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-27T10:20:16Z",
+      "checked_at": "2027-01-01T21:43:04Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -4122,7 +4122,7 @@
         "https://www.lsu.edu/business/obss/admission.php",
         "https://lsu.edu/graduateschool/admissions/apply.php"
       ],
-      "extractor_revision": "2026-12-04-admissions-v31",
+      "extractor_revision": "2027-01-01-admissions-v32",
       "programme_id": "us-louisiana-state-university-economics-phd",
       "programme_name": "Economics PhD",
       "application_route_id": "us-louisiana-state-university-economics-phd",
@@ -4139,7 +4139,7 @@
             "evidence": {
               "url": "https://www.lsu.edu/business/economics/phd-economics.php",
               "excerpt": "References: Three letters of recommendation should be submitted.",
-              "checked_at": "2026-12-27T10:20:16Z",
+              "checked_at": "2027-01-01T21:43:04Z",
               "kind": "official_public"
             }
           },
@@ -4151,7 +4151,7 @@
             "evidence": {
               "url": "https://www.lsu.edu/business/economics/phd-economics.php",
               "excerpt": "A full-time graduate assistant receives a competitive stipend and is also provided a full tuition waiver but must pay university fees.",
-              "checked_at": "2026-12-27T10:20:16Z",
+              "checked_at": "2027-01-01T21:43:04Z",
               "kind": "official_public"
             }
           }
@@ -4167,7 +4167,7 @@
       "official_programme_url": "https://phd.luiss.it/economics/open-calls/",
       "programme_structure_hint": "PhD only",
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-27T10:20:16Z",
+      "checked_at": "2027-01-01T21:43:04Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -4177,7 +4177,7 @@
         "https://phd.luiss.it/economics/admission-and-ranking-list-2/",
         "https://phd.luiss.it/economics/bando-pnrr-missione-4-a-a-2023-24/"
       ],
-      "extractor_revision": "2026-12-04-admissions-v31",
+      "extractor_revision": "2027-01-01-admissions-v32",
       "programme_id": "it-luiss-university-economics-phd",
       "programme_name": "Economics PhD",
       "application_route_id": "it-luiss-university-economics-phd",
@@ -4197,7 +4197,7 @@
       "official_programme_url": "https://www.lusem.lu.se/organisation/department-economics/doctoral-studies-department-economics/application-phd-programme-economics",
       "programme_structure_hint": "PhD only",
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-27T10:20:16Z",
+      "checked_at": "2027-01-01T21:43:04Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -4207,7 +4207,7 @@
         "https://www.lusem.lu.se/organisation/department-economic-history/doctoral-studies-department-economic-history/how-apply-doctoral-studies-department-economic-history",
         "https://www.lusem.lu.se/study/application-and-admission"
       ],
-      "extractor_revision": "2026-12-04-admissions-v31",
+      "extractor_revision": "2027-01-01-admissions-v32",
       "programme_id": "se-lund-university-economics-phd",
       "programme_name": "Economics PhD",
       "application_route_id": "se-lund-university-economics-phd",
@@ -4285,11 +4285,11 @@
       "official_programme_url": "https://bams.mak.ac.ug/phds/",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-27T10:20:16Z",
+      "checked_at": "2027-01-01T21:43:04Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-12-04-admissions-v31",
+      "extractor_revision": "2027-01-01-admissions-v32",
       "official_details": {},
       "investigated_urls": [
         "https://bams.mak.ac.ug/phds/"
@@ -4343,7 +4343,7 @@
       "official_programme_url": "https://www.massey.ac.nz/study/admission-and-enrolment/key-admission-and-course-enrolment-dates/admission-application-due-dates/",
       "programme_structure_hint": "PhD only",
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-27T10:20:16Z",
+      "checked_at": "2027-01-01T21:43:04Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -4353,7 +4353,7 @@
         "https://www.massey.ac.nz/study/admission-and-enrolment/",
         "https://www.massey.ac.nz/study/admission-and-enrolment/application-checklists-for-domestic-students/"
       ],
-      "extractor_revision": "2026-12-04-admissions-v31",
+      "extractor_revision": "2027-01-01-admissions-v32",
       "programme_id": "nz-massey-university-economics-phd",
       "programme_name": "Economics PhD",
       "application_route_id": "nz-massey-university-economics-phd",
@@ -4373,11 +4373,11 @@
       "official_programme_url": "https://www.maynoothuniversity.ie/economics/research-degrees/phd-economics-admissions",
       "programme_structure_hint": "PhD only",
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-27T10:20:16Z",
+      "checked_at": "2027-01-01T21:43:04Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-12-04-admissions-v31",
+      "extractor_revision": "2027-01-01-admissions-v32",
       "official_details": {},
       "investigated_urls": [
         "https://www.maynoothuniversity.ie/economics/research-degrees/phd-economics-admissions",
@@ -4461,7 +4461,7 @@
       "official_programme_url": "https://econ.msu.edu/academics/graduate/application-info",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-27T10:20:16Z",
+      "checked_at": "2027-01-01T21:43:04Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -4471,7 +4471,7 @@
         "https://econ.msu.edu/contact",
         "https://econ.msu.edu/admissions"
       ],
-      "extractor_revision": "2026-12-04-admissions-v31",
+      "extractor_revision": "2027-01-01-admissions-v32",
       "programme_id": "us-michigan-state-university-economics-phd",
       "programme_name": "Economics PhD",
       "application_route_id": "us-michigan-state-university-economics-phd",
@@ -4575,11 +4575,11 @@
       "official_programme_url": "https://nubs.nju.edu.cn/nubs_en/17374/list.psp",
       "programme_structure_hint": "PhD only",
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-27T10:20:16Z",
+      "checked_at": "2027-01-01T21:43:04Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-12-04-admissions-v31",
+      "extractor_revision": "2027-01-01-admissions-v32",
       "official_details": {},
       "investigated_urls": [
         "https://nubs.nju.edu.cn/nubs_en/17374/list.psp",
@@ -4605,7 +4605,7 @@
       "official_programme_url": "https://www.ntu.edu.sg/education/graduate-programme/ph.d.-in-economics",
       "programme_structure_hint": "Master's + PhD",
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-27T10:20:16Z",
+      "checked_at": "2027-01-01T21:43:04Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -4614,7 +4614,7 @@
           "value": "Singapore",
           "evidence_url": "https://www.ntu.edu.sg/admissions/graduate/programme/ph.d.-in-economics",
           "evidence_excerpt": "Novena Campus 11 Mandalay Road, Singapore 308232 Tel: (65) 65138572",
-          "checked_at": "2026-12-27T10:20:16Z"
+          "checked_at": "2027-01-01T21:43:04Z"
         }
       },
       "investigated_urls": [
@@ -4622,7 +4622,7 @@
         "https://www.ntu.edu.sg/admissions/graduate/cwadmissionguide",
         "https://www.ntu.edu.sg/admissions/graduate/radmissionguide"
       ],
-      "extractor_revision": "2026-12-04-admissions-v31",
+      "extractor_revision": "2027-01-01-admissions-v32",
       "programme_id": "sg-nanyang-technological-university-economics-phd",
       "programme_name": "Economics PhD",
       "application_route_id": "sg-nanyang-technological-university-economics-phd",
@@ -4642,11 +4642,11 @@
       "official_programme_url": "https://econo.nccu.edu.tw/PageDoc/Detail?fid=13209&id=31884",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-27T10:20:16Z",
+      "checked_at": "2027-01-01T21:43:04Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-12-04-admissions-v31",
+      "extractor_revision": "2027-01-01-admissions-v32",
       "official_details": {},
       "investigated_urls": [
         "https://econo.nccu.edu.tw/PageDoc/Detail?fid=13209&id=31884",
@@ -4727,11 +4727,11 @@
       "official_programme_url": "https://www.tse.nthu.edu.tw/page/admissions",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-27T10:20:16Z",
+      "checked_at": "2027-01-01T21:43:04Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-12-04-admissions-v31",
+      "extractor_revision": "2027-01-01-admissions-v32",
       "official_details": {},
       "investigated_urls": [
         "https://www.tse.nthu.edu.tw/page/admissions"
@@ -4755,11 +4755,11 @@
       "official_programme_url": "https://fce.unal.edu.co/formacion/doctorado-en-ciencias-economicas/proceso-de-admision",
       "programme_structure_hint": "PhD only",
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-27T10:20:16Z",
+      "checked_at": "2027-01-01T21:43:04Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-12-04-admissions-v31",
+      "extractor_revision": "2027-01-01-admissions-v32",
       "official_details": {},
       "investigated_urls": [
         "https://fce.unal.edu.co/formacion/doctorado-en-ciencias-economicas/proceso-de-admision"
@@ -4783,7 +4783,7 @@
       "official_programme_url": "https://fass.nus.edu.sg/ecs/doctor-of-philosophy-economics/",
       "programme_structure_hint": "Master's + PhD",
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-27T10:20:16Z",
+      "checked_at": "2027-01-01T21:43:04Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -4793,7 +4793,7 @@
         "https://fass.nus.edu.sg/ecs/requirements-for-economics-major/",
         "https://fass.nus.edu.sg/graduate/research/application-information/"
       ],
-      "extractor_revision": "2026-12-04-admissions-v31",
+      "extractor_revision": "2027-01-01-admissions-v32",
       "programme_id": "sg-national-university-of-singapore-economics-phd",
       "programme_name": "Economics PhD",
       "application_route_id": "sg-national-university-of-singapore-economics-phd",
@@ -4839,7 +4839,7 @@
       "official_programme_url": "https://www.ncl.ac.uk/postgraduate/degrees/8240f-66/",
       "programme_structure_hint": "PhD only",
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-27T10:20:16Z",
+      "checked_at": "2027-01-01T21:43:04Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -4849,7 +4849,7 @@
         "https://www.ncl.ac.uk/careers/making-applications/",
         "https://www.ncl.ac.uk/careers/making-applications/interviews-assessments/"
       ],
-      "extractor_revision": "2026-12-04-admissions-v31",
+      "extractor_revision": "2027-01-01-admissions-v32",
       "programme_id": "uk-newcastle-university-economics-phd",
       "programme_name": "Economics PhD",
       "application_route_id": "uk-newcastle-university-economics-phd",
@@ -4899,7 +4899,7 @@
       "official_programme_url": "https://poole.ncsu.edu/gradecon/admissions-financial-aid/requirements/",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-27T10:20:16Z",
+      "checked_at": "2027-01-01T21:43:04Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -4910,7 +4910,7 @@
         "https://poole.ncsu.edu/gradecon/admissions-financial-aid/assistantships-fellowships/",
         "https://poole.ncsu.edu/gradecon/admissions-financial-aid/faqs/"
       ],
-      "extractor_revision": "2026-12-04-admissions-v31",
+      "extractor_revision": "2027-01-01-admissions-v32",
       "programme_id": "us-north-carolina-state-university-economics-phd",
       "programme_name": "Economics PhD",
       "application_route_id": "us-north-carolina-state-university-economics-phd",
@@ -4930,17 +4930,17 @@
       "official_programme_url": "https://commerce.nwu.ac.za/TRADE/PG_Studies",
       "programme_structure_hint": "PhD only",
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-27T10:20:16Z",
+      "checked_at": "2027-01-01T21:43:04Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-12-04-admissions-v31",
+      "extractor_revision": "2027-01-01-admissions-v32",
       "official_details": {
         "entry_requirement": {
           "value": "MCom and MSc: The Master's degree programme is demanding from both an academic and time perspective and should not be entered into lightly. To be admitted to the Magister Come",
           "evidence_url": "https://commerce.nwu.ac.za/TRADE/PG_Studies",
           "evidence_excerpt": "Entry requirements MCom and MSc: The Master's degree programme is demanding from both an academic and time perspective and should not be entered into lightly. To be admitted to the Magister Comercii (MCom) or the Magiste",
-          "checked_at": "2026-12-27T10:20:16Z"
+          "checked_at": "2027-01-01T21:43:04Z"
         }
       },
       "investigated_urls": [
@@ -5022,11 +5022,11 @@
       "official_programme_url": "https://www.nmbu.no/en/studies/phd/economics-and-business",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-27T10:20:16Z",
+      "checked_at": "2027-01-01T21:43:04Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-12-04-admissions-v31",
+      "extractor_revision": "2027-01-01-admissions-v32",
       "official_details": {},
       "investigated_urls": [
         "https://www.nmbu.no/en/studies/phd/economics-and-business"
@@ -5050,17 +5050,17 @@
       "official_programme_url": "https://www.ntnu.edu/studies/phol/economics",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-27T10:20:16Z",
+      "checked_at": "2027-01-01T21:43:04Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-12-04-admissions-v31",
+      "extractor_revision": "2027-01-01-admissions-v32",
       "official_details": {
         "institution_country": {
           "value": "Norway",
           "evidence_url": "https://www.ntnu.edu/contact",
           "evidence_excerpt": "NTNU in Gjøvik , postboks 191, NO-2802 Gjøvik, Norway",
-          "checked_at": "2026-12-27T10:20:16Z"
+          "checked_at": "2027-01-01T21:43:04Z"
         }
       },
       "investigated_urls": [
@@ -5227,11 +5227,11 @@
       "official_programme_url": "https://pide.org.pk/academics/phd-economics/",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-27T16:11:13Z",
+      "checked_at": "2027-01-01T21:43:04Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-12-04-admissions-v31",
+      "extractor_revision": "2027-01-01-admissions-v32",
       "official_details": {},
       "investigated_urls": [
         "https://pide.org.pk/academics/phd-economics/",
@@ -5288,7 +5288,7 @@
       "official_programme_url": "https://ed-economie.pantheonsorbonne.fr/inscriptions/modalites-candidature-en-doctorat",
       "programme_structure_hint": "PhD only",
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-27T16:11:13Z",
+      "checked_at": "2027-01-01T21:43:04Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -5298,7 +5298,7 @@
         "https://ed-economie.pantheonsorbonne.fr/candidater-luniversite-paris-1-pantheon-sorbonne",
         "https://ed-economie.pantheonsorbonne.fr/candidater-luniversite-paris-1-pantheon-sorbonne"
       ],
-      "extractor_revision": "2026-12-04-admissions-v31",
+      "extractor_revision": "2027-01-01-admissions-v32",
       "programme_id": "fr-paris-school-of-economics-economics-phd",
       "programme_name": "Economics PhD",
       "application_route_id": "fr-paris-school-of-economics-economics-phd",
@@ -5370,11 +5370,11 @@
       "official_programme_url": "https://www.uni-marburg.de/en/fb02/research/phd-programme",
       "programme_structure_hint": "PhD only",
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-27T16:11:13Z",
+      "checked_at": "2027-01-01T21:43:04Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-12-04-admissions-v31",
+      "extractor_revision": "2027-01-01-admissions-v32",
       "official_details": {},
       "investigated_urls": [
         "https://www.uni-marburg.de/en/fb02/research/phd-programme",
@@ -5531,11 +5531,11 @@
       "official_programme_url": "https://phd.vse.cz/english/prospective-phd-candidates/prospective-phd-candidates/doctoral-study-programmes/",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-27T16:11:13Z",
+      "checked_at": "2027-01-01T21:43:04Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-12-04-admissions-v31",
+      "extractor_revision": "2027-01-01-admissions-v32",
       "official_details": {},
       "investigated_urls": [
         "https://phd.vse.cz/english/prospective-phd-candidates/prospective-phd-candidates/doctoral-study-programmes/",
@@ -5617,11 +5617,11 @@
       "official_programme_url": "https://eco.qau.edu.pk/phd-economics/admissions-in-phd-economics/",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-27T16:11:13Z",
+      "checked_at": "2027-01-01T21:43:04Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-12-04-admissions-v31",
+      "extractor_revision": "2027-01-01-admissions-v32",
       "official_details": {},
       "investigated_urls": [
         "https://eco.qau.edu.pk/phd-economics/admissions-in-phd-economics/"
@@ -5645,7 +5645,7 @@
       "official_programme_url": "https://www.qmul.ac.uk/sef/postgraduate/phd/mres/",
       "programme_structure_hint": "MRes + PhD",
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-27T16:11:13Z",
+      "checked_at": "2027-01-01T21:43:04Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -5655,7 +5655,7 @@
         "https://www.qmul.ac.uk/sef/postgraduate/phd/mresphd-scholarships/",
         "https://www.qmul.ac.uk/sef/research/postdoctoral-funding-opportunities/"
       ],
-      "extractor_revision": "2026-12-04-admissions-v31",
+      "extractor_revision": "2027-01-01-admissions-v32",
       "programme_id": "uk-queen-mary-university-of-london-economics-phd",
       "programme_name": "Economics PhD",
       "application_route_id": "uk-queen-mary-university-of-london-economics-phd",
@@ -5767,11 +5767,11 @@
       "official_programme_url": "https://www.ru.ac.za/economics/courses/postgraduate/phdeconomics/",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-27T16:11:13Z",
+      "checked_at": "2027-01-01T21:43:04Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-12-04-admissions-v31",
+      "extractor_revision": "2027-01-01-admissions-v32",
       "official_details": {},
       "investigated_urls": [
         "https://www.ru.ac.za/economics/courses/postgraduate/phdeconomics/"
