@@ -21,6 +21,7 @@ REVIEWED_DECEMBER = {
     "mpi_innovation_competition", "mpi_tax_public_finance", "mpi_study_societies",
     "pik_potsdam_research", "mpi_behavioral_economics", "mpi_geoanthropology",
 }
+REVIEWED_JANUARY = {"bde_spain_feed"}
 
 
 def test_robots_denied_providers_are_not_scheduled_as_healthy():
@@ -33,7 +34,7 @@ def test_robots_denied_providers_are_not_scheduled_as_healthy():
 
 def test_ifau_joins_verified_empty_coverage_without_reenabling_failed_sources():
     boards = load_board_sources(REGISTRY)
-    reviewed = REVIEWED_NOVEMBER | REVIEWED_UNIVERSITIES | REVIEWED_DECEMBER
+    reviewed = REVIEWED_NOVEMBER | REVIEWED_UNIVERSITIES | REVIEWED_DECEMBER | REVIEWED_JANUARY
     legacy = [source for source in boards if source.name not in reviewed]
     assert len(legacy) == 144
     # Mannheim remains disabled after a robots.txt denial. The Federal
