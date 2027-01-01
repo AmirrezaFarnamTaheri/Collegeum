@@ -1428,11 +1428,18 @@
         color:inherit; background:transparent; border:1px solid var(--rule); border-radius:999px; cursor:pointer; }
       .filters-toggle[aria-expanded="false"] + .dropdowns-row { display:none; }
       .filters-toggle[aria-expanded="true"] + .dropdowns-row { margin-top:8px; }
+      /* The view switch lines up with the search box and filter button around it. */
+      .search-row .view-toggles { width:100%; flex:1 0 100%; }
+      .search-row .view-btn { flex:1; justify-content:center; min-height:34px; }
+      .search-input { min-height:40px; }
       .chips-row { flex-wrap:nowrap; overflow-x:auto; scrollbar-width:none; }
       .chips-row > * { flex:none; }
     }
     @media (max-width: 560px) {
       .dropdowns-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (min-width: 361px) and (max-width: 560px) {
+      header nav { justify-content:space-between; }
     }
     @media (max-width: 360px) {
       .dropdowns-row .filter-select { min-width:0; padding-left:6px; }
@@ -1554,6 +1561,12 @@
     #listing-more[hidden], #filter-link[hidden] { display:none; }
     #board .status-bar { display:flex; flex-wrap:wrap; gap:10px; }
     #board #cnt { margin-right:auto; }
+    @media (max-width: 780px) {
+      /* The three result actions share one row in equal widths. */
+      #board .status-bar { display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); align-items:stretch; gap:8px; }
+      #board #cnt { grid-column:1 / -1; }
+      #board .status-bar .export-btn { justify-content:center; text-align:center; min-height:36px; padding:4px 6px; font-family:var(--sans); }
+    }
   </style>
 </head>
 <body>
