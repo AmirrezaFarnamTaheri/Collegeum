@@ -11,7 +11,7 @@ import re
 from collections import defaultdict
 from typing import Any
 
-from .dedupe import normalize_institution
+from .identity import normalize_institution
 from .timeparse import parse_datetime, utcnow
 
 _COUNTRY_ALIASES = {

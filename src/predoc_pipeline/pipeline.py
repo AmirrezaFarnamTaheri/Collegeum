@@ -297,7 +297,8 @@ def _finished_in_time(futures: list[Future[Any]], stats: RunStats) -> Iterator[F
         stats.errors += 1
         stats.outcome = "partial"
         log.error("extraction_stalled", unfinished=sum(not f.done() for f in futures))
-        faulthandler.dump_traceback(file=sys.__stderr__, all_threads=True)
+        if sys.__stderr__ is not None:
+            faulthandler.dump_traceback(file=sys.__stderr__, all_threads=True)
 
 
 def _merge_hints(result: ExtractionResult, hints: dict[str, Any]) -> ExtractionResult:
