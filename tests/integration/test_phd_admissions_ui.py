@@ -49,6 +49,20 @@ const row = {
 
 @unittest.skipUnless(shutil.which("node"), "Node is needed to execute dashboard functions")
 class AdmissionsUiTests(unittest.TestCase):
+    def test_route_filter_includes_absent_and_explicit_unknowns(self):
+        run_admissions("""
+phdAdmissions = [row,
+  {...row, admissions_profile: {version:1, programme_type:'unknown'}},
+  {...row, admissions_profile: {version:1, programme_type:'phd'}}];
+$('#phd-admissions-programme-type').value = 'unknown';
+renderAdmissions();
+assert.match($('#phd-route-coverage').textContent, /1 known · 2 unknown/);
+assert.match($('#phd-admissions-summary').textContent, /^2 programmes/);
+$('#phd-admissions-programme-type').value = 'phd';
+renderAdmissions();
+assert.match($('#phd-admissions-summary').textContent, /^1 programme /);
+""")
+
     def test_summary_filter_and_cards_agree_and_remove_expired_evidence(self):
         run_admissions("""
 phdAdmissions = [row,

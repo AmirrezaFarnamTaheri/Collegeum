@@ -100,6 +100,15 @@ class PublicHealthDiagnosticsTests(unittest.TestCase):
         self.assertEqual(published["status"], "failed")
         self.assertEqual(published["failure_stage"], "fetch")
 
+    def test_transport_categories_survive_reclassification_without_raw_urls(self):
+        for raw, expected in (
+            ("access_interstitial", "Provider returned an access challenge"),
+            ("ConnectError", "All connection attempts failed"),
+            ("ReadTimeout", "Request timed out"),
+        ):
+            self.assertEqual(public_failure(f"https://private.test/?token=hidden {raw}"), expected)
+            self.assertEqual(public_failure(expected), expected)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -38,7 +38,7 @@ from typing import Any, cast
 
 from .health import source_status
 from .timeparse import format_ts
-from .urls import inomics_vacancy_identity, is_linkedin_provider_url, publication_identity
+from .urls import is_linkedin_provider_url, provider_vacancy_identity, publication_identity
 
 _log = logging.getLogger(__name__)
 
@@ -449,7 +449,7 @@ class Database:
         key = publication_identity(url)
         if not key:
             return None
-        if inomics_vacancy_identity(url):
+        if provider_vacancy_identity(url):
             row = self.conn.execute(
                 "SELECT * FROM listings WHERE publication_identity(apply_url)=? "
                 "OR publication_identity(source_url)=? ORDER BY id DESC LIMIT 1", (key, key),

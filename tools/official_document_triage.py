@@ -199,6 +199,7 @@ def build_document_triage(
             "approved": approved,
             "canonical_html_url": canonical,
             "review_status": "unreviewed",
+            "reviewed_at": None,
             "prior_message_id": None,
             "automatic_publication": False,
         }
@@ -210,6 +211,12 @@ def build_document_triage(
             row["next_action"] = "approval_required"
         else:
             row["next_action"] = "review_required"
+            # Exact inputs for the existing manual workflow. Never dispatch here.
+            row["review_inputs"] = {
+                "source_id": min(source["id"] for source, _ in local_approvals),
+                "approved_url": url,
+                "format": suffix,
+            }
             relevant = [
                 review for review in reviews
                 if isinstance(review, dict)
@@ -227,6 +234,9 @@ def build_document_triage(
                     item.get("method") == "live_fetch",
                 ))
                 row["review_status"] = review["status"]
+                row["reviewed_at"] = review["reviewed_at"]
+                row["review_reason"] = review.get("reason")
+                row.pop("review_inputs", None)
                 if review["status"] == "document_review_only":
                     deadline = review.get("deadline_iso")
                     intake = review.get("intake_year")

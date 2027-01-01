@@ -34,7 +34,7 @@ name = "life_gothenburg_university"
 type = "link_scan"
 group = "life_sciences"
 enabled = true
-url = "https://www.gu.se/en/work-at-the-university-of-gothenburg/vacancies"
+url = "https://www.gu.se/en/vacancies"
 link_pattern = 'web103\.reachmee\.com/ext/I005/1035/(?:main|job)\?(?=[^#]*(?:rmjob|job_id)=\d+)'
 country = "Sweden"
 institution = "University of Gothenburg"

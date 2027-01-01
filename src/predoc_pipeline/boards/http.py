@@ -208,8 +208,12 @@ class HttpClient:
                 await asyncio.sleep(delay)
                 if not fixed_user_agent:
                     headers["User-Agent"] = random.choice(self.user_agents)
-        raise FetchError(str(last_exc) if last_exc else f"failed: {url}",
-                         status=getattr(last_exc, "status", None))
+        if isinstance(last_exc, httpx.TransportError):
+            # The type is the failure category; the message alone often hides it.
+            detail = f"{type(last_exc).__name__}: {last_exc}"
+        else:
+            detail = (str(last_exc) or type(last_exc).__name__) if last_exc else f"failed: {url}"
+        raise FetchError(detail, status=getattr(last_exc, "status", None))
 
     async def get_text(self, url: str, **kw: Any) -> str:
         return (await self.request("GET", url, **kw)).text

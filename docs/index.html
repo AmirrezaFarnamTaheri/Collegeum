@@ -1771,13 +1771,15 @@
               <select class="filter-select" id="phd-admissions-degree"><option value="">Any qualification</option></select>
             </label>
             <label for="phd-admissions-programme-type">Programme route
-              <select class="filter-select" id="phd-admissions-programme-type">
+              <select class="filter-select" id="phd-admissions-programme-type" aria-describedby="phd-route-coverage">
                 <option value="">All programme routes</option><option value="phd">PhD</option>
                 <option value="joint_phd">Joint PhD</option><option value="doctoral_track">Doctoral track</option>
                 <option value="integrated_masters_phd">Integrated master's / PhD</option>
                 <option value="research_training">Research training</option>
+                <option value="unknown">Unknown route</option>
               </select>
             </label>
+            <small id="phd-route-coverage" role="status"></small>
             <label for="phd-admissions-application-route">Application route
               <select class="filter-select" id="phd-admissions-application-route"><option value="">All applications</option></select>
             </label>
@@ -1900,7 +1902,7 @@
           <a href="architecture.html">Architecture</a>
           <a href="#phd-admissions">PhD admissions</a>
           <a href="licenses/econ-grad-app-deadlines-MIT.txt">Directory credits</a>
-          <a href="mailto:taherifarnam@gmail.com">Contact</a>
+          <a href="mailto:taheri.farnam@gmail.com">Contact</a>
         </nav>
         <details class="support-disclosure">
           <summary>Financial support</summary>
@@ -1919,7 +1921,7 @@
     const GITHUB_STARS_URL = `${GITHUB_REPO_URL}/stargazers`;
     const GITHUB_ISSUES_URL = `${GITHUB_REPO_URL}/issues`;
     const MAINTAINER_NAME = 'Amirreza "Farnam" Taheri';
-    const MAINTAINER_EMAIL = 'taherifarnam@gmail.com';
+    const MAINTAINER_EMAIL = 'taheri.farnam@gmail.com';
     const DONATION_WALLETS = {
       btc: 'bc1q68g4m4denjw4smhvwmnz5fychuj3ge2vupx07w',
       eth: '0xbd5af5d1517317111db9523d6bb42fceae887abb',
@@ -3219,7 +3221,7 @@
           .some(route => route.id === context.application_route) &&
           !scopedEntries.some(item => item.scope?.application_route === context.application_route)) return false;
       const programmeType = $('#phd-admissions-programme-type').value;
-      if (programmeType && admissionsProfile(row)?.programme_type !== programmeType) return false;
+      if (programmeType && (admissionsProfile(row)?.programme_type || 'unknown') !== programmeType) return false;
       for (const test of ['gre', 'gmat', 'english']) {
         const policy = $('#phd-admissions-' + test).value;
         if (policy && admissionsResolveTest(row, 'tests.' + test, context, now) !== policy) return false;
@@ -3351,6 +3353,10 @@
       const statusFilter = $('#phd-admissions-status').value;
       const now = Date.now();
       const context = admissionsContext();
+      const unknownRoutes = phdAdmissions.filter(row =>
+        (admissionsProfile(row)?.programme_type || 'unknown') === 'unknown').length;
+      $('#phd-route-coverage').textContent =
+        `Directory routes · ${phdAdmissions.length - unknownRoutes} known · ${unknownRoutes} unknown`;
       const shown = phdAdmissions.map(row => {
         const allDates = admissionsDeadlines(row, context, now);
         const dates = allDates.filter(item => item.current);

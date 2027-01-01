@@ -308,7 +308,7 @@ def _public_record(row: Any) -> dict[str, Any]:
 
 def _web_rows(db: Any, hidden: set[str], router: Any | None) -> list[Any]:
     """Active listings for the website: hidden ones out, Telegram-only ones out."""
-    from .core.urls import inomics_vacancy_identity
+    from .core.urls import provider_vacancy_identity
 
     rows = [
         row
@@ -325,7 +325,7 @@ def _web_rows(db: Any, hidden: set[str], router: Any | None) -> list[Any]:
     seen: set[str] = set()
     visible = []
     for row in rows:
-        key = inomics_vacancy_identity(row["apply_url"] or row["source_url"])
+        key = provider_vacancy_identity(row["apply_url"] or row["source_url"])
         if key:
             if key in seen:
                 continue

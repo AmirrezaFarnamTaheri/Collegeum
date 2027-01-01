@@ -314,3 +314,23 @@ def test_bde_spain_official_research_call_remains_discoverable():
     ], 1, 5))[0]
     assert result.ok, result.as_stats()
     assert [post.url for post in result.posts] == [role]
+
+
+def test_bde_spain_feed_reads_only_the_banks_own_job_links():
+    """The official feed backs up the HTML index, which can serve an access page."""
+    cfg = source("bde_spain_feed")
+    link = ("https://www.bde.es/wbe/es/sobre-banco/trabajar-banco/trabajar-bde/"
+            "convocatorias/personal-economista-titulado-nivel-6.html")
+    item = "<item><title>{}</title><link>{}</link></item>"
+    feed = (
+        '<?xml version="1.0"?><rss version="2.0"><channel><title>Trabajar</title>'
+        + item.format("Personal Economista Titulado Nivel 6", link)
+        + item.format("Noticia", "https://www.bde.es/wbe/es/noticias/x.html")
+        + item.format("Otro", "https://example.org/sobre-banco/trabajar-banco/x.html")
+        + "</channel></rss>"
+    )
+    result = asyncio.run(_scrape_all([
+        SCRAPERS[cfg.type](cfg, FixtureHttp(cfg.opt("url"), feed))
+    ], 1, 5))[0]
+    assert [post.url for post in result.posts] == [link]
+    assert result.posts[0].country == "Spain"

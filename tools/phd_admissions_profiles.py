@@ -11,6 +11,34 @@ import re
 from datetime import datetime
 from typing import Any
 
+_EITHER_TEST = re.compile(
+    r"\bGRE\b(?:[^.;]{0,80}?\bor\b[^.;]{0,80}?|\s*/\s*)\bGMAT\b|"
+    r"\bGMAT\b(?:[^.;]{0,80}?\bor\b[^.;]{0,80}?|\s*/\s*)\bGRE\b", re.I,
+)
+_WAIVER_REFUSED = re.compile(
+    r"\b(?:cannot|can\s+not|can[’']t|will\s+not|won[’']t|(?:is|are)\s+not|never)\s+(?:be\s+)?"
+    r"(?:waived|exempted)\b|\bno\s+(?:(?:GRE|GMAT)\s+)?waivers?\b", re.I,
+)
+# A waiver that is possible or limited is not a blanket "not required".
+_WAIVER_LIMITED = re.compile(
+    r"\b(?:may|might|can|could)\b[^.;]{0,30}?\bwaiv|\bwaivers?\b(?!\s+(?:is|are)\s+not\s+required)|"
+    r"\bwaived\s+(?:only\s+)?(?:if|when|in\s+(?:some|certain|exceptional)|"
+    r"for\s+(?!all\b|the\s+20\d\d|20\d\d|fall|spring|autumn))", re.I,
+)
+# Naming a master's degree is not requiring one: demand affirmative wording.
+_MASTER = r"master[’']?s?\s+degree\b"
+_MASTER_REQUIRED = re.compile(
+    _MASTER + r"[^.;]{0,60}?(?:\b(?:is|are)\s+(?:a\s+)?|:\s*)"
+    r"(?:required|mandatory|necessary|requirement|prerequisite)\b|"
+    r"\b(?:(?:must|should|required\s+to|need\s+to)\s+(?:already\s+)?"
+    r"(?:have|hold|possess|complete)\b|requires?\b|need\b|requirements?\s*(?:include\b|is\b|:))"
+    r"[^.;]{0,60}?\b" + _MASTER, re.I,
+)
+_MASTER_NOT_REQUIRED = re.compile(
+    r"\b(?:no|not|without)\b|n[’']t\b|\b(?:except|exempt)\w*\b|"
+    r"\bbachelor[’']?s?(?:\s+degree)?\s+or\s+(?:a\s+)?master", re.I,
+)
+
 
 def empty_profile() -> dict[str, Any]:
     return {"version": 1, "programme_type": "phd", "claims": [], "deadlines": [],
@@ -124,18 +152,14 @@ def extract_profile(parser, *, evidence_url: str, now: datetime,
                      if test == "english" else rf"\b{test}\b")
             if not re.search(token, block, re.I):
                 continue
-            if test in {"gre", "gmat"} and re.search(
-                r"\b(?:GRE|GMAT)\b.*?\bor\b.*?\b(?:GMAT|GRE)\b", block, re.I,
-            ):
-                # A choice cannot be represented as two unconditional requirements.
-                continue
             if re.search(r"\b(?:cannot|can not|can't|will not)\s+be\s+waived\b", block, re.I):
                 if not conditional:
                     add(f"tests.{test}", "required", block, scope)
                 continue
             exempt = re.search(r"\b(?:exempt|waiv\w*|not\s+(?:required|mandatory))\b",
                                block, re.I)
-            if conditional and exempt:
+            refused = _WAIVER_REFUSED.search(block)
+            if conditional and exempt and not refused:
                 exception_scope = dict(scope)
                 if not applicant_scope:
                     condition = re.search(
@@ -151,15 +175,27 @@ def extract_profile(parser, *, evidence_url: str, now: datetime,
             if conditional and not applicant_scope:
                 # Conditional requirements need reviewed applicant scope.
                 continue
-            if re.search(r"\b(?:recommend\w*|encourag\w*)\b", block, re.I):
+            if refused:
+                value = "required"
+            elif re.search(r"\b(?:recommend\w*|encourag\w*)\b", block, re.I):
                 value = "recommended"
             elif re.search(r"\boptional\b", block, re.I):
                 value = "optional"
+            elif _WAIVER_LIMITED.search(block):
+                continue
             elif exempt or re.search(r"\b(?:do|does)\s+not\s+require\b", block, re.I):
                 value = "not_required"
             elif re.search(r"\b(?:required|mandatory|must\s+(?:submit|provide))\b", block, re.I):
                 value = "required"
             else:
+                continue
+            if test != "english" and (_EITHER_TEST.search(block) or re.search(
+                r"\b(?:GRE|GMAT)\b.*?\bor\b.*?\b(?:GMAT|GRE)\b", block, re.I,
+            )):
+                # A choice is never two unconditional requirements.
+                if value == "required":
+                    add("eligibility.prerequisites", "GRE or GMAT required (either one)",
+                        block, scope)
                 continue
             add(f"tests.{test}", value, block, scope)
             if test == "english":
@@ -185,12 +221,7 @@ def extract_profile(parser, *, evidence_url: str, now: datetime,
                 references.group(1).lower(), references.group(1),
             )
             add("references.count", number, block, scope)
-        if re.search(r"\bmaster[’']?s?\s+degree\b", block, re.I) and re.search(
-            r"\b(?:must|required|requirement|applicants?\s+(?:should|need))\b", block, re.I,
-        ) and not re.search(
-                r"\b(?:not|no|unless|exempt|exceptions?|waived|applicants?\s+who)\b",
-                block, re.I,
-            ):
+        if _MASTER_REQUIRED.search(block) and not _MASTER_NOT_REQUIRED.search(block):
             add("eligibility.degree", "master", block, scope)
         credits = re.search(r"\b(\d{2,3})\s+ECTS\b", block, re.I)
         if credits and re.search(r"\b(?:required|at\s+least|minimum|must)\b", block, re.I):

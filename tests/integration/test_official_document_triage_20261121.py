@@ -81,6 +81,11 @@ def test_document_triage_deduplicates_indexes_and_keeps_legacy_doc_held():
     assert pdf["source_ids"] == ["ieb-document-index", "ieb-second-index"]
     assert pdf["approved"] is True
     assert pdf["next_action"] == "review_required"
+    assert pdf["reviewed_at"] is None
+    assert pdf["review_inputs"] == {
+        "source_id": "ieb-document-index", "approved_url": PDF, "format": "pdf",
+    }
+    assert all("review_inputs" not in row for row in queue["documents"] if not row["approved"])
     assert pdf["canonical_html_url"] == HTML
     legacy = next(row for row in queue["documents"] if row["official_url"] == DOC)
     assert legacy["next_action"] == "unsupported_legacy_doc"
@@ -102,6 +107,8 @@ def test_verified_document_review_never_claims_delivery_without_same_cycle_recei
     pdf = next(item for item in queue["documents"] if item["official_url"] == PDF)
     assert pdf["next_action"] == "already_delivered_same_cycle"
     assert pdf["prior_message_id"] == 133
+    assert pdf["reviewed_at"] == review["reviewed_at"]
+    assert "review_inputs" not in pdf
     assert pdf["review_status"] == "document_review_only"
     assert pdf["deadline_iso"] == "2026-12-11"
     assert pdf["evidence_excerpt"] == review["evidence_excerpt"]

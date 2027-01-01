@@ -763,6 +763,19 @@ country = "Spain"
 field_implied = true
 note = "Banco de España research grants, predoctoral fellowships, and assistantships."
 
+# The HTML index above can answer automated visits with an access page. This is
+# the bank's own published feed for the same section.
+[[board]]
+name = "bde_spain_feed"
+type = "rss"
+group = "central_bank"
+url = "https://www.bde.es/wbe/es/inicio/rss/rss-trabajar-banco/"
+allowed_link_hosts = ["www.bde.es"]
+include_url_contains = ["/sobre-banco/trabajar-banco/"]
+institution = "Banco de España"
+country = "Spain"
+note = "Official Trabajar en el Banco RSS feed; lists every call, so relevance is left to the gate."
+
 [[board]]
 name = "opportunity_insights"
 type = "link_scan"
@@ -807,8 +820,8 @@ note = "MIT Blueprint Labs predoctoral research fellow and analyst positions."
 name = "piie"
 type = "link_scan"
 group = "research_institute"
-url = "https://www.piie.com/careers"
-link_pattern = 'piie\.com/'
+url = "https://www.piie.com/about/employment"
+link_pattern = 'piie\.com/about/employment/[a-z0-9-]+'
 institution = "Peterson Institute for International Economics"
 country = "United States"
 field_implied = true

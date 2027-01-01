@@ -92,3 +92,42 @@ class FollowupTests(unittest.TestCase):
 
         report = recheck(rows, interrupted, now)
         self.assertEqual(report["claims"][0]["page_result"], "unavailable:IncompleteRead")
+
+    def test_field_queue_uses_claim_clock_and_keeps_scope(self):
+        from tools.recheck_admissions_claims import review_queue
+
+        now = datetime(2026, 12, 31, tzinfo=UTC)
+        claims = [{"field": "tests.gre", "scope": {"intake": str(day)}, "evidence": {
+            "checked_at": f"2026-12-{day}T00:00:00Z", "url": "https://example.edu",
+        }} for day in (30, 20, 17, 15)]
+        queue = review_queue([{"programme_id": "p", "admissions_profile": {
+            "claims": claims,
+        }}], now)
+        self.assertEqual([(r["scope"]["intake"], r["status"]) for r in queue],
+                         [("15", "expired"), ("17", "due_soon"), ("20", "due_soon")])
+
+    def test_stdlib_indel_scoring_matches_optional_backend(self):
+        from unittest.mock import patch
+
+        from predoc_pipeline.core import fuzzy
+
+        for a, b, expected in (("", "", 100), ("", "b", 0), ("abc", "ab", 80),
+                               ("ab", "ba", 50), ("café", "cafe", 75)):
+            actual = fuzzy.ratio(a, b)
+            with patch.object(fuzzy, "_rf", None):
+                self.assertAlmostEqual(fuzzy.ratio(a, b), expected)
+                self.assertAlmostEqual(fuzzy.ratio(b, a), actual)
+                self.assertAlmostEqual(fuzzy.token_sort_ratio("b a", "a b"), 100)
+
+    def test_provider_requisitions_ignore_tracking_but_keep_tenants_distinct(self):
+        from predoc_pipeline.core.urls import provider_vacancy_identity as identity
+
+        url = "https://boards.greenhouse.io/bfiprep/jobs/8037396003"
+        key = identity(url)
+        self.assertEqual(key, "greenhouse:bfiprep:8037396003")
+        self.assertEqual(key, identity(url.replace("boards.", "job-boards.") + "?gh_src=one"))
+        self.assertNotEqual(key, identity(url.replace("bfiprep", "other")))
+        self.assertNotEqual(key, identity(url[:-1] + "4"))
+        for bad in (url.replace(".io/", ".io.example/"), url + "/apply",
+                    url.replace("https://", "https://user@"), "https://bit.ly/4exSHf8"):
+            self.assertIsNone(identity(bad))

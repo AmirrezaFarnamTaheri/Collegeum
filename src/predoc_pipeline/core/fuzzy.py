@@ -23,7 +23,7 @@ except Exception:  # pragma: no cover
     BACKEND = "stdlib"
 
 
-def _levenshtein(a: str, b: str) -> int:
+def _indel_distance(a: str, b: str) -> int:
     """Two-row dynamic program. O(len(a)*len(b)) time, O(len(b)) space."""
     if a == b:
         return 0
@@ -41,7 +41,7 @@ def _levenshtein(a: str, b: str) -> int:
                 min(
                     previous[j] + 1,               # deletion
                     current[j - 1] + 1,            # insertion
-                    previous[j - 1] + (ca != cb),  # substitution
+                    previous[j - 1] + (0 if ca == cb else 2),  # delete and insert
                 )
             )
         previous = current
@@ -52,12 +52,10 @@ def ratio(a: str, b: str) -> float:
     """Normalised similarity in [0, 100]."""
     if _rf is not None:
         return float(_rf.ratio(a, b))
-    if not a and not b:
-        return 100.0
-    longest = max(len(a), len(b))
-    if longest == 0:
-        return 100.0
-    return max(0.0, (1.0 - _levenshtein(a, b) / longest) * 100.0)
+    # RapidFuzz uses normalized insertion/deletion distance. A substitution
+    # costs two edits, and the denominator is the sum of both lengths.
+    total = len(a) + len(b)
+    return (1.0 - _indel_distance(a, b) / total) * 100.0 if total else 100.0
 
 
 def token_sort_ratio(a: str, b: str) -> float:

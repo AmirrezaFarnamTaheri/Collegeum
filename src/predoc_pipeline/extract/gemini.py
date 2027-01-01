@@ -52,6 +52,8 @@ __all__ = [
 ]
 
 _BACKEND_META_KEY = "extraction_backend_resolved"
+# A reply may take this many times the per-read timeout from start to finish.
+_TOTAL_TIMEOUT_FACTOR = 4.0
 _JSON_FENCE = re.compile(r"^\s*```(?:json)?\s*|\s*```\s*$", re.IGNORECASE)
 _FENCE_BLOCK_RE = re.compile(r"```(?:json)?\s*([\s\S]*?)\s*```", re.IGNORECASE)
 
@@ -515,12 +517,48 @@ class Extractor:
         else:
             url = f"{base}/{endpoint}"
         active_key = key or self.rotator.get_key()
-        return self._client.post(
+        return self._post_bounded(url, backend.headers(active_key), body)
+
+    def _post_bounded(
+        self, url: str, headers: dict[str, str], body: dict[str, Any]
+    ) -> httpx.Response:
+        """POST with a limit on the whole reply, not only on each read.
+
+        A provider that holds the connection open with keep-alive bytes resets
+        httpx's per-read timeout every time, so one request could stall a whole
+        run. Identity encoding keeps those bytes visible as chunks.
+        """
+        limit = self.timeout * _TOTAL_TIMEOUT_FACTOR
+        deadline = time.monotonic() + limit
+        with self._client.stream(
+            "POST",
             url,
-            headers=backend.headers(active_key),
+            headers={**headers, "Accept-Encoding": "identity"},
             json=body,
             timeout=self.timeout,
-        )
+        ) as response:
+            chunks: list[bytes] = []
+            for chunk in response.iter_bytes():
+                chunks.append(chunk)
+                if time.monotonic() > deadline:
+                    raise httpx.ReadTimeout(
+                        f"response not complete after {limit:.0f}s",
+                        request=response.request,
+                    )
+            # The body above is already decoded, so drop the headers describing
+            # how it travelled.
+            kept = [
+                (name, value)
+                for name, value in response.headers.multi_items()
+                if name.lower()
+                not in ("content-encoding", "content-length", "transfer-encoding")
+            ]
+            return httpx.Response(
+                response.status_code,
+                headers=kept,
+                content=b"".join(chunks),
+                request=response.request,
+            )
 
     def extract(
         self,
