@@ -2,7 +2,7 @@
 import {ask, reservePublic} from './assistant.mjs';
 import {subscriberCommand, subscriberUpdate, validPreferences,
   openAcademicListing, visibleAcademicMatch, browseMatchingListings, pageSize, panel,
-  homeShortcuts} from './subscribers.mjs';
+  homeShortcuts, unseenNote} from './subscribers.mjs';
 const HASH = /^[a-f0-9]{64}$/;
 const FAVORITE_PREFIX = /^[a-f0-9]{16}$/;
 const FAVORITE_LIMIT = 200;
@@ -562,7 +562,8 @@ export class TelegramBot {
       : {title: 110, institution: 90, location: 90, deadline: 70};
     const blocks = chunk.map((r, i) => `<b>${page * size + i + 1}. ${esc(r.title.slice(0, limits.title))}</b>\n` +
       `🏛 ${esc(r.institution.slice(0, limits.institution))} · ${esc([r.city, r.country].filter(Boolean).join(", ").slice(0, limits.location) || "Location unstated")}\n` +
-      `⏳ ${esc(r.deadline ? r.deadline.slice(0, 10) : r.deadline_note?.slice(0, limits.deadline) || "Deadline unstated")} · <a href="${esc(safeUrl(r.apply_url))}">Open advert</a>`);
+      `⏳ ${esc(r.deadline ? r.deadline.slice(0, 10) : r.deadline_note?.slice(0, limits.deadline) || "Deadline unstated")} · <a href="${esc(safeUrl(r.apply_url))}">Open advert</a>` +
+      unseenNote(r, now, false));
     const buttons = chunk.map((r, i) => [
       {text: `↗ ${page * size + i + 1} Details`, callback_data: `detail|${r.url_hash.slice(0, 16)}|${kind}|${page}`},
       ...this.feedback(r, marks.get(r.url_hash), page * size + i + 1, `${kind}|${page}`, 'qf'),
@@ -998,7 +999,8 @@ export class TelegramBot {
       const neighboring = await this.postingNavigation(row, origin, message);
       content = {text: `<b>${esc(row.title.slice(0, 200))}</b>\n🏛 ${esc(row.institution.slice(0, 180))}\n` +
         `${esc([row.city, row.country].filter(Boolean).join(", ").slice(0, 180))}\n\n` +
-        `⏳ ${esc(row.deadline?.slice(0, 10) || row.deadline_note?.slice(0, 200) || "Deadline unstated")}\n` +
+        `⏳ ${esc(row.deadline?.slice(0, 10) || row.deadline_note?.slice(0, 200) || "Deadline unstated")}` +
+        `${unseenNote(row, Date.now(), false)}\n` +
         `${esc(row.summary?.slice(0, 900) || "See the original advert for requirements.")}\n\n` +
         `Visa: ${esc(row.visa_note?.slice(0, 300) || "Unstated; check advert")}\n` +
         (row.closed_at || row.expired_at ? "⚠️ This advert is now closed.\n" :

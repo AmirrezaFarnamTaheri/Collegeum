@@ -35,7 +35,9 @@ jobs:
     # Use the same optional secret scope as telegram-sync. An empty repository
     # variable leaves default repository/organization secret access unchanged.
     environment: ${{ vars.COLLEGEUM_SECRET_ENVIRONMENT }}
-    timeout-minutes: 120
+    # A normal run takes under 25 minutes. A stuck one blocks the Worker deploy
+    # and Telegram sync, which share this concurrency group.
+    timeout-minutes: 60
     steps:
       # ref: the branch, not the commit that triggered the run. A run that
       # waited in the queue behind the other workflow must start from the
@@ -162,11 +164,13 @@ jobs:
           DRY_RUN_INPUT: ${{ github.event.inputs.dry_run }}
           SOURCE_ROTATION_ENABLED: ${{ github.event_name == 'schedule' }}
           ENABLE_CAREER_FEEDS: 'true'
+          PIPELINE_STALL_DUMP_SECONDS: '2100'
         run: |
           set -o pipefail
           FLAG=""
           if [ "$DRY_RUN_INPUT" = "true" ]; then FLAG="--dry-run"; fi
-          PYTHONPATH=src python3 -m predoc_pipeline.cli run $FLAG --no-private-sync 2>&1 | tee run.log
+          PYTHONPATH=src timeout --signal=INT --kill-after=2m 40m \
+            python3 -m predoc_pipeline.cli run $FLAG --no-private-sync 2>&1 | tee run.log
         continue-on-error: true
 
       # continue-on-error above means a pipeline failure would otherwise leave

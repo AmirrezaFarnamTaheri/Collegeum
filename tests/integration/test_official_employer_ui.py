@@ -37,6 +37,7 @@ const formatDate = raw => raw;
 const formatSalary = item => item.salary_raw || '';
 const formatDegree = value => value;
 const deadlineBadge = () => ({cls: '', label: '31 Dec 2026', pip: '○'});
+const unseenNote = () => '';
 const linkedInDiscovery = () => false;
 const item = {id: 42, title: 'Research Assistant', institution: 'Employer University',
   kind: 'predoc', sector: 'academic', source_url: 'https://aggregator.test/listing/42',

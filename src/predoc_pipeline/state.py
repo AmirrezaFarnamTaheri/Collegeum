@@ -269,6 +269,7 @@ def _public_record(row: Any) -> dict[str, Any]:
         "id": int(get("id")),
         "title": get("title"),
         "institution": display_institution(get("institution")),
+        "last_seen_at": _row_value(row, "last_seen_at"),
         "principal_investigator": get("principal_investigator"),
         "country": get("country") or "",
         "city": get("city"),

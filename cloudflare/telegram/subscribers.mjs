@@ -148,6 +148,15 @@ export function daysLeftNote(deadline, now, fa) {
   return fa ? ` · ⏳ ${days} روز مانده` : ` · ⏳ ${days} ${days === 1 ? 'day' : 'days'} left`;
 }
 
+/** Warn on an undated advert that no source has shown for over 30 days. */
+export function unseenNote(row, now, fa) {
+  const seen = Date.parse(row.last_seen_at);
+  if (row.deadline || !Number.isFinite(seen) || now - seen <= 30 * 86400000) return '';
+  const day = new Date(seen).toISOString().slice(0, 10);
+  return fa ? `\n⚠️ از ${day} دیده نشده؛ باز بودنش را بررسی کنید.`
+    : `\n⚠️ Not seen since ${day}; check it is still open.`;
+}
+
 export function validPreferences(value) {
   if (value === null) return true;
   if (!value || typeof value !== 'object' || Array.isArray(value)) return false;
@@ -683,6 +692,7 @@ export async function subscriberUpdate(bot, message, callback, key) {
       '🏛 ' + escape(String(r.institution || 'Employer unknown').slice(0, limits.institution)) +
       (r.country ? ` · ${escape(String(r.country).slice(0, limits.country))}` : '') +
       (r.deadline ? `\n${fa ? 'مهلت' : 'Deadline'}: ${escape(String(r.deadline).slice(0, 10))}${daysLeftNote(r.deadline, now, fa)}` : '') +
+      unseenNote(r, now, fa) +
       (r.category && r.availability !== 'active'
         ? (fa ? '\nℹ️ وضعیت پذیرش تأیید نشده است.' : '\nℹ️ Availability unverified.') : '') +
       (r.category === 'life_sciences_phd'

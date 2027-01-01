@@ -8,6 +8,9 @@ would happen before spending a model call or sending a message.
 
 from __future__ import annotations
 
+import faulthandler
+import os
+import sys
 import time
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -71,6 +74,11 @@ def run(
             "the matching source distribution with its config directory."
         )
     only_set = {s.strip() for s in only.split(",")} if only else None
+    # A run that freezes anywhere prints every thread's position before the
+    # workflow's time limit ends it.
+    dump_after = float(os.environ.get("PIPELINE_STALL_DUMP_SECONDS") or 0)
+    if dump_after > 0:
+        faulthandler.dump_traceback_later(dump_after)
     try:
         stats = run_pipeline(
             settings, only_sources=only_set, limit=limit,
@@ -86,6 +94,12 @@ def run(
         f"duplicates={stats.duplicates} published={stats.published} errors={stats.errors} "
         f"llm_calls={stats.llm_calls} outcome={stats.outcome}"
     )
+    faulthandler.cancel_dump_traceback_later()
+    if getattr(stats, "stalled", False):
+        # State is already saved. A normal exit would wait on the stuck thread.
+        sys.stdout.flush()
+        sys.stderr.flush()
+        os._exit(EXIT_OK if stats.outcome in ("ok", "dry-run", "partial") else 1)
     raise typer.Exit(EXIT_OK if stats.outcome in ("ok", "dry-run", "partial") else 1)
 
 
