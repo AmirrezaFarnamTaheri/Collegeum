@@ -1418,6 +1418,19 @@
       }
       header nav a { padding: 4px 8px; font-size: 13px; white-space: normal; overflow-wrap: anywhere; max-width: 100%; }
     }
+    .filters-toggle { display:none; }
+    @media (max-width: 780px) {
+      /* Put listings on the first screen: tighter menus, filters on demand. */
+      html { scroll-padding-top: calc(124px + env(safe-area-inset-top, 0px)); }
+      header nav { gap:0; }
+      header nav a { padding:4px 5px; font-size:12.5px; }
+      .filters-toggle { display:block; width:100%; min-height:40px; margin-top:10px; font:inherit; font-size:13px;
+        color:inherit; background:transparent; border:1px solid var(--rule); border-radius:999px; cursor:pointer; }
+      .filters-toggle[aria-expanded="false"] + .dropdowns-row { display:none; }
+      .filters-toggle[aria-expanded="true"] + .dropdowns-row { margin-top:8px; }
+      .chips-row { flex-wrap:nowrap; overflow-x:auto; scrollbar-width:none; }
+      .chips-row > * { flex:none; }
+    }
     @media (max-width: 560px) {
       .dropdowns-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
@@ -1588,7 +1601,7 @@
           <a class="btn alt" href="#official-phd-calls">PhD funding</a>
         </div>
         <p style="font-size:13px; color:var(--soft); margin-top:14px;">
-          More predoc positions on Telegram: <a href="https://t.me/PredocCollegeum" target="_blank" rel="noopener" style="color:var(--acc);">@PredocCollegeum</a>
+          Predoc roles outside the US are posted only on Telegram: <a href="https://t.me/PredocCollegeum" target="_blank" rel="noopener" style="color:var(--acc);">@PredocCollegeum</a>
         </p>
       </div>
 
@@ -1621,7 +1634,8 @@
           </div>
         </div>
 
-        <div class="dropdowns-row">
+        <button type="button" class="filters-toggle" id="filters-toggle" aria-expanded="false" aria-controls="filters-panel">Filters &amp; sort</button>
+        <div class="dropdowns-row" id="filters-panel">
           <select class="filter-select" id="filter-discipline" aria-label="Filter by discipline">
             <option value="">All Disciplines</option>
           </select>
@@ -2301,6 +2315,8 @@
 
       const activeFilters = [q, disc, kindSel, sector, country, visa, sort !== 'd' ? sort : '', currentKind !== 'all' ? currentKind : ''].filter(Boolean);
       const hasFilters = activeFilters.length > 0;
+      const picked = [disc, kindSel, sector, country, visa, sort !== 'd' ? sort : ''].filter(Boolean).length;
+      $('#filters-toggle').textContent = picked ? `Filters & sort (${picked})` : 'Filters & sort';
       const resetBtn = $('#reset-btn');
       resetBtn.style.display = hasFilters ? 'inline-block' : 'none';
       if (hasFilters) resetBtn.textContent = `Reset filters (${activeFilters.length} active)`;
@@ -2864,6 +2880,11 @@
     ['#filter-discipline', '#filter-kind', '#filter-sector', '#filter-country', '#filter-visa', '#filter-sort'].forEach(sel => {
       $(sel).onchange = draw;
     });
+
+    $('#filters-toggle').onclick = e => {
+      const open = e.currentTarget.getAttribute('aria-expanded') !== 'true';
+      e.currentTarget.setAttribute('aria-expanded', String(open));
+    };
 
     // Chips
     $$('.chip').forEach(c => {
