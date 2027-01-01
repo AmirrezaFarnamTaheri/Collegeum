@@ -1,7 +1,177 @@
 {
- "generated_at": "2026-12-31T16:24:26Z",
- "count": 228,
+ "generated_at": "2027-01-01T12:51:17Z",
+ "count": 230,
  "listings": [
+  {
+   "id": 635,
+   "title": "Research Assistant",
+   "institution": "Federal Reserve Bank of Minneapolis",
+   "principal_investigator": null,
+   "country": "United States",
+   "city": "Minneapolis",
+   "is_remote": false,
+   "duration_years": null,
+   "deadline": "2027-01-10T00:00:00Z",
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 9,
+   "disciplines": [
+    "Econometrics"
+   ],
+   "visa": "unknown",
+   "summary": "The Federal Reserve Bank of Minneapolis is seeking a Research Assistant to support staff economists in economic analysis and policy-related research. The role is suited for candidates with a bachelor's degree and experience in data analysis and econometrics.",
+   "language": "en",
+   "apply_url": "https://rb.wd5.myworkdayjobs.com/FRS/job/Minneapolis-MN/Research-Assistant_R-0000034398-1",
+   "source_url": "https://rb.wd5.myworkdayjobs.com/FRS/job/Minneapolis-MN/Research-Assistant_R-0000034398-1",
+   "confidence": 0.993,
+   "first_seen_at": "2027-01-01T12:47:00Z",
+   "last_verified_at": null,
+   "deadline_note": "Apply by January 10th, 2027",
+   "visa_note": "access to restricted data, which is limited to U.S. citizens.",
+   "alternate_sources": [],
+   "salary_min": 59300.0,
+   "salary_max": 67000.0,
+   "salary_currency": "USD",
+   "salary_period": null,
+   "salary_raw": "$59,300-$67,000",
+   "tools_required": [
+    "Stata",
+    "MATLAB",
+    "R",
+    "Python"
+   ],
+   "tools_preferred": [],
+   "min_degree": "unstated",
+   "degree_note": "Bachelor's degree with coursework in economics, mathematics, statistics, or database analysis.",
+   "start_term": "Summer 2027",
+   "start_date": null,
+   "kind": "predoc",
+   "sector": "institutional"
+  },
+  {
+   "id": 636,
+   "title": "Postdoctoral researcher in Transnational Retirement across Portugal and Brazil",
+   "institution": "Utrecht University",
+   "principal_investigator": "Dr. Dora Sampaio",
+   "country": "Netherlands",
+   "city": "Utrecht",
+   "is_remote": false,
+   "duration_years": 1.0,
+   "deadline": "2027-01-30T23:59:59Z",
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 29,
+   "disciplines": [
+    "Other"
+   ],
+   "visa": "unknown",
+   "summary": "Utrecht University is hiring a postdoctoral researcher for the ERC-funded RETIREWEL project on transnational retirement between Portugal and Brazil. The role involves multi-sited qualitative fieldwork in Portugal and Brazil and is open to candidates with a completed PhD in geography, anthropology, sociology, or related interdisciplinary fields.",
+   "language": "en",
+   "apply_url": "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs/postdoctoral-researcher-in-transnational-retirement-across-portugal-and-brazil",
+   "source_url": "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs/postdoctoral-researcher-in-transnational-retirement-across-portugal-and-brazil",
+   "confidence": 0.924,
+   "first_seen_at": "2027-01-01T12:47:00Z",
+   "last_verified_at": null,
+   "deadline_note": null,
+   "visa_note": null,
+   "alternate_sources": [],
+   "salary_min": 3706.0,
+   "salary_max": 3706.0,
+   "salary_currency": "EUR",
+   "salary_period": "month",
+   "salary_raw": "a gross monthly salary between €3.706,- and €4.599,- (salary scale 10.0 - 10.4 under the Collective Labour Agreement for Dutch Universities (CAO NU), job profile Researcher 4)",
+   "tools_required": [],
+   "tools_preferred": [],
+   "min_degree": "unstated",
+   "degree_note": "A completed PhD (or will have completed it by the start date) in geography, anthropology, sociology, or interdisciplinary fields such as development or migration studies",
+   "start_term": null,
+   "start_date": null,
+   "kind": "postdoc",
+   "sector": "academic"
+  },
+  {
+   "id": 633,
+   "title": "Predoctoral Research Fellow",
+   "institution": "Stanford University",
+   "principal_investigator": "Ran Abramitzky, Marcella Alsan, Lukas Althoff, Adrien Bilal, Nicholas Bloom, Erik Brynjolfsson, Jose Ignacio Cuesta, Matthew Gentzkow, Binyamin Kleinman‬ Orleansky, Rebecca Lester, Neale Mahoney, Adrienne Sabety, Amit Seru, and Alessandra Voena",
+   "country": "United States",
+   "city": null,
+   "is_remote": false,
+   "duration_years": 2.0,
+   "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": null,
+   "disciplines": [
+    "Other"
+   ],
+   "visa": "unknown",
+   "summary": "The SIEPR Predoctoral Research Fellows Program offers post-baccalaureate individuals a fixed-term, full-time research position at Stanford University, working with faculty on economics and public policy projects. The role is ideal for those planning to pursue a PhD in economics, public policy, or related fields.",
+   "language": "en",
+   "apply_url": "https://siepr.stanford.edu/programs/siepr-predoctoral-research-fellows-program/apply-siepr-predoctoral-research-fellows",
+   "source_url": "https://bit.ly/4xVMGQh",
+   "confidence": 0.898,
+   "first_seen_at": "2027-01-01T12:43:27Z",
+   "last_verified_at": null,
+   "deadline_note": "by Thursday, October 8, 2026.",
+   "visa_note": "Stanford University may sponsor eligible candidates for a J-1 visa for this position and candidates may also work under valid OPT or OPT STEM authorization. Please note that this position is not eligible for H-1B visa sponsorship.",
+   "alternate_sources": [],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "salary_raw": null,
+   "tools_required": [],
+   "tools_preferred": [],
+   "min_degree": "bachelors",
+   "degree_note": "Bachelor’s degree must be obtained prior to your start date.",
+   "start_term": "July 6, 2027",
+   "start_date": "2027-07-06",
+   "kind": "predoc",
+   "sector": "academic"
+  },
+  {
+   "id": 632,
+   "title": "Postdoc in Sustainable Agricultural Systems and Nutrient Management within Planetary Boundaries at Department of Agroecology at Aarhus University",
+   "institution": "Department of Agroecology at Aarhus University",
+   "principal_investigator": "Professor Tommy Dalgaard and Associate Professor Morten Graversgaard",
+   "country": "Denmark",
+   "city": "Tjele",
+   "is_remote": false,
+   "duration_years": 2.0,
+   "deadline": "2027-01-15T23:59:59Z",
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 14,
+   "disciplines": [
+    "Environmental and Energy Economics",
+    "Development Economics"
+   ],
+   "visa": "unknown",
+   "summary": "The position is a two-year postdoctoral research role in sustainable agricultural systems and nutrient management at the Department of Agroecology, Aarhus University, Denmark. It is suited for candidates with a PhD in agroecology, agricultural sciences, environmental sciences, sustainability science or a closely related discipline.",
+   "language": "en",
+   "apply_url": "https://international.au.dk/about/profile/vacant-positions/job/postdoc-in-sustainable-agricultural-systems-and-nutrient-management-within-planetary-boundaries-at-department-of-agroecology-at-aarhus-university",
+   "source_url": "https://international.au.dk/about/profile/vacant-positions/job/postdoc-in-sustainable-agricultural-systems-and-nutrient-management-within-planetary-boundaries-at-department-of-agroecology-at-aarhus-university",
+   "confidence": 0.98,
+   "first_seen_at": "2027-01-01T12:42:57Z",
+   "last_verified_at": null,
+   "deadline_note": "Deadline 15 Jan 23:59 CET",
+   "visa_note": "Support for international researchers and their families, including Relocation Service and an Expat Partner Programme",
+   "alternate_sources": [],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "salary_raw": null,
+   "tools_required": [],
+   "tools_preferred": [],
+   "min_degree": "unstated",
+   "degree_note": "PhD in agroecology, agricultural sciences, environmental sciences, sustainability science or a closely related discipline (completed by the time of appointment, subject to AU rules)",
+   "start_term": "1 Apr 2027",
+   "start_date": "2027-04-01",
+   "kind": "postdoc",
+   "sector": "academic"
+  },
   {
    "id": 630,
    "title": "Behavioral Research Fellow (Pre-Doc)",
@@ -12,7 +182,9 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-01-31T23:59:59Z",
-   "days_left": 31,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 30,
    "disciplines": [
     "Behavioral/Experimental Economics",
     "Business and Management",
@@ -25,6 +197,7 @@
    "source_url": "https://bit.ly/4Ak25LS",
    "confidence": 0.95,
    "first_seen_at": "2026-12-31T06:13:46Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -52,6 +225,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Public Policy",
@@ -64,6 +239,7 @@
    "source_url": "https://urban.wd115.myworkdayjobs.com/Urban-Careers/job/The-Urban-Institute-DC/Research-Assistant---Quantitative--Health--Income--and-Benefits-Policy-Division-_R-801664-1",
    "confidence": 0.924,
    "first_seen_at": "2026-12-30T06:11:16Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -94,25 +270,28 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-01-27T00:00:00Z",
-   "days_left": 27,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 26,
    "disciplines": [
     "Business and Management"
    ],
    "visa": "unknown",
-   "summary": "The role is a postdoc research position in entrepreneurship at the University of Salzburg, offering a fixed-term full-time contract with a gross annual salary of €70,200.20. It is advertised with an application deadline of 27 January 2027.",
+   "summary": "A fixed-term, full-time postdoctoral university assistant position in entrepreneurship at the University of Salzburg. The role is advertised for applicants with a completed doctorate in a relevant field.",
    "language": "de",
    "apply_url": "https://www.academics.de/jobs/postdoc-universitaetsassistent-in-entrepreneurship-universitaet-salzburg-1113615",
    "source_url": "https://www.academics.de/jobs/postdoc-universitaetsassistent-in-entrepreneurship-universitaet-salzburg-1113615",
-   "confidence": 0.937,
+   "confidence": 0.924,
    "first_seen_at": "2026-12-29T22:05:01Z",
-   "deadline_note": null,
+   "last_verified_at": null,
+   "deadline_note": "Bewerbungsfrist: 27.01.2027",
    "visa_note": null,
    "alternate_sources": [],
    "salary_min": 70200.2,
    "salary_max": 70200.2,
    "salary_currency": "EUR",
    "salary_period": null,
-   "salary_raw": "€ 70.200,20",
+   "salary_raw": "Jahresbruttogehalt € 70.200,20 (Vollzeit)",
    "tools_required": [],
    "tools_preferred": [],
    "min_degree": "unstated",
@@ -132,7 +311,9 @@
    "is_remote": false,
    "duration_years": 4.0,
    "deadline": "2027-01-01T23:59:59Z",
-   "days_left": 1,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 0,
    "disciplines": [
     "Quantitative Social Sciences"
    ],
@@ -143,6 +324,7 @@
    "source_url": "https://jobs.univie.ac.at/job/University-Assistant-postdoctoral/1468984233",
    "confidence": 0.993,
    "first_seen_at": "2026-12-23T11:30:07Z",
+   "last_verified_at": "2026-12-29T22:07:19Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -161,8 +343,7 @@
    "start_term": "8 March 2027",
    "start_date": "2027-03-08",
    "kind": "postdoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-29T22:07:19Z"
+   "sector": "academic"
   },
   {
    "id": 620,
@@ -174,6 +355,8 @@
    "is_remote": true,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Applied Microeconomics",
@@ -187,6 +370,7 @@
    "source_url": "https://www.povertyactionlab.org/careers/research-fellow-good-business-lab-job-105682",
    "confidence": 0.88,
    "first_seen_at": "2026-12-23T00:28:41Z",
+   "last_verified_at": "2027-01-01T12:51:17Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -202,8 +386,7 @@
    "start_term": "22 December 2026",
    "start_date": "2026-12-22",
    "kind": "research",
-   "sector": "academic",
-   "last_verified_at": "2026-12-29T12:27:50Z"
+   "sector": "academic"
   },
   {
    "id": 617,
@@ -215,7 +398,9 @@
    "is_remote": false,
    "duration_years": 2.5,
    "deadline": "2027-01-22T23:59:59Z",
-   "days_left": 22,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 21,
    "disciplines": [
     "Quantitative Social Sciences",
     "Econometrics",
@@ -228,6 +413,7 @@
    "source_url": "https://international.au.dk/about/profile/vacant-positions/job/postdoctoral-position-in-the-project-linking-international-assessments-and-national-register-data-for-educational-research-link-ed-based-in-aarhus-or-copenhagen",
    "confidence": 0.985,
    "first_seen_at": "2026-12-22T11:36:56Z",
+   "last_verified_at": "2027-01-01T12:51:17Z",
    "deadline_note": null,
    "visa_note": "International applications welcome; sponsorship unstated (“International applicants are encouraged”)",
    "alternate_sources": [],
@@ -247,8 +433,7 @@
    "start_term": "1 April 2027",
    "start_date": "2027-04-01",
    "kind": "postdoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-28T19:01:38Z"
+   "sector": "academic"
   },
   {
    "id": 613,
@@ -260,7 +445,9 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-02-01T00:00:00Z",
-   "days_left": 32,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 31,
    "disciplines": [
     "Public Policy",
     "Other"
@@ -272,6 +459,7 @@
    "source_url": "https://bit.ly/4AP8Rty",
    "confidence": 0.95,
    "first_seen_at": "2026-12-18T20:39:26Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -299,7 +487,9 @@
    "is_remote": false,
    "duration_years": 3.0,
    "deadline": "2027-01-24T22:59:59Z",
-   "days_left": 24,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 23,
    "disciplines": [
     "Applied Microeconomics",
     "Labor Economics",
@@ -312,6 +502,7 @@
    "source_url": "https://www.ifo.de/stellenangebot-deprecated/zwei-doktoranden-wmd-im-umfang-von-je-75-fuer-das-ifo-zentrum-fuer",
    "confidence": 0.91,
    "first_seen_at": "2026-12-18T20:34:38Z",
+   "last_verified_at": "2026-12-31T06:20:50Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -327,8 +518,7 @@
    "start_term": "October 1, 2027 or earlier",
    "start_date": null,
    "kind": "phd",
-   "sector": "academic",
-   "last_verified_at": "2026-12-31T06:20:50Z"
+   "sector": "academic"
   },
   {
    "id": 610,
@@ -340,7 +530,9 @@
    "is_remote": false,
    "duration_years": 4.0,
    "deadline": "2027-02-17T23:59:59Z",
-   "days_left": 48,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 47,
    "disciplines": [
     "Public Policy",
     "Political Economy"
@@ -352,6 +544,7 @@
    "source_url": "https://web103.reachmee.com/ext/I005/1035/main?lang=UK&rmjob=42260&rmpage=job&site=7&validator=9b89bead79bb7258ad55c8d75228e5b7",
    "confidence": 0.785,
    "first_seen_at": "2026-12-18T15:01:14Z",
+   "last_verified_at": "2026-12-30T22:09:27Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -367,8 +560,7 @@
    "start_term": "August 2027",
    "start_date": "2027-08-01",
    "kind": "phd",
-   "sector": "academic",
-   "last_verified_at": "2026-12-30T22:09:27Z"
+   "sector": "academic"
   },
   {
    "id": 609,
@@ -380,7 +572,9 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": "2027-01-31T00:00:00Z",
-   "days_left": 31,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 30,
    "disciplines": [
     "Environmental and Energy Economics"
    ],
@@ -391,6 +585,7 @@
    "source_url": "https://inomics.com/job/postdoctoral-researcher-in-the-field-of-energy-and-environmental-economics-1556266",
    "confidence": 0.98,
    "first_seen_at": "2026-12-18T15:00:59Z",
+   "last_verified_at": "2026-12-30T22:09:27Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -406,8 +601,7 @@
    "start_term": null,
    "start_date": null,
    "kind": "postdoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-30T22:09:27Z"
+   "sector": "academic"
   },
   {
    "id": 607,
@@ -419,7 +613,9 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-01-12T23:59:59Z",
-   "days_left": 12,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 11,
    "disciplines": [
     "Environmental and Energy Economics",
     "Business and Management"
@@ -431,6 +627,7 @@
    "source_url": "https://jobs.univie.ac.at/job/University-Assistant-postdoctoral/1462504233",
    "confidence": 0.912,
    "first_seen_at": "2026-12-18T15:00:44Z",
+   "last_verified_at": "2026-12-30T22:09:27Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -446,8 +643,7 @@
    "start_term": null,
    "start_date": null,
    "kind": "postdoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-30T22:09:27Z"
+   "sector": "academic"
   },
   {
    "id": 605,
@@ -459,7 +655,9 @@
    "is_remote": false,
    "duration_years": 4.0,
    "deadline": "2027-02-17T23:59:59Z",
-   "days_left": 48,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 47,
    "disciplines": [
     "Public Policy",
     "Political Economy",
@@ -472,6 +670,7 @@
    "source_url": "https://web103.reachmee.com/ext/I005/1035/main?lang=UK&rmjob=42296&rmpage=job&site=7&validator=9b89bead79bb7258ad55c8d75228e5b7",
    "confidence": 0.91,
    "first_seen_at": "2026-12-18T15:00:22Z",
+   "last_verified_at": "2026-12-30T22:09:27Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -487,8 +686,7 @@
    "start_term": "August 2027",
    "start_date": "2027-08-01",
    "kind": "phd",
-   "sector": "academic",
-   "last_verified_at": "2026-12-30T22:09:27Z"
+   "sector": "academic"
   },
   {
    "id": 604,
@@ -500,7 +698,9 @@
    "is_remote": false,
    "duration_years": 1.0,
    "deadline": "2027-01-21T00:00:00Z",
-   "days_left": 21,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 20,
    "disciplines": [
     "Labor Economics",
     "Public Policy",
@@ -513,6 +713,7 @@
    "source_url": "https://bit.ly/3Wu9cmB",
    "confidence": 0.97,
    "first_seen_at": "2026-12-18T05:12:49Z",
+   "last_verified_at": "2026-12-30T16:15:54Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -532,8 +733,7 @@
    "start_term": null,
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-30T16:15:54Z"
+   "sector": "academic"
   },
   {
    "id": 603,
@@ -545,6 +745,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Health Economics",
@@ -557,6 +759,7 @@
    "source_url": "https://bit.ly/3YBGpgr",
    "confidence": 0.88,
    "first_seen_at": "2026-12-18T05:11:59Z",
+   "last_verified_at": "2026-12-30T16:15:54Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -576,8 +779,7 @@
    "start_term": null,
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-30T16:15:54Z"
+   "sector": "academic"
   },
   {
    "id": 600,
@@ -589,7 +791,9 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": "2027-01-31T23:59:59Z",
-   "days_left": 31,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 30,
    "disciplines": [
     "Development Economics",
     "Econometrics"
@@ -601,6 +805,7 @@
    "source_url": "https://www.povertyactionlab.org/careers/postdoctoral-research-fellow-morocco-innovation-and-evaluation-lab-um6pj-palcid-job-105675",
    "confidence": 0.953,
    "first_seen_at": "2026-12-17T20:35:38Z",
+   "last_verified_at": "2026-12-30T06:11:58Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -619,8 +824,7 @@
    "start_term": "December 2026",
    "start_date": "2026-12-01",
    "kind": "postdoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-30T06:11:58Z"
+   "sector": "academic"
   },
   {
    "id": 599,
@@ -632,7 +836,9 @@
    "is_remote": false,
    "duration_years": 4.0,
    "deadline": "2027-02-06T00:00:00Z",
-   "days_left": 37,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 36,
    "disciplines": [
     "Public Policy"
    ],
@@ -643,6 +849,7 @@
    "source_url": "https://su.varbi.com/en/what:job/jobID:998929",
    "confidence": 0.95,
    "first_seen_at": "2026-12-17T15:08:25Z",
+   "last_verified_at": "2026-12-30T06:11:58Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -658,8 +865,7 @@
    "start_term": "August 30, 2027",
    "start_date": "2027-08-30",
    "kind": "phd",
-   "sector": "academic",
-   "last_verified_at": "2026-12-30T06:11:58Z"
+   "sector": "academic"
   },
   {
    "id": 598,
@@ -671,6 +877,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Development Economics",
@@ -683,6 +891,7 @@
    "source_url": "https://www.povertyactionlab.org/careers/research-associate-agriculture-morocco-innovation-and-evaluation-lab-um6pj-palcid-job",
    "confidence": 0.939,
    "first_seen_at": "2026-12-16T23:08:22Z",
+   "last_verified_at": "2026-12-29T22:07:19Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -701,8 +910,7 @@
    "start_term": "1 March 2027 (earliest) to 1 April 2027 (latest)",
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-29T22:07:19Z"
+   "sector": "academic"
   },
   {
    "id": 594,
@@ -714,6 +922,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Public Policy",
@@ -726,6 +936,7 @@
    "source_url": "https://jobs.liser.lu/job/Esch-sur-Alzette-Research-Associate-%28Postdoctoral-researcher%29-in-the-economics-of-science-%28fmx%29-Ref-26-41-L-4366/1381239955",
    "confidence": 0.962,
    "first_seen_at": "2026-12-16T14:34:13Z",
+   "last_verified_at": "2027-01-01T12:51:17Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -744,8 +955,7 @@
    "start_term": null,
    "start_date": null,
    "kind": "postdoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-29T12:27:50Z"
+   "sector": "academic"
   },
   {
    "id": 593,
@@ -757,7 +967,9 @@
    "is_remote": false,
    "duration_years": 3.0,
    "deadline": "2027-01-03T23:59:00Z",
-   "days_left": 3,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 2,
    "disciplines": [
     "Business and Management",
     "Finance",
@@ -770,6 +982,7 @@
    "source_url": "https://workwithus.warwick.ac.uk/job/COVENTRY-Research-Fellow-%28Houlden-Fellow%29-CV4-7AL/1466769533",
    "confidence": 0.91,
    "first_seen_at": "2026-12-16T14:34:07Z",
+   "last_verified_at": "2027-01-01T12:51:17Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -785,8 +998,7 @@
    "start_term": "August 2027",
    "start_date": "2027-08-01",
    "kind": "research",
-   "sector": "academic",
-   "last_verified_at": "2026-12-29T12:27:50Z"
+   "sector": "academic"
   },
   {
    "id": 592,
@@ -798,7 +1010,9 @@
    "is_remote": false,
    "duration_years": 1.0,
    "deadline": "2027-12-09T19:59:59Z",
-   "days_left": 343,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 342,
    "disciplines": [
     "Applied Microeconomics",
     "Health Economics",
@@ -811,6 +1025,7 @@
    "source_url": "https://bit.ly/4gBApui",
    "confidence": 0.977,
    "first_seen_at": "2026-12-16T03:46:19Z",
+   "last_verified_at": "2027-01-01T12:51:17Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [
@@ -828,8 +1043,7 @@
    "start_term": "Spring/Summer 2027",
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-28T19:01:38Z"
+   "sector": "academic"
   },
   {
    "id": 591,
@@ -841,7 +1055,9 @@
    "is_remote": false,
    "duration_years": 3.0,
    "deadline": "2027-03-15T00:00:00Z",
-   "days_left": 74,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 73,
    "disciplines": [
     "Behavioral/Experimental Economics"
    ],
@@ -852,6 +1068,7 @@
    "source_url": "https://inomics.com/job/postdoctoral-researcher-in-behavioral-economics-1556227",
    "confidence": 0.95,
    "first_seen_at": "2026-12-16T03:46:17Z",
+   "last_verified_at": "2027-01-01T12:51:17Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -867,8 +1084,7 @@
    "start_term": "August or September 2027",
    "start_date": null,
    "kind": "postdoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-28T19:01:38Z"
+   "sector": "academic"
   },
   {
    "id": 590,
@@ -880,7 +1096,9 @@
    "is_remote": false,
    "duration_years": 4.0,
    "deadline": "2027-02-01T00:00:00Z",
-   "days_left": 32,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 31,
    "disciplines": [
     "Business and Management"
    ],
@@ -891,6 +1109,7 @@
    "source_url": "https://su.varbi.com/en/what:job/jobID:997279",
    "confidence": 0.972,
    "first_seen_at": "2026-12-15T15:46:29Z",
+   "last_verified_at": "2026-12-31T06:20:50Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -906,8 +1125,7 @@
    "start_term": "September 1, 2027",
    "start_date": "2027-09-01",
    "kind": "phd",
-   "sector": "academic",
-   "last_verified_at": "2026-12-31T06:20:50Z"
+   "sector": "academic"
   },
   {
    "id": 589,
@@ -919,7 +1137,9 @@
    "is_remote": false,
    "duration_years": 4.0,
    "deadline": "2027-02-01T00:00:00Z",
-   "days_left": 32,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 31,
    "disciplines": [
     "Finance"
    ],
@@ -930,6 +1150,7 @@
    "source_url": "https://su.varbi.com/en/what:job/jobID:997392",
    "confidence": 0.98,
    "first_seen_at": "2026-12-15T15:37:47Z",
+   "last_verified_at": "2026-12-31T06:20:50Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -945,8 +1166,7 @@
    "start_term": "September 1, 2027",
    "start_date": "2027-09-01",
    "kind": "phd",
-   "sector": "academic",
-   "last_verified_at": "2026-12-31T06:20:50Z"
+   "sector": "academic"
   },
   {
    "id": 588,
@@ -958,7 +1178,9 @@
    "is_remote": false,
    "duration_years": 3.0,
    "deadline": "2027-02-26T23:59:59Z",
-   "days_left": 57,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 56,
    "disciplines": [
     "Political Economy",
     "Finance",
@@ -971,6 +1193,7 @@
    "source_url": "https://uu.varbi.com/en/what:job/jobID:999475",
    "confidence": 0.958,
    "first_seen_at": "2026-12-15T15:35:56Z",
+   "last_verified_at": "2026-12-31T06:20:50Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -986,8 +1209,7 @@
    "start_term": "1 September 2027",
    "start_date": "2027-09-01",
    "kind": "postdoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-31T06:20:50Z"
+   "sector": "academic"
   },
   {
    "id": 587,
@@ -999,7 +1221,9 @@
    "is_remote": false,
    "duration_years": 4.0,
    "deadline": "2027-02-01T00:00:00Z",
-   "days_left": 32,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 31,
    "disciplines": [
     "Business and Management"
    ],
@@ -1010,6 +1234,7 @@
    "source_url": "https://su.varbi.com/en/what:job/jobID:997322",
    "confidence": 0.958,
    "first_seen_at": "2026-12-15T15:35:47Z",
+   "last_verified_at": "2026-12-31T06:20:50Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -1025,8 +1250,7 @@
    "start_term": "September 1, 2027",
    "start_date": "2027-09-01",
    "kind": "phd",
-   "sector": "academic",
-   "last_verified_at": "2026-12-31T06:20:50Z"
+   "sector": "academic"
   },
   {
    "id": 586,
@@ -1038,7 +1262,9 @@
    "is_remote": false,
    "duration_years": 4.0,
    "deadline": "2027-02-01T00:00:00Z",
-   "days_left": 32,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 31,
    "disciplines": [
     "Business and Management"
    ],
@@ -1049,6 +1275,7 @@
    "source_url": "https://su.varbi.com/en/what:job/jobID:996398",
    "confidence": 0.965,
    "first_seen_at": "2026-12-15T15:35:04Z",
+   "last_verified_at": "2026-12-31T06:20:50Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -1064,8 +1291,7 @@
    "start_term": "September 1, 2027",
    "start_date": "2027-09-01",
    "kind": "phd",
-   "sector": "academic",
-   "last_verified_at": "2026-12-31T06:20:50Z"
+   "sector": "academic"
   },
   {
    "id": 585,
@@ -1077,7 +1303,9 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": "2027-01-31T00:00:00Z",
-   "days_left": 31,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 30,
    "disciplines": [
     "Other"
    ],
@@ -1088,6 +1316,7 @@
    "source_url": "https://bit.ly/4ALyHyH",
    "confidence": 0.939,
    "first_seen_at": "2026-12-15T05:05:04Z",
+   "last_verified_at": "2026-12-30T16:15:54Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [
@@ -1105,8 +1334,7 @@
    "start_term": "Summer 2027",
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-30T16:15:54Z"
+   "sector": "academic"
   },
   {
    "id": 582,
@@ -1118,7 +1346,9 @@
    "is_remote": false,
    "duration_years": 3.0,
    "deadline": "2027-02-10T00:00:00Z",
-   "days_left": 41,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 40,
    "disciplines": [
     "Environmental and Energy Economics"
    ],
@@ -1129,6 +1359,7 @@
    "source_url": "https://www.timeshighereducation.com/unijobs/listing/418582/postdoctoral-researcher-in-natural-capital-economics?LinkSource=PremiumListing",
    "confidence": 0.972,
    "first_seen_at": "2026-12-14T06:26:48Z",
+   "last_verified_at": "2026-12-30T06:11:58Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [
@@ -1146,8 +1377,7 @@
    "start_term": "no earlier than September 2027",
    "start_date": "2027-09-01",
    "kind": "postdoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-30T06:11:58Z"
+   "sector": "academic"
   },
   {
    "id": 581,
@@ -1159,7 +1389,9 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": "2027-01-13T23:59:59Z",
-   "days_left": 13,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 12,
    "disciplines": [
     "Behavioral/Experimental Economics",
     "Econometrics",
@@ -1172,6 +1404,7 @@
    "source_url": "https://www.timeshighereducation.com/unijobs/listing/418603/post-doctoral-associate-in-the-division-of-social-science-ssel-dr-andrzej-baranski?LinkSource=PremiumListing",
    "confidence": 0.98,
    "first_seen_at": "2026-12-14T06:26:32Z",
+   "last_verified_at": "2026-12-30T06:11:58Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -1187,8 +1420,7 @@
    "start_term": null,
    "start_date": null,
    "kind": "postdoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-30T06:11:58Z"
+   "sector": "academic"
   },
   {
    "id": 580,
@@ -1200,7 +1432,9 @@
    "is_remote": false,
    "duration_years": 1.0,
    "deadline": "2027-01-03T22:59:00Z",
-   "days_left": 3,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 2,
    "disciplines": [
     "Applied Microeconomics",
     "International Trade",
@@ -1213,6 +1447,7 @@
    "source_url": "https://inomics.com/job/economistpost-doctoral-researcher-with-expertise-in-trade-policy-1556203",
    "confidence": 0.946,
    "first_seen_at": "2026-12-13T22:56:38Z",
+   "last_verified_at": "2026-12-29T22:07:19Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -1231,8 +1466,7 @@
    "start_term": "September 2027",
    "start_date": "2027-09-01",
    "kind": "postdoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-29T22:07:19Z"
+   "sector": "academic"
   },
   {
    "id": 579,
@@ -1244,7 +1478,9 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": "2027-02-15T23:59:59Z",
-   "days_left": 46,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 45,
    "disciplines": [
     "Business and Management"
    ],
@@ -1255,6 +1491,7 @@
    "source_url": "https://international.au.dk/about/profile/vacant-positions/job/postdoctoral-position-in-the-rounds-research-project",
    "confidence": 0.98,
    "first_seen_at": "2026-12-12T17:29:18Z",
+   "last_verified_at": "2027-01-01T12:51:17Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -1270,8 +1507,7 @@
    "start_term": "1 May 2027",
    "start_date": "2027-05-01",
    "kind": "postdoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-28T19:01:38Z"
+   "sector": "academic"
   },
   {
    "id": 576,
@@ -1283,7 +1519,9 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-01-04T23:59:00Z",
-   "days_left": 4,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 3,
    "disciplines": [
     "Health Economics",
     "Environmental and Energy Economics",
@@ -1296,6 +1534,7 @@
    "source_url": "https://workwithus.warwick.ac.uk/job/COVENTRY-Research-Fellow-Economics-%28THRIVING%29-CV4-7AL/1465613233",
    "confidence": 0.95,
    "first_seen_at": "2026-12-11T19:46:29Z",
+   "last_verified_at": "2026-12-30T16:15:54Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -1311,8 +1550,7 @@
    "start_term": "Spring 2026",
    "start_date": null,
    "kind": "research",
-   "sector": "academic",
-   "last_verified_at": "2026-12-30T16:15:54Z"
+   "sector": "academic"
   },
   {
    "id": 574,
@@ -1324,7 +1562,9 @@
    "is_remote": false,
    "duration_years": 4.0,
    "deadline": "2027-02-06T00:00:00Z",
-   "days_left": 37,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 36,
    "disciplines": [
     "Quantitative Social Sciences"
    ],
@@ -1335,6 +1575,7 @@
    "source_url": "https://su.varbi.com/en/what:job/jobID:998848",
    "confidence": 0.912,
    "first_seen_at": "2026-12-11T10:13:35Z",
+   "last_verified_at": "2026-12-30T06:11:58Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -1350,8 +1591,7 @@
    "start_term": "August 30, 2027",
    "start_date": "2027-08-30",
    "kind": "phd",
-   "sector": "academic",
-   "last_verified_at": "2026-12-30T06:11:58Z"
+   "sector": "academic"
   },
   {
    "id": 575,
@@ -1363,7 +1603,9 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-01-15T00:00:00Z",
-   "days_left": 15,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 14,
    "disciplines": [
     "Other"
    ],
@@ -1374,6 +1616,7 @@
    "source_url": "https://www.academics.de/jobs/wissenschaftlicher-mitarbeiter-wissenschaftliche-mitarbeiterin-postdoc-w-m-d-universitaet-regensburg-regensburg-1113180",
    "confidence": 0.962,
    "first_seen_at": "2026-12-11T10:13:35Z",
+   "last_verified_at": "2026-12-30T06:11:58Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -1389,8 +1632,7 @@
    "start_term": null,
    "start_date": null,
    "kind": "postdoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-30T06:11:58Z"
+   "sector": "academic"
   },
   {
    "id": 573,
@@ -1402,7 +1644,9 @@
    "is_remote": false,
    "duration_years": 2.5,
    "deadline": "2027-01-11T00:00:00Z",
-   "days_left": 11,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 10,
    "disciplines": [
     "Public Policy",
     "Quantitative Social Sciences",
@@ -1415,6 +1659,7 @@
    "source_url": "https://www.academics.de/jobs/postdoctoral-fellows-in-the-carlsberg-funded-techsov-project-on-germany-uk-defence-tech-ecosystems-and-europe-s-technological-sovereignty-syddansk-universitet-sdu-department-of-political-science-and-public-management-odense-daenemark-1113171",
    "confidence": 0.98,
    "first_seen_at": "2026-12-11T07:47:54Z",
+   "last_verified_at": "2026-12-30T06:11:58Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -1430,8 +1675,7 @@
    "start_term": "April 2027",
    "start_date": "2027-04-01",
    "kind": "postdoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-30T06:11:58Z"
+   "sector": "academic"
   },
   {
    "id": 572,
@@ -1443,6 +1687,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Finance",
@@ -1455,6 +1701,7 @@
    "source_url": "https://bit.ly/3XEbS19",
    "confidence": 0.98,
    "first_seen_at": "2026-12-11T07:47:49Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -1482,7 +1729,9 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-06-10T23:59:59Z",
-   "days_left": 161,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 160,
    "disciplines": [
     "Applied Microeconomics",
     "Industrial Organization"
@@ -1494,6 +1743,7 @@
    "source_url": "https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Research-Fellow_JR36059",
    "confidence": 0.939,
    "first_seen_at": "2026-12-11T07:47:48Z",
+   "last_verified_at": "2026-12-30T06:11:58Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -1509,8 +1759,7 @@
    "start_term": "Summer 2027",
    "start_date": null,
    "kind": "research",
-   "sector": "academic",
-   "last_verified_at": "2026-12-30T06:11:58Z"
+   "sector": "academic"
   },
   {
    "id": 570,
@@ -1522,6 +1771,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Public Policy",
@@ -1534,6 +1785,7 @@
    "source_url": "https://bit.ly/3Xs5DgY",
    "confidence": 0.965,
    "first_seen_at": "2026-12-11T07:47:44Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -1561,18 +1813,20 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-01-14T00:00:00Z",
-   "days_left": 14,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 13,
    "disciplines": [
-    "Business and Management",
-    "Quantitative Social Sciences"
+    "Business and Management"
    ],
    "visa": "unknown",
-   "summary": "The position is a full-time PhD candidate role in Accounting at Tilburg University, involving enrollment in the CentER Graduate School PhD program and research on accounting topics. It is suited for candidates with an academic Master's or Research master's in business or economics who have strong quantitative skills and interest in accounting research.",
+   "summary": "This is a fully funded PhD position in Accounting at Tilburg University's School of Economics and Management, enrolling the candidate in the CentER Graduate School of Business. The role involves coursework, dissertation research under two faculty supervisors, and teaching duties, suited for master's graduates with strong quantitative backgrounds aiming for academic careers.",
    "language": "en",
    "apply_url": "https://www.academictransfer.com/en/jobs/366277/phd-candidate-in-accounting",
    "source_url": "https://www.academictransfer.com/en/jobs/366277/phd-candidate-in-accounting",
-   "confidence": 0.98,
+   "confidence": 0.95,
    "first_seen_at": "2026-12-10T00:17:23Z",
+   "last_verified_at": "2026-12-29T22:07:19Z",
    "deadline_note": "Deadline 14 Jan ’27 Published 9 Dec ’26 Vacancy ID 24940 Apply now 30 days remaining Save Research fields Economics Job types PhD Education level University graduate Weekly hours 40 hours per week Location Warandelaan 2, 5037 AB, Tilburg View on Google Maps Job description As a PhD candidate in Accounting at Tilburg University, you will join an ambitious and internationally recognized research environment that is dedicated to high-quality research on fundamental and societally relevant questions in accounting. This position is an excellent opportunity for candidates who aspire to build an academic career in the accounting research community through rigorous and innovative scholarship. The Department of Accounting at Tilburg School of Economics and Management (TiSEM) consists of around 25 research-active faculty members and PhD candidates, who regularly publish in leading accounting, business, and economics journals. We conduct research across a wide range of topics, including financial reporting, management accounting, auditing, sustainability reporting, corporate governance, and behavioral accounting. Researchers in our group employ state-of-the-art archival, experimental, and analytical methods to address important scientific and real-world challenges. Our research group has a strong international reputation, an extensive global research network, and a successful track record of PhD placements at leading institutions in- and outside of Europe. As a PhD candidate, you will be mentored by scholars who are committed to helping you develop into an independent researcher and successful academic. Your position You will be enrolled in the prestigious PhD program of the CentER Graduate School of Business , one of Europe's leading doctoral programs in economics and business. The program combines rigorous methodological and theoretical training with intensive research development. Through a personalized curriculum of doctoral-level courses (36 ECTS), designed together with your supervisors and the Graduate Program Coordinator (GPC), you will acquire advanced knowledge and cutting-edge research skills tailored to your interests and career goals. This training will equip you with the theoretical, empirical, and methodological foundations needed to produce original research that can meet the standards of the world's leading academic journals. All courses are taught in English and embedded in a highly international academic community. Applicants with a strong research background (e.g., who have completed a research master) can be partially exempted from the required coursework. Alongside your coursework, you will begin developing your doctoral research portfolio. Your dissertation will consist of three research projects that contribute novel insights to the accounting literature and are intended for publication in top international journals. You will work",
    "visa_note": null,
    "alternate_sources": [],
@@ -1588,8 +1842,7 @@
    "start_term": null,
    "start_date": null,
    "kind": "phd",
-   "sector": "academic",
-   "last_verified_at": "2026-12-29T22:07:19Z"
+   "sector": "academic"
   },
   {
    "id": 564,
@@ -1601,6 +1854,8 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Behavioral/Experimental Economics",
@@ -1614,6 +1869,7 @@
    "source_url": "https://upenn.wd1.myworkdayjobs.com/Wharton/job/SteinbergDietrich-Hall/Pre-Doctoral-Research-Specialist--Mack-Institute-for-Innovation-Management--Wharton-School_JR00131350",
    "confidence": 0.946,
    "first_seen_at": "2026-12-10T00:14:01Z",
+   "last_verified_at": "2027-01-01T12:51:17Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -1633,8 +1889,7 @@
    "start_term": "July 1, 2027",
    "start_date": "2027-07-01",
    "kind": "predoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-26T05:48:05Z"
+   "sector": "academic"
   },
   {
    "id": 563,
@@ -1646,7 +1901,9 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-01-05T00:00:00Z",
-   "days_left": 5,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 4,
    "disciplines": [
     "Quantitative Social Sciences"
    ],
@@ -1657,6 +1914,7 @@
    "source_url": "https://www.academics.de/jobs/wissenschaftliche-r-mitarbeiter-in-postdoc-w-m-d-im-bereich-data-science-fernuniversitaet-in-hagen-1113017",
    "confidence": 0.985,
    "first_seen_at": "2026-12-09T11:10:48Z",
+   "last_verified_at": "2027-01-01T12:51:17Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -1672,8 +1930,7 @@
    "start_term": null,
    "start_date": null,
    "kind": "postdoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-28T19:01:38Z"
+   "sector": "academic"
   },
   {
    "id": 562,
@@ -1685,7 +1942,9 @@
    "is_remote": false,
    "duration_years": 3.0,
    "deadline": "2027-01-07T23:59:59Z",
-   "days_left": 7,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 6,
    "disciplines": [
     "Behavioral/Experimental Economics",
     "Labor Economics",
@@ -1698,6 +1957,7 @@
    "source_url": "https://www.timeshighereducation.com/unijobs/listing/418492/postdoctoral-associate-in-behavioral-and-experimental-social-science?LinkSource=PremiumListing",
    "confidence": 0.962,
    "first_seen_at": "2026-12-08T23:34:39Z",
+   "last_verified_at": "2026-12-31T06:20:50Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -1713,8 +1973,7 @@
    "start_term": "September 1, 2027",
    "start_date": "2027-09-01",
    "kind": "postdoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-31T06:20:50Z"
+   "sector": "academic"
   },
   {
    "id": 559,
@@ -1726,7 +1985,9 @@
    "is_remote": false,
    "duration_years": 1.0,
    "deadline": "2027-01-03T22:59:00Z",
-   "days_left": 3,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 2,
    "disciplines": [
     "Public Policy"
    ],
@@ -1737,6 +1998,7 @@
    "source_url": "https://inomics.com/job/economistpost-doctoral-researcher-with-expertise-in-tax-policy-1556130",
    "confidence": 0.939,
    "first_seen_at": "2026-12-08T21:30:04Z",
+   "last_verified_at": "2026-12-31T06:20:50Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -1752,8 +2014,7 @@
    "start_term": "between March – September 2027",
    "start_date": null,
    "kind": "postdoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-31T06:20:50Z"
+   "sector": "academic"
   },
   {
    "id": 557,
@@ -1765,7 +2026,9 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": "2027-01-18T23:59:59Z",
-   "days_left": 18,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 17,
    "disciplines": [
     "Law and Economics",
     "Political Economy",
@@ -1778,6 +2041,7 @@
    "source_url": "https://lu.varbi.com/en/what:job/jobID:997507",
    "confidence": 0.95,
    "first_seen_at": "2026-12-08T07:15:05Z",
+   "last_verified_at": "2026-12-30T06:11:58Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -1793,8 +2057,7 @@
    "start_term": null,
    "start_date": null,
    "kind": "postdoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-30T06:11:58Z"
+   "sector": "academic"
   },
   {
    "id": 556,
@@ -1806,7 +2069,9 @@
    "is_remote": false,
    "duration_years": 4.0,
    "deadline": "2027-02-07T23:59:59Z",
-   "days_left": 38,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 37,
    "disciplines": [
     "Political Economy",
     "Quantitative Social Sciences",
@@ -1819,6 +2084,7 @@
    "source_url": "https://lu.varbi.com/en/what:job/jobID:999008",
    "confidence": 0.91,
    "first_seen_at": "2026-12-07T21:49:38Z",
+   "last_verified_at": "2026-12-30T06:11:58Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -1834,8 +2100,7 @@
    "start_term": "January 1, 2027",
    "start_date": "2027-01-01",
    "kind": "phd",
-   "sector": "academic",
-   "last_verified_at": "2026-12-30T06:11:58Z"
+   "sector": "academic"
   },
   {
    "id": 554,
@@ -1847,7 +2112,9 @@
    "is_remote": false,
    "duration_years": 1.0,
    "deadline": "2027-06-07T23:59:59Z",
-   "days_left": 158,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 157,
    "disciplines": [
     "Law and Economics"
    ],
@@ -1858,6 +2125,7 @@
    "source_url": "https://bit.ly/3VwqoYg",
    "confidence": 0.953,
    "first_seen_at": "2026-12-07T21:49:29Z",
+   "last_verified_at": "2026-12-30T06:11:58Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [
@@ -1878,8 +2146,7 @@
    "start_term": "August 1",
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-30T06:11:58Z"
+   "sector": "academic"
   },
   {
    "id": 553,
@@ -1891,7 +2158,9 @@
    "is_remote": false,
    "duration_years": 4.0,
    "deadline": "2027-02-07T23:59:59Z",
-   "days_left": 38,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 37,
    "disciplines": [
     "Quantitative Social Sciences"
    ],
@@ -1902,6 +2171,7 @@
    "source_url": "https://lu.varbi.com/en/what:job/jobID:999027",
    "confidence": 0.95,
    "first_seen_at": "2026-12-07T21:49:27Z",
+   "last_verified_at": "2026-12-30T06:11:58Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -1917,54 +2187,7 @@
    "start_term": "September 1, 2027",
    "start_date": "2027-09-01",
    "kind": "phd",
-   "sector": "academic",
-   "last_verified_at": "2026-12-30T06:11:58Z"
-  },
-  {
-   "id": 552,
-   "title": "Predoctoral Fellow",
-   "institution": "The University of Texas at Austin",
-   "principal_investigator": "Coibion",
-   "country": "UNITED STATES",
-   "city": "Austin",
-   "is_remote": false,
-   "duration_years": null,
-   "deadline": "2026-12-31T23:59:59Z",
-   "days_left": 0,
-   "disciplines": [
-    "Macroeconomics",
-    "Econometrics",
-    "Quantitative Social Sciences"
-   ],
-   "visa": "explicit",
-   "summary": "The University of Texas at Austin is hiring a full-time Predoctoral Fellow to work with the Empirical Macroeconomics Policy Center of Texas starting in mid-August 2027. The role is suited for candidates completing a bachelor’s or master’s degree with strong quantitative and empirical research experience.",
-   "language": "en",
-   "apply_url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478610&",
-   "source_url": "https://bit.ly/4Bo6DBv",
-   "confidence": 0.993,
-   "first_seen_at": "2026-12-07T21:49:26Z",
-   "deadline_note": null,
-   "visa_note": null,
-   "alternate_sources": [],
-   "salary_min": 70000.0,
-   "salary_max": 70000.0,
-   "salary_currency": "USD",
-   "salary_period": null,
-   "salary_raw": "$70,000",
-   "tools_required": [
-    "Stata",
-    "R",
-    "MATLAB",
-    "Python"
-   ],
-   "tools_preferred": [],
-   "min_degree": "bachelors",
-   "degree_note": null,
-   "start_term": "August 2027",
-   "start_date": "2027-08-01",
-   "kind": "predoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-30T06:11:58Z"
+   "sector": "academic"
   },
   {
    "id": 549,
@@ -1976,7 +2199,9 @@
    "is_remote": false,
    "duration_years": 4.0,
    "deadline": "2027-01-22T23:59:59Z",
-   "days_left": 22,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 21,
    "disciplines": [
     "Political Economy"
    ],
@@ -1987,6 +2212,7 @@
    "source_url": "https://web103.reachmee.com/ext/I005/1035/main?lang=UK&rmjob=41896&rmpage=job&site=7&validator=9b89bead79bb7258ad55c8d75228e5b7",
    "confidence": 0.98,
    "first_seen_at": "2026-12-04T20:46:16Z",
+   "last_verified_at": "2026-12-30T06:11:58Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -2002,8 +2228,7 @@
    "start_term": null,
    "start_date": null,
    "kind": "phd",
-   "sector": "academic",
-   "last_verified_at": "2026-12-30T06:11:58Z"
+   "sector": "academic"
   },
   {
    "id": 547,
@@ -2015,7 +2240,9 @@
    "is_remote": false,
    "duration_years": 4.0,
    "deadline": "2027-01-15T00:00:00Z",
-   "days_left": 15,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 14,
    "disciplines": [
     "Other"
    ],
@@ -2026,6 +2253,7 @@
    "source_url": "https://lu.varbi.com/en/what:job/jobID:989787",
    "confidence": 0.965,
    "first_seen_at": "2026-12-04T10:17:47Z",
+   "last_verified_at": "2027-01-01T12:51:17Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -2041,8 +2269,7 @@
    "start_term": "2027-09-01",
    "start_date": "2027-09-01",
    "kind": "phd",
-   "sector": "academic",
-   "last_verified_at": "2026-12-28T19:01:38Z"
+   "sector": "academic"
   },
   {
    "id": 546,
@@ -2054,6 +2281,8 @@
    "is_remote": false,
    "duration_years": 5.0,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Labor Economics",
@@ -2066,6 +2295,7 @@
    "source_url": "https://www.rfberlin.com/job/phd-27",
    "confidence": 0.931,
    "first_seen_at": "2026-12-04T09:34:07Z",
+   "last_verified_at": "2026-12-30T06:11:58Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -2081,8 +2311,7 @@
    "start_term": "2027",
    "start_date": null,
    "kind": "phd",
-   "sector": "academic",
-   "last_verified_at": "2026-12-30T06:11:58Z"
+   "sector": "academic"
   },
   {
    "id": 545,
@@ -2094,7 +2323,9 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-01-07T23:59:59Z",
-   "days_left": 7,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 6,
    "disciplines": [
     "Public Policy",
     "Law and Economics",
@@ -2107,6 +2338,7 @@
    "source_url": "https://lu.varbi.com/en/what:job/jobID:997539",
    "confidence": 0.91,
    "first_seen_at": "2026-12-04T09:30:19Z",
+   "last_verified_at": "2026-12-30T06:11:58Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -2122,8 +2354,7 @@
    "start_term": null,
    "start_date": null,
    "kind": "phd",
-   "sector": "academic",
-   "last_verified_at": "2026-12-30T06:11:58Z"
+   "sector": "academic"
   },
   {
    "id": 543,
@@ -2135,6 +2366,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Applied Microeconomics",
@@ -2148,6 +2381,7 @@
    "source_url": "https://bit.ly/4fi72ga",
    "confidence": 0.987,
    "first_seen_at": "2026-12-04T04:28:22Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -2175,6 +2409,8 @@
    "is_remote": false,
    "duration_years": 1.0,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Environmental and Energy Economics",
@@ -2188,6 +2424,7 @@
    "source_url": "https://egc.yale.edu/opportunities/postdoctoral-associate-energy-and-environmental-markets",
    "confidence": 0.953,
    "first_seen_at": "2026-12-04T04:28:01Z",
+   "last_verified_at": "2026-12-29T22:07:19Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -2203,8 +2440,7 @@
    "start_term": "2027-2028 academic year",
    "start_date": null,
    "kind": "postdoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-29T22:07:19Z"
+   "sector": "academic"
   },
   {
    "id": 541,
@@ -2216,6 +2452,8 @@
    "is_remote": false,
    "duration_years": 1.0,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Development Economics",
@@ -2228,6 +2466,7 @@
    "source_url": "https://egc.yale.edu/opportunities/postdoctoral-associate-gender",
    "confidence": 0.953,
    "first_seen_at": "2026-12-04T04:27:44Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -2255,7 +2494,9 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-01-31T00:00:00Z",
-   "days_left": 31,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 30,
    "disciplines": [
     "Business and Management"
    ],
@@ -2266,6 +2507,7 @@
    "source_url": "https://www.academics.de/jobs/wissenschaftliche-mitarbeiter-innen-doktorand-innen-am-institut-fuer-unternehmertum-technische-universitaet-hamburg-tuhh-1112951",
    "confidence": 0.937,
    "first_seen_at": "2026-12-03T11:44:03Z",
+   "last_verified_at": "2027-01-01T12:51:17Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -2281,8 +2523,7 @@
    "start_term": null,
    "start_date": null,
    "kind": "phd",
-   "sector": "academic",
-   "last_verified_at": "2026-12-29T12:27:50Z"
+   "sector": "academic"
   },
   {
    "id": 535,
@@ -2294,6 +2535,8 @@
    "is_remote": false,
    "duration_years": 1.0,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Quantitative Social Sciences",
@@ -2306,6 +2549,7 @@
    "source_url": "https://bit.ly/4zS7EjR",
    "confidence": 0.977,
    "first_seen_at": "2026-12-03T02:31:09Z",
+   "last_verified_at": "2027-01-01T12:51:17Z",
    "deadline_note": null,
    "visa_note": "No sponsorship / citizenship restriction (“unable to provide visa”)",
    "alternate_sources": [
@@ -2327,8 +2571,7 @@
    "start_term": "Immediate",
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-29T12:27:50Z"
+   "sector": "academic"
   },
   {
    "id": 534,
@@ -2340,7 +2583,9 @@
    "is_remote": false,
    "duration_years": 3.5,
    "deadline": "2027-01-31T23:59:00Z",
-   "days_left": 31,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 30,
    "disciplines": [
     "Political Economy",
     "Quantitative Social Sciences",
@@ -2353,6 +2598,7 @@
    "source_url": "https://workwithus.warwick.ac.uk/job/COVENTRY-Research-Fellow-CV4-7AL/1462609633",
    "confidence": 0.972,
    "first_seen_at": "2026-12-02T14:00:07Z",
+   "last_verified_at": "2026-12-31T06:20:50Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -2368,8 +2614,7 @@
    "start_term": "1 August 2027",
    "start_date": "2027-08-01",
    "kind": "research",
-   "sector": "academic",
-   "last_verified_at": "2026-12-31T06:20:50Z"
+   "sector": "academic"
   },
   {
    "id": 533,
@@ -2381,7 +2626,9 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-01-06T23:59:59Z",
-   "days_left": 6,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 5,
    "disciplines": [
     "Labor Economics",
     "Environmental and Energy Economics",
@@ -2394,6 +2641,7 @@
    "source_url": "https://jobs.wu.ac.at/Research-and-Teaching-Associate-eng-j2977.html",
    "confidence": 0.887,
    "first_seen_at": "2026-12-02T13:55:10Z",
+   "last_verified_at": "2026-12-31T06:20:50Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -2411,55 +2659,7 @@
    "start_term": null,
    "start_date": null,
    "kind": "research",
-   "sector": "academic",
-   "last_verified_at": "2026-12-31T06:20:50Z"
-  },
-  {
-   "id": 530,
-   "title": "Research Specialist (Pre-Doctoral Fellow)",
-   "institution": "Northwestern University",
-   "principal_investigator": "Chika O. Okafor",
-   "country": "United States",
-   "city": "Chicago",
-   "is_remote": false,
-   "duration_years": 2.0,
-   "deadline": "2026-12-31T23:59:59Z",
-   "days_left": 0,
-   "disciplines": [
-    "Econometrics",
-    "Public Policy",
-    "Political Economy"
-   ],
-   "visa": "unknown",
-   "summary": "The position is a full-time pre-doctoral research fellowship (Pre-Doctoral Fellow) in economics, public policy, or related fields, with up to 2 years duration and on-site research in Chicago. It suits people preparing for doctoral study in economics, public policy, or related fields.",
-   "language": "en",
-   "apply_url": "https://drchikaokafor.com/predoc",
-   "source_url": "https://bit.ly/4Apqgck",
-   "confidence": 0.985,
-   "first_seen_at": "2026-12-02T07:03:03Z",
-   "deadline_note": null,
-   "visa_note": null,
-   "alternate_sources": [
-    "https://bit.ly/4Apqgck"
-   ],
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_period": null,
-   "salary_raw": "Competitive",
-   "tools_required": [
-    "R",
-    "Stata",
-    "Python"
-   ],
-   "tools_preferred": [],
-   "min_degree": "bachelors",
-   "degree_note": null,
-   "start_term": "September 2027",
-   "start_date": "2027-09-01",
-   "kind": "predoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-30T16:15:54Z"
+   "sector": "academic"
   },
   {
    "id": 529,
@@ -2471,7 +2671,9 @@
    "is_remote": false,
    "duration_years": 4.0,
    "deadline": "2027-02-28T23:59:59Z",
-   "days_left": 59,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 58,
    "disciplines": [
     "Public Policy",
     "Quantitative Social Sciences"
@@ -2483,6 +2685,7 @@
    "source_url": "https://lu.varbi.com/en/what:job/jobID:994380",
    "confidence": 0.924,
    "first_seen_at": "2026-12-01T15:58:15Z",
+   "last_verified_at": "2026-12-30T06:11:58Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -2498,8 +2701,7 @@
    "start_term": null,
    "start_date": null,
    "kind": "phd",
-   "sector": "academic",
-   "last_verified_at": "2026-12-30T06:11:58Z"
+   "sector": "academic"
   },
   {
    "id": 528,
@@ -2511,7 +2713,9 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-01-04T00:00:00Z",
-   "days_left": 4,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 3,
    "disciplines": [
     "Quantitative Social Sciences",
     "Behavioral/Experimental Economics"
@@ -2523,6 +2727,7 @@
    "source_url": "https://www.academics.de/jobs/wissenschaftliche-r-mitarbeiter-in-postdoc-mit-dem-schwerpunkt-digitale-verhaltensdaten-gesis-leibniz-institut-fuer-sozialwissenschaften-1112925",
    "confidence": 0.945,
    "first_seen_at": "2026-12-01T15:57:56Z",
+   "last_verified_at": "2026-12-30T06:11:58Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -2538,8 +2743,7 @@
    "start_term": "2026-12-01",
    "start_date": "2026-12-01",
    "kind": "postdoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-30T06:11:58Z"
+   "sector": "academic"
   },
   {
    "id": 525,
@@ -2551,6 +2755,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Law and Economics",
@@ -2563,6 +2769,7 @@
    "source_url": "https://www.jobs.ethz.ch/job/en/12400?mw_source=jobs_ethz",
    "confidence": 0.924,
    "first_seen_at": "2026-12-01T15:57:53Z",
+   "last_verified_at": "2026-12-30T06:11:58Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -2578,8 +2785,7 @@
    "start_term": "summer or fall of 2027",
    "start_date": null,
    "kind": "phd",
-   "sector": "academic",
-   "last_verified_at": "2026-12-30T06:11:58Z"
+   "sector": "academic"
   },
   {
    "id": 526,
@@ -2591,7 +2797,9 @@
    "is_remote": false,
    "duration_years": 3.0,
    "deadline": "2027-01-05T00:00:00Z",
-   "days_left": 5,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 4,
    "disciplines": [
     "Business and Management",
     "Quantitative Social Sciences"
@@ -2603,6 +2811,7 @@
    "source_url": "https://www.academics.de/jobs/wissenschaftliche-r-mitarbeiter-in-doktorand-in-mit-schwerpunkt-generative-ki-und-digital-business-friedrich-schiller-universitaet-jena-jena-1112912",
    "confidence": 0.924,
    "first_seen_at": "2026-12-01T15:57:53Z",
+   "last_verified_at": "2026-12-30T06:11:58Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -2622,8 +2831,7 @@
    "start_term": "As soon as possible",
    "start_date": null,
    "kind": "phd",
-   "sector": "academic",
-   "last_verified_at": "2026-12-30T06:11:58Z"
+   "sector": "academic"
   },
   {
    "id": 524,
@@ -2635,7 +2843,9 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-01-03T23:59:59Z",
-   "days_left": 3,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 2,
    "disciplines": [
     "Public Policy",
     "Environmental and Energy Economics",
@@ -2648,6 +2858,7 @@
    "source_url": "https://su.varbi.com/en/what:job/jobID:995520",
    "confidence": 0.95,
    "first_seen_at": "2026-12-01T15:57:46Z",
+   "last_verified_at": "2026-12-30T06:11:58Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -2663,48 +2874,7 @@
    "start_term": null,
    "start_date": null,
    "kind": "postdoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-30T06:11:58Z"
-  },
-  {
-   "id": 521,
-   "title": "Postdoc within project “Meer uren werkt!”",
-   "institution": "Utrecht University",
-   "principal_investigator": null,
-   "country": "Netherlands",
-   "city": "Utrecht",
-   "is_remote": false,
-   "duration_years": 1.0,
-   "deadline": "2026-12-31T23:59:59Z",
-   "days_left": 0,
-   "disciplines": [
-    "Labor Economics",
-    "Quantitative Social Sciences"
-   ],
-   "visa": "unknown",
-   "summary": "The position is a postdoctoral research role within the ‘Meer uren werkt!’ project at Utrecht University, focusing on the effectiveness of interventions to increase working hours for women employees with a migration background. Suitable candidates hold a PhD in sociology, psychology, organizational science or a related discipline, with expertise in migration, labour market research and mixed methods.",
-   "language": "en",
-   "apply_url": "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs/postdoc-within-project-meer-uren-werkt",
-   "source_url": "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs/postdoc-within-project-meer-uren-werkt",
-   "confidence": 0.939,
-   "first_seen_at": "2026-12-01T05:32:58Z",
-   "deadline_note": null,
-   "visa_note": null,
-   "alternate_sources": [],
-   "salary_min": 3706.0,
-   "salary_max": 3706.0,
-   "salary_currency": "EUR",
-   "salary_period": "month",
-   "salary_raw": "€3.706,- to €5.760,- per month (salary scale 10, CAO NU)",
-   "tools_required": [],
-   "tools_preferred": [],
-   "min_degree": "phd",
-   "degree_note": null,
-   "start_term": null,
-   "start_date": null,
-   "kind": "postdoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-30T06:11:58Z"
+   "sector": "academic"
   },
   {
    "id": 517,
@@ -2716,6 +2886,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Development Economics",
@@ -2728,6 +2900,7 @@
    "source_url": "https://www.povertyactionlab.org/careers/senior-research-associate-j-pal-global-job-105663",
    "confidence": 0.962,
    "first_seen_at": "2026-12-01T05:32:53Z",
+   "last_verified_at": "2026-12-30T06:11:58Z",
    "deadline_note": null,
    "visa_note": "No sponsorship / citizenship restriction (“does not sponsor visa”)",
    "alternate_sources": [],
@@ -2749,8 +2922,7 @@
    "start_term": "15 February 2027",
    "start_date": "2027-02-15",
    "kind": "predoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-30T06:11:58Z"
+   "sector": "academic"
   },
   {
    "id": 516,
@@ -2762,7 +2934,9 @@
    "is_remote": false,
    "duration_years": 4.0,
    "deadline": "2027-01-15T00:00:00Z",
-   "days_left": 15,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 14,
    "disciplines": [
     "Labor Economics",
     "Macroeconomics",
@@ -2775,6 +2949,7 @@
    "source_url": "https://uu.varbi.com/en/what:job/jobID:981833",
    "confidence": 0.965,
    "first_seen_at": "2026-12-01T05:32:47Z",
+   "last_verified_at": "2026-12-30T06:11:58Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -2790,8 +2965,7 @@
    "start_term": "16 August 2027",
    "start_date": "2027-08-16",
    "kind": "phd",
-   "sector": "academic",
-   "last_verified_at": "2026-12-30T06:11:58Z"
+   "sector": "academic"
   },
   {
    "id": 513,
@@ -2803,7 +2977,9 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-01-03T23:59:59Z",
-   "days_left": 3,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 2,
    "disciplines": [
     "Business and Management"
    ],
@@ -2814,6 +2990,7 @@
    "source_url": "https://www.academics.de/jobs/wissenschaftlicher-mitarbeiter-doktorand-m-w-d-mit-schwerpunkt-strategisches-management-technische-universitaet-muenchen-tum-1112900",
    "confidence": 0.924,
    "first_seen_at": "2026-11-30T21:20:21Z",
+   "last_verified_at": "2026-12-29T22:07:19Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -2829,8 +3006,7 @@
    "start_term": null,
    "start_date": null,
    "kind": "phd",
-   "sector": "academic",
-   "last_verified_at": "2026-12-29T22:07:19Z"
+   "sector": "academic"
   },
   {
    "id": 512,
@@ -2842,6 +3018,8 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Public Policy",
@@ -2855,6 +3033,7 @@
    "source_url": "https://www.povertyactionlab.org/careers/predoctoral-research-associate-j-pal-north-america-job-105667",
    "confidence": 0.924,
    "first_seen_at": "2026-11-30T21:19:47Z",
+   "last_verified_at": "2026-12-29T22:07:19Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -2870,8 +3049,7 @@
    "start_term": "2027-06-01",
    "start_date": "2027-06-01",
    "kind": "predoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-29T22:07:19Z"
+   "sector": "academic"
   },
   {
    "id": 511,
@@ -2883,6 +3061,8 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Law and Economics",
@@ -2895,6 +3075,7 @@
    "source_url": "https://www.jobs.ethz.ch/job/en/12399?mw_source=jobs_ethz",
    "confidence": 0.939,
    "first_seen_at": "2026-11-30T21:19:44Z",
+   "last_verified_at": "2026-12-29T22:07:19Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [
@@ -2912,8 +3093,7 @@
    "start_term": null,
    "start_date": null,
    "kind": "postdoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-29T22:07:19Z"
+   "sector": "academic"
   },
   {
    "id": 507,
@@ -2925,7 +3105,9 @@
    "is_remote": false,
    "duration_years": 4.0,
    "deadline": "2027-01-11T00:00:00Z",
-   "days_left": 11,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 10,
    "disciplines": [
     "Law and Economics"
    ],
@@ -2936,6 +3118,7 @@
    "source_url": "https://lu.varbi.com/en/what:job/jobID:990202",
    "confidence": 0.894,
    "first_seen_at": "2026-11-30T21:19:31Z",
+   "last_verified_at": "2026-12-29T22:07:19Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -2951,8 +3134,7 @@
    "start_term": null,
    "start_date": null,
    "kind": "phd",
-   "sector": "academic",
-   "last_verified_at": "2026-12-29T22:07:19Z"
+   "sector": "academic"
   },
   {
    "id": 508,
@@ -2964,7 +3146,9 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": "2027-01-31T00:00:00Z",
-   "days_left": 31,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 30,
    "disciplines": [
     "Public Policy",
     "Quantitative Social Sciences",
@@ -2977,6 +3161,7 @@
    "source_url": "https://su.varbi.com/en/what:job/jobID:995314",
    "confidence": 0.98,
    "first_seen_at": "2026-11-30T21:19:31Z",
+   "last_verified_at": "2026-12-29T22:07:19Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -2992,8 +3177,7 @@
    "start_term": "2027-04-01 or as per agreement",
    "start_date": null,
    "kind": "postdoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-29T22:07:19Z"
+   "sector": "academic"
   },
   {
    "id": 506,
@@ -3005,7 +3189,9 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-01-15T23:59:59Z",
-   "days_left": 15,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 14,
    "disciplines": [
     "Environmental and Energy Economics",
     "Public Policy",
@@ -3018,6 +3204,7 @@
    "source_url": "https://su.varbi.com/en/what:job/jobID:993826",
    "confidence": 0.962,
    "first_seen_at": "2026-11-30T08:02:32Z",
+   "last_verified_at": "2027-01-01T12:51:17Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -3033,8 +3220,7 @@
    "start_term": null,
    "start_date": null,
    "kind": "phd",
-   "sector": "academic",
-   "last_verified_at": "2026-12-29T12:27:50Z"
+   "sector": "academic"
   },
   {
    "id": 494,
@@ -3046,7 +3232,9 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": "2027-01-10T23:59:59Z",
-   "days_left": 10,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 9,
    "disciplines": [
     "Finance",
     "Behavioral/Experimental Economics"
@@ -3058,6 +3246,7 @@
    "source_url": "https://vacancies.maastrichtuniversity.nl/job/Maastricht-Postdoctoral-Researcher-in-Behavioral-and-Sustainable-Finance/1377839757",
    "confidence": 0.962,
    "first_seen_at": "2026-11-24T19:18:40Z",
+   "last_verified_at": "2026-12-30T06:11:58Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [
@@ -3075,8 +3264,7 @@
    "start_term": "September 1st 2027",
    "start_date": null,
    "kind": "postdoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-30T06:11:58Z"
+   "sector": "academic"
   },
   {
    "id": 488,
@@ -3088,7 +3276,9 @@
    "is_remote": false,
    "duration_years": 3.0,
    "deadline": "2027-01-31T22:59:59Z",
-   "days_left": 31,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 30,
    "disciplines": [
     "Macroeconomics",
     "Finance"
@@ -3100,6 +3290,7 @@
    "source_url": "https://jobs.esmt.berlin/de?id=f47b7c",
    "confidence": 0.972,
    "first_seen_at": "2026-11-24T19:18:14Z",
+   "last_verified_at": "2026-12-30T06:11:58Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -3115,8 +3306,7 @@
    "start_term": "July 2027",
    "start_date": "2027-07-01",
    "kind": "postdoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-30T06:11:58Z"
+   "sector": "academic"
   },
   {
    "id": 477,
@@ -3128,7 +3318,9 @@
    "is_remote": false,
    "duration_years": 3.0,
    "deadline": "2027-03-01T23:59:59Z",
-   "days_left": 60,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 59,
    "disciplines": [
     "Political Economy",
     "Applied Microeconomics",
@@ -3141,6 +3333,7 @@
    "source_url": "https://www.timeshighereducation.com/unijobs/listing/417981/post-doctoral-associate-in-the-division-of-social-science-economics-?LinkSource=PremiumListing",
    "confidence": 0.95,
    "first_seen_at": "2026-11-24T09:20:28Z",
+   "last_verified_at": "2026-12-29T22:07:19Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -3156,8 +3349,7 @@
    "start_term": "September 1st 2027",
    "start_date": "2027-09-01",
    "kind": "postdoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-29T22:07:19Z"
+   "sector": "academic"
   },
   {
    "id": 476,
@@ -3169,7 +3361,9 @@
    "is_remote": false,
    "duration_years": 1.0,
    "deadline": "2027-01-04T23:59:59Z",
-   "days_left": 4,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 3,
    "disciplines": [
     "Environmental and Energy Economics",
     "Business and Management"
@@ -3181,6 +3375,7 @@
    "source_url": "https://bit.ly/4AO2fLB",
    "confidence": 0.946,
    "first_seen_at": "2026-11-23T19:19:10Z",
+   "last_verified_at": "2027-01-01T12:51:17Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [
@@ -3201,8 +3396,7 @@
    "start_term": "on or soon after July 1, 2027",
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-29T12:27:50Z"
+   "sector": "academic"
   },
   {
    "id": 475,
@@ -3214,7 +3408,9 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": "2027-01-11T23:59:59Z",
-   "days_left": 11,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 10,
    "disciplines": [
     "Business and Management"
    ],
@@ -3225,6 +3421,7 @@
    "source_url": "https://liu.se/en/work-at-liu/vacancies/30310",
    "confidence": 0.965,
    "first_seen_at": "2026-11-23T16:21:34Z",
+   "last_verified_at": "2027-01-01T12:51:17Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -3240,8 +3437,7 @@
    "start_term": null,
    "start_date": null,
    "kind": "postdoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-29T12:27:50Z"
+   "sector": "academic"
   },
   {
    "id": 473,
@@ -3253,6 +3449,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Other"
@@ -3264,6 +3462,7 @@
    "source_url": "https://inomics.com/job/post-doctoral-research-associate-1555887",
    "confidence": 0.912,
    "first_seen_at": "2026-11-20T16:12:59Z",
+   "last_verified_at": "2027-01-01T12:51:17Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -3279,8 +3478,7 @@
    "start_term": null,
    "start_date": null,
    "kind": "postdoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-29T12:27:50Z"
+   "sector": "academic"
   },
   {
    "id": 472,
@@ -3292,7 +3490,9 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-01-11T23:59:59Z",
-   "days_left": 11,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 10,
    "disciplines": [
     "Business and Management"
    ],
@@ -3303,6 +3503,7 @@
    "source_url": "https://liu.se/en/work-at-liu/vacancies/30295",
    "confidence": 0.924,
    "first_seen_at": "2026-11-20T16:12:39Z",
+   "last_verified_at": "2027-01-01T12:51:17Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -3318,8 +3519,7 @@
    "start_term": null,
    "start_date": null,
    "kind": "phd",
-   "sector": "academic",
-   "last_verified_at": "2026-12-29T12:27:50Z"
+   "sector": "academic"
   },
   {
    "id": 471,
@@ -3331,7 +3531,9 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-01-03T23:59:00Z",
-   "days_left": 3,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 2,
    "disciplines": [
     "Finance"
    ],
@@ -3342,6 +3544,7 @@
    "source_url": "https://workwithus.warwick.ac.uk/job/COVENTRY-Research-Fellow-CV4-7AL/1458895833",
    "confidence": 0.972,
    "first_seen_at": "2026-11-19T20:06:22Z",
+   "last_verified_at": "2026-12-30T16:15:54Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -3357,8 +3560,7 @@
    "start_term": null,
    "start_date": null,
    "kind": "postdoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-30T16:15:54Z"
+   "sector": "academic"
   },
   {
    "id": 470,
@@ -3370,7 +3572,9 @@
    "is_remote": false,
    "duration_years": 3.0,
    "deadline": "2027-01-15T00:00:00Z",
-   "days_left": 15,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 14,
    "disciplines": [
     "Finance",
     "Environmental and Energy Economics"
@@ -3382,6 +3586,7 @@
    "source_url": "https://www.jobs.ac.uk/job/DTR651/funded-phd-studentships-at-portsmouth-2027-entry",
    "confidence": 0.972,
    "first_seen_at": "2026-11-19T12:58:16Z",
+   "last_verified_at": "2026-11-29T01:18:00Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -3397,8 +3602,7 @@
    "start_term": "2027",
    "start_date": null,
    "kind": "phd",
-   "sector": "academic",
-   "last_verified_at": "2026-11-29T01:18:00Z"
+   "sector": "academic"
   },
   {
    "id": 469,
@@ -3410,7 +3614,9 @@
    "is_remote": false,
    "duration_years": 3.0,
    "deadline": "2027-02-01T22:59:00Z",
-   "days_left": 32,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 31,
    "disciplines": [
     "Political Economy",
     "Quantitative Social Sciences"
@@ -3422,6 +3628,7 @@
    "source_url": "https://international.au.dk/about/profile/vacant-positions/job/two-three-year-postdoctoral-positions-in-the-erc-consolidator-grant-project-factres",
    "confidence": 0.972,
    "first_seen_at": "2026-11-19T12:57:40Z",
+   "last_verified_at": "2026-12-30T16:15:54Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -3437,8 +3644,7 @@
    "start_term": "1 August 2027",
    "start_date": "2027-08-01",
    "kind": "postdoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-30T16:15:54Z"
+   "sector": "academic"
   },
   {
    "id": 468,
@@ -3450,7 +3656,9 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": "2027-02-15T00:00:00Z",
-   "days_left": 46,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 45,
    "disciplines": [
     "Econometrics",
     "Labor Economics",
@@ -3463,6 +3671,7 @@
    "source_url": "https://www.timeshighereducation.com/unijobs/listing/417827/postdoctoral-researcher-in-urban-economics?LinkSource=PremiumListing",
    "confidence": 0.912,
    "first_seen_at": "2026-11-19T08:59:33Z",
+   "last_verified_at": "2026-12-30T16:15:54Z",
    "deadline_note": "Closing date 15 Feb 2027 View more categories View less categories Academic Discipline Economics & Econometrics , Business & Economics Job Type Academic Posts , Postdocs Contract Type Fixed Term Hours Full Time Apply on website Save job Click to add the job to your shortlist You need to sign in or create an account to save a job. Send job Job Details Aalto University is where science and art meet technology and business. We shape a sustainable future by making research breakthroughs in and across our disciplines, sparking the game changers of tomorrow and creating novel solutions to major global challenges. Our community is made up of 16 000 students and 5 200 employees, including 446 professors. Our campus is in Espoo, Greater Helsinki, Finland. Diversity is part of who we are, and we actively work to ensure our community’s diversity and inclusiveness. This is why we warmly encourage qualified candidates from all backgrounds to join our community. The Department of Economics at Aalto University School of Business is the leading research-oriented economics unit in Finland and focuses on theoretical and empirical microeconomics broadly defined. For more information about the Department, please visit: http://economics.aalto.fi/en/ We are now looking for a Postdoctoral Researcher in Urban Economics (2 years) Do you want to study how homeownership shapes local politics, neighbourhoods and housing supply, using exceptionally rich register data? We are now looking for a postdoctoral researcher to join the Research Council of Finland project “Societal Impacts of Homeownership” at the Department of Economics, Aalto University. The position is for two years, starting no later than September 2027. In this position you will have a chance to make an impact by producing research on how homeownership shapes local political behaviour and decision-making, and what this means for neighbourhood amenities and housing supply. We welcome applicants with experience in applied microeconomics broadly defined and prefer candidates with strengths in urban, housing or spatial economics. The project uses Finnish administrative registers that link residents, local politicians and elections to neighbourhoods and detailed housing outcomes. It is a collaboration between Aalto University and the VATT Institute for Economic Research within the Helsinki GSE urban economics community, which offers an active seminar environment, excellent data infrastructure and travel support. Alongside the project, you will have time and mentorship to develop your own research agenda. Your role and goals Carry out empirical research for the project using Finnish administrative register data on residents, local politicians, elections, neighbourhoods and housing outcomes Contribute to modelling work that informs policy-relevant counterfactuals Write papers with the project team and present them at seminars and conferences Pursue your own independent research projects, with dedicated time and support from the project team Teach one six-week course per academic year on quantitative methods in spatial economics or a related field Take part in graduate student supervision Your network and team The project is led by Tuukka Saarimaa (Aalto University), who will be your supervisor. The project team includes researchers at Aalto University and the VATT Institute for Economic Research. You will be an active member of the Helsinki GSE urban economics research group ( https://www.helsinkigse.fi/groups/urban-economics ). More broadly, you will join the Helsinki Graduate School of Economics ( https://www.helsinkigse.fi ), which brings together economists from Aalto University, the University of Helsinki and Hanken School of Economics, and collaborates close collaboration with economists across Finnish universities and research institutes. Teaching and supervision experience with a light teaching load of one six-week course per year. Culture that inspires and includes everyone. All our work is guided by the values of the university: responsibility, courage, and collaboration. We want to be an open community where equality and inclusion enable curiosity, innovation, collaboration and wellbeing. At the start of the postdoctoral career stage, the gross monthly salary is approximately 4 600 EUR/month. We value work-life balance and well-being in all aspects of life. The primary workplace is the Otaniemi campus in Espoo, next to Helsinki. Please note that Aalto expects employees to reside and work in Finland. Life on the revitalised campus is vibrant, featuring stunning architecture, tranquil nature, and a variety of cafes, restaurants and services, with excellent connections via the metro and the new fast tram line. Join us! To apply, please submit the following through our recruitment site (“Apply now!”) by 23:59 (EET) on 15 February 2027: Cover letter CV with a list of publications and working papers Job market paper Optionally, up to two additional papers Names and contact information of three referees* Please note : Immediately after submitting your application, you will receive a separate task in the system to provide referee details . In that task, please enter the names and contact information of three (3) referees. Once submitted, the system will automatically send each referee a request for a reference letter. Please submit all application materials in English. Aalto University’s employees should apply for the position via our internal HR system Workday (Internal Jobs) by using their existing Workday user account (not via the external webpage for open positions). If you are a student or visitor at Aalto University, please apply with your personal email address (not aalto.fi) via Aalto University open positions ( https://www.aalto.fi/en/careers-at-aalto ). For more information about the position, please contact Tuukka Saarimaa ( tuukka.saarimaa@aalto.fi ). For questions related to the recruitment process, please contact HR Partner Hanna Multisilta-Gagua ( hanna.multisilta-gagua@aalto.fi ). Applications will be reviewed on a rolling basis, so we encourage you to apply early.",
    "visa_note": null,
    "alternate_sources": [
@@ -3480,8 +3689,7 @@
    "start_term": "September 2027",
    "start_date": "2027-09-01",
    "kind": "postdoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-30T16:15:54Z"
+   "sector": "academic"
   },
   {
    "id": 467,
@@ -3493,7 +3701,9 @@
    "is_remote": false,
    "duration_years": 3.0,
    "deadline": "2027-01-31T21:59:00Z",
-   "days_left": 31,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 30,
    "disciplines": [
     "Environmental and Energy Economics"
    ],
@@ -3504,6 +3714,7 @@
    "source_url": "https://www.timeshighereducation.com/unijobs/listing/417825/postdoctoral-researcher-in-biodiversity-economics?LinkSource=PremiumListing",
    "confidence": 0.965,
    "first_seen_at": "2026-11-19T08:59:03Z",
+   "last_verified_at": "2026-12-30T16:15:54Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [
@@ -3521,8 +3732,7 @@
    "start_term": "Fall 2027",
    "start_date": null,
    "kind": "postdoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-30T16:15:54Z"
+   "sector": "academic"
   },
   {
    "id": 462,
@@ -3534,6 +3744,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Macroeconomics",
@@ -3546,6 +3758,7 @@
    "source_url": "https://www.linkedin.com/jobs/view/4491433967",
    "confidence": 0.83,
    "first_seen_at": "2026-11-18T07:16:52Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -3573,7 +3786,9 @@
    "is_remote": false,
    "duration_years": 1.0,
    "deadline": "2027-01-31T23:59:59Z",
-   "days_left": 31,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 30,
    "disciplines": [
     "Other"
    ],
@@ -3584,6 +3799,7 @@
    "source_url": "https://egc.yale.edu/opportunities/postdoctoral-associate-economic-history-program-1",
    "confidence": 0.98,
    "first_seen_at": "2026-11-17T23:33:14Z",
+   "last_verified_at": "2026-12-29T22:07:19Z",
    "deadline_note": "Employer lists January 31, 2027 (date only; exact time and time zone not stated). Stored as end-of-date UTC under the existing date-only convention, not a confirmed clock time.",
    "visa_note": null,
    "alternate_sources": [],
@@ -3599,8 +3815,7 @@
    "start_term": "2027-2028 academic year",
    "start_date": null,
    "kind": "postdoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-29T22:07:19Z"
+   "sector": "academic"
   },
   {
    "id": 458,
@@ -3612,7 +3827,9 @@
    "is_remote": false,
    "duration_years": 1.0,
    "deadline": "2027-01-31T23:59:59Z",
-   "days_left": 31,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 30,
    "disciplines": [
     "Industrial Organization",
     "International Trade",
@@ -3625,6 +3842,7 @@
    "source_url": "https://egc.yale.edu/opportunities/postdoctoral-associate-kuznets-markets-and-development",
    "confidence": 0.95,
    "first_seen_at": "2026-11-17T23:33:10Z",
+   "last_verified_at": "2026-12-29T22:07:19Z",
    "deadline_note": "Employer lists January 31, 2027 (date only; exact time and time zone not stated). Stored as end-of-date UTC under the existing date-only convention, not a confirmed clock time.",
    "visa_note": null,
    "alternate_sources": [],
@@ -3640,8 +3858,7 @@
    "start_term": "2027-2028 academic year",
    "start_date": null,
    "kind": "postdoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-29T22:07:19Z"
+   "sector": "academic"
   },
   {
    "id": 456,
@@ -3653,7 +3870,9 @@
    "is_remote": false,
    "duration_years": 1.0,
    "deadline": "2027-01-31T23:59:59Z",
-   "days_left": 31,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 30,
    "disciplines": [
     "Macroeconomics",
     "Development Economics"
@@ -3665,6 +3884,7 @@
    "source_url": "https://egc.yale.edu/opportunities/postdoctoral-associate-macro-development",
    "confidence": 0.98,
    "first_seen_at": "2026-11-17T23:32:54Z",
+   "last_verified_at": "2026-12-29T22:07:19Z",
    "deadline_note": "Employer lists January 31, 2027 (date only; exact time and time zone not stated). Stored as end-of-date UTC under the existing date-only convention, not a confirmed clock time.",
    "visa_note": null,
    "alternate_sources": [],
@@ -3680,8 +3900,7 @@
    "start_term": "2027-2028 academic year",
    "start_date": null,
    "kind": "postdoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-29T22:07:19Z"
+   "sector": "academic"
   },
   {
    "id": 454,
@@ -3693,6 +3912,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Applied Microeconomics",
@@ -3706,6 +3927,7 @@
    "source_url": "https://bit.ly/4fgCYRV",
    "confidence": 0.965,
    "first_seen_at": "2026-11-17T23:32:48Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [
@@ -3735,7 +3957,9 @@
    "is_remote": false,
    "duration_years": 1.5,
    "deadline": "2027-01-08T23:59:00Z",
-   "days_left": 8,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 7,
    "disciplines": [
     "Health Economics",
     "Development Economics",
@@ -3748,6 +3972,7 @@
    "source_url": "https://www.jobs.ac.uk/job/DTR311/research-officer-health-and-conflict-in-the-middle-east-and-north-africa",
    "confidence": 0.95,
    "first_seen_at": "2026-11-17T11:12:28Z",
+   "last_verified_at": "2026-11-30T08:04:08Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -3763,8 +3988,7 @@
    "start_term": null,
    "start_date": null,
    "kind": "research",
-   "sector": "academic",
-   "last_verified_at": "2026-11-30T08:04:08Z"
+   "sector": "academic"
   },
   {
    "id": 444,
@@ -3776,6 +4000,8 @@
    "is_remote": false,
    "duration_years": 1.25,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Finance",
@@ -3788,6 +4014,7 @@
    "source_url": "https://www.linkedin.com/jobs/view/4484763054",
    "confidence": 0.946,
    "first_seen_at": "2026-11-15T21:10:06Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -3819,6 +4046,8 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Environmental and Energy Economics",
@@ -3831,6 +4060,7 @@
    "source_url": "https://www.linkedin.com/jobs/view/4489497671",
    "confidence": 0.972,
    "first_seen_at": "2026-11-15T15:46:25Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": "Existing work authorisation may be required (“authorized to work in the United States”)",
    "alternate_sources": [],
@@ -3858,6 +4088,8 @@
    "is_remote": false,
    "duration_years": 1.0,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Public Policy",
@@ -3871,6 +4103,7 @@
    "source_url": "https://www.linkedin.com/jobs/view/4480714746",
    "confidence": 0.946,
    "first_seen_at": "2026-11-15T15:46:12Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -3901,6 +4134,8 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Environmental and Energy Economics",
@@ -3914,6 +4149,7 @@
    "source_url": "https://www.linkedin.com/jobs/view/4487777760",
    "confidence": 0.972,
    "first_seen_at": "2026-11-15T15:46:09Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": "Existing work authorisation may be required (“authorized to work in the United States”)",
    "alternate_sources": [],
@@ -3941,7 +4177,9 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": "2027-01-11T00:00:00Z",
-   "days_left": 11,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 10,
    "disciplines": [
     "Public Policy",
     "Political Economy"
@@ -3953,6 +4191,7 @@
    "source_url": "https://web103.reachmee.com/ext/I005/1035/main?lang=UK&rmjob=41981&rmpage=job&site=7&validator=9b89bead79bb7258ad55c8d75228e5b7",
    "confidence": 0.931,
    "first_seen_at": "2026-11-14T00:57:28Z",
+   "last_verified_at": "2026-12-31T06:20:50Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -3968,8 +4207,55 @@
    "start_term": null,
    "start_date": null,
    "kind": "postdoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-31T06:20:50Z"
+   "sector": "academic"
+  },
+  {
+   "id": 430,
+   "title": "Research Analyst I",
+   "institution": "Duke University",
+   "principal_investigator": "Jonathan Zhang; Sydney Costantini",
+   "country": "United States",
+   "city": "Durham",
+   "is_remote": false,
+   "duration_years": 1.0,
+   "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": null,
+   "disciplines": [
+    "Econometrics",
+    "Labor Economics",
+    "Health Economics"
+   ],
+   "visa": "not_offered",
+   "summary": "Current Employees Duke & Durham Featured Jobs Human Resources Connect With Us View Profile Current Employees Duke & Durham Featured Jobs Human Resources Connect With Us View Profile View Profile External Applicants Current Duke Employees Duke Health Careers Connect With Us Select how often (in days) to receive an alert: Create Alert Apply now » Research Analyst I Work Arrangement: On-Site Requisition Number: 277033 Regular or Temporary: Regular Location: Durham, NC, US, 27710 Personnel Area: UNIVERSITY Date: Dec 12, 2026 Duke University: Duke University was created in...",
+   "language": "en",
+   "apply_url": "https://careers.duke.edu/job/Durham-Research-Analyst-I-NC-27710/1450534300",
+   "source_url": "https://careers.duke.edu/job/Durham-Research-Analyst-I-NC-27710/1450534300",
+   "confidence": 0.887,
+   "first_seen_at": "2026-11-14T00:56:33Z",
+   "last_verified_at": "2026-12-31T06:20:50Z",
+   "deadline_note": null,
+   "visa_note": "No sponsorship / citizenship restriction (“sponsorship is not available”)",
+   "alternate_sources": [],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "salary_raw": null,
+   "tools_required": [
+    "Python",
+    "Stata",
+    "SQL",
+    "R"
+   ],
+   "tools_preferred": [],
+   "min_degree": "bachelors",
+   "degree_note": "undergraduate",
+   "start_term": "Summer 2027",
+   "start_date": null,
+   "kind": "predoc",
+   "sector": "academic"
   },
   {
    "id": 429,
@@ -3981,6 +4267,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Health Economics",
@@ -3993,6 +4281,7 @@
    "source_url": "https://www.linkedin.com/jobs/view/4490353615",
    "confidence": 0.83,
    "first_seen_at": "2026-11-13T11:01:26Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -4020,6 +4309,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Public Policy",
@@ -4032,6 +4323,7 @@
    "source_url": "https://www.linkedin.com/jobs/view/4485885846",
    "confidence": 0.924,
    "first_seen_at": "2026-11-13T01:10:23Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -4062,6 +4354,8 @@
    "is_remote": false,
    "duration_years": 1.0,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Macroeconomics",
@@ -4074,6 +4368,7 @@
    "source_url": "https://www.linkedin.com/jobs/view/4487865057",
    "confidence": 0.884,
    "first_seen_at": "2026-11-13T01:10:14Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -4101,6 +4396,8 @@
    "is_remote": false,
    "duration_years": 1.0,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Macroeconomics",
@@ -4113,6 +4410,7 @@
    "source_url": "https://www.linkedin.com/jobs/view/4487851591",
    "confidence": 0.98,
    "first_seen_at": "2026-11-13T01:10:06Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -4140,6 +4438,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Behavioral/Experimental Economics",
@@ -4153,6 +4453,7 @@
    "source_url": "https://www.mpg.de/27088031/postdoctoral-researcher-position-short-term-mindsets-and-crime",
    "confidence": 0.91,
    "first_seen_at": "2026-11-12T16:53:36Z",
+   "last_verified_at": "2026-12-30T16:15:54Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -4168,8 +4469,7 @@
    "start_term": null,
    "start_date": null,
    "kind": "postdoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-30T16:15:54Z"
+   "sector": "academic"
   },
   {
    "id": 414,
@@ -4181,6 +4481,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Econometrics",
@@ -4194,6 +4496,7 @@
    "source_url": "https://bit.ly/4ANaFTJ",
    "confidence": 0.924,
    "first_seen_at": "2026-11-12T07:13:26Z",
+   "last_verified_at": "2026-12-30T06:11:58Z",
    "deadline_note": "Ongoing Deadline",
    "visa_note": null,
    "alternate_sources": [
@@ -4219,8 +4522,7 @@
    "start_term": null,
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-30T06:11:58Z"
+   "sector": "academic"
   },
   {
    "id": 413,
@@ -4232,6 +4534,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Econometrics",
@@ -4244,6 +4548,7 @@
    "source_url": "https://bit.ly/4iOh21s",
    "confidence": 0.909,
    "first_seen_at": "2026-11-12T07:05:41Z",
+   "last_verified_at": "2026-12-30T06:11:58Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -4264,8 +4569,7 @@
    "start_term": "2027-07-01",
    "start_date": "2027-07-01",
    "kind": "predoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-30T06:11:58Z"
+   "sector": "academic"
   },
   {
    "id": 412,
@@ -4277,6 +4581,8 @@
    "is_remote": false,
    "duration_years": 1.0,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Econometrics",
@@ -4290,6 +4596,7 @@
    "source_url": "https://bit.ly/4jck9Sf",
    "confidence": 0.924,
    "first_seen_at": "2026-11-12T07:05:29Z",
+   "last_verified_at": "2026-12-30T06:11:58Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -4309,8 +4616,7 @@
    "start_term": "2027-07-01",
    "start_date": "2027-07-01",
    "kind": "predoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-30T06:11:58Z"
+   "sector": "academic"
   },
   {
    "id": 411,
@@ -4322,6 +4628,8 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Macroeconomics",
@@ -4335,6 +4643,7 @@
    "source_url": "https://bit.ly/4exSHf8",
    "confidence": 0.953,
    "first_seen_at": "2026-11-12T07:05:23Z",
+   "last_verified_at": "2026-12-30T06:11:58Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -4358,8 +4667,7 @@
    "start_term": "Summer 2027",
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-30T06:11:58Z"
+   "sector": "academic"
   },
   {
    "id": 408,
@@ -4371,6 +4679,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Environmental and Energy Economics"
@@ -4382,6 +4692,7 @@
    "source_url": "https://www.linkedin.com/jobs/view/4483051392",
    "confidence": 0.83,
    "first_seen_at": "2026-11-10T21:51:53Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -4409,7 +4720,9 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": "2027-01-04T23:59:59Z",
-   "days_left": 4,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 3,
    "disciplines": [
     "Political Economy",
     "Behavioral/Experimental Economics"
@@ -4421,6 +4734,7 @@
    "source_url": "https://web103.reachmee.com/ext/I005/1035/main?lang=UK&rmjob=41928&rmpage=job&site=7&validator=9b89bead79bb7258ad55c8d75228e5b7",
    "confidence": 0.924,
    "first_seen_at": "2026-11-10T12:35:14Z",
+   "last_verified_at": "2026-12-31T06:20:50Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -4436,8 +4750,7 @@
    "start_term": null,
    "start_date": null,
    "kind": "postdoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-31T06:20:50Z"
+   "sector": "academic"
   },
   {
    "id": 403,
@@ -4449,6 +4762,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Labor Economics",
@@ -4462,6 +4777,7 @@
    "source_url": "https://bit.ly/4C04ywH",
    "confidence": 0.91,
    "first_seen_at": "2026-11-10T02:44:57Z",
+   "last_verified_at": "2026-12-05T07:42:28Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -4477,8 +4793,7 @@
    "start_term": null,
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-05T07:42:28Z"
+   "sector": "academic"
   },
   {
    "id": 396,
@@ -4490,6 +4805,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Health Economics"
@@ -4501,6 +4818,7 @@
    "source_url": "https://www.linkedin.com/jobs/view/4479729817",
    "confidence": 0.724,
    "first_seen_at": "2026-11-08T20:31:01Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -4528,6 +4846,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Environmental and Energy Economics"
@@ -4539,6 +4859,7 @@
    "source_url": "https://www.linkedin.com/jobs/view/4480697553",
    "confidence": 0.83,
    "first_seen_at": "2026-11-08T20:30:55Z",
+   "last_verified_at": "2026-12-30T06:11:58Z",
    "deadline_note": "Open until filled, as stated in the official vacancy advert.",
    "visa_note": null,
    "alternate_sources": [
@@ -4583,8 +4904,7 @@
     "verified_at": "2026-12-03T17:10:23Z"
    },
    "kind": "phd",
-   "sector": "academic",
-   "last_verified_at": "2026-12-30T06:11:58Z"
+   "sector": "academic"
   },
   {
    "id": 393,
@@ -4596,6 +4916,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Quantitative Social Sciences"
@@ -4607,6 +4929,7 @@
    "source_url": "https://www.linkedin.com/jobs/view/4474351420",
    "confidence": 0.729,
    "first_seen_at": "2026-11-08T20:30:48Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -4634,6 +4957,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Business and Management",
@@ -4647,6 +4972,7 @@
    "source_url": "https://www.linkedin.com/jobs/view/4478237125",
    "confidence": 0.88,
    "first_seen_at": "2026-11-08T20:30:46Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -4674,7 +5000,9 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-05-06T23:59:59Z",
-   "days_left": 126,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 125,
    "disciplines": [
     "Business and Management",
     "Quantitative Social Sciences"
@@ -4686,6 +5014,7 @@
    "source_url": "https://uchicago.wd5.myworkdayjobs.com/External/job/Charles-M-Harper-Center/Academic-and-Research-Specialist_JR35799",
    "confidence": 0.874,
    "first_seen_at": "2026-11-07T05:53:03Z",
+   "last_verified_at": "2026-12-31T06:20:50Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -4701,8 +5030,7 @@
    "start_term": null,
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-31T06:20:50Z"
+   "sector": "academic"
   },
   {
    "id": 386,
@@ -4714,6 +5042,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Environmental and Energy Economics",
@@ -4726,6 +5056,7 @@
    "source_url": "https://www.linkedin.com/jobs/view/4487554733",
    "confidence": 0.7,
    "first_seen_at": "2026-11-06T16:03:14Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -4753,6 +5084,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Applied Microeconomics",
@@ -4766,6 +5099,7 @@
    "source_url": "https://www.linkedin.com/jobs/view/4456349618",
    "confidence": 0.845,
    "first_seen_at": "2026-11-06T16:00:44Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -4796,6 +5130,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Business and Management",
@@ -4808,6 +5144,7 @@
    "source_url": "https://www.linkedin.com/jobs/view/4475414457",
    "confidence": 0.917,
    "first_seen_at": "2026-11-06T15:59:58Z",
+   "last_verified_at": "2026-12-30T06:11:58Z",
    "deadline_note": null,
    "visa_note": "No sponsorship / citizenship restriction (“unable to provide visa”)",
    "alternate_sources": [],
@@ -4823,8 +5160,7 @@
    "start_term": null,
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-30T06:11:58Z"
+   "sector": "academic"
   },
   {
    "id": 379,
@@ -4836,6 +5172,8 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Applied Microeconomics",
@@ -4849,6 +5187,7 @@
    "source_url": "https://www.linkedin.com/jobs/view/4458540402",
    "confidence": 1.0,
    "first_seen_at": "2026-11-06T06:37:43Z",
+   "last_verified_at": null,
    "deadline_note": "Employer requisition R-0000033063 states rolling review until all roles are filled.",
    "visa_note": null,
    "alternate_sources": [],
@@ -4881,6 +5220,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Other"
@@ -4892,6 +5233,7 @@
    "source_url": "https://www.linkedin.com/jobs/view/4474509595",
    "confidence": 0.939,
    "first_seen_at": "2026-11-06T06:33:46Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -4922,6 +5264,8 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Applied Microeconomics",
@@ -4934,6 +5278,7 @@
    "source_url": "https://www.linkedin.com/jobs/view/4480580819",
    "confidence": 0.985,
    "first_seen_at": "2026-11-06T06:33:40Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -4965,6 +5310,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Business and Management"
@@ -4976,6 +5323,7 @@
    "source_url": "https://www.linkedin.com/jobs/view/4479187876",
    "confidence": 0.95,
    "first_seen_at": "2026-11-06T06:33:33Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -5003,6 +5351,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "International Trade",
@@ -5016,6 +5366,7 @@
    "source_url": "https://www.linkedin.com/jobs/view/4470510122",
    "confidence": 0.878,
    "first_seen_at": "2026-11-06T06:33:30Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -5043,6 +5394,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Political Economy"
@@ -5054,6 +5407,7 @@
    "source_url": "https://www.linkedin.com/jobs/view/4482566513",
    "confidence": 0.847,
    "first_seen_at": "2026-11-06T06:33:10Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -5084,6 +5438,8 @@
    "is_remote": false,
    "duration_years": 3.0,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Public Policy",
@@ -5096,6 +5452,7 @@
    "source_url": "https://www.linkedin.com/jobs/view/4485593855",
    "confidence": 0.917,
    "first_seen_at": "2026-11-05T22:05:28Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -5123,6 +5480,8 @@
    "is_remote": false,
    "duration_years": 4.0,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Business and Management"
@@ -5134,6 +5493,7 @@
    "source_url": "https://www.linkedin.com/jobs/view/4483063349",
    "confidence": 0.939,
    "first_seen_at": "2026-11-05T22:05:06Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -5161,6 +5521,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Business and Management"
@@ -5172,6 +5534,7 @@
    "source_url": "https://www.linkedin.com/jobs/view/4479185869",
    "confidence": 0.95,
    "first_seen_at": "2026-11-05T22:05:00Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -5199,6 +5562,8 @@
    "is_remote": false,
    "duration_years": 3.0,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Health Economics",
@@ -5211,6 +5576,7 @@
    "source_url": "https://www.linkedin.com/jobs/view/4474401835",
    "confidence": 0.939,
    "first_seen_at": "2026-11-03T11:36:29Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -5238,6 +5604,8 @@
    "is_remote": false,
    "duration_years": 1.92,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Environmental and Energy Economics",
@@ -5251,6 +5619,7 @@
    "source_url": "https://www.linkedin.com/jobs/view/4475243295",
    "confidence": 0.939,
    "first_seen_at": "2026-11-03T11:36:13Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -5278,6 +5647,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Development Economics",
@@ -5291,6 +5662,7 @@
    "source_url": "https://www.linkedin.com/jobs/view/4485750895",
    "confidence": 0.91,
    "first_seen_at": "2026-11-03T11:36:01Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [
@@ -5320,6 +5692,8 @@
    "is_remote": false,
    "duration_years": 1.0,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Applied Microeconomics",
@@ -5333,6 +5707,7 @@
    "source_url": "https://www.linkedin.com/jobs/view/4483121575",
    "confidence": 0.962,
    "first_seen_at": "2026-11-03T11:35:53Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -5364,6 +5739,8 @@
    "is_remote": false,
    "duration_years": 1.0,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Public Policy",
@@ -5377,6 +5754,7 @@
    "source_url": "https://www.linkedin.com/jobs/view/4480666994",
    "confidence": 0.91,
    "first_seen_at": "2026-11-03T11:35:52Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -5404,6 +5782,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Health Economics",
@@ -5416,6 +5796,7 @@
    "source_url": "https://www.linkedin.com/jobs/view/4477670385",
    "confidence": 0.953,
    "first_seen_at": "2026-11-03T11:35:51Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -5443,6 +5824,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Macroeconomics",
@@ -5455,6 +5838,7 @@
    "source_url": "https://www.linkedin.com/jobs/view/4483116680",
    "confidence": 0.924,
    "first_seen_at": "2026-11-01T05:55:45Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": "Existing work authorisation may be required (“authorized to work in the United States”)",
    "alternate_sources": [],
@@ -5485,6 +5869,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Other"
@@ -5496,6 +5882,7 @@
    "source_url": "https://www.linkedin.com/jobs/view/4484752270",
    "confidence": 0.845,
    "first_seen_at": "2026-11-01T05:55:38Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -5529,6 +5916,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Public Policy",
@@ -5542,6 +5931,7 @@
    "source_url": "https://www.linkedin.com/jobs/view/4482245948",
    "confidence": 0.931,
    "first_seen_at": "2026-11-01T05:55:31Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [
@@ -5575,6 +5965,8 @@
    "is_remote": false,
    "duration_years": 3.0,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Public Policy",
@@ -5588,6 +5980,7 @@
    "source_url": "https://www.linkedin.com/jobs/view/4483945899",
    "confidence": 0.91,
    "first_seen_at": "2026-10-31T23:26:10Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -5615,6 +6008,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Environmental and Energy Economics",
@@ -5627,6 +6022,7 @@
    "source_url": "https://upenn.wd1.myworkdayjobs.com/Wharton/job/Dinan-Hall/Research-Analyst--Wharton-Leadership-Pillar_JR00125317",
    "confidence": 0.874,
    "first_seen_at": "2026-10-29T21:15:02Z",
+   "last_verified_at": "2026-12-16T14:35:52Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -5642,8 +6038,7 @@
    "start_term": null,
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-16T14:35:52Z"
+   "sector": "academic"
   },
   {
    "id": 308,
@@ -5655,6 +6050,8 @@
    "is_remote": false,
    "duration_years": 0.19,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Econometrics",
@@ -5668,6 +6065,7 @@
    "source_url": "https://brandeis.wd5.myworkdayjobs.com/Jobs/job/Brandeis---Waltham-Campus/Temporary-Research-Assistant---School-of-Business-and-Economics--2026_R0013392-1",
    "confidence": 0.837,
    "first_seen_at": "2026-10-29T21:10:09Z",
+   "last_verified_at": "2027-01-01T12:51:17Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -5683,8 +6081,7 @@
    "start_term": null,
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-29T12:27:50Z"
+   "sector": "academic"
   },
   {
    "id": 305,
@@ -5696,6 +6093,8 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Applied Microeconomics",
@@ -5709,6 +6108,7 @@
    "source_url": "https://upenn.wd1.myworkdayjobs.com/Wharton/job/Dinan-Hall---3rd-Floor/Pre-Doctoral-Research-Specialist_JR00128503",
    "confidence": 0.946,
    "first_seen_at": "2026-10-29T21:09:32Z",
+   "last_verified_at": "2027-01-01T12:51:17Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -5727,8 +6127,7 @@
    "start_term": null,
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-29T12:27:50Z"
+   "sector": "academic"
   },
   {
    "id": 304,
@@ -5740,6 +6139,8 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Applied Microeconomics",
@@ -5753,6 +6154,7 @@
    "source_url": "https://upenn.wd1.myworkdayjobs.com/Wharton/job/Dinan-Hall---4th-Floor/Pre-Doctoral-Research-Specialist--Real-Estate-Center-_JR00124462",
    "confidence": 0.953,
    "first_seen_at": "2026-10-29T21:09:24Z",
+   "last_verified_at": "2027-01-01T12:51:17Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -5768,8 +6170,7 @@
    "start_term": "July 1, 2027",
    "start_date": "2027-07-01",
    "kind": "predoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-29T12:27:50Z"
+   "sector": "academic"
   },
   {
    "id": 303,
@@ -5781,6 +6182,8 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Behavioral/Experimental Economics"
@@ -5792,6 +6195,7 @@
    "source_url": "https://upenn.wd1.myworkdayjobs.com/Wharton/job/Solomon-Lab-Psychology---Floor-D/Pre-Doctoral-Research-Specialist--Behavior-Change-for-Good_JR00127291",
    "confidence": 0.924,
    "first_seen_at": "2026-10-29T21:09:23Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -5822,6 +6226,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Public Policy",
@@ -5835,6 +6241,7 @@
    "source_url": "https://urban.wd115.myworkdayjobs.com/Urban-Careers/job/The-Urban-Institute-DC/Research-Assistant---Quantitative--Health--Income--and-Benefits-Policy-Division-_R-801655",
    "confidence": 0.985,
    "first_seen_at": "2026-10-29T21:09:14Z",
+   "last_verified_at": "2027-01-01T12:51:17Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -5853,8 +6260,7 @@
    "start_term": "early 2027",
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-29T12:27:50Z"
+   "sector": "academic"
   },
   {
    "id": 299,
@@ -5866,6 +6272,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Econometrics"
@@ -5877,6 +6285,7 @@
    "source_url": "https://rb.wd5.myworkdayjobs.com/FRS/job/Philadelphia-PA/Research-Assistant-Sr-Research-Assistant_R-0000033792",
    "confidence": 0.962,
    "first_seen_at": "2026-10-29T21:08:57Z",
+   "last_verified_at": "2027-01-01T12:51:17Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [
@@ -5899,8 +6308,7 @@
    "start_term": "Summer 2027",
    "start_date": null,
    "kind": "predoc",
-   "sector": "institutional",
-   "last_verified_at": "2026-12-29T12:27:50Z"
+   "sector": "institutional"
   },
   {
    "id": 298,
@@ -5912,6 +6320,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Development Economics"
@@ -5923,6 +6333,7 @@
    "source_url": "https://egc.yale.edu/opportunities/development-economics-research-fellow-2",
    "confidence": 0.953,
    "first_seen_at": "2026-10-29T21:08:56Z",
+   "last_verified_at": "2027-01-01T12:51:17Z",
    "deadline_note": "Yale EGC states applications are accepted and reviewed on a rolling basis; no fixed cutoff stated.",
    "visa_note": null,
    "alternate_sources": [],
@@ -5940,8 +6351,7 @@
    "start_term": null,
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-29T12:27:50Z"
+   "sector": "academic"
   },
   {
    "id": 297,
@@ -5953,6 +6363,8 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Behavioral/Experimental Economics",
@@ -5965,6 +6377,7 @@
    "source_url": "https://upenn.wd1.myworkdayjobs.com/Wharton/job/Solomon-Lab-Psychology/Pre-Doctoral-Research-Specialist_JR00127654-1",
    "confidence": 0.946,
    "first_seen_at": "2026-10-29T21:08:53Z",
+   "last_verified_at": "2026-12-23T00:30:10Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -5980,8 +6393,7 @@
    "start_term": "June 2, 2027",
    "start_date": "2027-06-02",
    "kind": "predoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-23T00:30:10Z"
+   "sector": "academic"
   },
   {
    "id": 296,
@@ -5993,6 +6405,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Behavioral/Experimental Economics",
@@ -6005,6 +6419,7 @@
    "source_url": "https://egc.yale.edu/opportunities/development-and-experimental-economics-research-fellow-1",
    "confidence": 0.887,
    "first_seen_at": "2026-10-29T21:08:47Z",
+   "last_verified_at": "2027-01-01T12:51:17Z",
    "deadline_note": "Yale EGC states applications are accepted and reviewed on a rolling basis; no fixed cutoff stated.",
    "visa_note": null,
    "alternate_sources": [],
@@ -6022,8 +6437,7 @@
    "start_term": null,
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-29T12:27:50Z"
+   "sector": "academic"
   },
   {
    "id": 292,
@@ -6035,6 +6449,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Other"
@@ -6046,6 +6462,7 @@
    "source_url": "https://siepr.stanford.edu/programs/siepr-predoctoral-research-fellows-program",
    "confidence": 0.864,
    "first_seen_at": "2026-10-29T15:03:20Z",
+   "last_verified_at": "2026-12-31T06:20:50Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -6061,8 +6478,7 @@
    "start_term": null,
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-31T06:20:50Z"
+   "sector": "academic"
   },
   {
    "id": 291,
@@ -6074,6 +6490,8 @@
    "is_remote": false,
    "duration_years": 3.0,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Public Policy",
@@ -6086,6 +6504,7 @@
    "source_url": "https://www.linkedin.com/jobs/view/4481871120",
    "confidence": 0.931,
    "first_seen_at": "2026-10-29T15:02:16Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -6113,7 +6532,9 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-01-04T00:00:00Z",
-   "days_left": 4,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 3,
    "disciplines": [
     "Public Policy"
    ],
@@ -6124,6 +6545,7 @@
    "source_url": "https://siepr.stanford.edu/programs/young-scholars-program/young-scholars-program-postdoctoral-fellows-application",
    "confidence": 0.939,
    "first_seen_at": "2026-10-28T21:16:39Z",
+   "last_verified_at": "2026-12-31T06:20:50Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -6139,8 +6561,7 @@
    "start_term": "Summer 2027",
    "start_date": null,
    "kind": "postdoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-31T06:20:50Z"
+   "sector": "academic"
   },
   {
    "id": 284,
@@ -6152,7 +6573,9 @@
    "is_remote": false,
    "duration_years": 4.0,
    "deadline": "2027-01-28T23:59:59Z",
-   "days_left": 28,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 27,
    "disciplines": [
     "Quantitative Social Sciences",
     "Public Policy"
@@ -6164,6 +6587,7 @@
    "source_url": "https://web103.reachmee.com/ext/I005/1035/main?lang=UK&rmjob=41546&rmpage=job&site=7&validator=9b89bead79bb7258ad55c8d75228e5b7",
    "confidence": 0.931,
    "first_seen_at": "2026-10-28T15:10:46Z",
+   "last_verified_at": "2026-12-31T06:20:50Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -6179,8 +6603,7 @@
    "start_term": null,
    "start_date": null,
    "kind": "phd",
-   "sector": "academic",
-   "last_verified_at": "2026-12-31T06:20:50Z"
+   "sector": "academic"
   },
   {
    "id": 275,
@@ -6192,6 +6615,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Applied Microeconomics",
@@ -6205,6 +6630,7 @@
    "source_url": "https://bit.ly/4eCLTwH",
    "confidence": 0.91,
    "first_seen_at": "2026-10-27T20:44:25Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -6232,6 +6658,8 @@
    "is_remote": false,
    "duration_years": 3.0,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Other"
@@ -6243,6 +6671,7 @@
    "source_url": "https://www.linkedin.com/jobs/view/4479447484",
    "confidence": 0.88,
    "first_seen_at": "2026-10-25T22:35:31Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -6270,6 +6699,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Quantitative Social Sciences"
@@ -6281,6 +6712,7 @@
    "source_url": "https://www.linkedin.com/jobs/view/4481002717",
    "confidence": 0.924,
    "first_seen_at": "2026-10-24T04:35:46Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -6310,6 +6742,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Applied Microeconomics",
@@ -6323,6 +6757,7 @@
    "source_url": "https://bit.ly/4zbBa4E",
    "confidence": 0.96,
    "first_seen_at": "2026-10-23T23:12:27Z",
+   "last_verified_at": "2026-12-29T22:07:19Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [
@@ -6345,8 +6780,7 @@
    "start_term": "Summer 2027",
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-29T22:07:19Z"
+   "sector": "academic"
   },
   {
    "id": 266,
@@ -6358,6 +6792,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Finance"
@@ -6369,6 +6805,7 @@
    "source_url": "https://bit.ly/4z5WU1F",
    "confidence": 0.972,
    "first_seen_at": "2026-10-23T23:12:09Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [
@@ -6398,6 +6835,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Political Economy",
@@ -6411,6 +6850,7 @@
    "source_url": "https://www.mpg.de/27055198/senior-research-fellow-postdoc-constellations-of-global-dis-ordering",
    "confidence": 0.874,
    "first_seen_at": "2026-10-23T13:28:05Z",
+   "last_verified_at": "2027-01-01T12:51:17Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -6426,8 +6866,7 @@
    "start_term": null,
    "start_date": null,
    "kind": "postdoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-29T12:27:50Z"
+   "sector": "academic"
   },
   {
    "id": 264,
@@ -6439,6 +6878,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Public Policy",
@@ -6451,6 +6892,7 @@
    "source_url": "https://www.linkedin.com/jobs/view/4480608850",
    "confidence": 0.946,
    "first_seen_at": "2026-10-23T04:45:02Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -6481,7 +6923,9 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": "2027-01-10T22:59:00Z",
-   "days_left": 10,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 9,
    "disciplines": [
     "Environmental and Energy Economics"
    ],
@@ -6492,6 +6936,7 @@
    "source_url": "https://international.au.dk/about/profile/vacant-positions/job/postdoctoral-fellow-in-economic-analysis-of-nature-restoration-measures-across-different-farming-systems",
    "confidence": 0.95,
    "first_seen_at": "2026-10-22T13:54:02Z",
+   "last_verified_at": "2026-12-31T06:20:50Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -6507,8 +6952,7 @@
    "start_term": "1 May 2027",
    "start_date": "2027-05-01",
    "kind": "postdoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-31T06:20:50Z"
+   "sector": "academic"
   },
   {
    "id": 254,
@@ -6520,6 +6964,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Business and Management"
@@ -6531,6 +6977,7 @@
    "source_url": "https://bit.ly/4ixbvgS",
    "confidence": 0.873,
    "first_seen_at": "2026-10-21T20:14:09Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -6558,7 +7005,9 @@
    "is_remote": false,
    "duration_years": 3.0,
    "deadline": "2027-01-04T23:59:00Z",
-   "days_left": 4,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 3,
    "disciplines": [
     "Public Policy",
     "Law and Economics"
@@ -6570,6 +7019,7 @@
    "source_url": "https://www.jobs.ac.uk/job/DTJ062/school-of-law-education-and-society-phd-studentship-202627",
    "confidence": 0.946,
    "first_seen_at": "2026-10-21T13:51:06Z",
+   "last_verified_at": "2026-11-27T10:11:43Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -6585,8 +7035,7 @@
    "start_term": "1 March 2027",
    "start_date": "2027-03-01",
    "kind": "phd",
-   "sector": "academic",
-   "last_verified_at": "2026-11-27T10:11:43Z"
+   "sector": "academic"
   },
   {
    "id": 243,
@@ -6598,7 +7047,9 @@
    "is_remote": false,
    "duration_years": 1.0,
    "deadline": "2027-04-20T23:59:59Z",
-   "days_left": 110,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 109,
    "disciplines": [
     "Public Policy",
     "Behavioral/Experimental Economics",
@@ -6611,6 +7062,7 @@
    "source_url": "https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Predoctoral-Scholar_JR35533",
    "confidence": 0.953,
    "first_seen_at": "2026-10-20T23:19:31Z",
+   "last_verified_at": "2026-12-29T22:07:19Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -6629,8 +7081,7 @@
    "start_term": null,
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-29T22:07:19Z"
+   "sector": "academic"
   },
   {
    "id": 242,
@@ -6642,6 +7093,8 @@
    "is_remote": false,
    "duration_years": 3.5,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Finance",
@@ -6654,6 +7107,7 @@
    "source_url": "https://www.linkedin.com/jobs/view/4480932936",
    "confidence": 0.88,
    "first_seen_at": "2026-10-19T15:43:32Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -6681,6 +7135,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Labor Economics",
@@ -6694,6 +7150,7 @@
    "source_url": "https://www.linkedin.com/jobs/view/4478230740",
    "confidence": 0.874,
    "first_seen_at": "2026-10-18T22:30:31Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -6721,6 +7178,8 @@
    "is_remote": false,
    "duration_years": 3.0,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Public Policy",
@@ -6734,6 +7193,7 @@
    "source_url": "https://www.linkedin.com/jobs/view/4477783880",
    "confidence": 0.91,
    "first_seen_at": "2026-10-17T22:18:58Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -6761,6 +7221,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Quantitative Social Sciences",
@@ -6773,6 +7235,7 @@
    "source_url": "https://bit.ly/4nRYwaJ",
    "confidence": 0.924,
    "first_seen_at": "2026-10-16T13:20:15Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -6800,7 +7263,9 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-02-25T23:59:59Z",
-   "days_left": 56,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 55,
    "disciplines": [
     "Behavioral/Experimental Economics",
     "Public Policy"
@@ -6812,6 +7277,7 @@
    "source_url": "https://bit.ly/3OnnZLn",
    "confidence": 0.91,
    "first_seen_at": "2026-10-16T13:19:25Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -6839,6 +7305,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Labor Economics"
@@ -6850,6 +7318,7 @@
    "source_url": "https://siepr.stanford.edu/programs/young-scholars-program",
    "confidence": 0.874,
    "first_seen_at": "2026-10-16T13:19:11Z",
+   "last_verified_at": "2026-12-31T06:20:50Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -6865,8 +7334,7 @@
    "start_term": null,
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-31T06:20:50Z"
+   "sector": "academic"
   },
   {
    "id": 222,
@@ -6878,6 +7346,8 @@
    "is_remote": false,
    "duration_years": 3.0,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Public Policy",
@@ -6890,6 +7360,7 @@
    "source_url": "https://www.linkedin.com/jobs/view/4477002506",
    "confidence": 0.931,
    "first_seen_at": "2026-10-15T23:07:21Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -6917,7 +7388,9 @@
    "is_remote": false,
    "duration_years": 5.0,
    "deadline": "2027-01-15T22:59:00Z",
-   "days_left": 15,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 14,
    "disciplines": [
     "Applied Microeconomics",
     "Macroeconomics",
@@ -6930,6 +7403,7 @@
    "source_url": "https://www.academics.com/jobs/doctoral-students-for-the-diw-graduate-center-phd-program-in-economics-diw-berlin-deutsches-institut-fuer-wirtschaftsforschung-e-v-berlin-1111897",
    "confidence": 0.95,
    "first_seen_at": "2026-10-15T23:07:00Z",
+   "last_verified_at": "2026-12-29T22:07:19Z",
    "deadline_note": "15 January 2027, 23:59 CET (22:59 UTC). Applications and both academic references must arrive by this cutoff.",
    "visa_note": null,
    "alternate_sources": [
@@ -6976,8 +7450,7 @@
     "verified_at": "2026-12-03T17:10:23Z"
    },
    "kind": "phd",
-   "sector": "academic",
-   "last_verified_at": "2026-12-29T22:07:19Z"
+   "sector": "academic"
   },
   {
    "id": 216,
@@ -6989,7 +7462,9 @@
    "is_remote": false,
    "duration_years": 3.0,
    "deadline": "2027-01-15T00:00:00Z",
-   "days_left": 15,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 14,
    "disciplines": [
     "Labor Economics",
     "International Trade",
@@ -7002,6 +7477,7 @@
    "source_url": "https://www.timeshighereducation.com/unijobs/listing/416604/post-doctoral-fellow-hku-stone-centre-on-socio-economic-inequality-in-asia-?LinkSource=PremiumListing",
    "confidence": 0.993,
    "first_seen_at": "2026-10-15T13:28:02Z",
+   "last_verified_at": "2026-12-30T16:15:54Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -7021,8 +7497,7 @@
    "start_term": "as soon as possible",
    "start_date": null,
    "kind": "postdoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-30T16:15:54Z"
+   "sector": "academic"
   },
   {
    "id": 212,
@@ -7034,6 +7509,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Environmental and Energy Economics",
@@ -7046,6 +7523,7 @@
    "source_url": "https://www.mpg.de/27037181/postdoc-research-scientist-kinship-inequalities-research-group",
    "confidence": 0.874,
    "first_seen_at": "2026-10-14T20:16:52Z",
+   "last_verified_at": "2026-12-29T22:07:19Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -7061,8 +7539,7 @@
    "start_term": null,
    "start_date": null,
    "kind": "postdoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-29T22:07:19Z"
+   "sector": "academic"
   },
   {
    "id": 206,
@@ -7074,6 +7551,8 @@
    "is_remote": false,
    "duration_years": 3.5,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Business and Management",
@@ -7087,6 +7566,7 @@
    "source_url": "https://www.linkedin.com/jobs/view/4471720217",
    "confidence": 0.847,
    "first_seen_at": "2026-10-14T04:51:51Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -7116,6 +7596,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Development Economics",
@@ -7128,6 +7610,7 @@
    "source_url": "https://www.povertyactionlab.org/careers/development-and-experimental-economics-research-fellow-yale-inclusion-economics-job-105629",
    "confidence": 0.931,
    "first_seen_at": "2026-10-14T04:51:21Z",
+   "last_verified_at": "2027-01-01T12:51:17Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -7147,8 +7630,7 @@
    "start_term": "1 July 2027",
    "start_date": "2027-07-01",
    "kind": "predoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-29T12:27:50Z"
+   "sector": "academic"
   },
   {
    "id": 204,
@@ -7160,6 +7642,8 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Development Economics"
@@ -7171,6 +7655,7 @@
    "source_url": "https://www.povertyactionlab.org/careers/predoctoral-fellows-princeton-university-job-105630",
    "confidence": 0.962,
    "first_seen_at": "2026-10-14T04:51:03Z",
+   "last_verified_at": "2026-12-10T00:20:51Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -7186,8 +7671,7 @@
    "start_term": "1 June 2027",
    "start_date": "2027-06-01",
    "kind": "predoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-10T00:20:51Z"
+   "sector": "academic"
   },
   {
    "id": 202,
@@ -7199,6 +7683,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Business and Management"
@@ -7210,6 +7696,7 @@
    "source_url": "https://www.linkedin.com/jobs/view/4463338383",
    "confidence": 0.829,
    "first_seen_at": "2026-10-13T19:25:10Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -7237,6 +7724,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Applied Microeconomics",
@@ -7250,6 +7739,7 @@
    "source_url": "https://bit.ly/4yAJGJz",
    "confidence": 0.95,
    "first_seen_at": "2026-10-12T17:53:46Z",
+   "last_verified_at": "2026-12-30T16:15:54Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -7265,8 +7755,7 @@
    "start_term": null,
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-30T16:15:54Z"
+   "sector": "academic"
   },
   {
    "id": 172,
@@ -7278,6 +7767,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Labor Economics",
@@ -7291,6 +7782,7 @@
    "source_url": "https://www.linkedin.com/jobs/view/4476852791",
    "confidence": 0.887,
    "first_seen_at": "2026-10-11T10:33:28Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -7323,6 +7815,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Finance",
@@ -7335,6 +7829,7 @@
    "source_url": "https://www.linkedin.com/jobs/view/4458245724",
    "confidence": 0.88,
    "first_seen_at": "2026-10-11T10:28:44Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -7366,6 +7861,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Applied Microeconomics",
@@ -7379,6 +7876,7 @@
    "source_url": "https://www.linkedin.com/jobs/view/4475581236",
    "confidence": 0.924,
    "first_seen_at": "2026-10-11T10:28:02Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -7408,6 +7906,8 @@
    "is_remote": true,
    "duration_years": 1.0,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Other"
@@ -7419,6 +7919,7 @@
    "source_url": "https://www.povertyactionlab.org/careers/research-assistant-economics-job-105626",
    "confidence": 0.924,
    "first_seen_at": "2026-10-11T10:10:25Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": "Existing work authorisation may be required (“authorized to work in the United States”)",
    "alternate_sources": [],
@@ -7449,7 +7950,9 @@
    "is_remote": false,
    "duration_years": 3.0,
    "deadline": "2027-01-15T23:59:59Z",
-   "days_left": 15,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 14,
    "disciplines": [
     "Econometrics",
     "Labor Economics",
@@ -7462,6 +7965,7 @@
    "source_url": "https://www.timeshighereducation.com/unijobs/listing/415847/post-doctoral-associate-in-the-division-of-social-science-social-research-and-public-policy-?LinkSource=PremiumListing",
    "confidence": 0.924,
    "first_seen_at": "2026-10-11T10:10:23Z",
+   "last_verified_at": "2026-12-29T22:07:19Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -7481,8 +7985,7 @@
    "start_term": "September 1, 2027",
    "start_date": "2027-09-01",
    "kind": "postdoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-29T22:07:19Z"
+   "sector": "academic"
   },
   {
    "id": 139,
@@ -7494,6 +7997,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Business and Management"
@@ -7505,6 +8010,7 @@
    "source_url": "https://www.linkedin.com/jobs/view/4474349820",
    "confidence": 0.762,
    "first_seen_at": "2026-10-11T10:10:22Z",
+   "last_verified_at": "2026-12-26T14:20:55Z",
    "deadline_note": "Applications reviewed on a rolling basis from October 15, 2026",
    "visa_note": null,
    "alternate_sources": [
@@ -7526,8 +8032,7 @@
    "start_term": "February 2027 or by agreement",
    "start_date": null,
    "kind": "phd",
-   "sector": "academic",
-   "last_verified_at": "2026-12-26T14:20:55Z"
+   "sector": "academic"
   },
   {
    "id": 129,
@@ -7539,7 +8044,9 @@
    "is_remote": false,
    "duration_years": 3.0,
    "deadline": "2027-01-15T00:00:00Z",
-   "days_left": 15,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 14,
    "disciplines": [
     "Development Economics",
     "Labor Economics",
@@ -7552,6 +8059,7 @@
    "source_url": "https://www.timeshighereducation.com/unijobs/listing/415846/post-doctoral-associate-in-the-division-of-social-science-economics-?LinkSource=PremiumListing",
    "confidence": 0.962,
    "first_seen_at": "2026-10-11T10:09:50Z",
+   "last_verified_at": "2026-12-29T22:07:19Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -7571,8 +8079,7 @@
    "start_term": "September 1, 2027",
    "start_date": "2027-09-01",
    "kind": "postdoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-29T22:07:19Z"
+   "sector": "academic"
   },
   {
    "id": 127,
@@ -7584,7 +8091,9 @@
    "is_remote": false,
    "duration_years": 1.0,
    "deadline": "2027-02-08T23:59:59Z",
-   "days_left": 39,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 38,
    "disciplines": [
     "Quantitative Social Sciences"
    ],
@@ -7595,6 +8104,7 @@
    "source_url": "https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Research-Professional_JR34816",
    "confidence": 0.924,
    "first_seen_at": "2026-10-11T10:09:47Z",
+   "last_verified_at": "2026-12-29T22:07:19Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [
@@ -7618,8 +8128,7 @@
    "start_term": null,
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-29T22:07:19Z"
+   "sector": "academic"
   },
   {
    "id": 126,
@@ -7631,7 +8140,9 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-02-25T23:59:59Z",
-   "days_left": 56,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 55,
    "disciplines": [
     "Finance",
     "Environmental and Energy Economics",
@@ -7644,6 +8155,7 @@
    "source_url": "https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Research-Professional_JR34894",
    "confidence": 0.924,
    "first_seen_at": "2026-10-11T10:05:38Z",
+   "last_verified_at": "2026-11-24T03:02:57Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -7664,8 +8176,7 @@
    "start_term": null,
    "start_date": null,
    "kind": "research",
-   "sector": "academic",
-   "last_verified_at": "2026-11-24T03:02:57Z"
+   "sector": "academic"
   },
   {
    "id": 123,
@@ -7677,7 +8188,9 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-01-10T23:59:59Z",
-   "days_left": 10,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 9,
    "disciplines": [
     "Environmental and Energy Economics",
     "Public Policy"
@@ -7689,6 +8202,7 @@
    "source_url": "https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Research-Professional--EPIC_JR34256",
    "confidence": 0.96,
    "first_seen_at": "2026-10-11T10:03:45Z",
+   "last_verified_at": "2026-12-29T22:07:19Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -7708,8 +8222,7 @@
    "start_term": null,
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-29T22:07:19Z"
+   "sector": "academic"
   },
   {
    "id": 116,
@@ -7721,7 +8234,9 @@
    "is_remote": false,
    "duration_years": 1.0,
    "deadline": "2027-03-14T23:59:59Z",
-   "days_left": 73,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 72,
    "disciplines": [
     "Other"
    ],
@@ -7732,6 +8247,7 @@
    "source_url": "https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Research-Professional_JR35149-1",
    "confidence": 0.931,
    "first_seen_at": "2026-10-11T10:03:02Z",
+   "last_verified_at": "2026-12-29T22:07:19Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -7751,8 +8267,7 @@
    "start_term": null,
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-29T22:07:19Z"
+   "sector": "academic"
   },
   {
    "id": 114,
@@ -7764,7 +8279,9 @@
    "is_remote": false,
    "duration_years": 1.0,
    "deadline": "2027-03-14T23:59:59Z",
-   "days_left": 73,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 72,
    "disciplines": [
     "Econometrics",
     "Political Economy"
@@ -7776,6 +8293,7 @@
    "source_url": "https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Research-Professional_JR35086",
    "confidence": 0.939,
    "first_seen_at": "2026-10-11T10:02:46Z",
+   "last_verified_at": "2026-12-20T04:52:10Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -7795,8 +8313,7 @@
    "start_term": "2026–2027 academic year",
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-20T04:52:10Z"
+   "sector": "academic"
   },
   {
    "id": 112,
@@ -7808,6 +8325,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Behavioral/Experimental Economics"
@@ -7819,6 +8338,7 @@
    "source_url": "https://bit.ly/4yvcsMl",
    "confidence": 0.91,
    "first_seen_at": "2026-10-11T10:02:39Z",
+   "last_verified_at": null,
    "deadline_note": "Rolling",
    "visa_note": null,
    "alternate_sources": [
@@ -7851,6 +8371,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Behavioral/Experimental Economics"
@@ -7862,6 +8384,7 @@
    "source_url": "https://bit.ly/4ynHYM4",
    "confidence": 0.874,
    "first_seen_at": "2026-10-11T10:02:39Z",
+   "last_verified_at": "2026-12-23T10:17:12Z",
    "deadline_note": "Rolling",
    "visa_note": null,
    "alternate_sources": [
@@ -7879,8 +8402,7 @@
    "start_term": null,
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-23T10:17:12Z"
+   "sector": "academic"
   },
   {
    "id": 111,
@@ -7892,6 +8414,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Quantitative Social Sciences",
@@ -7905,6 +8429,7 @@
    "source_url": "https://bit.ly/4rBEoe4",
    "confidence": 0.95,
    "first_seen_at": "2026-10-11T10:01:15Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [
@@ -7934,6 +8459,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Applied Microeconomics",
@@ -7947,12 +8474,14 @@
    "source_url": "https://bit.ly/40nm5gs",
    "confidence": 0.91,
    "first_seen_at": "2026-10-11T09:59:43Z",
+   "last_verified_at": "2026-12-29T22:07:19Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [
     "https://bit.ly/40nm5gs",
     "https://bit.ly/45CKBwU",
-    "https://bit.ly/4jck9Sf"
+    "https://bit.ly/4jck9Sf",
+    "https://bit.ly/4zbBa4E"
    ],
    "salary_min": null,
    "salary_max": null,
@@ -7966,8 +8495,7 @@
    "start_term": null,
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-29T22:07:19Z"
+   "sector": "academic"
   },
   {
    "id": 106,
@@ -7979,6 +8507,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Health Economics",
@@ -7992,6 +8522,7 @@
    "source_url": "https://bit.ly/47MWHG6",
    "confidence": 0.95,
    "first_seen_at": "2026-10-11T09:59:25Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [
@@ -8021,6 +8552,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Finance",
@@ -8034,6 +8567,7 @@
    "source_url": "https://bit.ly/3WAC5tN",
    "confidence": 0.98,
    "first_seen_at": "2026-10-11T09:58:51Z",
+   "last_verified_at": null,
    "deadline_note": "Applications will be open till the position is filled.",
    "visa_note": null,
    "alternate_sources": [
@@ -8063,6 +8597,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Industrial Organization",
@@ -8076,6 +8612,7 @@
    "source_url": "https://bit.ly/4dVark2",
    "confidence": 0.95,
    "first_seen_at": "2026-10-11T09:58:50Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [
@@ -8105,6 +8642,8 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Behavioral/Experimental Economics",
@@ -8117,6 +8656,7 @@
    "source_url": "https://bit.ly/3VcFTUE",
    "confidence": 0.953,
    "first_seen_at": "2026-10-11T09:58:41Z",
+   "last_verified_at": "2026-12-29T22:07:19Z",
    "deadline_note": null,
    "visa_note": "Visa support mentioned (“Visa sponsorship is available”)",
    "alternate_sources": [],
@@ -8137,8 +8677,7 @@
    "start_term": "Summer 2027",
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-29T22:07:19Z"
+   "sector": "academic"
   },
   {
    "id": 98,
@@ -8150,6 +8689,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Public Policy",
@@ -8163,6 +8704,7 @@
    "source_url": "https://bit.ly/4d5k3Zk",
    "confidence": 0.924,
    "first_seen_at": "2026-10-11T09:58:39Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [
@@ -8192,6 +8734,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Public Policy",
@@ -8205,6 +8749,7 @@
    "source_url": "https://bit.ly/4a4S5Mc",
    "confidence": 0.939,
    "first_seen_at": "2026-10-11T09:52:51Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [
@@ -8234,6 +8779,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Finance",
@@ -8247,6 +8794,7 @@
    "source_url": "https://bit.ly/4dy3eX7",
    "confidence": 0.958,
    "first_seen_at": "2026-10-11T09:52:45Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [
@@ -8276,6 +8824,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Industrial Organization",
@@ -8289,6 +8839,7 @@
    "source_url": "https://bit.ly/4spOVsD",
    "confidence": 0.796,
    "first_seen_at": "2026-10-11T09:52:24Z",
+   "last_verified_at": "2026-12-29T22:07:19Z",
    "deadline_note": "Rolling",
    "visa_note": null,
    "alternate_sources": [
@@ -8306,8 +8857,7 @@
    "start_term": null,
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-29T22:07:19Z"
+   "sector": "academic"
   },
   {
    "id": 90,
@@ -8319,6 +8869,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Labor Economics"
@@ -8330,6 +8882,7 @@
    "source_url": "https://bit.ly/4yKyfzl",
    "confidence": 0.91,
    "first_seen_at": "2026-10-11T09:52:23Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -8357,6 +8910,8 @@
    "is_remote": false,
    "duration_years": 1.5,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Industrial Organization",
@@ -8369,6 +8924,7 @@
    "source_url": "https://bit.ly/46VfZrc",
    "confidence": 0.88,
    "first_seen_at": "2026-10-11T09:52:17Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [
@@ -8403,6 +8959,8 @@
    "is_remote": false,
    "duration_years": 2.0,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Finance",
@@ -8416,6 +8974,7 @@
    "source_url": "https://bit.ly/4zaCRyR",
    "confidence": 0.88,
    "first_seen_at": "2026-10-11T09:52:11Z",
+   "last_verified_at": "2026-12-29T22:07:19Z",
    "deadline_note": "Rolling",
    "visa_note": "No sponsorship / citizenship restriction (“unable to provide visa”)",
    "alternate_sources": [
@@ -8438,8 +8997,7 @@
    "start_term": "Summer 2027",
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-29T22:07:19Z"
+   "sector": "academic"
   },
   {
    "id": 87,
@@ -8451,6 +9009,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Development Economics",
@@ -8464,6 +9024,7 @@
    "source_url": "https://bit.ly/4uDP7Fg",
    "confidence": 0.95,
    "first_seen_at": "2026-10-11T09:51:23Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -8491,6 +9052,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Applied Microeconomics"
@@ -8502,6 +9065,7 @@
    "source_url": "https://theeconomicmisfit.com/2026/09/23/pre-doc-research-assistant-under-professor-robert-metcalfe-at-columbia-university",
    "confidence": 0.83,
    "first_seen_at": "2026-10-11T09:51:14Z",
+   "last_verified_at": "2026-12-29T22:07:19Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [
@@ -8519,8 +9083,7 @@
    "start_term": null,
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-29T22:07:19Z"
+   "sector": "academic"
   },
   {
    "id": 82,
@@ -8532,6 +9095,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "International Trade",
@@ -8544,6 +9109,7 @@
    "source_url": "https://bit.ly/4tDNFDG",
    "confidence": 0.965,
    "first_seen_at": "2026-10-11T09:50:46Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -8571,7 +9137,9 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-05-23T23:59:59Z",
-   "days_left": 143,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 142,
    "disciplines": [
     "Labor Economics",
     "Development Economics"
@@ -8583,6 +9151,7 @@
    "source_url": "https://bit.ly/4fhccdd",
    "confidence": 0.91,
    "first_seen_at": "2026-10-11T09:50:36Z",
+   "last_verified_at": null,
    "deadline_note": "May 23",
    "visa_note": null,
    "alternate_sources": [
@@ -8612,7 +9181,9 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-04-30T00:00:00Z",
-   "days_left": 120,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 119,
    "disciplines": [
     "Macroeconomics"
    ],
@@ -8623,6 +9194,7 @@
    "source_url": "https://careers.bankofcanada.ca/job/Ottawa-%28Downtown%29-PhD-Researcher-%282026-2027-PhD-Job-Market%29-ON/606660617",
    "confidence": 0.98,
    "first_seen_at": "2026-10-11T09:48:38Z",
+   "last_verified_at": "2026-12-29T22:07:19Z",
    "deadline_note": "Closes April 30, 2027; employer's closing hour not verified",
    "visa_note": "Priority to citizens/residents (“Priority will be given to Canadian”); Relocation assistance mentioned; sponsorship unstated (“Relocation assistance”)",
    "alternate_sources": [],
@@ -8638,8 +9210,7 @@
    "start_term": null,
    "start_date": null,
    "kind": "research",
-   "sector": "institutional",
-   "last_verified_at": "2026-12-29T22:07:19Z"
+   "sector": "institutional"
   },
   {
    "id": 72,
@@ -8651,6 +9222,8 @@
    "is_remote": false,
    "duration_years": 1.5,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Quantitative Social Sciences",
@@ -8663,6 +9236,7 @@
    "source_url": "https://crest.science/wp-content/uploads/2026/10/SLOPE_Postdoc_CREST_Job_Ad.pdf",
    "confidence": 0.962,
    "first_seen_at": "2026-10-11T09:45:02Z",
+   "last_verified_at": "2026-12-23T10:17:12Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -8678,8 +9252,7 @@
    "start_term": null,
    "start_date": null,
    "kind": "postdoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-23T10:17:12Z"
+   "sector": "academic"
   },
   {
    "id": 63,
@@ -8691,6 +9264,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Health Economics",
@@ -8704,6 +9279,7 @@
    "source_url": "https://careers.duke.edu/job/Durham-Policy-Research-Associate%2C-Duke-Margolis-Institute-%28Hybrid%29-Washington-DC-or-Durham-NC-NC-27710/1419567300",
    "confidence": 0.902,
    "first_seen_at": "2026-10-11T09:44:27Z",
+   "last_verified_at": "2026-12-29T22:07:19Z",
    "deadline_note": null,
    "visa_note": "No sponsorship / citizenship restriction (“sponsorship is not available”)",
    "alternate_sources": [],
@@ -8719,8 +9295,7 @@
    "start_term": null,
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-29T22:07:19Z"
+   "sector": "academic"
   },
   {
    "id": 58,
@@ -8732,7 +9307,9 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-01-29T23:59:59Z",
-   "days_left": 29,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 28,
    "disciplines": [
     "Other"
    ],
@@ -8743,6 +9320,7 @@
    "source_url": "https://www.linkedin.com/jobs/view/4468239976",
    "confidence": 0.845,
    "first_seen_at": "2026-10-08T23:14:40Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -8772,7 +9350,9 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-02-26T00:00:00Z",
-   "days_left": 57,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 56,
    "disciplines": [
     "Business and Management",
     "Econometrics"
@@ -8784,6 +9364,7 @@
    "source_url": "https://www.linkedin.com/jobs/view/4468246882",
    "confidence": 0.88,
    "first_seen_at": "2026-10-08T23:13:57Z",
+   "last_verified_at": null,
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -8813,6 +9394,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Labor Economics"
@@ -8824,6 +9407,7 @@
    "source_url": "https://bit.ly/3OlHJiD",
    "confidence": 0.912,
    "first_seen_at": "2026-10-03T21:02:35Z",
+   "last_verified_at": null,
    "deadline_note": "Rolling",
    "visa_note": null,
    "alternate_sources": [
@@ -8853,6 +9437,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Other"
@@ -8864,6 +9450,7 @@
    "source_url": "https://bit.ly/4zFggLT",
    "confidence": 0.962,
    "first_seen_at": "2026-10-03T21:00:41Z",
+   "last_verified_at": "2026-12-31T06:20:50Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -8879,8 +9466,7 @@
    "start_term": "2027-06-15",
    "start_date": "2027-06-15",
    "kind": "predoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-31T06:20:50Z"
+   "sector": "academic"
   },
   {
    "id": 32,
@@ -8892,6 +9478,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Labor Economics",
@@ -8905,6 +9493,7 @@
    "source_url": "https://bit.ly/46DTuar",
    "confidence": 0.965,
    "first_seen_at": "2026-10-03T21:00:32Z",
+   "last_verified_at": null,
    "deadline_note": "Rolling",
    "visa_note": null,
    "alternate_sources": [],
@@ -8932,6 +9521,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Other"
@@ -8943,6 +9534,7 @@
    "source_url": "https://www.povertyactionlab.org/careers/pre-doctoral-program-global-talent-common-application-job-105623",
    "confidence": 0.887,
    "first_seen_at": "2026-10-03T20:55:42Z",
+   "last_verified_at": "2026-12-08T21:37:18Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [],
@@ -8962,8 +9554,7 @@
    "start_term": "2027-03-01/2027-09-15",
    "start_date": "2027-03-01",
    "kind": "predoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-08T21:37:18Z"
+   "sector": "academic"
   },
   {
    "id": 26,
@@ -8975,6 +9566,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Other"
@@ -8986,6 +9579,7 @@
    "source_url": "https://bit.ly/4tvq2fO",
    "confidence": 0.931,
    "first_seen_at": "2026-10-03T20:55:14Z",
+   "last_verified_at": null,
    "deadline_note": "Rolling",
    "visa_note": null,
    "alternate_sources": [
@@ -9015,6 +9609,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Other"
@@ -9026,6 +9622,7 @@
    "source_url": "https://bit.ly/4cKIElZ",
    "confidence": 0.847,
    "first_seen_at": "2026-10-03T20:54:54Z",
+   "last_verified_at": "2026-12-31T06:20:50Z",
    "deadline_note": "Rolling",
    "visa_note": null,
    "alternate_sources": [
@@ -9045,8 +9642,7 @@
    "start_term": null,
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-31T06:20:50Z"
+   "sector": "academic"
   },
   {
    "id": 20,
@@ -9058,6 +9654,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Business and Management"
@@ -9069,6 +9667,7 @@
    "source_url": "https://bit.ly/4ruEYcy",
    "confidence": 0.98,
    "first_seen_at": "2026-10-03T20:54:44Z",
+   "last_verified_at": null,
    "deadline_note": "Rolling",
    "visa_note": null,
    "alternate_sources": [
@@ -9099,6 +9698,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Finance"
@@ -9110,6 +9711,7 @@
    "source_url": "https://bit.ly/3TgF5O0",
    "confidence": 0.931,
    "first_seen_at": "2026-10-03T20:54:32Z",
+   "last_verified_at": null,
    "deadline_note": "Rolling",
    "visa_note": null,
    "alternate_sources": [
@@ -9139,6 +9741,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Finance",
@@ -9151,6 +9755,7 @@
    "source_url": "https://bit.ly/4AGEW74",
    "confidence": 0.95,
    "first_seen_at": "2026-10-03T20:54:30Z",
+   "last_verified_at": null,
    "deadline_note": "Rolling",
    "visa_note": null,
    "alternate_sources": [
@@ -9180,6 +9785,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Quantitative Social Sciences"
@@ -9191,6 +9798,7 @@
    "source_url": "https://bit.ly/4rciaxY",
    "confidence": 0.958,
    "first_seen_at": "2026-10-03T20:54:30Z",
+   "last_verified_at": null,
    "deadline_note": "Rolling",
    "visa_note": null,
    "alternate_sources": [],
@@ -9218,6 +9826,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Labor Economics",
@@ -9230,6 +9840,7 @@
    "source_url": "https://bit.ly/40YnzOu",
    "confidence": 0.917,
    "first_seen_at": "2026-10-03T20:54:28Z",
+   "last_verified_at": null,
    "deadline_note": "Rolling",
    "visa_note": null,
    "alternate_sources": [
@@ -9259,18 +9870,21 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Industrial Organization",
     "Applied Microeconomics"
    ],
    "visa": "unknown",
-   "summary": "Full-time predoctoral research role at The Wharton School of Business, University of Pennsylvania, working with Pinar Yildirim, Marketing & Economics Department, The Wharton School & UPenn; Jessie Handbury, Real Estate Department, The Wharton School. Research focus: The job will involve research in applied microeconomics, focusing on projects on the digital economy, transportation and urban economics, and industrial organization.. Application deadline: Applications will be reviewed immediately and until the position is filled..",
+   "summary": "Full-time predoctoral research role at The Wharton School of Business, University of Pennsylvania, working with Pinar Yildirim, Marketing & Economics Department, The Wharton School & UPenn; Jessie Handbury, Real Estate Department, The Wharton School. Research focus: The job will involve research in applied microeconomics, focusing on projects on the digital economy, transportation and urban economics, and industrial organization.. Deadline: Applications will be reviewed immediately and until the position is filled..",
    "language": "en",
    "apply_url": "https://drive.google.com/file/d/1y98UyFtC0DirB9Ifu7TQUr1Um_xXBiJC/view",
    "source_url": "https://bit.ly/4vAySu8",
    "confidence": 0.829,
    "first_seen_at": "2026-10-03T20:53:06Z",
+   "last_verified_at": "2026-12-31T06:20:50Z",
    "deadline_note": "Applications will be reviewed immediately and until the position is filled.",
    "visa_note": null,
    "alternate_sources": [
@@ -9288,8 +9902,7 @@
    "start_term": null,
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-31T06:20:50Z"
+   "sector": "academic"
   },
   {
    "id": 13,
@@ -9301,6 +9914,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Other"
@@ -9312,6 +9927,7 @@
    "source_url": "https://theeconomicmisfit.com/2026/09/23/pre-doctoral-research-associate-program-at-the-rodney-l-white-center-for-financial-research-wharton-school-the-university-of-pennsylvania",
    "confidence": 0.864,
    "first_seen_at": "2026-10-03T20:48:24Z",
+   "last_verified_at": "2026-12-31T06:20:50Z",
    "deadline_note": null,
    "visa_note": null,
    "alternate_sources": [
@@ -9329,8 +9945,7 @@
    "start_term": null,
    "start_date": null,
    "kind": "predoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-31T06:20:50Z"
+   "sector": "academic"
   },
   {
    "id": 11,
@@ -9342,6 +9957,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Health Economics",
@@ -9354,6 +9971,7 @@
    "source_url": "https://bit.ly/4guNTbS",
    "confidence": 0.908,
    "first_seen_at": "2026-10-03T20:48:19Z",
+   "last_verified_at": "2026-12-31T06:20:50Z",
    "deadline_note": "Rolling",
    "visa_note": null,
    "alternate_sources": [
@@ -9376,8 +9994,7 @@
    "start_term": "May–July 2027",
    "start_date": "2027-05-01",
    "kind": "predoc",
-   "sector": "academic",
-   "last_verified_at": "2026-12-31T06:20:50Z"
+   "sector": "academic"
   },
   {
    "id": 10,
@@ -9389,6 +10006,8 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": null,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
    "days_left": null,
    "disciplines": [
     "Finance",
@@ -9401,6 +10020,7 @@
    "source_url": "https://bit.ly/4sapc7Q",
    "confidence": 0.95,
    "first_seen_at": "2026-10-03T20:48:13Z",
+   "last_verified_at": null,
    "deadline_note": "Rolling",
    "visa_note": null,
    "alternate_sources": [
@@ -9430,7 +10050,9 @@
    "is_remote": false,
    "duration_years": null,
    "deadline": "2027-06-30T23:59:59Z",
-   "days_left": 181,
+   "previous_deadline": null,
+   "deadline_changed_at": null,
+   "days_left": 180,
    "disciplines": [
     "Labor Economics",
     "Development Economics",
@@ -9443,6 +10065,7 @@
    "source_url": "https://bit.ly/4uVBTEi",
    "confidence": 0.958,
    "first_seen_at": "2026-10-03T20:48:12Z",
+   "last_verified_at": null,
    "deadline_note": "Please submit your cover letter and resume no later than 11:59 PM EST on Tuesday, June 30th.",
    "visa_note": null,
    "alternate_sources": [
