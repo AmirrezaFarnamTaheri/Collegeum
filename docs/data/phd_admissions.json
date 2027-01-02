@@ -1,7 +1,7 @@
 {
   "kind": "economics_phd_admissions_observations",
   "scope": "official_programme_sources_only",
-  "generated_at": "2027-01-02T03:24:39Z",
+  "generated_at": "2027-01-02T10:27:09Z",
   "source": {
     "name": "Economics PhD App Deadlines",
     "author": "Paul L. Tran",
@@ -1534,11 +1534,11 @@
       "official_programme_url": "https://www.city.ac.uk/prospective-students/courses/research/economics#accordion496136-header2",
       "programme_structure_hint": "PhD only",
       "status": "robots_unavailable",
-      "checked_at": "2026-12-22T02:40:19Z",
+      "checked_at": "2027-01-02T10:27:09Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-12-04-admissions-v31",
+      "extractor_revision": "2027-01-01-admissions-v32",
       "official_details": {},
       "investigated_urls": [],
       "programme_id": "uk-city-st-george-s-university-of-london-economics-phd",
@@ -1560,11 +1560,11 @@
       "official_programme_url": "https://www.cb.cityu.edu.hk/ef/programmes/economics/phd/",
       "programme_structure_hint": "PhD only",
       "status": "robots_unavailable",
-      "checked_at": "2026-12-22T02:40:19Z",
+      "checked_at": "2027-01-02T10:27:09Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-12-04-admissions-v31",
+      "extractor_revision": "2027-01-01-admissions-v32",
       "official_details": {},
       "investigated_urls": [],
       "programme_id": "hk-city-university-of-hong-kong-economics-phd",
@@ -1586,11 +1586,11 @@
       "official_programme_url": "https://www.gc.cuny.edu/economics",
       "programme_structure_hint": null,
       "status": "fetch_failed",
-      "checked_at": "2026-12-22T02:40:19Z",
+      "checked_at": "2027-01-02T10:27:09Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-12-04-admissions-v31",
+      "extractor_revision": "2027-01-01-admissions-v32",
       "official_details": {},
       "investigated_urls": [],
       "programme_id": "us-city-university-of-new-york-economics-phd",
@@ -1905,11 +1905,11 @@
       "official_programme_url": "https://www.deakin.edu.au/faculty-of-business-and-law/deakin-business-school/study-with-us/phd-program",
       "programme_structure_hint": "PhD only",
       "status": "robots_unavailable",
-      "checked_at": "2026-12-22T02:40:19Z",
+      "checked_at": "2027-01-02T10:27:09Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-12-04-admissions-v31",
+      "extractor_revision": "2027-01-01-admissions-v32",
       "official_details": {},
       "investigated_urls": [],
       "programme_id": "au-deakin-university-economics-phd",
@@ -10334,7 +10334,7 @@
       "official_programme_url": "https://www.iseg.ulisboa.pt/secretaria/en/applications/doctoral-applications/",
       "programme_structure_hint": "PhD only",
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-27T20:59:57Z",
+      "checked_at": "2027-01-02T10:27:09Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -10344,7 +10344,7 @@
         "https://www.iseg.ulisboa.pt/en/study/phd/economics/",
         "https://www.iseg.ulisboa.pt/secretaria/en/applications/crediting/re-entry/"
       ],
-      "extractor_revision": "2026-12-04-admissions-v31",
+      "extractor_revision": "2027-01-01-admissions-v32",
       "programme_id": "pt-university-of-lisbon-economics-phd",
       "programme_name": "Economics PhD",
       "application_route_id": "pt-university-of-lisbon-economics-phd",
@@ -10431,11 +10431,11 @@
       "official_programme_url": "https://www.ef.uni-lj.si/en/study/doctoral-programme-in-economics-and-business",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-27T20:59:57Z",
+      "checked_at": "2027-01-02T10:27:09Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-12-04-admissions-v31",
+      "extractor_revision": "2027-01-01-admissions-v32",
       "official_details": {},
       "investigated_urls": [
         "https://www.ef.uni-lj.si/en/study/doctoral-programme-in-economics-and-business"
@@ -10456,7 +10456,7 @@
             "evidence": {
               "url": "https://www.ef.uni-lj.si/en/study/doctoral-programme-in-economics-and-business",
               "excerpt": "Tuition and scholarship opportunities",
-              "checked_at": "2026-12-27T20:59:57Z",
+              "checked_at": "2027-01-02T10:27:09Z",
               "kind": "official_public"
             }
           },
@@ -10468,7 +10468,7 @@
             "evidence": {
               "url": "https://www.ef.uni-lj.si/en/study/doctoral-programme-in-economics-and-business",
               "excerpt": "Scholarship opportunities",
-              "checked_at": "2026-12-27T20:59:57Z",
+              "checked_at": "2027-01-02T10:27:09Z",
               "kind": "official_public"
             }
           },
@@ -10480,7 +10480,7 @@
             "evidence": {
               "url": "https://www.ef.uni-lj.si/en/study/doctoral-programme-in-economics-and-business",
               "excerpt": "To complete the programme and earn a doctoral degree, students must complete all of the programme’s academic requirements and successfully defend the dissertation, collecting a total of 240 ECTS credits.",
-              "checked_at": "2026-12-27T20:59:57Z",
+              "checked_at": "2027-01-02T10:27:09Z",
               "kind": "official_public"
             }
           }
@@ -10522,11 +10522,11 @@
       "official_programme_url": "https://edseg.universite-lyon.fr/how-to-apply--100147.kjsp",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-27T20:59:57Z",
+      "checked_at": "2027-01-02T10:27:09Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-12-04-admissions-v31",
+      "extractor_revision": "2027-01-01-admissions-v32",
       "official_details": {},
       "investigated_urls": [
         "https://edseg.universite-lyon.fr/how-to-apply--100147.kjsp"
@@ -10576,11 +10576,11 @@
       "official_programme_url": "https://www.uma.es/doctorado-economia/cms/menu/acceso/baremo-y-seleccion-de-candidatos/?set_language=en",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-27T20:59:57Z",
+      "checked_at": "2027-01-02T10:27:09Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-12-04-admissions-v31",
+      "extractor_revision": "2027-01-01-admissions-v32",
       "official_details": {},
       "investigated_urls": [
         "https://www.uma.es/doctorado-economia/cms/menu/acceso/baremo-y-seleccion-de-candidatos/?set_language=en",
@@ -10714,17 +10714,17 @@
       "official_programme_url": "https://www.umanitoba.ca/graduate-studies/admissions/programs-of-study/economics-phd",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-27T20:59:57Z",
+      "checked_at": "2027-01-02T10:27:09Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-12-04-admissions-v31",
+      "extractor_revision": "2027-01-01-admissions-v32",
       "official_details": {
         "institution_country": {
           "value": "Canada",
           "evidence_url": "https://www.umanitoba.ca/graduate-studies/admissions/programs-of-study/economics-phd",
           "evidence_excerpt": "University of Manitoba Winnipeg, Manitoba, Canada Maps and directions",
-          "checked_at": "2026-12-27T20:59:57Z"
+          "checked_at": "2027-01-02T10:27:09Z"
         }
       },
       "investigated_urls": [
@@ -10835,11 +10835,11 @@
       "official_programme_url": "https://www.memphis.edu/fcbegrad/phd/phd-econ.php",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-27T20:59:57Z",
+      "checked_at": "2027-01-02T10:27:09Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-12-04-admissions-v31",
+      "extractor_revision": "2027-01-01-admissions-v32",
       "official_details": {},
       "investigated_urls": [
         "https://www.memphis.edu/fcbegrad/phd/phd-econ.php",
@@ -10892,7 +10892,7 @@
       "official_programme_url": "https://phdeconomics.unimi.it/application/",
       "programme_structure_hint": "PhD only",
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-27T20:59:57Z",
+      "checked_at": "2027-01-02T10:27:09Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -10900,7 +10900,7 @@
       "investigated_urls": [
         "https://phdeconomics.unimi.it/application/"
       ],
-      "extractor_revision": "2026-12-04-admissions-v31",
+      "extractor_revision": "2027-01-01-admissions-v32",
       "programme_id": "it-university-of-milan-economics-phd",
       "programme_name": "Economics PhD",
       "application_route_id": "it-university-of-milan-economics-phd",
@@ -10920,11 +10920,11 @@
       "official_programme_url": "https://dems.unimib.it/en/programmes/post-lauream/phd-economics-statistics-and-data-science",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-27T20:59:57Z",
+      "checked_at": "2027-01-02T10:27:09Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-12-04-admissions-v31",
+      "extractor_revision": "2027-01-01-admissions-v32",
       "official_details": {},
       "investigated_urls": [
         "https://dems.unimib.it/en/programmes/post-lauream/phd-economics-statistics-and-data-science"
@@ -11004,7 +11004,7 @@
       "official_programme_url": "https://economics.missouri.edu/grad/apply#phd",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-27T20:59:57Z",
+      "checked_at": "2027-01-02T10:27:09Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -11013,7 +11013,7 @@
         "https://economics.missouri.edu/grad/apply#phd",
         "https://economics.missouri.edu/grad/apply"
       ],
-      "extractor_revision": "2026-12-04-admissions-v31",
+      "extractor_revision": "2027-01-01-admissions-v32",
       "programme_id": "us-university-of-missouri-economics-phd",
       "programme_name": "Economics PhD",
       "application_route_id": "us-university-of-missouri-economics-phd",
@@ -11033,11 +11033,11 @@
       "official_programme_url": "https://shss.umkc.edu/areas-of-study/economics/economics-phd.php",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-27T20:59:57Z",
+      "checked_at": "2027-01-02T10:27:09Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-12-04-admissions-v31",
+      "extractor_revision": "2027-01-01-admissions-v32",
       "official_details": {},
       "investigated_urls": [
         "https://shss.umkc.edu/areas-of-study/economics/economics-phd.php",
@@ -11060,7 +11060,7 @@
             "evidence": {
               "url": "https://shss.umkc.edu/areas-of-study/economics/economics-phd.php",
               "excerpt": "Three letters of recommendation from individuals who are academically or professionally qualified to assess your ability to pursue doctoral work",
-              "checked_at": "2026-12-27T20:59:57Z",
+              "checked_at": "2027-01-02T10:27:09Z",
               "kind": "official_public"
             }
           }
@@ -11106,17 +11106,17 @@
       "official_programme_url": "https://www.wiwi.uni-muenster.de/fakultaet/en/research/doctorate",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-27T20:59:57Z",
+      "checked_at": "2027-01-02T10:27:09Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-12-04-admissions-v31",
+      "extractor_revision": "2027-01-01-admissions-v32",
       "official_details": {
         "institution_country": {
           "value": "Germany",
           "evidence_url": "https://www.wiwi.uni-muenster.de/fakultaet/en/research/doctorate",
           "evidence_excerpt": "University of Münster School of Business and Economics Universitätsstr. 14- 16 48143 Münster Germany Tel.: +49 251 83 - 22910 info@wiwi.uni-muenster.de",
-          "checked_at": "2026-12-27T20:59:57Z"
+          "checked_at": "2027-01-02T10:27:09Z"
         }
       },
       "investigated_urls": [
@@ -11167,11 +11167,11 @@
       "official_programme_url": "https://www.unamur.be/en/emcp/economy",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-27T20:59:57Z",
+      "checked_at": "2027-01-02T10:27:09Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-12-04-admissions-v31",
+      "extractor_revision": "2027-01-01-admissions-v32",
       "official_details": {},
       "investigated_urls": [
         "https://www.unamur.be/en/emcp/economy"
@@ -11195,7 +11195,7 @@
       "official_programme_url": "https://www.dises.unina.it/dottorati-di-ricerca/phd-in-economics",
       "programme_structure_hint": "PhD only",
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-27T20:59:57Z",
+      "checked_at": "2027-01-02T10:27:09Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -11204,13 +11204,13 @@
           "value": "4 years",
           "evidence_url": "https://www.dises.unina.it/dottorati-di-ricerca/phd-in-economics",
           "evidence_excerpt": "Duration: 4 years",
-          "checked_at": "2026-12-27T20:59:57Z"
+          "checked_at": "2027-01-02T10:27:09Z"
         }
       },
       "investigated_urls": [
         "https://www.dises.unina.it/dottorati-di-ricerca/phd-in-economics"
       ],
-      "extractor_revision": "2026-12-04-admissions-v31",
+      "extractor_revision": "2027-01-01-admissions-v32",
       "programme_id": "it-university-of-naples-federico-ii-economics-phd",
       "programme_name": "Economics PhD",
       "application_route_id": "it-university-of-naples-federico-ii-economics-phd",
@@ -11220,6 +11220,19 @@
         "programme_type": "unknown",
         "claims": [],
         "deadlines": [
+          {
+            "kind": "application",
+            "date": "2026-04-15",
+            "label": "Bando di concorso - DR/2026/979 del 13/03/2026 Data pubblicazione bando/ Call Opening : 16/03/2026 | Scadenza/ Application deadline: 15/04/2026 ore 13.00",
+            "scope": {},
+            "status": "historical",
+            "evidence": {
+              "url": "https://www.dises.unina.it/dottorati-di-ricerca/phd-in-economics",
+              "excerpt": "Bando di concorso - DR/2026/979 del 13/03/2026 Data pubblicazione bando/ Call Opening : 16/03/2026 | Scadenza/ Application deadline: 15/04/2026 ore 13.00",
+              "checked_at": "2027-01-02T10:27:09Z",
+              "kind": "official_public"
+            }
+          },
           {
             "kind": "application",
             "date": "2026-04-15",
@@ -11322,11 +11335,11 @@
       "official_programme_url": "https://en.unav.edu/web/doctoral-program-in-economics-and-business",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-27T20:59:57Z",
+      "checked_at": "2027-01-02T10:27:09Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-12-04-admissions-v31",
+      "extractor_revision": "2027-01-01-admissions-v32",
       "official_details": {},
       "investigated_urls": [
         "https://en.unav.edu/web/doctoral-program-in-economics-and-business",
@@ -11351,7 +11364,7 @@
       "official_programme_url": "https://business.unl.edu/graduate-programs/phd-programs/phd-economics/",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-27T20:59:57Z",
+      "checked_at": "2027-01-02T10:27:09Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -11360,7 +11373,7 @@
         "https://business.unl.edu/graduate-programs/phd-programs/phd-economics/",
         "https://business.unl.edu/apply/"
       ],
-      "extractor_revision": "2026-12-04-admissions-v31",
+      "extractor_revision": "2027-01-01-admissions-v32",
       "programme_id": "us-university-of-nebraska-lincoln-economics-phd",
       "programme_name": "Economics PhD",
       "application_route_id": "us-university-of-nebraska-lincoln-economics-phd",
@@ -11377,7 +11390,7 @@
             "evidence": {
               "url": "https://business.unl.edu/graduate-programs/phd-programs/phd-economics/",
               "excerpt": "At the time of application, you must submit a copy of your GRE scores through the online graduate application.",
-              "checked_at": "2026-12-27T20:59:57Z",
+              "checked_at": "2027-01-02T10:27:09Z",
               "kind": "official_public"
             }
           },
@@ -11389,7 +11402,7 @@
             "evidence": {
               "url": "https://business.unl.edu/graduate-programs/phd-programs/phd-economics/",
               "excerpt": "Apply online and submit the $50 application fee.",
-              "checked_at": "2026-12-27T20:59:57Z",
+              "checked_at": "2027-01-02T10:27:09Z",
               "kind": "official_public"
             }
           },
@@ -11401,7 +11414,19 @@
             "evidence": {
               "url": "https://business.unl.edu/graduate-programs/phd-programs/phd-economics/",
               "excerpt": "The assistantships include a competitive stipend, tuition remission, health benefits and teaching and research opportunities.",
-              "checked_at": "2026-12-27T20:59:57Z",
+              "checked_at": "2027-01-02T10:27:09Z",
+              "kind": "official_public"
+            }
+          },
+          {
+            "field": "tests.gre",
+            "value": "required",
+            "label": "The GRE cannot be waived.",
+            "scope": {},
+            "evidence": {
+              "url": "https://business.unl.edu/graduate-programs/phd-programs/phd-economics/",
+              "excerpt": "The GRE cannot be waived.",
+              "checked_at": "2027-01-02T10:27:09Z",
               "kind": "official_public"
             }
           },
@@ -11413,7 +11438,7 @@
             "evidence": {
               "url": "https://business.unl.edu/graduate-programs/phd-programs/phd-economics/",
               "excerpt": "The minimum TOEFL score required is 550 (paper version), 213 (computer-based test) or 80 (iBT test) or 6.5 on the IELTS.",
-              "checked_at": "2026-12-27T20:59:57Z",
+              "checked_at": "2027-01-02T10:27:09Z",
               "kind": "official_public"
             }
           },
@@ -11425,7 +11450,7 @@
             "evidence": {
               "url": "https://business.unl.edu/graduate-programs/phd-programs/phd-economics/",
               "excerpt": "The minimum TOEFL score required is 550 (paper version), 213 (computer-based test) or 80 (iBT test) or 6.5 on the IELTS.",
-              "checked_at": "2026-12-27T20:59:57Z",
+              "checked_at": "2027-01-02T10:27:09Z",
               "kind": "official_public"
             }
           },
@@ -11437,7 +11462,7 @@
             "evidence": {
               "url": "https://business.unl.edu/graduate-programs/phd-programs/phd-economics/",
               "excerpt": "Assistantships provide a full tuition waiver, stipend for up to four years and medical insurance.",
-              "checked_at": "2026-12-27T20:59:57Z",
+              "checked_at": "2027-01-02T10:27:09Z",
               "kind": "official_public"
             }
           },
@@ -11449,7 +11474,7 @@
             "evidence": {
               "url": "https://business.unl.edu/graduate-programs/phd-programs/phd-economics/",
               "excerpt": "Our assistantships provide a full tuition waiver (for up to 12 credit hours of coursework each fall and spring semester) and pay a competitive stipend.",
-              "checked_at": "2026-12-27T20:59:57Z",
+              "checked_at": "2027-01-02T10:27:09Z",
               "kind": "official_public"
             }
           },
@@ -11461,7 +11486,7 @@
             "evidence": {
               "url": "https://business.unl.edu/graduate-programs/phd-programs/phd-economics/",
               "excerpt": "The assistantship award stipend is more than sufficient to cover on-campus living expenses.",
-              "checked_at": "2026-12-27T20:59:57Z",
+              "checked_at": "2027-01-02T10:27:09Z",
               "kind": "official_public"
             }
           }
@@ -11555,7 +11580,7 @@
       "official_programme_url": "https://econ.unm.edu/phd-program/prospective-students/index.html",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-27T20:59:57Z",
+      "checked_at": "2027-01-02T10:27:09Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -11566,7 +11591,7 @@
         "https://econ.unm.edu/resources/funding-opportunities/department-scholarships.html",
         "https://econ.unm.edu/resources/funding-opportunities/gs-gives-internship-support.html"
       ],
-      "extractor_revision": "2026-12-04-admissions-v31",
+      "extractor_revision": "2027-01-01-admissions-v32",
       "programme_id": "us-university-of-new-mexico-economics-phd",
       "programme_name": "Economics PhD",
       "application_route_id": "us-university-of-new-mexico-economics-phd",
@@ -11586,11 +11611,11 @@
       "official_programme_url": "https://www.uncg.edu/degrees/business-administration-ph-d-economics-concentration/",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-27T20:59:57Z",
+      "checked_at": "2027-01-02T10:27:09Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-12-04-admissions-v31",
+      "extractor_revision": "2027-01-01-admissions-v32",
       "official_details": {},
       "investigated_urls": [
         "https://www.uncg.edu/degrees/business-administration-ph-d-economics-concentration/",
@@ -11669,17 +11694,17 @@
       "official_programme_url": "https://www.nottingham.edu.my/pgstudy/course/research/economics-phd",
       "programme_structure_hint": null,
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-28T00:59:22Z",
+      "checked_at": "2027-01-02T10:27:09Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
-      "extractor_revision": "2026-12-04-admissions-v31",
+      "extractor_revision": "2027-01-01-admissions-v32",
       "official_details": {
         "institution_country": {
           "value": "Malaysia",
           "evidence_url": "https://www.nottingham.edu.my/pgstudy/course/research/economics-phd",
           "evidence_excerpt": "University of Nottingham Malaysia, Jalan Broga 43500 Semenyih Selangor Darul Ehsan Malaysia",
-          "checked_at": "2026-12-28T00:59:22Z"
+          "checked_at": "2027-01-02T10:27:09Z"
         }
       },
       "investigated_urls": [
@@ -11761,7 +11786,7 @@
       "official_programme_url": "https://www.sv.uio.no/english/research/phd/application/phd-fellowship/admission-econ-2017.html",
       "programme_structure_hint": "PhD only",
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-28T00:59:22Z",
+      "checked_at": "2027-01-02T10:27:09Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -11770,7 +11795,7 @@
         "https://www.sv.uio.no/english/research/phd/application/phd-fellowship/admission-econ.html",
         "https://www.sv.uio.no/english/research/phd/application/"
       ],
-      "extractor_revision": "2026-12-04-admissions-v31",
+      "extractor_revision": "2027-01-01-admissions-v32",
       "programme_id": "no-university-of-oslo-economics-phd",
       "programme_name": "Economics PhD",
       "application_route_id": "no-university-of-oslo-economics-phd",
@@ -11816,7 +11841,7 @@
       "official_programme_url": "https://www.uottawa.ca/study/graduate-studies/program-specific-requirements",
       "programme_structure_hint": "PhD only",
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-28T00:59:22Z",
+      "checked_at": "2027-01-02T10:27:09Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -11826,7 +11851,7 @@
         "https://www.uottawa.ca/etudes/etudes-superieures/exigences-admission-particulieres",
         "https://www.uottawa.ca/study/graduate-studies/how-to-apply"
       ],
-      "extractor_revision": "2026-12-04-admissions-v31",
+      "extractor_revision": "2027-01-01-admissions-v32",
       "programme_id": "ca-university-of-ottawa-economics-phd",
       "programme_name": "Economics PhD",
       "application_route_id": "ca-university-of-ottawa-economics-phd",
@@ -11872,7 +11897,7 @@
       "official_programme_url": "https://www.economia.unipd.it/en/courses/home-courses/phd-programme/phd-calls-and-admissions",
       "programme_structure_hint": "PhD in Economics and Management; Economics curriculum, annual call",
       "status": "no_explicit_deadline",
-      "checked_at": "2026-12-28T00:59:22Z",
+      "checked_at": "2027-01-02T10:27:09Z",
       "deadline_iso": null,
       "evidence_url": null,
       "evidence_excerpt": null,
@@ -11882,7 +11907,7 @@
         "https://www.economia.unipd.it/en/courses/masters/master-business-and-management-mbm/admissions",
         "https://www.economia.unipd.it/en/master-mibs/admission"
       ],
-      "extractor_revision": "2026-12-04-admissions-v31",
+      "extractor_revision": "2027-01-01-admissions-v32",
       "programme_id": "it-university-of-padua-economics-phd",
       "programme_name": "Economics PhD",
       "application_route_id": "it-university-of-padua-economics-phd",
